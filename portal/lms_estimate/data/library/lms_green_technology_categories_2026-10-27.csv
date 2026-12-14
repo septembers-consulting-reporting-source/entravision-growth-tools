@@ -1,0 +1,48 @@
+﻿category_id,xref_id,name,path,depth,is_leaf,selectable_by_merchant,assignable,positive_keywords,negative_keywords,rsa_headlines,rsa_descriptions
+6713213,6713213,Green Technology,Green Technology,1,false,false,true,0,0,0,0
+6731788,6731788,Eco-Friendly Carpeting,Green Technology > Eco-Friendly Carpeting,2,false,false,true,0,0,0,0
+6731815,6731815,Natural Carpet,Green Technology > Eco-Friendly Carpeting > Natural Carpet,3,true,true,true,9,113,12,4
+6731816,6731816,Recycled Carpet,Green Technology > Eco-Friendly Carpeting > Recycled Carpet,3,true,true,true,6,110,12,4
+6786850,6786850,Eco Carpet,Green Technology > Eco-Friendly Carpeting > Eco Carpet,3,true,true,true,6,123,12,4
+6786857,6786857,Organic Carpet,Green Technology > Eco-Friendly Carpeting > Organic Carpet,3,true,true,true,5,121,12,4
+6734998,6734998,"Green Technology, Custom Categories","Green Technology > Green Technology, Custom Categories",2,false,false,true,0,0,0,0
+6735027,6735027,"Green Technology, Merchant Brand Category 001","Green Technology > Green Technology, Custom Categories > Green Technology, Merchant Brand Category 001",3,true,true,true,0,0,0,0
+6735028,6735028,"Green Technology, Merchant Brand Category 002","Green Technology > Green Technology, Custom Categories > Green Technology, Merchant Brand Category 002",3,true,true,true,0,0,0,0
+6735029,6735029,"Green Technology, Merchant Brand Category 003","Green Technology > Green Technology, Custom Categories > Green Technology, Merchant Brand Category 003",3,true,true,true,0,0,0,0
+6735030,6735030,"Green Technology, Merchant Brand Category 004","Green Technology > Green Technology, Custom Categories > Green Technology, Merchant Brand Category 004",3,true,true,true,0,0,0,0
+6735031,6735031,"Green Technology, Merchant Brand Category 005","Green Technology > Green Technology, Custom Categories > Green Technology, Merchant Brand Category 005",3,true,true,true,0,0,0,0
+6735032,6735032,"Green Technology, Merchant Competitor Category 001","Green Technology > Green Technology, Custom Categories > Green Technology, Merchant Competitor Category 001",3,true,true,true,0,0,0,0
+6735033,6735033,"Green Technology, Merchant Competitor Category 002","Green Technology > Green Technology, Custom Categories > Green Technology, Merchant Competitor Category 002",3,true,true,true,0,0,0,0
+6735034,6735034,"Green Technology, Merchant Competitor Category 003","Green Technology > Green Technology, Custom Categories > Green Technology, Merchant Competitor Category 003",3,true,true,true,0,0,0,0
+6735035,6735035,"Green Technology, Merchant Competitor Category 004","Green Technology > Green Technology, Custom Categories > Green Technology, Merchant Competitor Category 004",3,true,true,true,0,0,0,0
+6735036,6735036,"Green Technology, Merchant Competitor Category 005","Green Technology > Green Technology, Custom Categories > Green Technology, Merchant Competitor Category 005",3,true,true,true,0,0,0,0
+6735037,6735037,"Green Technology, Merchant Specific Category 001","Green Technology > Green Technology, Custom Categories > Green Technology, Merchant Specific Category 001",3,true,true,true,0,0,0,0
+6735039,6735039,"Green Technology, Merchant Specific Category 002","Green Technology > Green Technology, Custom Categories > Green Technology, Merchant Specific Category 002",3,true,true,true,0,0,0,0
+6735040,6735040,"Green Technology, Merchant Specific Category 003","Green Technology > Green Technology, Custom Categories > Green Technology, Merchant Specific Category 003",3,true,true,true,0,0,0,0
+6735041,6735041,"Green Technology, Merchant Specific Category 004","Green Technology > Green Technology, Custom Categories > Green Technology, Merchant Specific Category 004",3,true,true,true,0,0,0,0
+6735042,6735042,"Green Technology, Merchant Specific Category 005","Green Technology > Green Technology, Custom Categories > Green Technology, Merchant Specific Category 005",3,true,true,true,0,0,0,0
+6787928,6787928,Eco-Friendly Rugs,Green Technology > Eco-Friendly Rugs,2,false,false,true,0,0,0,0
+6789173,6789173,Eco-Friendly Paint,Green Technology > Eco-Friendly Paint,2,false,false,true,0,0,0,0
+6789174,6789174,Eco-Friendly Paint - General,Green Technology > Eco-Friendly Paint > Eco-Friendly Paint - General,3,true,true,true,14,136,8,4
+6789175,6789175,No VOC Paint,Green Technology > Eco-Friendly Paint > No VOC Paint,3,true,true,true,8,137,12,4
+6789176,6789176,Organic Paint,Green Technology > Eco-Friendly Paint > Organic Paint,3,true,true,true,11,127,12,4
+6797763,6797763,Green Building Materials,Green Technology > Green Building Materials,2,false,false,true,0,0,0,0
+6797765,6797765,Alternative Building Materials,Green Technology > Green Building Materials > Alternative Building Materials,3,true,true,true,12,100,11,4
+6797767,6797767,Eco Building Materials,Green Technology > Green Building Materials > Eco Building Materials,3,true,true,true,5,100,12,4
+6797868,6797868,Green Building Materials - General,Green Technology > Green Building Materials > Green Building Materials - General,3,true,true,true,6,98,9,4
+6797869,6797869,Natural Building Materials,Green Technology > Green Building Materials > Natural Building Materials,3,false,true,true,6,100,12,4
+6797870,6797870,Non-Toxic Building Materials,Green Technology > Green Building Materials > Non-Toxic Building Materials,3,true,true,true,6,100,12,4
+6797871,6797871,Rammed Earth,Green Technology > Green Building Materials > Rammed Earth,3,true,true,true,12,100,12,4
+6797872,6797872,Sustainable Building Materials,Green Technology > Green Building Materials > Sustainable Building Materials,3,true,true,true,7,100,9,4
+6797764,6797764,Recycled Metals,Green Technology > Recycled Metals,2,false,false,true,0,0,0,0
+6797873,6797873,Recycled Aluminum,Green Technology > Recycled Metals > Recycled Aluminum,3,true,true,true,7,95,12,4
+6797876,6797876,Recycled Metals - General,Green Technology > Recycled Metals > Recycled Metals - General,3,true,true,true,8,122,12,4
+6797877,6797877,Recycled Steel,Green Technology > Recycled Metals > Recycled Steel,3,true,true,true,6,95,10,4
+6807266,6807266,Green Roofing Materials,Green Technology > Green Roofing Materials,2,false,false,true,0,0,0,0
+6810540,6810540,Cool Roofing,Green Technology > Green Roofing Materials > Cool Roofing,3,true,true,true,8,129,12,4
+6810541,6810541,Corrugated Metal Roofing,Green Technology > Green Roofing Materials > Corrugated Metal Roofing,3,true,true,true,13,130,11,4
+6810543,6810543,Galvanized Roofing,Green Technology > Green Roofing Materials > Galvanized Roofing,3,true,true,true,7,128,12,4
+6810544,6810544,Eco Roofing,Green Technology > Green Roofing Materials > Eco Roofing,3,true,true,true,6,128,12,4
+6810545,6810545,Grass Roofing,Green Technology > Green Roofing Materials > Grass Roofing,3,true,true,true,6,100,12,4
+6810546,6810546,Green Roofing Materials - General,Green Technology > Green Roofing Materials > Green Roofing Materials - General,3,true,true,true,10,100,12,4
+6810589,6810589,Rubber Roofing,Green Technology > Green Roofing Materials > Rubber Roofing,3,true,true,true,7,100,12,4

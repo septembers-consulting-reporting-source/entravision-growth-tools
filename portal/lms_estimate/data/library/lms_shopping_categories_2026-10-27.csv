@@ -1,0 +1,613 @@
+﻿category_id,xref_id,name,path,depth,is_leaf,selectable_by_merchant,assignable,positive_keywords,negative_keywords,rsa_headlines,rsa_descriptions
+2163297,713,Shopping,Shopping,1,false,false,true,0,0,0,0
+2161339,14,Antiques,Shopping > Antiques,2,false,false,true,0,0,0,0
+2161338,1111,Antique Appraisers,Shopping > Antiques > Antique Appraisers,3,true,true,true,16,106,11,4
+2161340,1112,Antique Furniture,Shopping > Antiques > Antique Furniture,3,true,true,true,24,124,11,4
+2161341,1113,Antique Jewelry,Shopping > Antiques > Antique Jewelry,3,true,true,true,22,122,11,4
+2161342,1114,Antique Repairs & Restoration,Shopping > Antiques > Antique Repairs & Restoration,3,true,true,true,16,110,10,4
+2161343,15,Antique Toys,Shopping > Antiques > Antique Toys,3,true,true,true,21,122,12,4
+2284621,2597,Antiques - General,Shopping > Antiques > Antiques - General,3,true,true,true,25,124,11,4
+2161348,10,Collectibles,Shopping > Collectibles,2,false,false,true,0,0,0,0
+2161349,20,Collectible Autographed Items,Shopping > Collectibles > Collectible Autographed Items,3,true,true,true,73,105,12,4
+2161350,21,"Collectible Dolls, Toys & Figurines","Shopping > Collectibles > Collectible Dolls, Toys & Figurines",3,true,true,true,29,110,12,4
+2161352,23,Sports Memorabilia & Baseball Cards,Shopping > Collectibles > Sports Memorabilia & Baseball Cards,3,true,true,true,55,106,5,4
+2161353,1115,Stamps & Coins,Shopping > Collectibles > Stamps & Coins,3,true,true,true,15,111,12,4
+2284623,2598,Collectibles - General,Shopping > Collectibles > Collectibles - General,3,true,true,true,31,122,10,4
+2161354,24,Fabric & Quilting Shops,Shopping > Fabric & Quilting Shops,2,false,false,true,0,0,0,0
+2161356,1117,Quilts,Shopping > Fabric & Quilting Shops > Quilts,3,true,true,true,24,116,11,4
+2161357,1118,Residential Fabric Shops,Shopping > Fabric & Quilting Shops > Residential Fabric Shops,3,true,true,true,15,104,9,4
+2284624,2599,Fabric & Quilting Shops - General,Shopping > Fabric & Quilting Shops > Fabric & Quilting Shops - General,3,true,true,true,35,106,9,4
+2162572,2572,Flea Market,Shopping > Flea Market,2,true,true,true,23,122,11,4
+2162739,396,Televisions,Shopping > Televisions,2,false,false,true,0,0,0,0
+2162740,1780,Discount TV Sales,Shopping > Televisions > Discount TV Sales,3,true,true,true,10,117,8,4
+2162746,1786,Television Rentals,Shopping > Televisions > Television Rentals,3,true,true,true,20,115,12,4
+2162747,397,Television Repair,Shopping > Televisions > Television Repair,3,true,true,true,40,119,10,4
+2284796,2771,Televisions - General,Shopping > Televisions > Televisions - General,3,true,true,true,38,125,11,4
+2162967,543,Bridal Shops,Shopping > Bridal Shops,2,false,false,true,0,0,0,0
+2162968,1863,Discount Wedding Gowns,Shopping > Bridal Shops > Discount Wedding Gowns,3,true,true,true,26,103,9,4
+2162970,1865,Wedding Gown Preservation Services,Shopping > Bridal Shops > Wedding Gown Preservation Services,3,true,true,true,30,100,9,4
+2162971,544,Wedding Gowns,Shopping > Bridal Shops > Wedding Gowns,3,true,true,true,43,112,10,4
+2284819,2795,Bridal Shops - General,Shopping > Bridal Shops > Bridal Shops - General,3,true,true,true,34,114,9,4
+6857957,6857957,Ethnic Wedding Gowns,Shopping > Bridal Shops > Ethnic Wedding Gowns,3,true,true,true,5,95,12,4
+6858059,6858059,Wedding Hair Accessories,Shopping > Bridal Shops > Wedding Hair Accessories,3,true,true,true,8,98,12,4
+6858060,6858060,Wedding Jewelry,Shopping > Bridal Shops > Wedding Jewelry,3,true,true,true,12,88,12,4
+6858064,6858064,Antique Wedding Gowns,Shopping > Bridal Shops > Antique Wedding Gowns,3,true,true,true,4,97,11,4
+7741556,7741556,Antique Wedding Dresses,Shopping > Bridal Shops > Antique Wedding Dresses,3,true,true,true,9,95,11,4
+2162981,549,Party Costumes,Shopping > Party Costumes,2,false,false,true,0,0,0,0
+2162983,1869,Costume Stores,Shopping > Party Costumes > Costume Stores,3,true,true,true,25,102,12,4
+6865683,6865683,Men's Costumes,Shopping > Party Costumes > Men's Costumes,3,true,true,true,19,139,12,4
+6865685,6865685,Women's Costumes,Shopping > Party Costumes > Women's Costumes,3,true,true,true,20,140,12,4
+2162989,554,Party Supplies,Shopping > Party Supplies,2,false,false,true,0,0,0,0
+2162990,1873,Birthday Party Supplies,Shopping > Party Supplies > Birthday Party Supplies,3,true,true,true,38,102,11,4
+2162991,1874,Discount Party Supplies,Shopping > Party Supplies > Discount Party Supplies,3,true,true,true,24,98,8,4
+2162992,555,Party Invitations & Announcements,Shopping > Party Supplies > Party Invitations & Announcements,3,true,true,true,47,102,11,4
+2162993,1875,Wholesale Party Supplies,Shopping > Party Supplies > Wholesale Party Supplies,3,true,true,true,34,101,10,4
+2284823,2798,Party Supplies - General,Shopping > Party Supplies > Party Supplies - General,3,true,true,true,17,107,9,4
+2163009,576,Appraisers,Shopping > Appraisers,2,true,true,true,13,127,11,4
+2163067,1887,Online Auction Resellers,Shopping > Online Auction Resellers,2,true,true,true,9,116,10,4
+2163298,739,Clothing Accessories,Shopping > Clothing Accessories,2,false,false,true,0,0,0,0
+2163299,740,Clothing Accessories - General,Shopping > Clothing Accessories > Clothing Accessories - General,3,true,true,true,40,108,12,4
+6140965,6140965,Men's Suspenders,Shopping > Clothing Accessories > Men's Suspenders,3,true,true,true,7,142,12,4
+8887129,8887129,Hats - General,Shopping > Clothing Accessories > Hats - General,3,true,true,true,8,93,12,4
+2163300,741,Adult Novelty & Games,Shopping > Adult Novelty & Games,2,true,true,true,20,124,12,4
+2163304,743,"Blu-Rays, DVDs & VCRs","Shopping > Blu-Rays, DVDs & VCRs",2,false,false,true,0,0,0,0
+2163306,744,DVD & Video Tape Shops,"Shopping > Blu-Rays, DVDs & VCRs > DVD & Video Tape Shops",3,true,true,true,23,105,12,4
+2284857,2833,"Blu-Rays, DVDs & VCRs - General","Shopping > Blu-Rays, DVDs & VCRs > Blu-Rays, DVDs & VCRs - General",3,true,true,true,24,117,11,4
+2163307,714,Bookstores,Shopping > Bookstores,2,false,false,true,0,0,0,0
+2161351,22,Comic Books,Shopping > Bookstores > Comic Books,3,true,true,true,32,120,11,4
+9959942,,Audiobooks,Shopping > Bookstores > Audiobooks,3,true,true,true,16,75,11,4
+9959943,,eBooks,Shopping > Bookstores > eBooks,3,true,true,true,14,77,11,4
+10098641,,Bookstores - General,Shopping > Bookstores > Bookstores - General,3,true,true,true,15,106,11,4
+10098642,,Rare Books,Shopping > Bookstores > Rare Books,3,true,true,true,15,109,12,4
+10098644,,Used Books,Shopping > Bookstores > Used Books,3,true,true,true,16,108,12,4
+2163310,773,Ceramics & Potteries,Shopping > Ceramics & Potteries,2,true,true,true,45,100,12,4
+2163311,2247,Children's Clothing,Shopping > Children's Clothing,2,true,true,true,71,133,12,4
+2163312,2248,Children's Gear,Shopping > Children's Gear,2,false,false,true,0,0,0,0
+2163313,2412,Children's Car Seats,Shopping > Children's Gear > Children's Car Seats,3,true,true,true,5,170,13,4
+2284859,2835,Children's Gear - General,Shopping > Children's Gear > Children's Gear - General,3,true,true,true,31,122,12,4
+2163322,776,Department Stores,Shopping > Department Stores,2,true,true,true,19,114,12,4
+2163323,718,Discount & Resale Shops,Shopping > Discount & Resale Shops,2,false,false,true,0,0,0,0
+2163324,1971,Consignment Stores,Shopping > Discount & Resale Shops > Consignment Stores,3,true,true,true,26,121,12,4
+2163325,719,Discount Clothing Stores,Shopping > Discount & Resale Shops > Discount Clothing Stores,3,true,true,true,53,117,9,4
+2163326,720,Dollar Stores,Shopping > Discount & Resale Shops > Dollar Stores,3,true,true,true,16,104,12,4
+2284860,2836,Discount & Resale Shops - General,Shopping > Discount & Resale Shops > Discount & Resale Shops - General,3,true,true,true,28,118,10,4
+2163329,721,Florists,Shopping > Florists,2,false,false,true,0,0,0,0
+2163330,2359,Anniversary Flowers,Shopping > Florists > Anniversary Flowers,3,true,true,true,28,131,12,4
+2163331,2360,Birthday Flowers,Shopping > Florists > Birthday Flowers,3,true,true,true,23,129,12,4
+2163332,2269,Christmas Flowers,Shopping > Florists > Christmas Flowers,3,true,true,true,38,131,12,3
+2163334,2320,Father's Day Flowers,Shopping > Florists > Father's Day Flowers,3,true,true,true,16,118,12,4
+2163335,2361,Flower Delivery,Shopping > Florists > Flower Delivery,3,true,true,true,19,135,12,4
+2163336,722,Funeral Flower Arrangements,Shopping > Florists > Funeral Flower Arrangements,3,true,true,true,22,131,12,4
+2163337,2362,Get Well Soon Flowers,Shopping > Florists > Get Well Soon Flowers,3,true,true,true,23,132,12,4
+2163338,2266,Halloween Flowers,Shopping > Florists > Halloween Flowers,3,true,true,true,18,132,12,4
+2163339,2268,Hanukkah Flowers,Shopping > Florists > Hanukkah Flowers,3,true,true,true,14,118,12,4
+2163340,2363,Love & Romance Flowers,Shopping > Florists > Love & Romance Flowers,3,true,true,true,45,132,12,4
+2163342,2270,New Year's Flowers,Shopping > Florists > New Year's Flowers,3,true,true,true,30,124,12,4
+2163343,1973,Online Flower Shops,Shopping > Florists > Online Flower Shops,3,true,true,true,25,140,12,4
+2163345,2364,Sympathy Flowers,Shopping > Florists > Sympathy Flowers,3,true,true,true,28,133,11,4
+2163346,2365,Thank You Flowers,Shopping > Florists > Thank You Flowers,3,true,true,true,22,134,12,4
+2163347,2267,Thanksgiving Flowers,Shopping > Florists > Thanksgiving Flowers,3,true,true,true,25,132,12,4
+2163348,2318,Valentine's Day Flowers,Shopping > Florists > Valentine's Day Flowers,3,true,true,true,48,142,12,4
+2163350,723,Wedding Flowers,Shopping > Florists > Wedding Flowers,3,true,true,true,7,117,11,4
+2284861,2837,Florists - General,Shopping > Florists > Florists - General,3,true,true,true,28,139,12,4
+2382095,2382095,New Baby Flowers,Shopping > Florists > New Baby Flowers,3,true,true,true,39,119,10,4
+2382096,2382096,Hospital Flowers,Shopping > Florists > Hospital Flowers,3,true,true,true,34,126,12,4
+6988942,6988942,Christening Flowers,Shopping > Florists > Christening Flowers,3,true,true,true,7,131,10,4
+7007715,7007715,Special Occasion Flowers,Shopping > Florists > Special Occasion Flowers,3,true,true,true,5,119,12,4
+10064860,,Easter Flowers,Shopping > Florists > Easter Flowers,3,true,true,true,20,114,12,4
+10089585,,Mother's Day Flowers,Shopping > Florists > Mother's Day Flowers,3,true,true,true,20,142,12,4
+2163349,2553,Franchises,Shopping > Franchises,2,false,false,true,0,0,0,0
+2624293,2624293,Franchises - General,Shopping > Franchises > Franchises - General,3,true,true,true,18,122,12,4
+2624294,2624294,Health & Fitness Franchises,Shopping > Franchises > Health & Fitness Franchises,3,true,true,true,54,120,12,4
+6988951,6988951,Fast Food Franchises,Shopping > Franchises > Fast Food Franchises,3,true,true,true,10,79,11,4
+6988953,6988953,Language School Franchises,Shopping > Franchises > Language School Franchises,3,true,true,true,0,0,0,0
+2163353,779,General Merchandise Stores,Shopping > General Merchandise Stores,2,true,true,true,12,116,10,4
+2163354,780,Gift Shops,Shopping > Gift Shops,2,false,false,true,0,0,0,0
+2163355,1975,Gift Wrapping Supplies,Shopping > Gift Shops > Gift Wrapping Supplies,3,true,true,true,32,114,12,4
+2284862,2838,Gift Shops - General,Shopping > Gift Shops > Gift Shops - General,3,true,true,true,25,127,9,4
+2389816,2389816,Food Gift Baskets,Shopping > Gift Shops > Food Gift Baskets,3,true,true,true,44,123,12,3
+2982780,2982780,Artisan Gifts,Shopping > Gift Shops > Artisan Gifts,3,true,true,true,14,103,12,4
+2982783,2982783,Gourmet Gift Baskets,Shopping > Gift Shops > Gourmet Gift Baskets,3,true,true,true,17,99,10,4
+2982786,2982786,Unique Gifts,Shopping > Gift Shops > Unique Gifts,3,true,true,true,17,100,8,3
+3415630,3415630,Corporate Gifts,Shopping > Gift Shops > Corporate Gifts,3,true,true,true,33,102,12,4
+6988955,6988955,Christmas Gift Wrapping Supplies,Shopping > Gift Shops > Christmas Gift Wrapping Supplies,3,true,true,true,0,0,0,0
+6988956,6988956,Romantic Gifts,Shopping > Gift Shops > Romantic Gifts,3,true,true,true,24,89,12,4
+2163357,2506,Gold,Shopping > Gold,2,false,false,true,0,0,0,0
+2163358,2508,Buy Gold,Shopping > Gold > Buy Gold,3,true,true,true,49,125,11,4
+2163359,2507,Sell Gold,Shopping > Gold > Sell Gold,3,true,true,true,50,127,10,4
+2163362,1978,Guns & Gunsmiths,Shopping > Guns & Gunsmiths,2,false,false,true,0,0,0,0
+2163363,1980,Gun Accessories,Shopping > Guns & Gunsmiths > Gun Accessories,3,true,true,true,28,104,12,4
+2284864,2840,Gunsmiths - General,Shopping > Guns & Gunsmiths > Gunsmiths - General,3,true,true,true,15,109,12,4
+2163365,724,Jewelry,Shopping > Jewelry,2,false,false,true,0,0,0,0
+2163369,1983,Estate Jewelry,Shopping > Jewelry > Estate Jewelry,3,true,true,true,38,111,12,4
+2978105,2978105,Earrings,Shopping > Jewelry > Earrings,3,true,true,true,23,107,12,4
+6201232,6201232,Bracelets,Shopping > Jewelry > Bracelets,3,false,false,true,0,0,0,0
+6201268,6201268,Bangle Bracelets,Shopping > Jewelry > Bracelets > Bangle Bracelets,4,true,true,true,12,159,12,4
+6201270,6201270,Bracelets - General,Shopping > Jewelry > Bracelets > Bracelets - General,4,true,true,true,7,161,13,4
+6201271,6201271,Charm Bracelets,Shopping > Jewelry > Bracelets > Charm Bracelets,4,true,true,true,5,159,13,4
+6201234,6201234,Jewelry Cleaning & Care Products,Shopping > Jewelry > Jewelry Cleaning & Care Products,3,false,false,true,0,0,0,0
+6201290,6201290,Jewelry Cleaners,Shopping > Jewelry > Jewelry Cleaning & Care Products > Jewelry Cleaners,4,true,true,true,4,151,9,4
+7994305,7994305,Jewelry Polish,Shopping > Jewelry > Jewelry Cleaning & Care Products > Jewelry Polish,4,true,true,true,4,151,10,4
+6201236,6201236,Diamond Earrings,Shopping > Jewelry > Diamond Earrings,3,false,false,true,0,0,0,0
+6201306,6201306,1 Carat Diamond Earrings,Shopping > Jewelry > Diamond Earrings > 1 Carat Diamond Earrings,4,true,true,true,9,150,12,4
+6201311,6201311,Diamond Earrings - General,Shopping > Jewelry > Diamond Earrings > Diamond Earrings - General,4,true,true,true,11,105,12,4
+6201318,6201318,Diamond Studs,Shopping > Jewelry > Diamond Earrings > Diamond Studs,4,true,true,true,8,106,12,4
+6201319,6201319,Diamond Studs - Carats,Shopping > Jewelry > Diamond Earrings > Diamond Studs - Carats,4,true,true,true,6,106,12,4
+6201237,6201237,Diamond Rings,Shopping > Jewelry > Diamond Rings,3,false,false,true,0,0,0,0
+6201253,6201253,Women's Diamond Rings,Shopping > Jewelry > Diamond Rings > Women's Diamond Rings,4,true,true,true,13,169,12,4
+6201321,6201321,1 Carat Diamond Rings,Shopping > Jewelry > Diamond Rings > 1 Carat Diamond Rings,4,true,true,true,5,149,12,4
+6201322,6201322,3 Carats Diamond Rings,Shopping > Jewelry > Diamond Rings > 3 Carats Diamond Rings,4,true,true,true,16,149,12,4
+6201324,6201324,Diamond Rings - Carats,Shopping > Jewelry > Diamond Rings > Diamond Rings - Carats,4,true,true,true,4,151,12,4
+6201325,6201325,Diamond Rings - General,Shopping > Jewelry > Diamond Rings > Diamond Rings - General,4,true,true,true,5,151,11,4
+6201385,6201385,Men's Diamond Rings,Shopping > Jewelry > Diamond Rings > Men's Diamond Rings,4,true,true,true,6,128,12,4
+6201540,6201540,Diamond Rings - Cut,Shopping > Jewelry > Diamond Rings > Diamond Rings - Cut,4,true,true,true,9,199,12,4
+6201542,6201542,Solitaire Diamond Rings,Shopping > Jewelry > Diamond Rings > Solitaire Diamond Rings,4,true,true,true,5,199,12,4
+9724123,,Custom Diamond Rings,Shopping > Jewelry > Diamond Rings > Custom Diamond Rings,4,true,true,true,10,188,13,4
+6201239,6201239,Engagement Rings,Shopping > Jewelry > Engagement Rings,3,false,false,true,0,0,0,0
+6201335,6201335,Band Engagement Rings,Shopping > Jewelry > Engagement Rings > Band Engagement Rings,4,true,true,true,10,179,12,4
+6201339,6201339,Engagement Rings By Cut,Shopping > Jewelry > Engagement Rings > Engagement Rings By Cut,4,true,true,true,15,190,12,4
+6201340,6201340,Engagement Rings By Shape,Shopping > Jewelry > Engagement Rings > Engagement Rings By Shape,4,true,true,true,10,189,12,4
+6201341,6201341,Engagement Ring Sets,Shopping > Jewelry > Engagement Rings > Engagement Ring Sets,4,true,true,true,23,189,12,4
+6201342,6201342,Gold Engagement Rings,Shopping > Jewelry > Engagement Rings > Gold Engagement Rings,4,true,true,true,5,191,12,4
+6201343,6201343,Halo Engagement Rings,Shopping > Jewelry > Engagement Rings > Halo Engagement Rings,4,true,true,true,10,189,12,4
+6201347,6201347,Ruby Engagement Rings,Shopping > Jewelry > Engagement Rings > Ruby Engagement Rings,4,true,true,true,15,189,12,4
+6201348,6201348,Sapphire Engagement Rings,Shopping > Jewelry > Engagement Rings > Sapphire Engagement Rings,4,true,true,true,22,192,12,4
+6201349,6201349,Silver Engagement Rings,Shopping > Jewelry > Engagement Rings > Silver Engagement Rings,4,true,true,true,15,191,12,4
+6201539,6201539,Diamond Engagement Rings,Shopping > Jewelry > Engagement Rings > Diamond Engagement Rings,4,true,true,true,18,246,12,4
+6201541,6201541,Princess-Cut Engagement Rings,Shopping > Jewelry > Engagement Rings > Princess-Cut Engagement Rings,4,true,true,true,3,236,12,4
+9991790,,Men's Engagement Rings,Shopping > Jewelry > Engagement Rings > Men's Engagement Rings,4,true,true,true,19,161,12,4
+11667941,,Engagement Rings - General,Shopping > Jewelry > Engagement Rings > Engagement Rings - General,4,true,true,true,25,107,12,4
+6201246,6201246,Pendants,Shopping > Jewelry > Pendants,3,false,false,true,0,0,0,0
+6201439,6201439,Pendants - General,Shopping > Jewelry > Pendants > Pendants - General,4,true,true,true,13,109,10,4
+6201440,6201440,Pendants - Designs,Shopping > Jewelry > Pendants > Pendants - Designs,4,true,true,true,7,109,9,4
+6201247,6201247,Rings,Shopping > Jewelry > Rings,3,false,false,true,0,0,0,0
+6201443,6201443,Anniversary Rings,Shopping > Jewelry > Rings > Anniversary Rings,4,true,true,true,8,200,9,4
+6201444,6201444,Antique Rings,Shopping > Jewelry > Rings > Antique Rings,4,true,true,true,4,201,11,4
+9476745,,Rings - General,Shopping > Jewelry > Rings > Rings - General,4,true,true,true,10,122,12,4
+9724125,,Custom Rings,Shopping > Jewelry > Rings > Custom Rings,4,true,true,true,15,126,12,4
+6201248,6201248,Jewelry Services,Shopping > Jewelry > Jewelry Services,3,false,false,true,0,0,0,0
+2163373,728,Jewelry Appraisers,Shopping > Jewelry > Jewelry Services > Jewelry Appraisers,4,true,true,true,42,110,9,4
+2163374,1986,Jewelry Engraving,Shopping > Jewelry > Jewelry Services > Jewelry Engraving,4,true,true,true,20,209,15,4
+2163375,1987,Jewelry Repairs,Shopping > Jewelry > Jewelry Services > Jewelry Repairs,4,true,true,true,18,115,9,4
+6201454,6201454,Jewelry Care,Shopping > Jewelry > Jewelry Services > Jewelry Care,4,true,true,true,5,151,10,4
+6201458,6201458,Ring Engraving,Shopping > Jewelry > Jewelry Services > Ring Engraving,4,true,true,true,6,149,7,4
+6201459,6201459,Wedding Ring Engraving,Shopping > Jewelry > Jewelry Services > Wedding Ring Engraving,4,true,true,true,4,149,8,4
+6201249,6201249,Gemstone Jewelry,Shopping > Jewelry > Gemstone Jewelry,3,false,false,true,0,0,0,0
+6201461,6201461,Amethyst Jewelry,Shopping > Jewelry > Gemstone Jewelry > Amethyst Jewelry,4,true,true,true,19,177,12,4
+6201466,6201466,Gemstone Jewelry - General,Shopping > Jewelry > Gemstone Jewelry > Gemstone Jewelry - General,4,true,true,true,15,166,12,4
+6201469,6201469,Precious Stones,Shopping > Jewelry > Gemstone Jewelry > Precious Stones,4,true,true,true,4,153,9,4
+6201256,6201256,Engraved Jewelry,Shopping > Jewelry > Engraved Jewelry,3,true,true,true,10,143,11,4
+6201257,6201257,Fashion Jewelry,Shopping > Jewelry > Fashion Jewelry,3,true,true,true,10,146,11,4
+6201266,6201266,Stainless Steel Jewelry,Shopping > Jewelry > Stainless Steel Jewelry,3,true,true,true,8,203,11,4
+6201278,6201278,Antique Cameos,Shopping > Jewelry > Antique Cameos,3,true,true,true,22,152,12,4
+6201410,6201410,Necklaces,Shopping > Jewelry > Necklaces,3,true,true,true,7,204,10,4
+6201428,6201428,Pearls,Shopping > Jewelry > Pearls,3,true,true,true,7,106,11,4
+7849141,7849141,Wedding Rings,Shopping > Jewelry > Wedding Rings,3,false,false,true,0,0,0,0
+6201252,6201252,Wedding Rings - General,Shopping > Jewelry > Wedding Rings > Wedding Rings - General,4,true,true,true,14,161,14,4
+6201326,6201326,Diamond Wedding Rings,Shopping > Jewelry > Wedding Rings > Diamond Wedding Rings,4,true,true,true,16,173,15,4
+6201391,6201391,Men's Wedding Bands,Shopping > Jewelry > Wedding Rings > Men's Wedding Bands,4,true,true,true,13,138,15,4
+10286567,,Women's Wedding Rings,Shopping > Jewelry > Wedding Rings > Women's Wedding Rings,4,true,true,true,20,135,12,4
+10286598,,Women's Diamond Wedding Bands,Shopping > Jewelry > Wedding Rings > Women's Diamond Wedding Bands,4,true,true,true,20,147,10,4
+9722141,,Men's Jewelry,Shopping > Jewelry > Men's Jewelry,3,false,false,true,0,0,0,0
+9986906,,Men's Jewelry - General,Shopping > Jewelry > Men's Jewelry > Men's Jewelry - General,4,true,true,true,15,135,12,4
+9986907,,Men's Necklaces,Shopping > Jewelry > Men's Jewelry > Men's Necklaces,4,true,true,true,21,142,12,4
+9986922,,Men's Rings,Shopping > Jewelry > Men's Jewelry > Men's Rings,4,true,true,true,19,150,12,4
+9722142,,Diamond Jewelry,Shopping > Jewelry > Diamond Jewelry,3,false,false,true,0,0,0,0
+6201297,6201297,Diamond Bracelets,Shopping > Jewelry > Diamond Jewelry > Diamond Bracelets,4,true,true,true,14,113,12,4
+6201298,6201298,Diamond Bracelets Online,Shopping > Jewelry > Diamond Jewelry > Diamond Bracelets Online,4,true,true,true,13,116,12,4
+6201302,6201302,Diamond Tennis Bracelets,Shopping > Jewelry > Diamond Jewelry > Diamond Tennis Bracelets,4,true,true,true,11,173,12,4
+6201303,6201303,Diamond Tennis Bracelets By Carats,Shopping > Jewelry > Diamond Jewelry > Diamond Tennis Bracelets By Carats,4,true,true,true,20,173,12,4
+6201436,6201436,Diamond Pendants,Shopping > Jewelry > Diamond Jewelry > Diamond Pendants,4,true,true,true,17,112,12,4
+6201464,6201464,Diamond Jewelry - General,Shopping > Jewelry > Diamond Jewelry > Diamond Jewelry - General,4,true,true,true,11,208,11,4
+9372140,,Diamond Jewelers,Shopping > Jewelry > Diamond Jewelry > Diamond Jewelers,4,true,true,true,8,166,12,4
+9372150,,Diamond Necklaces,Shopping > Jewelry > Diamond Jewelry > Diamond Necklaces,4,true,true,true,30,171,12,4
+9986923,,Men's Diamond Jewelry,Shopping > Jewelry > Diamond Jewelry > Men's Diamond Jewelry,4,true,true,true,18,144,12,4
+9981560,,Jewelry - General,Shopping > Jewelry > Jewelry - General,3,true,true,true,12,116,12,4
+9986877,,Silver Jewelry,Shopping > Jewelry > Silver Jewelry,3,false,false,true,0,0,0,0
+6201334,6201334,Silver Earrings,Shopping > Jewelry > Silver Jewelry > Silver Earrings,4,true,true,true,6,150,10,4
+9986924,,Silver Jewelry - General,Shopping > Jewelry > Silver Jewelry > Silver Jewelry - General,4,true,true,true,14,128,12,4
+9986888,,Women's Jewelry,Shopping > Jewelry > Women's Jewelry,3,false,false,true,0,0,0,0
+9986904,,Women's Jewelry - General,Shopping > Jewelry > Women's Jewelry > Women's Jewelry - General,4,true,true,true,12,163,12,4
+9986905,,Women's Necklaces,Shopping > Jewelry > Women's Jewelry > Women's Necklaces,4,true,true,true,15,170,12,4
+9986903,,Fine Jewelry,Shopping > Jewelry > Fine Jewelry,3,true,true,true,12,124,12,4
+9991750,,Gold Jewelry,Shopping > Jewelry > Gold Jewelry,3,false,false,true,0,0,0,0
+6201274,6201274,Gold Bracelets,Shopping > Jewelry > Gold Jewelry > Gold Bracelets,4,true,true,true,6,160,10,4
+6201330,6201330,Gold Earrings,Shopping > Jewelry > Gold Jewelry > Gold Earrings,4,true,true,true,9,150,11,4
+6201408,6201408,Gold Chain Necklaces,Shopping > Jewelry > Gold Jewelry > Gold Chain Necklaces,4,true,true,true,6,203,9,4
+9724124,,Custom Gold Rings,Shopping > Jewelry > Gold Jewelry > Custom Gold Rings,4,true,true,true,8,129,11,4
+9991788,,Gold Rings,Shopping > Jewelry > Gold Jewelry > Gold Rings,4,true,true,true,23,134,12,4
+9991808,,Gold Necklaces,Shopping > Jewelry > Gold Jewelry > Gold Necklaces,4,true,true,true,24,131,12,4
+9991809,,Gold Jewelry - General,Shopping > Jewelry > Gold Jewelry > Gold Jewelry - General,4,true,true,true,16,123,12,4
+9991751,,Rose Gold Jewelry,Shopping > Jewelry > Rose Gold Jewelry,3,true,true,true,12,126,12,4
+9991791,,Valentine's Day Jewelry,Shopping > Jewelry > Valentine's Day Jewelry,3,true,true,true,24,169,12,4
+9991797,,White Gold Jewelry,Shopping > Jewelry > White Gold Jewelry,3,true,true,true,14,125,12,4
+10089587,,Mother's Day Jewelry,Shopping > Jewelry > Mother's Day Jewelry,3,true,true,true,22,146,12,4
+2163380,752,Luxury Stores,Shopping > Luxury Stores,2,true,true,true,66,98,4,4
+2163388,766,Musical Instrument Stores,Shopping > Musical Instrument Stores,2,false,false,true,0,0,0,0
+2163390,2003,Acoustic Guitars,Shopping > Musical Instrument Stores > Acoustic Guitars,3,true,true,true,25,116,7,4
+2163394,2007,Drums,Shopping > Musical Instrument Stores > Drums,3,true,true,true,46,118,8,4
+2163397,2010,Guitar Sheet Music,Shopping > Musical Instrument Stores > Guitar Sheet Music,3,true,true,true,18,112,8,4
+2163398,2011,Guitars,Shopping > Musical Instrument Stores > Guitars,3,true,true,true,31,127,6,4
+2163399,2012,Keyboard Musical Instruments,Shopping > Musical Instrument Stores > Keyboard Musical Instruments,3,true,true,true,25,122,7,4
+2163400,2013,Musical Instruments Repairs,Shopping > Musical Instrument Stores > Musical Instruments Repairs,3,true,true,true,31,114,6,4
+2163402,2015,PA Systems,Shopping > Musical Instrument Stores > PA Systems,3,true,true,true,30,115,7,4
+2163403,2016,Pianos,Shopping > Musical Instrument Stores > Pianos,3,true,true,true,32,144,12,4
+2163404,2018,Sheet Music Sales,Shopping > Musical Instrument Stores > Sheet Music Sales,3,true,true,true,13,112,7,4
+2163406,2020,Used Musical Instruments,Shopping > Musical Instrument Stores > Used Musical Instruments,3,true,true,true,16,110,5,4
+2284867,2843,Musical Instrument Stores - General,Shopping > Musical Instrument Stores > Musical Instrument Stores - General,3,true,true,true,41,115,7,4
+6165239,6165239,Digital Pianos,Shopping > Musical Instrument Stores > Digital Pianos,3,true,true,true,12,94,11,4
+6165243,6165243,Electric Guitars,Shopping > Musical Instrument Stores > Electric Guitars,3,true,true,true,24,129,12,4
+9401259,,Electric Guitar Stores,Shopping > Musical Instrument Stores > Electric Guitar Stores,3,true,true,true,10,132,12,4
+9401260,,Acoustic Electric Guitars,Shopping > Musical Instrument Stores > Acoustic Electric Guitars,3,true,true,true,5,132,12,4
+9401262,,Electric Guitar Sets,Shopping > Musical Instrument Stores > Electric Guitar Sets,3,true,true,true,12,132,14,4
+2163408,767,Office Supplies,Shopping > Office Supplies,2,false,false,true,0,0,0,0
+2163409,2024,Fax Machines,Shopping > Office Supplies > Fax Machines,3,true,true,true,25,114,7,4
+2163410,2025,Office Organization Supplies,Shopping > Office Supplies > Office Organization Supplies,3,true,true,true,29,117,7,4
+2163411,2026,Online Office Supplies,Shopping > Office Supplies > Online Office Supplies,3,true,true,true,11,112,3,2
+2163412,2027,Scanners,Shopping > Office Supplies > Scanners,3,true,true,true,29,118,8,4
+2163413,2028,Wholesale Office Supplies,Shopping > Office Supplies > Wholesale Office Supplies,3,true,true,true,14,109,5,4
+2284868,2844,Office Supplies - General,Shopping > Office Supplies > Office Supplies - General,3,true,true,true,32,126,7,4
+2163414,2306,Optical Goods,Shopping > Optical Goods,2,false,false,true,0,0,0,0
+2163415,2307,Children's Eyewear,Shopping > Optical Goods > Children's Eyewear,3,true,true,true,33,146,12,4
+2163416,474,Contact Lenses,Shopping > Optical Goods > Contact Lenses,3,true,true,true,9,123,14,4
+2163417,2308,Designer Eyewear,Shopping > Optical Goods > Designer Eyewear,3,true,true,true,5,126,12,4
+2163418,2309,Eyeglass Frames,Shopping > Optical Goods > Eyeglass Frames,3,true,true,true,34,124,13,4
+2163419,475,Eyeglasses,Shopping > Optical Goods > Eyeglasses,3,true,true,true,5,137,12,4
+2163420,2310,Optical Goods Repairing Services,Shopping > Optical Goods > Optical Goods Repairing Services,3,true,true,true,38,125,8,4
+2163421,2312,Sports Eyewear,Shopping > Optical Goods > Sports Eyewear,3,true,true,true,46,128,4,2
+2163422,2313,Sunglasses,Shopping > Optical Goods > Sunglasses,3,true,true,true,26,136,5,4
+2284869,2845,Optical Goods - General,Shopping > Optical Goods > Optical Goods - General,3,true,true,true,24,142,8,4
+3614225,3614225,Safety Glasses,Shopping > Optical Goods > Safety Glasses,3,true,true,true,19,106,12,4
+6697357,6697357,Eyeglasses For Men,Shopping > Optical Goods > Eyeglasses For Men,3,true,true,true,5,115,8,4
+6697358,6697358,Eyeglasses For Women,Shopping > Optical Goods > Eyeglasses For Women,3,true,true,true,6,113,8,4
+6835125,6835125,Eyewear,Shopping > Optical Goods > Eyewear,3,true,true,true,15,80,8,4
+6988932,6988932,Eyewear Repairs,Shopping > Optical Goods > Eyewear Repairs,3,true,true,true,4,96,7,4
+9618324,,Eyeglass Frames By Color,Shopping > Optical Goods > Eyeglass Frames By Color,3,true,true,true,14,90,11,4
+2163425,768,Outlet Shops,Shopping > Outlet Shops,2,true,true,true,47,109,12,4
+2163426,769,Pawnbrokers,Shopping > Pawnbrokers,2,true,true,true,36,131,7,4
+2163451,729,Picture Frame Dealers,Shopping > Picture Frame Dealers,2,false,false,true,0,0,0,0
+2163452,2057,Commercial Picture Frame Dealers,Shopping > Picture Frame Dealers > Commercial Picture Frame Dealers,3,true,true,true,17,107,9,4
+2163453,730,Picture Frame Restoring & Repairs,Shopping > Picture Frame Dealers > Picture Frame Restoring & Repairs,3,true,true,true,28,113,11,4
+2284872,2848,Picture Frames,Shopping > Picture Frame Dealers > Picture Frames,3,true,true,true,42,110,8,4
+2163497,759,Shoe Stores,Shopping > Shoe Stores,2,false,false,true,0,0,0,0
+2163500,2095,Custom Made Shoes,Shopping > Shoe Stores > Custom Made Shoes,3,true,true,true,28,118,11,4
+2163504,2099,Orthopedic Shoes,Shopping > Shoe Stores > Orthopedic Shoes,3,true,true,true,19,117,12,4
+2163507,2102,Specialty Shoe Stores,Shopping > Shoe Stores > Specialty Shoe Stores,3,true,true,true,14,87,11,4
+2284877,2853,Shoe Stores - General,Shopping > Shoe Stores > Shoe Stores - General,3,true,true,true,34,100,10,4
+6112111,6112111,Men's Shoes,Shopping > Shoe Stores > Men's Shoes,3,false,false,true,0,0,0,0
+2163503,2258,Men's Shoes - General,Shopping > Shoe Stores > Men's Shoes > Men's Shoes - General,4,true,true,true,18,139,10,4
+5768894,5768894,Men's Boots,Shopping > Shoe Stores > Men's Shoes > Men's Boots,4,true,true,true,23,101,12,4
+5768895,5768895,Men's Brown Shoes,Shopping > Shoe Stores > Men's Shoes > Men's Brown Shoes,4,true,true,true,13,110,11,4
+5768900,5768900,Men's Dress Shoes,Shopping > Shoe Stores > Men's Shoes > Men's Dress Shoes,4,true,true,true,12,106,12,4
+5768904,5768904,Men's Loafers,Shopping > Shoe Stores > Men's Shoes > Men's Loafers,4,true,true,true,13,101,12,4
+5768907,5768907,Men's Shoes Online,Shopping > Shoe Stores > Men's Shoes > Men's Shoes Online,4,true,true,true,16,92,12,4
+5769559,5769559,Men's Oxford Shoes,Shopping > Shoe Stores > Men's Shoes > Men's Oxford Shoes,4,true,true,true,13,102,13,4
+5769565,5769565,Men's Waterproof Boots,Shopping > Shoe Stores > Men's Shoes > Men's Waterproof Boots,4,true,true,true,14,100,12,4
+5769567,5769567,Men's Western Boots,Shopping > Shoe Stores > Men's Shoes > Men's Western Boots,4,true,true,true,17,100,13,4
+5769791,5769791,Men's Leather Shoes,Shopping > Shoe Stores > Men's Shoes > Men's Leather Shoes,4,true,true,true,16,103,11,4
+6112112,6112112,Women's Shoes,Shopping > Shoe Stores > Women's Shoes,3,false,false,true,0,0,0,0
+2163509,2259,Women's Shoes - General,Shopping > Shoe Stores > Women's Shoes > Women's Shoes - General,4,true,true,true,44,107,8,4
+5768865,5768865,Women's Boots,Shopping > Shoe Stores > Women's Shoes > Women's Boots,4,true,true,true,22,103,12,4
+5768877,5768877,Women's Shoes Online,Shopping > Shoe Stores > Women's Shoes > Women's Shoes Online,4,true,true,true,12,93,12,4
+5769811,5769811,Women's Waterproof Boots,Shopping > Shoe Stores > Women's Shoes > Women's Waterproof Boots,4,true,true,true,18,100,12,4
+5769812,5769812,Women's Western Boots,Shopping > Shoe Stores > Women's Shoes > Women's Western Boots,4,true,true,true,18,101,12,4
+5938076,5938076,Women's Ankle Boots,Shopping > Shoe Stores > Women's Shoes > Women's Ankle Boots,4,true,true,true,15,105,12,4
+6158999,6158999,Children's Shoes,Shopping > Shoe Stores > Children's Shoes,3,false,false,true,0,0,0,0
+2163499,2257,Children's Shoes - General,Shopping > Shoe Stores > Children's Shoes > Children's Shoes - General,4,true,true,true,15,119,12,4
+6620340,6620340,Boys' Brown Boots,Shopping > Shoe Stores > Children's Shoes > Boys' Brown Boots,4,true,true,true,16,120,12,4
+2163511,2105,Shopping Centers & Malls,Shopping > Shopping Centers & Malls,2,true,true,true,27,116,12,4
+2163515,748,Secondhand Stores,Shopping > Secondhand Stores,2,false,false,true,0,0,0,0
+7392341,7392341,Refurbished Furniture,Shopping > Secondhand Stores > Refurbished Furniture,3,true,true,true,6,125,8,4
+7392373,7392373,Used China Cabinets,Shopping > Secondhand Stores > Used China Cabinets,3,true,true,true,4,126,10,4
+7392374,7392374,Used Coffee Tables,Shopping > Secondhand Stores > Used Coffee Tables,3,true,true,true,9,126,10,4
+7393465,7393465,Clothing Donations,Shopping > Secondhand Stores > Clothing Donations,3,true,true,true,5,145,9,4
+7393530,7393530,Used Toys,Shopping > Secondhand Stores > Used Toys,3,true,true,true,7,145,11,4
+7393532,7393532,Used Clothing,Shopping > Secondhand Stores > Used Clothing,3,true,true,true,6,144,9,4
+7393533,7393533,Donations,Shopping > Secondhand Stores > Donations,3,true,true,true,5,144,12,4
+7393534,7393534,Donation Pick-Up,Shopping > Secondhand Stores > Donation Pick-Up,3,true,true,true,6,144,7,4
+10340711,,Secondhand Stores - General,Shopping > Secondhand Stores > Secondhand Stores - General,3,true,true,true,19,103,12,4
+2163518,761,Toy Stores,Shopping > Toy Stores,2,false,false,true,0,0,0,0
+2163519,2260,Boys' Toys,Shopping > Toy Stores > Boys' Toys,3,true,true,true,20,114,12,4
+2163520,2111,Classic Toys,Shopping > Toy Stores > Classic Toys,3,true,true,true,24,128,12,4
+2163521,2112,Dolls,Shopping > Toy Stores > Dolls,3,true,true,true,21,133,11,4
+2163522,2261,Girls' Toys,Shopping > Toy Stores > Girls' Toys,3,true,true,true,18,111,12,4
+2163523,2114,Infant Toys,Shopping > Toy Stores > Infant Toys,3,true,true,true,37,122,10,4
+2163524,2115,Learning & Educational Toys,Shopping > Toy Stores > Learning & Educational Toys,3,true,true,true,38,106,12,4
+2163525,2116,Musical Toys,Shopping > Toy Stores > Musical Toys,3,true,true,true,26,117,11,4
+2163526,2117,Outdoor Toys,Shopping > Toy Stores > Outdoor Toys,3,true,true,true,32,117,12,4
+2163527,2118,Plush & Stuffed Toys,Shopping > Toy Stores > Plush & Stuffed Toys,3,true,true,true,33,118,11,4
+2163528,2119,Preschool Toys,Shopping > Toy Stores > Preschool Toys,3,true,true,true,19,117,12,4
+2163529,2120,Toddler Toys,Shopping > Toy Stores > Toddler Toys,3,true,true,true,24,129,12,4
+2163530,2121,Train Toys,Shopping > Toy Stores > Train Toys,3,true,true,true,23,125,11,4
+2284879,2855,Toy Stores - General,Shopping > Toy Stores > Toy Stores - General,3,true,true,true,25,132,11,4
+2163538,735,Warehouse Merchandise,Shopping > Warehouse Merchandise,2,false,false,true,0,0,0,0
+2163539,736,Household Merchandise Warehouses,Shopping > Warehouse Merchandise > Household Merchandise Warehouses,3,true,true,true,10,101,11,4
+2163540,737,Mattress Warehouses,Shopping > Warehouse Merchandise > Mattress Warehouses,3,true,true,true,13,122,9,4
+2163544,771,Women's Clothing,Shopping > Women's Clothing,2,false,false,true,0,0,0,0
+2163546,772,Maternity Clothing,Shopping > Women's Clothing > Maternity Clothing,3,true,true,true,68,123,12,4
+2163548,2263,Wholesale Women's Apparel,Shopping > Women's Clothing > Wholesale Women's Apparel,3,true,true,true,18,101,8,4
+2284880,2856,Women's Apparel,Shopping > Women's Clothing > Women's Apparel,3,true,true,true,50,134,7,4
+5795556,5795556,Women's Activewear,Shopping > Women's Clothing > Women's Activewear,3,true,true,true,8,89,11,4
+5795560,5795560,Women's Blouses,Shopping > Women's Clothing > Women's Blouses,3,true,true,true,24,89,12,4
+5795563,5795563,Women's Clothing - General,Shopping > Women's Clothing > Women's Clothing - General,3,true,true,true,9,99,12,4
+5795564,5795564,Women's Clothing Online,Shopping > Women's Clothing > Women's Clothing Online,3,true,true,true,10,91,12,4
+5795580,5795580,Women's Pants,Shopping > Women's Clothing > Women's Pants,3,false,false,true,0,0,0,0
+6069682,6069682,Women's Pants - General,Shopping > Women's Clothing > Women's Pants > Women's Pants - General,4,true,true,true,19,97,14,4
+6070509,6070509,Women's Pants Online,Shopping > Women's Clothing > Women's Pants > Women's Pants Online,4,true,true,true,16,89,12,4
+5795593,5795593,Women's Tops,Shopping > Women's Clothing > Women's Tops,3,true,true,true,28,95,11,4
+5812979,5812979,Women's Loungewear,Shopping > Women's Clothing > Women's Loungewear,3,true,true,true,11,99,12,4
+5812983,5812983,Women's Nightwear,Shopping > Women's Clothing > Women's Nightwear,3,true,true,true,7,93,12,4
+5991671,5991671,Women's Bras,Shopping > Women's Clothing > Women's Bras,3,true,true,true,12,85,12,4
+5991672,5991672,Women's Coats & Jackets,Shopping > Women's Clothing > Women's Coats & Jackets,3,false,false,true,0,0,0,0
+6000272,6000272,Women's Coats,Shopping > Women's Clothing > Women's Coats & Jackets > Women's Coats,4,true,true,true,17,94,12,4
+6000304,6000304,Women's Winter Coats,Shopping > Women's Clothing > Women's Coats & Jackets > Women's Winter Coats,4,true,true,true,30,131,12,4
+6000305,6000305,Women's Jackets,Shopping > Women's Clothing > Women's Coats & Jackets > Women's Jackets,4,true,true,true,14,96,12,4
+5991673,5991673,Women's Dresses,Shopping > Women's Clothing > Women's Dresses,3,false,false,true,0,0,0,0
+2163545,2125,Women's Evening Dresses,Shopping > Women's Clothing > Women's Dresses > Women's Evening Dresses,4,true,true,true,39,119,11,4
+2163547,2126,Prom Dresses,Shopping > Women's Clothing > Women's Dresses > Prom Dresses,4,true,true,true,53,120,12,4
+9891616,,Women's Casual Dresses,Shopping > Women's Clothing > Women's Dresses > Women's Casual Dresses,4,true,true,true,17,148,13,4
+5991675,5991675,Women's Jeans,Shopping > Women's Clothing > Women's Jeans,3,false,false,true,0,0,0,0
+6000334,6000334,Women's Jeans - General,Shopping > Women's Clothing > Women's Jeans > Women's Jeans - General,4,true,true,true,14,111,12,4
+6000335,6000335,Ladies' Blue Jeans,Shopping > Women's Clothing > Women's Jeans > Ladies' Blue Jeans,4,true,true,true,5,113,12,4
+6000337,6000337,Ladies' Denim Jeans,Shopping > Women's Clothing > Women's Jeans > Ladies' Denim Jeans,4,true,true,true,9,111,12,4
+6000338,6000338,Ladies' Ripped Jeans,Shopping > Women's Clothing > Women's Jeans > Ladies' Ripped Jeans,4,true,true,true,8,112,11,4
+6000339,6000339,Women's Denim Jeans,Shopping > Women's Clothing > Women's Jeans > Women's Denim Jeans,4,true,true,true,11,112,12,4
+6000340,6000340,Women's Skinny Jeans,Shopping > Women's Clothing > Women's Jeans > Women's Skinny Jeans,4,true,true,true,5,108,11,4
+6000342,6000342,Women's Blue Jeans,Shopping > Women's Clothing > Women's Jeans > Women's Blue Jeans,4,true,true,true,6,110,12,4
+5991683,5991683,Women's Sweaters,Shopping > Women's Clothing > Women's Sweaters,3,false,false,true,0,0,0,0
+5992382,5992382,Buy Women's Sweaters,Shopping > Women's Clothing > Women's Sweaters > Buy Women's Sweaters,4,true,true,true,17,88,12,4
+5992383,5992383,Ladies' Pullover Sweaters,Shopping > Women's Clothing > Women's Sweaters > Ladies' Pullover Sweaters,4,true,true,true,9,100,11,4
+5992384,5992384,Women's Sweaters - General,Shopping > Women's Clothing > Women's Sweaters > Women's Sweaters - General,4,true,true,true,18,96,12,4
+5992385,5992385,Women's Big Sweaters,Shopping > Women's Clothing > Women's Sweaters > Women's Big Sweaters,4,true,true,true,17,92,12,4
+5992392,5992392,Women's Cardigan Sweaters,Shopping > Women's Clothing > Women's Sweaters > Women's Cardigan Sweaters,4,true,true,true,13,94,10,4
+5992395,5992395,Women's Cute Sweaters,Shopping > Women's Clothing > Women's Sweaters > Women's Cute Sweaters,4,true,true,true,12,95,12,4
+5992396,5992396,Women's Fall Sweaters,Shopping > Women's Clothing > Women's Sweaters > Women's Fall Sweaters,4,true,true,true,13,94,12,4
+5992401,5992401,Women's Light Sweaters,Shopping > Women's Clothing > Women's Sweaters > Women's Light Sweaters,4,true,true,true,10,92,12,4
+5992403,5992403,Women's Long Sweaters,Shopping > Women's Clothing > Women's Sweaters > Women's Long Sweaters,4,true,true,true,9,99,11,4
+5992412,5992412,Women's Online Sweaters,Shopping > Women's Clothing > Women's Sweaters > Women's Online Sweaters,4,true,true,true,15,93,12,4
+5992414,5992414,Women's Oversized Sweaters,Shopping > Women's Clothing > Women's Sweaters > Women's Oversized Sweaters,4,true,true,true,15,94,12,4
+5992416,5992416,Women's Pullover Sweaters,Shopping > Women's Clothing > Women's Sweaters > Women's Pullover Sweaters,4,true,true,true,10,99,11,4
+5992419,5992419,Women's Striped Sweaters,Shopping > Women's Clothing > Women's Sweaters > Women's Striped Sweaters,4,true,true,true,13,94,12,4
+5992424,5992424,Women's Winter Sweaters,Shopping > Women's Clothing > Women's Sweaters > Women's Winter Sweaters,4,true,true,true,14,93,12,4
+6009425,6009425,Women's Pajamas,Shopping > Women's Clothing > Women's Pajamas,3,false,false,true,0,0,0,0
+5812974,5812974,Women's Button Pajamas,Shopping > Women's Clothing > Women's Pajamas > Women's Button Pajamas,4,true,true,true,15,103,12,4
+5812976,5812976,Women's Cute Pajamas,Shopping > Women's Clothing > Women's Pajamas > Women's Cute Pajamas,4,true,true,true,13,92,12,4
+5812985,5812985,Women's Pajamas - General,Shopping > Women's Clothing > Women's Pajamas > Women's Pajamas - General,4,true,true,true,37,99,11,4
+5812989,5812989,Women's Silk Pajamas,Shopping > Women's Clothing > Women's Pajamas > Women's Silk Pajamas,4,true,true,true,16,104,12,4
+5812990,5812990,Women's Soft Pajamas,Shopping > Women's Clothing > Women's Pajamas > Women's Soft Pajamas,4,true,true,true,11,103,11,4
+5812991,5812991,Women's Warm Pajamas,Shopping > Women's Clothing > Women's Pajamas > Women's Warm Pajamas,4,true,true,true,10,103,11,4
+5812993,5812993,Women's Winter Pajamas,Shopping > Women's Clothing > Women's Pajamas > Women's Winter Pajamas,4,true,true,true,13,103,12,4
+6112435,6112435,Women's Outdoor Vests,Shopping > Women's Clothing > Women's Outdoor Vests,3,true,true,true,8,140,11,4
+6161163,6161163,Women's Plus-Size Clothing,Shopping > Women's Clothing > Women's Plus-Size Clothing,3,false,false,true,0,0,0,0
+6165539,6165539,Women's Plus-Size Dresses Online,Shopping > Women's Clothing > Women's Plus-Size Clothing > Women's Plus-Size Dresses Online,4,true,true,true,6,127,9,4
+6655594,6655594,Women's Plus-Size Dresses,Shopping > Women's Clothing > Women's Plus-Size Clothing > Women's Plus-Size Dresses,4,true,true,true,17,128,9,4
+6655613,6655613,Women's Plus-Size Sleepwear,Shopping > Women's Clothing > Women's Plus-Size Clothing > Women's Plus-Size Sleepwear,4,true,true,true,8,116,9,4
+6235613,6235613,Women's Petite Clothing,Shopping > Women's Clothing > Women's Petite Clothing,3,true,true,true,7,173,11,4
+8868143,8868143,Women's Polos,Shopping > Women's Clothing > Women's Polos,3,true,true,true,9,107,12,4
+2163584,2145,Temporary Tattoos,Shopping > Temporary Tattoos,2,true,true,true,14,99,6,4
+2691449,2691449,Workwear & Work Shoes,Shopping > Workwear & Work Shoes,2,false,false,true,0,0,0,0
+2163506,2101,Safety Shoes,Shopping > Workwear & Work Shoes > Safety Shoes,3,true,true,true,28,123,12,4
+2163534,763,Uniforms - General,Shopping > Workwear & Work Shoes > Uniforms - General,3,true,true,true,48,101,11,4
+2681647,2681647,Medical Scrubs,Shopping > Workwear & Work Shoes > Medical Scrubs,3,true,true,true,87,123,11,4
+11110673,,Workwear,Shopping > Workwear & Work Shoes > Workwear,3,true,true,true,28,115,12,4
+2887752,2887752,Music Stores,Shopping > Music Stores,2,false,false,true,0,0,0,0
+2161366,13,New & Used Vinyl Records,Shopping > Music Stores > New & Used Vinyl Records,3,true,true,true,45,108,8,4
+2163387,765,Music CDs & Tapes,Shopping > Music Stores > Music CDs & Tapes,3,true,true,true,44,100,10,4
+2918301,2918301,Auction Services,Shopping > Auction Services,2,true,true,true,17,99,11,4
+2942322,2942322,Military Surplus,Shopping > Military Surplus,2,true,true,true,110,97,10,4
+3051114,3051114,Custom T-Shirts,Shopping > Custom T-Shirts,2,true,true,true,15,115,12,4
+3054393,3054393,Business Furniture,Shopping > Business Furniture,2,false,false,true,0,0,0,0
+2162583,1671,Commercial Furniture,Shopping > Business Furniture > Commercial Furniture,3,true,true,true,32,135,9,4
+9940343,,Office Chairs,Shopping > Business Furniture > Office Chairs,3,true,true,true,21,114,11,4
+9940344,,Office Desks,Shopping > Business Furniture > Office Desks,3,true,true,true,19,113,13,4
+9940345,,Office Furniture,Shopping > Business Furniture > Office Furniture,3,true,true,true,17,112,12,4
+3056723,3056723,Diet & Wellness Products,Shopping > Diet & Wellness Products,2,false,false,true,0,0,0,0
+2162168,213,Weight Loss Products,Shopping > Diet & Wellness Products > Weight Loss Products,3,true,true,true,30,121,12,4
+2530354,2530354,Energy Products,Shopping > Diet & Wellness Products > Energy Products,3,true,true,true,70,109,11,4
+3487358,3487358,Digestive Health Cookbooks,Shopping > Diet & Wellness Products > Digestive Health Cookbooks,3,true,true,true,27,100,12,4
+10534871,,Vitamins,Shopping > Diet & Wellness Products > Vitamins,3,false,false,true,0,0,0,0
+9785781,,Vitamins - General,Shopping > Diet & Wellness Products > Vitamins > Vitamins - General,4,true,true,true,16,114,11,4
+9786117,,Multivitamins,Shopping > Diet & Wellness Products > Vitamins > Multivitamins,4,true,true,true,14,108,12,4
+9786118,,Vitamin C,Shopping > Diet & Wellness Products > Vitamins > Vitamin C,4,true,true,true,11,119,5,4
+9786119,,Vitamin Supplements,Shopping > Diet & Wellness Products > Vitamins > Vitamin Supplements,4,true,true,true,11,128,12,4
+9786120,,Vitamin Tablets,Shopping > Diet & Wellness Products > Vitamins > Vitamin Tablets,4,true,true,true,13,114,10,4
+10535313,,Health Supplements,Shopping > Diet & Wellness Products > Health Supplements,3,false,false,true,0,0,0,0
+2162376,2426,Dietary Supplements,Shopping > Diet & Wellness Products > Health Supplements > Dietary Supplements,4,true,true,true,13,127,12,4
+8507125,8507125,Health Supplements Online,Shopping > Diet & Wellness Products > Health Supplements > Health Supplements Online,4,true,true,true,18,97,12,4
+9785780,,Nutritional Supplements,Shopping > Diet & Wellness Products > Health Supplements > Nutritional Supplements,4,true,true,true,10,127,12,4
+9786116,,Gym Supplements,Shopping > Diet & Wellness Products > Health Supplements > Gym Supplements,4,true,true,true,12,111,11,4
+9786121,,Workout Supplements,Shopping > Diet & Wellness Products > Health Supplements > Workout Supplements,4,true,true,true,12,111,12,4
+10529750,,Hair Loss & Growth Supplements,Shopping > Diet & Wellness Products > Health Supplements > Hair Loss & Growth Supplements,4,true,true,true,19,122,12,4
+10529751,,"Hair, Skin & Nails Supplements","Shopping > Diet & Wellness Products > Health Supplements > Hair, Skin & Nails Supplements",4,true,true,true,23,117,12,4
+3057909,3057909,Sell Silver,Shopping > Sell Silver,2,true,true,true,21,98,11,4
+3143228,3143228,Men's Clothing,Shopping > Men's Clothing,2,false,false,true,0,0,0,0
+2909141,2909141,Men's Custom Clothing,Shopping > Men's Clothing > Men's Custom Clothing,3,true,true,true,27,110,9,4
+3058908,3058908,Men's Dress Attire,Shopping > Men's Clothing > Men's Dress Attire,3,true,true,true,31,110,7,4
+3058909,3058909,Men's Formal Wear,Shopping > Men's Clothing > Men's Formal Wear,3,true,true,true,19,107,8,4
+3058910,3058910,Wholesale Men's Clothing,Shopping > Men's Clothing > Wholesale Men's Clothing,3,true,true,true,42,105,10,4
+5812877,5812877,Men's Activewear,Shopping > Men's Clothing > Men's Activewear,3,true,true,true,7,89,11,4
+5812889,5812889,Men's Jackets,Shopping > Men's Clothing > Men's Jackets,3,false,false,true,0,0,0,0
+6140814,6140814,Men's Jackets - General,Shopping > Men's Clothing > Men's Jackets > Men's Jackets - General,4,true,true,true,9,118,12,4
+9727752,,Men's Spring & Summer Jackets,Shopping > Men's Clothing > Men's Jackets > Men's Spring & Summer Jackets,4,true,true,true,16,130,12,4
+5812892,5812892,Men's Pants,Shopping > Men's Clothing > Men's Pants,3,false,false,true,0,0,0,0
+6140844,6140844,Men's Dress Pants,Shopping > Men's Clothing > Men's Pants > Men's Dress Pants,4,true,true,true,6,183,11,4
+6140845,6140845,Men's Formal Pants,Shopping > Men's Clothing > Men's Pants > Men's Formal Pants,4,true,true,true,9,196,11,4
+6140854,6140854,Men's Slim Dress Pants,Shopping > Men's Clothing > Men's Pants > Men's Slim Dress Pants,4,true,true,true,12,175,11,4
+6680533,6680533,Men's Grey Dress Pants,Shopping > Men's Clothing > Men's Pants > Men's Grey Dress Pants,4,true,true,true,9,201,11,4
+6680534,6680534,Men's Black Dress Pants,Shopping > Men's Clothing > Men's Pants > Men's Black Dress Pants,4,true,true,true,10,195,10,4
+5812907,5812907,Men's Big & Tall Clothing,Shopping > Men's Clothing > Men's Big & Tall Clothing,3,false,false,true,0,0,0,0
+5812922,5812922,Men's Big & Tall Clothing - General,Shopping > Men's Clothing > Men's Big & Tall Clothing > Men's Big & Tall Clothing - General,4,true,true,true,0,0,0,0
+5812936,5812936,Men's Big & Tall Dress Shirts,Shopping > Men's Clothing > Men's Big & Tall Clothing > Men's Big & Tall Dress Shirts,4,true,true,true,6,133,8,4
+5812938,5812938,Men's Big & Tall Hoodies,Shopping > Men's Clothing > Men's Big & Tall Clothing > Men's Big & Tall Hoodies,4,true,true,true,11,131,8,4
+5812941,5812941,Men's Big & Tall Online,Shopping > Men's Clothing > Men's Big & Tall Clothing > Men's Big & Tall Online,4,true,true,true,9,103,8,4
+5812943,5812943,Men's Big & Tall Polos,Shopping > Men's Clothing > Men's Big & Tall Clothing > Men's Big & Tall Polos,4,true,true,true,7,132,10,4
+5812944,5812944,Men's Big & Tall Shirts,Shopping > Men's Clothing > Men's Big & Tall Clothing > Men's Big & Tall Shirts,4,true,true,true,8,128,9,4
+5812948,5812948,Men's Big & Tall Suits,Shopping > Men's Clothing > Men's Big & Tall Clothing > Men's Big & Tall Suits,4,true,true,true,8,128,11,4
+5812951,5812951,Men's Big & Tall Sweatshirts,Shopping > Men's Clothing > Men's Big & Tall Clothing > Men's Big & Tall Sweatshirts,4,true,true,true,5,132,9,4
+5812954,5812954,Men's Big & Tall Tuxedos,Shopping > Men's Clothing > Men's Big & Tall Clothing > Men's Big & Tall Tuxedos,4,true,true,true,5,130,8,4
+6140887,6140887,Men's Shirts,Shopping > Men's Clothing > Men's Shirts,3,true,true,true,11,136,12,4
+6140948,6140948,Men's Suits,Shopping > Men's Clothing > Men's Suits,3,true,true,true,19,144,12,4
+6140979,6140979,Men's Sweaters,Shopping > Men's Clothing > Men's Sweaters,3,true,true,true,11,140,12,4
+6141076,6141076,Men's Vests,Shopping > Men's Clothing > Men's Vests,3,true,true,true,8,140,12,4
+6835138,6835138,Men's Tuxedos,Shopping > Men's Clothing > Men's Tuxedos,3,true,true,true,13,103,15,4
+9073263,9073263,Men's Apparel,Shopping > Men's Clothing > Men's Apparel,3,true,true,true,8,130,15,4
+3413417,3413417,Linen Supplies,Shopping > Linen Supplies,2,true,true,true,23,101,12,4
+4255372,4255372,"Shopping, Custom Categories","Shopping > Shopping, Custom Categories",2,false,false,true,0,0,0,0
+4255536,4255536,"Shopping, Merchant Competitor Category 005","Shopping > Shopping, Custom Categories > Shopping, Merchant Competitor Category 005",3,true,true,true,0,0,0,0
+4255537,4255537,"Shopping, Merchant Specific Category 001","Shopping > Shopping, Custom Categories > Shopping, Merchant Specific Category 001",3,true,true,true,0,0,0,0
+4255538,4255538,"Shopping, Merchant Specific Category 002","Shopping > Shopping, Custom Categories > Shopping, Merchant Specific Category 002",3,true,true,true,0,0,0,0
+4255539,4255539,"Shopping, Merchant Specific Category 003","Shopping > Shopping, Custom Categories > Shopping, Merchant Specific Category 003",3,true,true,true,0,0,0,0
+4255540,4255540,"Shopping, Merchant Specific Category 004","Shopping > Shopping, Custom Categories > Shopping, Merchant Specific Category 004",3,true,true,true,0,0,0,0
+4255541,4255541,"Shopping, Merchant Specific Category 005","Shopping > Shopping, Custom Categories > Shopping, Merchant Specific Category 005",3,true,true,true,0,0,0,0
+4255568,4255568,"Shopping, Merchant Brand Category 001","Shopping > Shopping, Custom Categories > Shopping, Merchant Brand Category 001",3,true,true,true,0,0,0,0
+4255569,4255569,"Shopping, Merchant Brand Category 002","Shopping > Shopping, Custom Categories > Shopping, Merchant Brand Category 002",3,true,true,true,0,0,0,0
+4255570,4255570,"Shopping, Merchant Brand Category 003","Shopping > Shopping, Custom Categories > Shopping, Merchant Brand Category 003",3,true,true,true,0,0,0,0
+4255571,4255571,"Shopping, Merchant Brand Category 004","Shopping > Shopping, Custom Categories > Shopping, Merchant Brand Category 004",3,true,true,true,0,0,0,0
+4255572,4255572,"Shopping, Merchant Brand Category 005","Shopping > Shopping, Custom Categories > Shopping, Merchant Brand Category 005",3,true,true,true,0,0,0,0
+4255573,4255573,"Shopping, Merchant Competitor Category 001","Shopping > Shopping, Custom Categories > Shopping, Merchant Competitor Category 001",3,true,true,true,0,0,0,0
+4255574,4255574,"Shopping, Merchant Competitor Category 002","Shopping > Shopping, Custom Categories > Shopping, Merchant Competitor Category 002",3,true,true,true,0,0,0,0
+4255575,4255575,"Shopping, Merchant Competitor Category 003","Shopping > Shopping, Custom Categories > Shopping, Merchant Competitor Category 003",3,true,true,true,0,0,0,0
+4255576,4255576,"Shopping, Merchant Competitor Category 004","Shopping > Shopping, Custom Categories > Shopping, Merchant Competitor Category 004",3,true,true,true,0,0,0,0
+6201251,6201251,Watches,Shopping > Watches,2,false,false,true,0,0,0,0
+2163366,725,Casual Watches,Shopping > Watches > Casual Watches,3,true,true,true,29,119,11,4
+2163371,727,Fine Watches,Shopping > Watches > Fine Watches,3,true,true,true,21,122,11,4
+2163377,1989,Watch Repairing,Shopping > Watches > Watch Repairing,3,true,true,true,42,129,6,4
+2163378,783,Watches - General,Shopping > Watches > Watches - General,3,true,true,true,61,118,11,4
+6112338,6112338,Watch Batteries,Shopping > Watches > Watch Batteries,3,true,true,true,0,0,0,0
+6201243,6201243,Men's Watches,Shopping > Watches > Men's Watches,3,false,false,true,0,0,0,0
+6201398,6201398,Men's Branded Watches,Shopping > Watches > Men's Watches > Men's Branded Watches,4,true,true,true,9,106,10,4
+6201399,6201399,Men's Gold Watches,Shopping > Watches > Men's Watches > Men's Gold Watches,4,true,true,true,4,129,9,4
+6201400,6201400,Men's Luxury Watches,Shopping > Watches > Men's Watches > Men's Luxury Watches,4,true,true,true,5,130,8,4
+6201401,6201401,Men's Watches - General,Shopping > Watches > Men's Watches > Men's Watches - General,4,true,true,true,14,130,10,4
+6201250,6201250,Watch Bands,Shopping > Watches > Watch Bands,3,false,false,true,0,0,0,0
+6201550,6201550,Women's Watches,Shopping > Watches > Women's Watches,3,true,true,true,7,102,13,4
+6645617,6645617,Safes,Shopping > Safes,2,false,false,true,0,0,0,0
+2163049,1901,Safes - General,Shopping > Safes > Safes - General,3,true,true,true,13,119,13,4
+6645621,6645621,Cash Safes,Shopping > Safes > Cash Safes,3,true,true,true,8,117,12,4
+6645622,6645622,Combination Safes,Shopping > Safes > Combination Safes,3,true,true,true,5,121,12,4
+6645624,6645624,Fire Resistant Safes,Shopping > Safes > Fire Resistant Safes,3,true,true,true,7,121,12,4
+6645625,6645625,Fire Safes,Shopping > Safes > Fire Safes,3,true,true,true,5,121,13,4
+6645626,6645626,Fireproof Safes,Shopping > Safes > Fireproof Safes,3,true,true,true,8,123,13,4
+6645627,6645627,Floor Safes,Shopping > Safes > Floor Safes,3,true,true,true,6,121,12,4
+6645628,6645628,Gun Cabinets,Shopping > Safes > Gun Cabinets,3,true,true,true,9,119,12,4
+6645629,6645629,Gun Safes,Shopping > Safes > Gun Safes,3,true,true,true,7,128,14,4
+6645630,6645630,Home Safes,Shopping > Safes > Home Safes,3,true,true,true,6,122,12,4
+6645631,6645631,Jewelry Safes,Shopping > Safes > Jewelry Safes,3,true,true,true,6,119,12,4
+6645633,6645633,Large Safes,Shopping > Safes > Large Safes,3,true,true,true,5,125,13,4
+6645634,6645634,Portable Safes,Shopping > Safes > Portable Safes,3,true,true,true,7,117,9,4
+6645635,6645635,Quality Safes,Shopping > Safes > Quality Safes,3,true,true,true,5,123,13,4
+6645636,6645636,Safe Sales,Shopping > Safes > Safe Sales,3,true,true,true,7,123,11,4
+6645638,6645638,Small Fireproof Safes,Shopping > Safes > Small Fireproof Safes,3,true,true,true,5,124,13,4
+6645639,6645639,Small Safes,Shopping > Safes > Small Safes,3,true,true,true,7,124,12,4
+6645641,6645641,Vaults,Shopping > Safes > Vaults,3,true,true,true,9,116,11,4
+6645643,6645643,Waterproof Safes,Shopping > Safes > Waterproof Safes,3,true,true,true,4,120,12,4
+6835137,6835137,Formal Wear Rentals,Shopping > Formal Wear Rentals,2,false,false,true,0,0,0,0
+2162975,545,Formal Wear Rentals - General,Shopping > Formal Wear Rentals > Formal Wear Rentals - General,3,true,true,true,53,124,12,4
+6141039,6141039,Tuxedo Rentals,Shopping > Formal Wear Rentals > Tuxedo Rentals,3,true,true,true,19,101,15,3
+6923550,6923550,Baby Furniture,Shopping > Baby Furniture,2,false,false,true,0,0,0,0
+6919033,6919033,Baby Furniture - General,Shopping > Baby Furniture > Baby Furniture - General,3,true,true,true,5,88,8,4
+6919942,6919942,Baby Beds,Shopping > Baby Furniture > Baby Beds,3,true,true,true,7,144,12,4
+6936085,6936085,Bassinets,Shopping > Baby Furniture > Bassinets,3,true,true,true,9,139,12,4
+6939830,6939830,Changing Tables,Shopping > Baby Furniture > Changing Tables,3,true,true,true,7,135,12,4
+6939831,6939831,High Chairs,Shopping > Baby Furniture > High Chairs,3,true,true,true,14,140,12,4
+6923551,6923551,Baby Supplies,Shopping > Baby Supplies,2,false,false,true,0,0,0,0
+2163314,2411,Strollers,Shopping > Baby Supplies > Strollers,3,true,true,true,11,125,12,4
+3079037,3079037,Baby Carriers,Shopping > Baby Supplies > Baby Carriers,3,true,true,true,5,147,11,4
+6909415,6909415,Baby Bags,Shopping > Baby Supplies > Baby Bags,3,true,true,true,5,139,12,4
+6909417,6909417,Baby Baths,Shopping > Baby Supplies > Baby Baths,3,true,true,true,11,136,12,4
+6923542,6923542,Baby Toiletries,Shopping > Baby Supplies > Baby Toiletries,3,false,false,true,0,0,0,0
+6919883,6919883,Baby Nail Care,Shopping > Baby Supplies > Baby Toiletries > Baby Nail Care,4,true,true,true,6,143,12,4
+6919885,6919885,Baby Powder,Shopping > Baby Supplies > Baby Toiletries > Baby Powder,4,true,true,true,5,144,12,4
+6927806,6927806,Baby Walkers,Shopping > Baby Supplies > Baby Walkers,3,true,true,true,10,137,11,4
+6936068,6936068,Diaper Bags,Shopping > Baby Supplies > Diaper Bags,3,true,true,true,8,147,13,4
+8567542,8567542,Baby Wipes,Shopping > Baby Supplies > Baby Wipes,3,true,true,true,19,99,11,4
+8567544,8567544,Diapers,Shopping > Baby Supplies > Diapers,3,true,true,true,18,108,13,4
+10797599,,Baby Bedding,Shopping > Baby Supplies > Baby Bedding,3,false,false,true,0,0,0,0
+6936095,6936095,Baby Comforters,Shopping > Baby Supplies > Baby Bedding > Baby Comforters,4,true,true,true,5,145,11,4
+6936096,6936096,Baby Linens,Shopping > Baby Supplies > Baby Bedding > Baby Linens,4,true,true,true,5,143,11,4
+7483046,7483046,Artificial Flowers,Shopping > Artificial Flowers,2,false,false,true,0,0,0,0
+2163344,1974,Silk Flower Arrangements,Shopping > Artificial Flowers > Silk Flower Arrangements,3,true,true,true,32,110,12,4
+6857519,6857519,Artificial Flowers - General,Shopping > Artificial Flowers > Artificial Flowers - General,3,true,true,true,9,81,12,4
+7544789,7544789,Artificial Bouquets,Shopping > Artificial Flowers > Artificial Bouquets,3,true,true,true,5,98,8,4
+7544790,7544790,Artificial Flower Arrangements,Shopping > Artificial Flowers > Artificial Flower Arrangements,3,true,true,true,4,98,9,4
+7544792,7544792,Artificial Lilies,Shopping > Artificial Flowers > Artificial Lilies,3,true,true,true,6,99,9,4
+7592460,7592460,Artificial Christmas Flowers,Shopping > Artificial Flowers > Artificial Christmas Flowers,3,true,true,true,5,96,9,4
+7611570,7611570,Silk Floral Arrangements,Shopping > Artificial Flowers > Silk Floral Arrangements,3,true,true,true,5,104,10,4
+8572365,8572365,Holiday & Seasonal Sales,Shopping > Holiday & Seasonal Sales,2,false,false,true,0,0,0,0
+8572380,8572380,Thanksgiving Sales,Shopping > Holiday & Seasonal Sales > Thanksgiving Sales,3,false,false,true,0,0,0,0
+10375764,,Black Friday Sales,Shopping > Holiday & Seasonal Sales > Thanksgiving Sales > Black Friday Sales,4,true,true,true,10,124,12,4
+10375767,,Thanksgiving Decorations,Shopping > Holiday & Seasonal Sales > Thanksgiving Sales > Thanksgiving Decorations,4,true,true,true,20,110,12,4
+10375808,,Thanksgiving Party Supplies,Shopping > Holiday & Seasonal Sales > Thanksgiving Sales > Thanksgiving Party Supplies,4,true,true,true,14,131,12,4
+9991796,,Valentine's Day Gifts,Shopping > Holiday & Seasonal Sales > Valentine's Day Gifts,3,true,true,true,21,109,12,4
+10064768,,Easter Sales,Shopping > Holiday & Seasonal Sales > Easter Sales,3,false,false,true,0,0,0,0
+10064858,,Easter Gifts,Shopping > Holiday & Seasonal Sales > Easter Sales > Easter Gifts,4,true,true,true,13,102,12,4
+10064862,,Easter Eggs,Shopping > Holiday & Seasonal Sales > Easter Sales > Easter Eggs,4,true,true,true,20,139,12,4
+10089588,,Mother's Day Gifts,Shopping > Holiday & Seasonal Sales > Mother's Day Gifts,3,true,true,true,20,131,12,4
+10330702,,Halloween Home Accessories,Shopping > Holiday & Seasonal Sales > Halloween Home Accessories,3,true,true,true,19,109,11,4
+10858457,,Christmas Sales,Shopping > Holiday & Seasonal Sales > Christmas Sales,3,false,false,true,0,0,0,0
+3028452,3028452,Christmas Trees,Shopping > Holiday & Seasonal Sales > Christmas Sales > Christmas Trees,4,true,true,true,33,107,12,4
+7503889,7503889,Artificial Christmas Trees,Shopping > Holiday & Seasonal Sales > Christmas Sales > Artificial Christmas Trees,4,true,true,true,26,95,12,4
+10867315,,Christmas Decorations,Shopping > Holiday & Seasonal Sales > Christmas Sales > Christmas Decorations,4,true,true,true,29,98,12,4
+10867316,,Christmas Tree Decorations,Shopping > Holiday & Seasonal Sales > Christmas Sales > Christmas Tree Decorations,4,true,true,true,22,102,12,4
+10867317,,Christmas Lights,Shopping > Holiday & Seasonal Sales > Christmas Sales > Christmas Lights,4,true,true,true,30,100,12,4
+10867318,,Christmas Decoration Installation Service,Shopping > Holiday & Seasonal Sales > Christmas Sales > Christmas Decoration Installation Service,4,true,true,true,13,90,12,4
+10867319,,Hanukkah Sales,Shopping > Holiday & Seasonal Sales > Hanukkah Sales,3,true,true,true,26,99,12,4
+11741192,,4th Of July Supplies,Shopping > Holiday & Seasonal Sales > 4th Of July Supplies,3,true,true,true,30,138,12,4
+8720527,8720527,Video Games,Shopping > Video Games,2,false,false,true,0,0,0,0
+2163535,747,Video Game Rentals,Shopping > Video Games > Video Game Rentals,3,true,true,true,11,124,12,4
+2163536,764,Video Game Sales,Shopping > Video Games > Video Game Sales,3,true,true,true,15,125,12,4
+9265838,9265838,Cleaning Supplies,Shopping > Cleaning Supplies,2,false,false,true,0,0,0,0
+9611501,,Bleach,Shopping > Cleaning Supplies > Bleach,3,true,true,true,11,170,14,4
+9616629,,Bleach Spray,Shopping > Cleaning Supplies > Bleach Spray,3,true,true,true,10,91,12,4
+9616631,,Sanitizing Wipes,Shopping > Cleaning Supplies > Sanitizing Wipes,3,true,true,true,8,88,11,4
+9660685,,Antimicrobial Cleaning Products,Shopping > Cleaning Supplies > Antimicrobial Cleaning Products,3,true,true,true,12,123,11,4
+9864994,,School Supplies,Shopping > School Supplies,2,false,false,true,0,0,0,0
+9865020,,Homeschooling Supplies,Shopping > School Supplies > Homeschooling Supplies,3,true,true,true,18,104,11,4
+9866233,,School Supplies - General,Shopping > School Supplies > School Supplies - General,3,true,true,true,19,108,11,4
+9872220,,Teacher Supplies,Shopping > School Supplies > Teacher Supplies,3,true,true,true,22,106,12,4
+9876320,,Pencil Cases,Shopping > School Supplies > Pencil Cases,3,true,true,true,24,108,12,4
+9876321,,Pencil Cases By Color,Shopping > School Supplies > Pencil Cases By Color,3,true,true,true,16,108,12,4
+9876322,,Pencil Pouches,Shopping > School Supplies > Pencil Pouches,3,true,true,true,17,109,12,4
+9876323,,Unique Pencil Cases,Shopping > School Supplies > Unique Pencil Cases,3,true,true,true,15,108,12,4
+9978530,,Maternity Products,Shopping > Maternity Products,2,false,false,true,0,0,0,0
+6928174,6928174,Nursing Supplies,Shopping > Maternity Products > Nursing Supplies,3,false,false,true,0,0,0,0
+6928176,6928176,Breast Pumps,Shopping > Maternity Products > Nursing Supplies > Breast Pumps,4,true,true,true,11,133,12,4
+6928178,6928178,Nursing Bras,Shopping > Maternity Products > Nursing Supplies > Nursing Bras,4,true,true,true,9,114,12,4
+10327150,,Snow Removal Equipment,Shopping > Snow Removal Equipment,2,false,false,true,0,0,0,0
+10327152,,Snow Shovels,Shopping > Snow Removal Equipment > Snow Shovels,3,true,true,true,19,78,12,4
+10664318,,Snowblowers,Shopping > Snow Removal Equipment > Snowblowers,3,true,true,true,21,84,12,4
+10724543,,Baby Clothing,Shopping > Baby Clothing,2,false,false,true,0,0,0,0
+6291306,6291306,Baby Dresses,Shopping > Baby Clothing > Baby Dresses,3,false,false,true,0,0,0,0
+6291352,6291352,Baby Coats,Shopping > Baby Clothing > Baby Coats,3,true,true,true,14,102,12,4
+6291366,6291366,Black Baby Dresses,Shopping > Baby Clothing > Black Baby Dresses,3,true,true,true,6,103,12,4
+6354952,6354952,Baby Raincoats,Shopping > Baby Clothing > Baby Raincoats,3,true,true,true,8,100,12,4
+10797600,,Bags & Wallets,Shopping > Bags & Wallets,2,false,false,true,0,0,0,0
+6165340,6165340,Women's Bags,Shopping > Bags & Wallets > Women's Bags,3,false,false,true,0,0,0,0
+6165388,6165388,Women's Bags - General,Shopping > Bags & Wallets > Women's Bags > Women's Bags - General,4,true,true,true,23,142,12,4
+6165392,6165392,Women's Handbags,Shopping > Bags & Wallets > Women's Bags > Women's Handbags,4,true,true,true,28,144,12,4
+10804823,,Thrift Stores,Shopping > Thrift Stores,2,false,false,true,0,0,0,0
+10340709,,Thrift Stores - General,Shopping > Thrift Stores > Thrift Stores - General,3,true,true,true,17,102,12,4
+10340710,,High-End Thrift Stores,Shopping > Thrift Stores > High-End Thrift Stores,3,true,true,true,12,103,12,4
+10804824,,Commercial Appliances,Shopping > Commercial Appliances,2,false,false,true,0,0,0,0
+2162532,1640,"Commercial Appliances, Services & Repairs","Shopping > Commercial Appliances > Commercial Appliances, Services & Repairs",3,true,true,true,25,143,6,4
+2163490,2086,Commercial Fridges,Shopping > Commercial Appliances > Commercial Fridges,3,true,true,true,20,116,8,4
+2284876,2852,Refrigerating Equipment,Shopping > Commercial Appliances > Refrigerating Equipment,3,true,true,true,22,129,6,4
+6201609,6201609,Commercial Freezers,Shopping > Commercial Appliances > Commercial Freezers,3,true,true,true,20,107,8,4
+6794549,6794549,Commercial Freezers - Doors,Shopping > Commercial Appliances > Commercial Freezers - Doors,3,true,true,true,7,97,8,4
+11110669,,Clothing Stores,Shopping > Clothing Stores,2,false,false,true,0,0,0,0
+2163532,2123,Trendy Boutiques,Shopping > Clothing Stores > Trendy Boutiques,3,true,true,true,26,128,10,4
+2163542,746,Western Apparel,Shopping > Clothing Stores > Western Apparel,3,true,true,true,57,115,12,4
+8858053,8858053,Graphic T-Shirts,Shopping > Clothing Stores > Graphic T-Shirts,3,false,false,true,0,0,0,0
+8868149,8868149,Cheap Graphic T-Shirts,Shopping > Clothing Stores > Graphic T-Shirts > Cheap Graphic T-Shirts,4,true,true,true,9,99,14,4
+8887124,8887124,Graphic T-Shirts,Shopping > Clothing Stores > Graphic T-Shirts > Graphic T-Shirts,4,true,true,true,13,88,11,4
+8887127,8887127,Women's Graphic T-Shirts,Shopping > Clothing Stores > Graphic T-Shirts > Women's Graphic T-Shirts,4,true,true,true,5,87,11,4
+8887128,8887128,Men's Graphic T-Shirts,Shopping > Clothing Stores > Graphic T-Shirts > Men's Graphic T-Shirts,4,true,true,true,11,93,11,4
+11110670,,Rain Clothing,Shopping > Clothing Stores > Rain Clothing,3,true,true,true,0,0,0,0
+11112190,,Arts & Crafts Stores,Shopping > Arts & Crafts Stores,2,false,false,true,0,0,0,0
+2161347,19,Pottery & Ceramics Supplies,Shopping > Arts & Crafts Stores > Pottery & Ceramics Supplies,3,true,true,true,27,115,12,4
+2161360,12,Arts & Crafts Stores - General,Shopping > Arts & Crafts Stores > Arts & Crafts Stores - General,3,true,true,true,36,121,12,4
+2161361,1120,Model Airplanes,Shopping > Arts & Crafts Stores > Model Airplanes,3,true,true,true,27,107,12,4
+2161362,1121,Model Kits,Shopping > Arts & Crafts Stores > Model Kits,3,true,true,true,29,108,12,4
+2161363,1122,Model Ships,Shopping > Arts & Crafts Stores > Model Ships,3,true,true,true,24,108,12,4
+2161364,1123,Model Trains,Shopping > Arts & Crafts Stores > Model Trains,3,true,true,true,21,109,12,4
+2284625,2600,Hobby Shops,Shopping > Arts & Crafts Stores > Hobby Shops,3,true,true,true,19,113,12,4

@@ -1,0 +1,15 @@
+functions-framework==3.*
+requests>=2.31
+google-auth>=2.28
+google-cloud-bigquery>=3.19
+google-cloud-secret-manager>=2.19
+google-cloud-firestore>=2.16
+google-cloud-storage>=2.16
+# Studio media: uploaded creative is decoded for real before it is stored or
+# sent anywhere. A file that Pillow cannot fully decode is refused; MIME
+# headers and browser-reported dimensions are never trusted.
+pillow>=10.4
+# Round 361 (decision 10 of Oct 14 2026): Prophet for the long view only
+# (src/longview.py). The daily expected line stays on the weekday model.
+# Brings pandas, numpy, cmdstanpy (with its compiled model) and holidays.
+prophet==1.5.0

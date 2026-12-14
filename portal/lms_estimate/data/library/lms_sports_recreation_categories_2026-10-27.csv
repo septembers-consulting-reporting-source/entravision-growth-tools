@@ -1,0 +1,278 @@
+﻿category_id,xref_id,name,path,depth,is_leaf,selectable_by_merchant,assignable,positive_keywords,negative_keywords,rsa_headlines,rsa_descriptions
+2163587,802,Sports & Recreation,Sports & Recreation,1,false,false,true,0,0,0,0
+2162158,208,Exercise Apparel,Sports & Recreation > Exercise Apparel,2,true,true,true,33,102,7,4
+2162159,205,Exercise DVDs & Videos,Sports & Recreation > Exercise DVDs & Videos,2,true,true,true,30,102,6,4
+2162161,209,Health & Fitness Clubs,Sports & Recreation > Health & Fitness Clubs,2,false,false,true,0,0,0,0
+2162162,1412,Private Basketball Courts,Sports & Recreation > Health & Fitness Clubs > Private Basketball Courts,3,true,true,true,18,100,6,4
+2162163,216,Private Health Clubs,Sports & Recreation > Health & Fitness Clubs > Private Health Clubs,3,true,true,true,10,115,3,4
+2162165,210,Personal Fitness Training,Sports & Recreation > Health & Fitness Clubs > Personal Fitness Training,3,true,true,true,12,103,8,4
+2162166,211,Physical Fitness Programs,Sports & Recreation > Health & Fitness Clubs > Physical Fitness Programs,3,true,true,true,13,126,12,4
+2284726,2701,Health & Fitness Clubs - General,Sports & Recreation > Health & Fitness Clubs > Health & Fitness Clubs - General,3,true,true,true,34,103,5,4
+7452830,7452830,Fitness Classes,Sports & Recreation > Health & Fitness Clubs > Fitness Classes,3,true,true,true,17,92,10,4
+7452832,7452832,Group Fitness Classes,Sports & Recreation > Health & Fitness Clubs > Group Fitness Classes,3,true,true,true,6,90,8,4
+7452833,7452833,Women's Fitness Classes,Sports & Recreation > Health & Fitness Clubs > Women's Fitness Classes,3,true,true,true,6,90,8,4
+7452864,7452864,Fitness Instructors,Sports & Recreation > Health & Fitness Clubs > Fitness Instructors,3,true,true,true,8,88,10,4
+7452866,7452866,Gym Instructors,Sports & Recreation > Health & Fitness Clubs > Gym Instructors,3,true,true,true,4,90,8,4
+7452888,7452888,Fitness Centers,Sports & Recreation > Health & Fitness Clubs > Fitness Centers,3,true,true,true,12,90,10,4
+7452891,7452891,Gym Fitness Centers,Sports & Recreation > Health & Fitness Clubs > Gym Fitness Centers,3,true,true,true,8,88,8,4
+7452894,7452894,Exercise Programs,Sports & Recreation > Health & Fitness Clubs > Exercise Programs,3,true,true,true,10,101,12,4
+2162170,215,Weight Training,Sports & Recreation > Weight Training,2,true,true,true,27,103,4,4
+2162171,206,Yoga Instructors,Sports & Recreation > Yoga Instructors,2,true,true,true,22,105,6,4
+2162281,1465,Family Fun Centers & Indoor Playgrounds,Sports & Recreation > Family Fun Centers & Indoor Playgrounds,2,true,true,true,21,105,8,4
+2162282,1466,Race Tracks,Sports & Recreation > Race Tracks,2,true,true,true,24,101,7,4
+2162283,258,Shooting Ranges,Sports & Recreation > Shooting Ranges,2,false,false,true,0,0,0,0
+2162284,259,Shooting Lessons,Sports & Recreation > Shooting Ranges > Shooting Lessons,3,true,true,true,30,100,7,4
+2284740,2716,Shooting Ranges - General,Sports & Recreation > Shooting Ranges > Shooting Ranges - General,3,true,true,true,27,100,6,4
+2162285,260,Skating Rinks,Sports & Recreation > Skating Rinks,2,false,false,true,0,0,0,0
+2162290,1469,Skate Parks,Sports & Recreation > Skating Rinks > Skate Parks,3,true,true,true,21,102,7,4
+2284741,2717,Skating Rinks - General,Sports & Recreation > Skating Rinks > Skating Rinks - General,3,true,true,true,11,108,7,4
+2163549,2264,Women's Athletic Apparel,Sports & Recreation > Women's Athletic Apparel,2,true,true,true,37,131,7,4
+2163592,803,Bicycles,Sports & Recreation > Bicycles,2,false,false,true,0,0,0,0
+2163593,2151,Bicycle Parts & Accessories,Sports & Recreation > Bicycles > Bicycle Parts & Accessories,3,true,true,true,55,116,8,4
+2163594,804,Bicycle Rentals,Sports & Recreation > Bicycles > Bicycle Rentals,3,true,true,true,16,114,4,4
+2163595,2152,Bicycle Repairing,Sports & Recreation > Bicycles > Bicycle Repairing,3,true,true,true,41,116,6,4
+2163596,805,Mountain Bicycle Dealers,Sports & Recreation > Bicycles > Mountain Bicycle Dealers,3,true,true,true,26,131,6,4
+2163597,806,Racing Bicycle Dealers,Sports & Recreation > Bicycles > Racing Bicycle Dealers,3,true,true,true,18,127,7,4
+2163598,2153,Touring Bicycle Dealers,Sports & Recreation > Bicycles > Touring Bicycle Dealers,3,true,true,true,10,126,7,4
+2284890,2866,Bicycles - General,Sports & Recreation > Bicycles > Bicycles - General,3,true,true,true,20,95,12,4
+6920028,6920028,Bikes Online,Sports & Recreation > Bicycles > Bikes Online,3,true,true,true,5,92,8,4
+6920030,6920030,Electric Bicycles,Sports & Recreation > Bicycles > Electric Bicycles,3,true,true,true,5,97,8,4
+6920031,6920031,Electric Bikes,Sports & Recreation > Bicycles > Electric Bikes,3,true,true,true,6,98,8,4
+6920035,6920035,Hybrid Bikes,Sports & Recreation > Bicycles > Hybrid Bikes,3,true,true,true,12,95,12,4
+6920036,6920036,New Bicycles,Sports & Recreation > Bicycles > New Bicycles,3,true,true,true,6,95,8,4
+7032091,7032091,Kids' Bikes,Sports & Recreation > Bicycles > Kids' Bikes,3,true,true,true,17,108,12,4
+7032093,7032093,Children's Bikes,Sports & Recreation > Bicycles > Children's Bikes,3,true,true,true,9,106,12,4
+2163599,807,Boat Dealers,Sports & Recreation > Boat Dealers,2,false,false,true,0,0,0,0
+2163591,2149,Fishing Boats,Sports & Recreation > Boat Dealers > Fishing Boats,3,true,true,true,30,165,12,4
+2163601,2155,Boat Motors & Engines,Sports & Recreation > Boat Dealers > Boat Motors & Engines,3,true,true,true,39,136,12,4
+2163602,808,New Boat Dealers,Sports & Recreation > Boat Dealers > New Boat Dealers,3,true,true,true,20,142,12,4
+2163603,2156,Sailboats,Sports & Recreation > Boat Dealers > Sailboats,3,true,true,true,19,152,12,4
+2163604,2157,Speed Boats,Sports & Recreation > Boat Dealers > Speed Boats,3,true,true,true,15,152,12,4
+2163605,809,Used Boat Dealers,Sports & Recreation > Boat Dealers > Used Boat Dealers,3,true,true,true,24,139,12,4
+2163606,2158,Yachts,Sports & Recreation > Boat Dealers > Yachts,3,true,true,true,27,122,8,4
+2163607,810,Boat Repairs,Sports & Recreation > Boat Dealers > Boat Repairs,3,true,true,true,34,165,12,4
+2284891,2867,Boat Builders,Sports & Recreation > Boat Dealers > Boat Builders,3,true,true,true,23,162,12,4
+13197811,,Boat Dealers - General,Sports & Recreation > Boat Dealers > Boat Dealers - General,3,true,true,true,18,118,12,4
+2163608,811,Bowling Alleys,Sports & Recreation > Bowling Alleys,2,false,false,true,0,0,0,0
+2163610,2161,Bowling Lessons,Sports & Recreation > Bowling Alleys > Bowling Lessons,3,true,true,true,22,110,8,4
+2284892,2868,Bowling Alleys - General,Sports & Recreation > Bowling Alleys > Bowling Alleys - General,3,true,true,true,17,123,8,4
+2163611,2162,Campgrounds & Recreational Vehicle Parks,Sports & Recreation > Campgrounds & Recreational Vehicle Parks,2,false,false,true,0,0,0,0
+2163612,2163,Beach Campgrounds,Sports & Recreation > Campgrounds & Recreational Vehicle Parks > Beach Campgrounds,3,true,true,true,21,112,7,4
+2163613,2164,Lake Campgrounds,Sports & Recreation > Campgrounds & Recreational Vehicle Parks > Lake Campgrounds,3,true,true,true,25,112,6,4
+2163614,2165,National Parks Campgrounds,Sports & Recreation > Campgrounds & Recreational Vehicle Parks > National Parks Campgrounds,3,true,true,true,25,112,8,4
+2163615,2166,Private Campgrounds,Sports & Recreation > Campgrounds & Recreational Vehicle Parks > Private Campgrounds,3,true,true,true,15,113,7,4
+2163616,2167,Public Campgrounds,Sports & Recreation > Campgrounds & Recreational Vehicle Parks > Public Campgrounds,3,true,true,true,13,113,5,4
+2163617,2168,RV Campgrounds,Sports & Recreation > Campgrounds & Recreational Vehicle Parks > RV Campgrounds,3,true,true,true,34,111,6,4
+2163618,2169,State Parks Campgrounds,Sports & Recreation > Campgrounds & Recreational Vehicle Parks > State Parks Campgrounds,3,true,true,true,19,112,5,4
+2284893,2869,Campgrounds & Recreational Vehicle Parks - General,Sports & Recreation > Campgrounds & Recreational Vehicle Parks > Campgrounds & Recreational Vehicle Parks - General,3,true,true,true,21,111,4,4
+9865011,,Glamping,Sports & Recreation > Campgrounds & Recreational Vehicle Parks > Glamping,3,true,true,true,16,110,13,4
+2163619,2391,Canoeing,Sports & Recreation > Canoeing,2,true,true,true,24,125,8,4
+2163626,814,Dancewear,Sports & Recreation > Dancewear,2,false,false,true,0,0,0,0
+2284895,2871,Dancewear - General,Sports & Recreation > Dancewear > Dancewear - General,3,true,true,true,27,100,15,4
+6165208,6165208,Dance Costumes,Sports & Recreation > Dancewear > Dance Costumes,3,true,true,true,14,106,11,4
+6695642,6695642,Jazz Dance Shoes,Sports & Recreation > Dancewear > Jazz Dance Shoes,3,true,true,true,6,111,14,4
+2163629,815,Diving Equipment & Services,Sports & Recreation > Diving Equipment & Services,2,false,false,true,0,0,0,0
+2163630,2177,Diving Charters,Sports & Recreation > Diving Equipment & Services > Diving Charters,3,true,true,true,22,120,8,4
+2163631,2178,Diving Equipment,Sports & Recreation > Diving Equipment & Services > Diving Equipment,3,true,true,true,35,117,7,4
+2163632,2179,Diving Instruction,Sports & Recreation > Diving Equipment & Services > Diving Instruction,3,true,true,true,38,103,8,4
+2163633,816,Equestrian Sports,Sports & Recreation > Equestrian Sports,2,true,true,true,18,127,7,4
+2163636,817,Golf Courses,Sports & Recreation > Golf Courses,2,false,false,true,0,0,0,0
+2284897,2873,Golf Courses - General,Sports & Recreation > Golf Courses > Golf Courses - General,3,true,true,true,23,122,12,4
+10576410,,Private Golf Courses,Sports & Recreation > Golf Courses > Private Golf Courses,3,true,true,true,11,132,12,4
+10576411,,Public Golf Courses,Sports & Recreation > Golf Courses > Public Golf Courses,3,true,true,true,14,133,12,4
+10576412,,Semi-Private Golf Courses,Sports & Recreation > Golf Courses > Semi-Private Golf Courses,3,true,true,true,6,130,12,4
+10576413,,Golf Driving Ranges,Sports & Recreation > Golf Courses > Golf Driving Ranges,3,true,true,true,21,141,12,4
+2163641,833,Golf Equipment & Supplies,Sports & Recreation > Golf Equipment & Supplies,2,false,false,true,0,0,0,0
+2163644,2183,Golf Balls,Sports & Recreation > Golf Equipment & Supplies > Golf Balls,3,true,true,true,17,128,8,4
+2163645,2184,Golf Carts,Sports & Recreation > Golf Equipment & Supplies > Golf Carts,3,true,true,true,24,122,6,4
+2163646,2185,Golf Clothing,Sports & Recreation > Golf Equipment & Supplies > Golf Clothing,3,true,true,true,36,119,7,4
+2163647,2186,Golf Clubs,Sports & Recreation > Golf Equipment & Supplies > Golf Clubs,3,true,true,true,37,111,8,4
+2163649,2188,Golf Shoes,Sports & Recreation > Golf Equipment & Supplies > Golf Shoes,3,true,true,true,13,120,7,4
+2284898,2874,Golf Equipment & Supplies - General,Sports & Recreation > Golf Equipment & Supplies > Golf Equipment & Supplies - General,3,true,true,true,35,110,5,4
+2163651,2190,Hunting Clubs,Sports & Recreation > Hunting Clubs,2,true,true,true,30,120,8,4
+2163652,834,Jet Ski Rentals,Sports & Recreation > Jet Ski Rentals,2,true,true,true,10,135,6,4
+2163654,2582,Laser Tag,Sports & Recreation > Laser Tag,2,true,true,true,28,131,12,4
+2163655,819,Marinas,Sports & Recreation > Marinas,2,false,false,true,0,0,0,0
+2163656,835,Boat Rentals,Sports & Recreation > Marinas > Boat Rentals,3,true,true,true,17,139,12,4
+2163657,820,Boat Storage,Sports & Recreation > Marinas > Boat Storage,3,true,true,true,16,109,6,4
+2163658,821,Boat Charters,Sports & Recreation > Marinas > Boat Charters,3,true,true,true,13,133,12,4
+2163660,837,Yacht Rentals,Sports & Recreation > Marinas > Yacht Rentals,3,true,true,true,16,101,7,4
+2284899,2875,Marinas - General,Sports & Recreation > Marinas > Marinas - General,3,true,true,true,18,112,12,4
+2163664,822,Martial Arts,Sports & Recreation > Martial Arts,2,false,false,true,0,0,0,0
+2163665,823,Adult Martial Arts Programs,Sports & Recreation > Martial Arts > Adult Martial Arts Programs,3,true,true,true,14,130,8,4
+2163670,2197,Jiu-Jitsu Training,Sports & Recreation > Martial Arts > Jiu-Jitsu Training,3,true,true,true,12,107,6,4
+2163672,2199,Karate Training,Sports & Recreation > Martial Arts > Karate Training,3,true,true,true,17,109,7,4
+2163676,2203,Taekwondo Training,Sports & Recreation > Martial Arts > Taekwondo Training,3,true,true,true,20,109,8,4
+6865827,6865827,Martial Arts Classes - General,Sports & Recreation > Martial Arts > Martial Arts Classes - General,3,true,true,true,5,127,8,4
+2163667,2195,Boxing Clubs & Lessons,Sports & Recreation > Boxing Clubs & Lessons,2,true,true,true,23,116,8,4
+2163679,2206,Miniature Golf Parks,Sports & Recreation > Miniature Golf Parks,2,true,true,true,23,115,7,4
+2163684,2208,Playground Parks,Sports & Recreation > Playground Parks,2,true,true,true,20,102,7,4
+2163686,2210,Recreation Centers,Sports & Recreation > Recreation Centers,2,true,true,true,20,118,7,4
+2163687,2533,Skateboarding Apparel,Sports & Recreation > Skateboarding Apparel,2,true,true,true,37,119,7,4
+2163688,2211,Skateboarding Equipment,Sports & Recreation > Skateboarding Equipment,2,true,true,true,36,124,8,4
+2163690,825,Ski Areas,Sports & Recreation > Ski Areas,2,true,true,true,10,126,8,4
+2163693,826,Sporting Goods,Sports & Recreation > Sporting Goods,2,false,false,true,0,0,0,0
+2163694,2213,Camping Equipment,Sports & Recreation > Sporting Goods > Camping Equipment,3,true,true,true,35,114,6,4
+2163695,2214,Canoes & Kayaks,Sports & Recreation > Sporting Goods > Canoes & Kayaks,3,true,true,true,56,118,8,4
+2163697,2488,Fishing Equipment,Sports & Recreation > Sporting Goods > Fishing Equipment,3,true,true,true,66,100,8,4
+2163698,2489,Hunting Equipment,Sports & Recreation > Sporting Goods > Hunting Equipment,3,true,true,true,15,101,7,4
+2163699,2216,Secondhand Sporting Goods,Sports & Recreation > Sporting Goods > Secondhand Sporting Goods,3,true,true,true,15,104,7,4
+2163704,2221,Team Uniforms,Sports & Recreation > Sporting Goods > Team Uniforms,3,true,true,true,31,111,6,4
+2284900,2876,Martial Arts Equipment & Supplies,Sports & Recreation > Sporting Goods > Martial Arts Equipment & Supplies,3,true,true,true,29,110,8,4
+2284903,2879,Sporting Goods - General,Sports & Recreation > Sporting Goods > Sporting Goods - General,3,true,true,true,51,100,8,4
+6988960,6988960,Billiard Tables,Sports & Recreation > Sporting Goods > Billiard Tables,3,true,true,true,9,127,8,4
+9047719,9047719,Paddle Boards,Sports & Recreation > Sporting Goods > Paddle Boards,3,true,true,true,17,108,12,4
+10399619,,Snowsports Gear,Sports & Recreation > Sporting Goods > Snowsports Gear,3,false,false,true,0,0,0,0
+2163691,2531,Snowboarding Apparel,Sports & Recreation > Sporting Goods > Snowsports Gear > Snowboarding Apparel,4,true,true,true,36,123,7,4
+10399625,,Snowboarding Gear,Sports & Recreation > Sporting Goods > Snowsports Gear > Snowboarding Gear,4,true,true,true,46,120,12,4
+10399627,,Snow Helmets & Goggles,Sports & Recreation > Sporting Goods > Snowsports Gear > Snow Helmets & Goggles,4,true,true,true,25,120,12,4
+11100654,,Sleds,Sports & Recreation > Sporting Goods > Sleds,3,true,true,true,32,91,12,4
+2163702,2219,Sports Clothing,Sports & Recreation > Sports Clothing,2,true,true,true,20,126,6,4
+2163708,827,Sports Camps,Sports & Recreation > Sports Camps,2,true,true,true,40,120,12,4
+2163709,2224,Sports Clubs & Lessons,Sports & Recreation > Sports Clubs & Lessons,2,false,false,true,0,0,0,0
+2162156,204,Aerobics Classes,Sports & Recreation > Sports Clubs & Lessons > Aerobics Classes,3,true,true,true,33,104,7,4
+2162167,212,Pilates Classes,Sports & Recreation > Sports Clubs & Lessons > Pilates Classes,3,true,true,true,23,106,7,4
+2163590,2148,Baseball Clubs,Sports & Recreation > Sports Clubs & Lessons > Baseball Clubs,3,true,true,true,8,124,8,4
+2163710,2225,Soccer Clubs,Sports & Recreation > Sports Clubs & Lessons > Soccer Clubs,3,true,true,true,10,108,7,4
+2163711,2226,Swim Clubs,Sports & Recreation > Sports Clubs & Lessons > Swim Clubs,3,true,true,true,13,107,5,4
+2284905,2880,Sports Clubs,Sports & Recreation > Sports Clubs & Lessons > Sports Clubs,3,true,true,true,17,109,7,4
+2284906,2881,Sports Instruction,Sports & Recreation > Sports Clubs & Lessons > Sports Instruction,3,true,true,true,37,105,8,4
+2625605,2625605,Swimming Lessons,Sports & Recreation > Sports Clubs & Lessons > Swimming Lessons,3,true,true,true,14,99,5,4
+2726923,2726923,Cheerleading Clubs & Lessons,Sports & Recreation > Sports Clubs & Lessons > Cheerleading Clubs & Lessons,3,true,true,true,24,98,7,4
+11099382,,Skydiving Lessons,Sports & Recreation > Sports Clubs & Lessons > Skydiving Lessons,3,true,true,true,0,0,0,0
+2163716,2514,Summer Camps,Sports & Recreation > Summer Camps,2,true,true,true,43,126,12,4
+2163717,828,Tennis Courts,Sports & Recreation > Tennis Courts,2,false,false,true,0,0,0,0
+2163718,2229,Private Tennis Courts,Sports & Recreation > Tennis Courts > Private Tennis Courts,3,true,true,true,16,105,6,4
+2163719,2230,Public Tennis Courts,Sports & Recreation > Tennis Courts > Public Tennis Courts,3,true,true,true,15,104,6,4
+2284907,2882,Tennis Courts - General,Sports & Recreation > Tennis Courts > Tennis Courts - General,3,true,true,true,17,104,8,4
+2166036,2166036,Casinos,Sports & Recreation > Casinos,2,true,true,true,19,149,6,4
+2284904,2883,Sports & Recreation - General,Sports & Recreation > Sports & Recreation - General,2,true,true,true,9,111,8,4
+2306786,2306786,Country Club Memberships,Sports & Recreation > Country Club Memberships,2,true,true,true,31,124,4,4
+2362344,2362344,Bicycling,Sports & Recreation > Bicycling,2,true,true,true,68,130,5,4
+2362345,2362345,Family Recreation Center,Sports & Recreation > Family Recreation Center,2,true,true,true,48,120,5,4
+2362346,2362346,Hiking,Sports & Recreation > Hiking,2,true,true,true,39,125,7,4
+2362347,2362347,Indoor Sports,Sports & Recreation > Indoor Sports,2,true,true,true,31,123,8,4
+2362348,2362348,Outdoor Sports,Sports & Recreation > Outdoor Sports,2,true,true,true,36,125,7,4
+2551390,2551390,Hockey Equipment,Sports & Recreation > Hockey Equipment,2,true,true,true,50,114,7,4
+2625604,2625604,Zumba Classes,Sports & Recreation > Zumba Classes,2,true,true,true,19,101,6,4
+2726922,2726922,Gymnastics,Sports & Recreation > Gymnastics,2,false,false,true,0,0,0,0
+9769332,,Gymnastics - General,Sports & Recreation > Gymnastics > Gymnastics - General,3,true,true,true,17,117,11,4
+9769334,,Kids' Gymnastics,Sports & Recreation > Gymnastics > Kids' Gymnastics,3,true,true,true,16,119,13,4
+9769356,,Kids' Gymnastics - Ages,Sports & Recreation > Gymnastics > Kids' Gymnastics - Ages,3,true,true,true,14,119,5,4
+9769357,,Toddler Gymnastics,Sports & Recreation > Gymnastics > Toddler Gymnastics,3,true,true,true,9,119,6,4
+9769360,,Kids' Gymnastics Classes,Sports & Recreation > Gymnastics > Kids' Gymnastics Classes,3,true,true,true,12,119,11,4
+9769365,,Tumbling Gymnastics,Sports & Recreation > Gymnastics > Tumbling Gymnastics,3,true,true,true,16,117,10,4
+9769373,,Gymnastics Camps,Sports & Recreation > Gymnastics > Gymnastics Camps,3,true,true,true,11,122,10,4
+9769376,,Gymnastics Parties,Sports & Recreation > Gymnastics > Gymnastics Parties,3,true,true,true,9,129,11,4
+9769382,,Adult Gymnastics & Tumbling,Sports & Recreation > Gymnastics > Adult Gymnastics & Tumbling,3,true,true,true,13,127,12,4
+2753877,2753877,CrossFit Training,Sports & Recreation > CrossFit Training,2,true,true,true,26,107,7,4
+2792645,2792645,Personal Watercraft,Sports & Recreation > Personal Watercraft,2,false,false,true,0,0,0,0
+2794293,2794293,Personal Watercraft - General,Sports & Recreation > Personal Watercraft > Personal Watercraft - General,3,true,true,true,52,123,8,4
+2794303,2794303,Sea Doo Personal Watercraft,Sports & Recreation > Personal Watercraft > Sea Doo Personal Watercraft,3,true,true,true,20,121,7,4
+2794304,2794304,Kawasaki Personal Watercraft,Sports & Recreation > Personal Watercraft > Kawasaki Personal Watercraft,3,true,true,true,20,122,5,4
+2806042,2806042,Sports Performance Training,Sports & Recreation > Sports Performance Training,2,true,true,true,30,106,7,4
+2806051,2806051,Dance Classes,Sports & Recreation > Dance Classes,2,false,false,true,0,0,0,0
+2806982,2806982,Salsa Dance Classes,Sports & Recreation > Dance Classes > Salsa Dance Classes,3,true,true,true,64,117,8,4
+6165193,6165193,Adult Dance Classes,Sports & Recreation > Dance Classes > Adult Dance Classes,3,true,true,true,12,109,12,4
+6165205,6165205,Toddler Dance Schools,Sports & Recreation > Dance Classes > Toddler Dance Schools,3,true,true,true,15,111,11,4
+10311207,,Ballet Classes,Sports & Recreation > Dance Classes > Ballet Classes,3,false,false,true,0,0,0,0
+10329707,,Ballet Classes - General,Sports & Recreation > Dance Classes > Ballet Classes > Ballet Classes - General,4,true,true,true,21,77,12,4
+10329708,,Street Dance Classes,Sports & Recreation > Dance Classes > Street Dance Classes,3,false,false,true,0,0,0,0
+10329713,,Hip Hop Dance Classes,Sports & Recreation > Dance Classes > Street Dance Classes > Hip Hop Dance Classes,4,true,true,true,21,91,12,4
+10329714,,Children's Hip Hop Classes,Sports & Recreation > Dance Classes > Street Dance Classes > Children's Hip Hop Classes,4,true,true,true,8,87,11,4
+10329715,,Street Dance Classes - General,Sports & Recreation > Dance Classes > Street Dance Classes > Street Dance Classes - General,4,true,true,true,18,91,12,4
+10329710,,Dance Classes - General,Sports & Recreation > Dance Classes > Dance Classes - General,3,true,true,true,18,77,12,4
+10329711,,Children's Dance Classes,Sports & Recreation > Dance Classes > Children's Dance Classes,3,true,true,true,12,83,12,4
+10329712,,Group Dance Classes,Sports & Recreation > Dance Classes > Group Dance Classes,3,true,true,true,7,80,12,4
+10329716,,Jazz Dance Classes,Sports & Recreation > Dance Classes > Jazz Dance Classes,3,true,true,true,14,92,12,4
+10329719,,Tap Dance Classes,Sports & Recreation > Dance Classes > Tap Dance Classes,3,true,true,true,21,88,12,4
+2920228,2920228,Marine Supply Stores,Sports & Recreation > Marine Supply Stores,2,false,false,true,0,0,0,0
+2162695,1743,Boat Upholstery,Sports & Recreation > Marine Supply Stores > Boat Upholstery,3,true,true,true,36,139,12,4
+2163600,2154,Boat Parts,Sports & Recreation > Marine Supply Stores > Boat Parts,3,true,true,true,28,150,12,4
+2920932,2920932,Marine Supply Stores - General,Sports & Recreation > Marine Supply Stores > Marine Supply Stores - General,3,true,true,true,23,133,10,4
+13197641,,Life Jackets,Sports & Recreation > Marine Supply Stores > Life Jackets,3,true,true,true,26,131,12,4
+13197642,,Marine Safety Equipment,Sports & Recreation > Marine Supply Stores > Marine Safety Equipment,3,true,true,true,32,135,12,4
+13197812,,Boat Covers & Accessories,Sports & Recreation > Marine Supply Stores > Boat Covers & Accessories,3,true,true,true,21,140,12,4
+2967953,2967953,Snowmobiles,Sports & Recreation > Snowmobiles,2,false,false,true,0,0,0,0
+2971016,2971016,Snowmobile Sales,Sports & Recreation > Snowmobiles > Snowmobile Sales,3,true,true,true,20,106,7,4
+2971017,2971017,Snowmobile Service,Sports & Recreation > Snowmobiles > Snowmobile Service,3,true,true,true,22,103,6,4
+5795533,5795533,Snowmobiling,Sports & Recreation > Snowmobiles > Snowmobiling,3,true,true,true,13,109,8,4
+3097846,3097846,Flight Schools,Sports & Recreation > Flight Schools,2,false,false,true,0,0,0,0
+2798383,2798383,Flying Schools,Sports & Recreation > Flight Schools > Flying Schools,3,true,true,true,63,111,7,4
+3097847,3097847,Helicopter Flying Lessons,Sports & Recreation > Flight Schools > Helicopter Flying Lessons,3,true,true,true,15,99,7,4
+3962275,3962275,Barre Classes,Sports & Recreation > Barre Classes,2,true,true,true,15,105,5,4
+4255373,4255373,"Sports & Recreation, Custom Categories","Sports & Recreation > Sports & Recreation, Custom Categories",2,false,false,true,0,0,0,0
+4255526,4255526,"Sports & Recreation, Merchant Specific Category 005","Sports & Recreation > Sports & Recreation, Custom Categories > Sports & Recreation, Merchant Specific Category 005",3,true,true,true,0,0,0,0
+4255530,4255530,"Sports & Recreation, Merchant Competitor Category 004","Sports & Recreation > Sports & Recreation, Custom Categories > Sports & Recreation, Merchant Competitor Category 004",3,true,true,true,0,0,0,0
+4255531,4255531,"Sports & Recreation, Merchant Competitor Category 005","Sports & Recreation > Sports & Recreation, Custom Categories > Sports & Recreation, Merchant Competitor Category 005",3,true,true,true,0,0,0,0
+4255532,4255532,"Sports & Recreation, Merchant Specific Category 001","Sports & Recreation > Sports & Recreation, Custom Categories > Sports & Recreation, Merchant Specific Category 001",3,true,true,true,0,0,0,0
+4255533,4255533,"Sports & Recreation, Merchant Specific Category 002","Sports & Recreation > Sports & Recreation, Custom Categories > Sports & Recreation, Merchant Specific Category 002",3,true,true,true,0,0,0,0
+4255534,4255534,"Sports & Recreation, Merchant Specific Category 003","Sports & Recreation > Sports & Recreation, Custom Categories > Sports & Recreation, Merchant Specific Category 003",3,true,true,true,0,0,0,0
+4255535,4255535,"Sports & Recreation, Merchant Specific Category 004","Sports & Recreation > Sports & Recreation, Custom Categories > Sports & Recreation, Merchant Specific Category 004",3,true,true,true,0,0,0,0
+4255542,4255542,"Sports & Recreation, Merchant Brand Category 002","Sports & Recreation > Sports & Recreation, Custom Categories > Sports & Recreation, Merchant Brand Category 002",3,true,true,true,0,0,0,0
+4255543,4255543,"Sports & Recreation, Merchant Brand Category 001","Sports & Recreation > Sports & Recreation, Custom Categories > Sports & Recreation, Merchant Brand Category 001",3,true,true,true,0,0,0,0
+4255544,4255544,"Sports & Recreation, Merchant Brand Category 003","Sports & Recreation > Sports & Recreation, Custom Categories > Sports & Recreation, Merchant Brand Category 003",3,true,true,true,0,0,0,0
+4255545,4255545,"Sports & Recreation, Merchant Brand Category 004","Sports & Recreation > Sports & Recreation, Custom Categories > Sports & Recreation, Merchant Brand Category 004",3,true,true,true,0,0,0,0
+4255546,4255546,"Sports & Recreation, Merchant Brand Category 005","Sports & Recreation > Sports & Recreation, Custom Categories > Sports & Recreation, Merchant Brand Category 005",3,true,true,true,0,0,0,0
+4255547,4255547,"Sports & Recreation, Merchant Competitor Category 001","Sports & Recreation > Sports & Recreation, Custom Categories > Sports & Recreation, Merchant Competitor Category 001",3,true,true,true,0,0,0,0
+4255548,4255548,"Sports & Recreation, Merchant Competitor Category 003","Sports & Recreation > Sports & Recreation, Custom Categories > Sports & Recreation, Merchant Competitor Category 003",3,true,true,true,0,0,0,0
+4255549,4255549,"Sports & Recreation, Merchant Competitor Category 002","Sports & Recreation > Sports & Recreation, Custom Categories > Sports & Recreation, Merchant Competitor Category 002",3,true,true,true,0,0,0,0
+5795531,5795531,Cross Country Skiing,Sports & Recreation > Cross Country Skiing,2,true,true,true,10,114,8,4
+5795532,5795532,Winter Outdoor Sports,Sports & Recreation > Winter Outdoor Sports,2,true,true,true,16,104,8,4
+6865621,6865621,Fishing,Sports & Recreation > Fishing,2,false,false,true,0,0,0,0
+2163634,2180,Fishing - General,Sports & Recreation > Fishing > Fishing - General,3,true,true,true,22,124,12,4
+2163635,829,Fishing Charters,Sports & Recreation > Fishing > Fishing Charters,3,true,true,true,25,111,7,4
+6865622,6865622,Angling,Sports & Recreation > Fishing > Angling,3,true,true,true,5,130,8,4
+7897545,7897545,Sports Fishing,Sports & Recreation > Fishing > Sports Fishing,3,true,true,true,6,123,8,4
+7270454,7270454,Sports Events,Sports & Recreation > Sports Events,2,false,false,true,0,0,0,0
+2162308,2592,Running Events,Sports & Recreation > Sports Events > Running Events,3,true,true,true,15,115,7,4
+2162309,1486,Sporting Events,Sports & Recreation > Sports Events > Sporting Events,3,true,true,true,38,103,7,4
+7270592,7270592,Gymnastics Events,Sports & Recreation > Sports Events > Gymnastics Events,3,true,true,true,10,135,10,4
+7435932,7435932,Water Sports,Sports & Recreation > Water Sports,2,false,false,true,0,0,0,0
+2163653,2392,Kayaking,Sports & Recreation > Water Sports > Kayaking,3,true,true,true,28,129,4,4
+2163720,2393,Water Rafting,Sports & Recreation > Water Sports > Water Rafting,3,true,true,true,22,122,5,4
+9047724,9047724,Water Sports - General,Sports & Recreation > Water Sports > Water Sports - General,3,true,true,true,27,102,14,4
+7435949,7435949,Cycling Classes,Sports & Recreation > Cycling Classes,2,false,false,true,0,0,0,0
+7452824,7452824,Cycling Classes - General,Sports & Recreation > Cycling Classes > Cycling Classes - General,3,true,true,true,17,95,8,4
+7452827,7452827,Cycle Studios,Sports & Recreation > Cycling Classes > Cycle Studios,3,true,true,true,8,97,8,4
+7436098,7436098,Tennis Equipment,Sports & Recreation > Tennis Equipment,2,false,false,true,0,0,0,0
+2163705,2222,Tennis Equipment - General,Sports & Recreation > Tennis Equipment > Tennis Equipment - General,3,true,true,true,8,128,5,4
+7473119,7473119,Tennis Shoes,Sports & Recreation > Tennis Equipment > Tennis Shoes,3,true,true,true,9,114,5,4
+8857535,8857535,Polo Gear & Apparel,Sports & Recreation > Polo Gear & Apparel,2,false,false,true,0,0,0,0
+8868139,8868139,Equestrian Hats,Sports & Recreation > Polo Gear & Apparel > Equestrian Hats,3,true,true,true,6,104,7,4
+8868148,8868148,Polo Gear & Equipment,Sports & Recreation > Polo Gear & Apparel > Polo Gear & Equipment,3,true,true,true,5,114,8,4
+8887082,8887082,English Riding Apparel & Equipment,Sports & Recreation > Polo Gear & Apparel > English Riding Apparel & Equipment,3,true,true,true,14,86,8,4
+8887083,8887083,Equestrian Apparel,Sports & Recreation > Polo Gear & Apparel > Equestrian Apparel,3,true,true,true,9,85,7,4
+8887084,8887084,Equestrian Clothing,Sports & Recreation > Polo Gear & Apparel > Equestrian Clothing,3,true,true,true,22,82,8,4
+8887085,8887085,Equestrian Gear,Sports & Recreation > Polo Gear & Apparel > Equestrian Gear,3,true,true,true,4,84,7,4
+8887086,8887086,Equestrian Shops,Sports & Recreation > Polo Gear & Apparel > Equestrian Shops,3,true,true,true,5,83,8,4
+8887087,8887087,Equestrian Riding Gear,Sports & Recreation > Polo Gear & Apparel > Equestrian Riding Gear,3,true,true,true,5,85,7,4
+8887088,8887088,Equestrian Shirts,Sports & Recreation > Polo Gear & Apparel > Equestrian Shirts,3,true,true,true,6,89,8,4
+8887090,8887090,Equestrian Polos,Sports & Recreation > Polo Gear & Apparel > Equestrian Polos,3,true,true,true,6,95,6,4
+8887095,8887095,Polo Apparel,Sports & Recreation > Polo Gear & Apparel > Polo Apparel,3,true,true,true,6,83,8,4
+8887122,8887122,Polo Shorts,Sports & Recreation > Polo Gear & Apparel > Polo Shorts,3,true,true,true,8,91,7,4
+8887123,8887123,Polo Jersey Shirts,Sports & Recreation > Polo Gear & Apparel > Polo Jersey Shirts,3,true,true,true,4,88,7,4
+8887135,8887135,Equestrian Helmets,Sports & Recreation > Polo Gear & Apparel > Equestrian Helmets,3,true,true,true,9,122,8,4
+8887203,8887203,Kids' Equestrian Helmets,Sports & Recreation > Polo Gear & Apparel > Kids' Equestrian Helmets,3,true,true,true,9,120,8,4
+8938022,8938022,Pool Tables,Sports & Recreation > Pool Tables,2,true,true,true,10,129,8,4
+9047718,9047718,Stand Up Paddle Board Lessons,Sports & Recreation > Stand Up Paddle Board Lessons,2,true,true,true,9,120,9,4
+9635759,,Online Workouts,Sports & Recreation > Online Workouts,2,false,false,true,0,0,0,0
+9635767,,Online Aerobics Classes,Sports & Recreation > Online Workouts > Online Aerobics Classes,3,true,true,true,5,93,12,4
+9635768,,Online Cardio Workouts,Sports & Recreation > Online Workouts > Online Cardio Workouts,3,true,true,true,9,89,11,4
+9635769,,Online Personal Trainers,Sports & Recreation > Online Workouts > Online Personal Trainers,3,true,true,true,9,99,10,4
+9635772,,Online Workouts - General,Sports & Recreation > Online Workouts > Online Workouts - General,3,true,true,true,9,90,12,4
+9635773,,Online Yoga,Sports & Recreation > Online Workouts > Online Yoga,3,true,true,true,19,94,13,4
+9665668,,Exercise Gear & Equipment,Sports & Recreation > Exercise Gear & Equipment,2,false,false,true,0,0,0,0
+9684401,,Dumbbells,Sports & Recreation > Exercise Gear & Equipment > Dumbbells,3,false,false,true,0,0,0,0
+9665718,,Adjustable Dumbbells,Sports & Recreation > Exercise Gear & Equipment > Dumbbells > Adjustable Dumbbells,4,true,true,true,9,88,12,4
+9665721,,Dumbbells - General,Sports & Recreation > Exercise Gear & Equipment > Dumbbells > Dumbbells - General,4,true,true,true,19,92,11,4
+11100025,,Exercise Bands,Sports & Recreation > Exercise Gear & Equipment > Exercise Bands,3,true,true,true,0,0,0,0
+10576414,,Golf Lessons,Sports & Recreation > Golf Lessons,2,true,true,true,20,154,12,4
+10799843,,Sports Shoes,Sports & Recreation > Sports Shoes,2,false,false,true,0,0,0,0
+2163498,2093,Athletic Shoes,Sports & Recreation > Sports Shoes > Athletic Shoes,3,true,true,true,25,124,6,4
+2163502,2097,Hiking Shoes,Sports & Recreation > Sports Shoes > Hiking Shoes,3,true,true,true,40,122,11,4
+2163505,2100,Running Shoes,Sports & Recreation > Sports Shoes > Running Shoes,3,true,true,true,13,122,12,4
+5769563,5769563,Men's Trail Running Shoes,Sports & Recreation > Sports Shoes > Men's Trail Running Shoes,3,true,true,true,14,131,12,4
+5769809,5769809,Women's Trail Running Shoes,Sports & Recreation > Sports Shoes > Women's Trail Running Shoes,3,true,true,true,13,132,11,4
+5769837,5769837,Boys' Hiking Shoes,Sports & Recreation > Sports Shoes > Boys' Hiking Shoes,3,true,true,true,5,107,12,4
+6624708,6624708,Boys' Hiking Boots,Sports & Recreation > Sports Shoes > Boys' Hiking Boots,3,true,true,true,14,106,12,4

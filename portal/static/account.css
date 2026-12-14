@@ -1,0 +1,849 @@
+/* Round 12: the prototype's exact page layout, scoped to the client build's
+   account surfaces (.gx wraps a page; the dialogs and toast are top-level).
+   Every color rides the portal tokens, so both themes are the prototype's.
+   Layout, spacing and type metrics are the prototype's own. */
+.gx { min-width:0; }
+.gx .label { text-transform:uppercase; letter-spacing:1.5px; font-size:10px; color:var(--muted); }
+.gx .small { font-size:11px; color:var(--muted); }
+.gx .muted { color:var(--muted); }
+
+/* Page head: icon + title + subtitle left, actions right. */
+.gx .page-head { display:flex; align-items:center; justify-content:space-between; gap:20px; margin-bottom:18px; }
+.gx .page-title { display:flex; gap:12px; align-items:center; }
+.gx .g { width:43px; height:43px; border:1px solid var(--border); background:var(--surface); border-radius:12px; display:grid; place-items:center; color:var(--accent); font-size:23px; font-weight:750; flex:none; }
+.gx .page-head h1 { font-size:28px; margin:0; }
+.gx .page-head .page-title p { font-size:11px; color:var(--muted); margin:4px 0 0; }
+.gx .actions { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+.gx .actions .btn { margin-top:0; }
+.gx .actions .rangebar { margin:0; display:inline-flex; align-items:center; gap:10px; }
+/* Round 487: the Overview's Leads or Ecommerce view, two links in one segmented control. */
+.gx .ov-view { display:inline-flex; border:1px solid var(--border); border-radius:8px; background:var(--surface); padding:2px; gap:2px; flex:none; }
+.gx .ov-view a { display:inline-block; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:600; color:var(--muted); text-decoration:none; line-height:1.4; }
+.gx .ov-view a:hover { color:var(--text); background:var(--inset); }
+.gx .ov-view a.on { background:var(--accent); color:var(--surface); }
+.gx .ov-view a:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+
+/* Work tabs: underline style, accent on the current area. */
+.gx .worktabs { display:flex; gap:24px; border-bottom:1px solid var(--border); margin-bottom:23px; overflow:auto; }
+.gx .worktabs a, .gx .worktabs button { padding:11px 0; border:0; background:none; border-bottom:2px solid transparent; white-space:nowrap; font-size:13px; color:var(--muted); text-decoration:none; cursor:pointer; font:inherit; display:inline-flex; gap:7px; align-items:center; }
+.gx .worktabs .on { color:var(--text); border-bottom-color:var(--accent); font-weight:600; }
+
+/* Health disclosure. */
+.gx details.health { border:1px solid var(--border); border-radius:8px; background:var(--surface); margin:0 0 20px; font-size:11px; }
+.gx details.health summary { padding:11px 14px; cursor:pointer; display:flex; justify-content:space-between; gap:12px; list-style:none; min-height:auto; }
+.gx details.health summary::-webkit-details-marker { display:none; }
+.gx details.health summary:after { content:'\2304'; }
+.gx details.health > p { padding:0 14px 14px; color:var(--muted); }
+.gx details.health b { font-weight:500; color:var(--warn); }
+
+/* KPI tiles. */
+.gx .kpis { display:grid; grid-template-columns:repeat(4,1fr); gap:13px; margin-bottom:22px; }
+.gx .kpi { background:var(--surface); border:1px solid var(--border); padding:20px; border-radius:12px; min-width:0; }
+.gx .kpi .metric { font-size:32px; letter-spacing:-1px; font-variant-numeric:tabular-nums; margin:10px 0 7px; white-space:nowrap; }
+.gx .kpi small { font-size:11px; color:var(--muted); }
+.gx .kpi.focus { background:var(--inset); border-color:#3f83e84d; }
+.gx .kpi.focus .metric { color:var(--accent); }
+
+/* The report's own tiles and tables take the prototype look inside .gx --
+   markup and every computed value stay the renderer's. */
+.gx .tiles, .gx .tiles-hero, .gx .tiles-more { display:grid; grid-template-columns:repeat(4,1fr); gap:13px; margin-bottom:22px; }
+.gx .tile { background:var(--surface); border:1px solid var(--border); padding:20px; border-radius:12px; min-width:0; box-shadow:none; }
+.gx .tile .t-label { text-transform:none; letter-spacing:.3px; font-size:12px; color:var(--muted); }
+.gx .tile .t-value { font-size:32px; letter-spacing:-1px; font-variant-numeric:tabular-nums; margin:10px 0 7px; font-weight:600; }
+.gx .tile .t-sub { font-size:11px; }
+.gx table.tbl { width:100%; border-collapse:collapse; min-width:540px; font-size:12px; text-align:left; }
+.gx table.tbl th { font-size:10px; color:var(--muted); font-weight:500; text-transform:uppercase; letter-spacing:.5px; padding:10px; background:var(--bg); white-space:nowrap; }
+.gx table.tbl td { padding:16px 10px; border-bottom:1px solid var(--border); font-variant-numeric:tabular-nums; }
+.gx table.tbl tr:last-child td { border-bottom:0; }
+.gx .card > h2 { font-size:17px; }
+@media (max-width:1100px) { .gx .tiles, .gx .tiles-hero, .gx .tiles-more { grid-template-columns:1fr 1fr; } }
+@media (max-width:560px) { .gx .tiles, .gx .tiles-hero, .gx .tiles-more { grid-template-columns:1fr 1fr; gap:10px; } .gx .tile .t-value { font-size:27px; } }
+
+/* Cards and the two-column overview. */
+.gx .overview-grid { display:grid; grid-template-columns:1.8fr 1fr; gap:18px; }
+.gx .card-head { display:flex; align-items:center; justify-content:space-between; gap:15px; margin-bottom:17px; }
+.gx .card-head h2 { font-size:17px; margin:0; }
+.gx .toolbar { display:flex; justify-content:space-between; gap:10px; align-items:center; margin:14px 0; flex-wrap:wrap; }
+.gx input, .gx select { border:1px solid var(--border); border-radius:7px; background:var(--surface); color:var(--text); padding:9px 11px; min-width:0; font:inherit; }
+.gx input[type=search] { width:210px; font-size:12px; }
+.gx select { font-size:12px; }
+
+/* Prototype tables. */
+.gx .table-scroll { overflow:auto; }
+.gx table.px { width:100%; border-collapse:collapse; min-width:540px; font-size:12px; text-align:left; }
+.gx table.px th { font-size:10px; color:var(--muted); font-weight:500; text-transform:uppercase; letter-spacing:.5px; padding:10px; background:var(--bg); white-space:nowrap; }
+.gx table.px td { padding:16px 10px; border-bottom:1px solid var(--border); font-variant-numeric:tabular-nums; }
+.gx table.px td button { padding:0; text-align:left; color:var(--text); font-weight:600; border:0; background:none; font:inherit; cursor:pointer; }
+.gx table.px td button:hover { color:var(--accent); }
+.gx table.px td small { display:block; font-size:10px; margin-top:5px; color:var(--muted); }
+
+/* Status chips (scoped: base.css uses .status as a layout row elsewhere). */
+.gx .chipst { border-radius:4px; padding:4px 7px; display:inline-flex; align-items:center; gap:5px; font-size:10px; background:var(--inset); color:var(--muted); white-space:nowrap; }
+.gx .chipst.ok { color:var(--pos); }
+.gx .chipst.warn { color:var(--warn); }
+
+/* Decisions / "where to look next". */
+.gx .decision { padding:15px 0; border-bottom:1px solid var(--border); }
+.gx .decision:last-child { border:0; padding-bottom:0; }
+.gx .decision-head { display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:8px; }
+.gx .decision h3 { font-size:13px; letter-spacing:0; margin:0; }
+.gx .decision p { font-size:12px; color:var(--muted); line-height:1.6; margin:0; }
+.gx .text-btn { font-size:11px; color:var(--accent); padding:10px 0 0; font-weight:600; border:0; background:none; cursor:pointer; display:inline-block; text-decoration:none; }
+.gx .scope { font-size:11px; color:var(--muted); margin-top:17px; max-width:920px; }
+.gx .empty { padding:25px; color:var(--muted); text-align:center; }
+
+/* Optimization: the review queue. */
+.gx .queue-layout { display:grid; grid-template-columns:215px 1fr; gap:20px; }
+.gx .queue-menu { display:flex; flex-direction:column; gap:7px; }
+.gx .queue-menu button { padding:12px; text-align:left; border-radius:8px; font-size:12px; display:flex; justify-content:space-between; border:0; background:none; color:var(--text); font:inherit; cursor:pointer; }
+.gx .queue-menu button.on { background:var(--inset); color:var(--accent); }
+.gx .queue-menu span { font-size:10px; }
+.gx .finding { padding:18px 0; border-bottom:1px solid var(--border); display:flex; align-items:center; justify-content:space-between; gap:20px; }
+.gx .finding:last-child { border-bottom:0; }
+.gx .finding h3 { font-size:15px; letter-spacing:-.2px; margin:8px 0; }
+.gx .finding p { font-size:12px; color:var(--muted); max-width:530px; margin:0; }
+.gx .finding .btn { flex-shrink:0; margin-top:0; }
+.gx .ruleline { font-size:10px; margin-top:12px; color:var(--muted); }
+
+/* Creative: pill tabs and the visual library. */
+.gx .creative-tabs { display:flex; gap:8px; margin-bottom:20px; }
+.gx .creative-tabs a, .gx .creative-tabs button { padding:8px 13px; border:1px solid var(--border); border-radius:6px; font-size:12px; background:var(--surface); color:var(--text); text-decoration:none; font:inherit; cursor:pointer; }
+.gx .creative-tabs .on { background:var(--inset); border-color:#3f83e860; color:var(--accent); }
+.gx .asset-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+/* The YouTube sign in sits on its own line above the carrier explanation:
+   it is the one control that unblocks the whole video path, so it reads as
+   a button and not as a word inside a paragraph. */
+.gx .ytconnect { display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin:0 0 14px; }
+.gx .ytconnect .btn { margin-top:0; flex-shrink:0; }
+.gx .ytconnect .muted { font-size:12px; }
+.gx .asset { background:var(--surface); border:1px solid var(--border); border-radius:12px; overflow:hidden; min-width:0; }
+.gx .asset-art { height:175px; background:#dce8f3; position:relative; padding:22px; color:#274c73; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+.gx .asset-art:before { content:''; position:absolute; right:-10px; top:20px; width:130px; height:130px; border:25px solid #ffffff50; border-radius:50%; }
+.gx .asset-art strong { font-size:24px; line-height:1.1; letter-spacing:-1px; position:relative; overflow-wrap:anywhere; text-align:center; }
+.gx .asset-art.lilac { background:#e4ddef; color:#6e528c; }
+.gx .asset-art.peach { background:#f1e0d4; color:#935d40; }
+.gx .asset-art img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.gx .asset-info { padding:16px; }
+.gx .asset-info h3 { font-size:13px; letter-spacing:0; margin:0; }
+.gx .asset-info p { font-size:11px; color:var(--muted); margin:7px 0 11px; }
+.gx .asset-channels { display:flex; gap:6px; flex-wrap:wrap; }
+.gx .brief dl, .gx .detail-list { display:grid; grid-template-columns:120px 1fr; gap:13px; font-size:12px; }
+.gx .brief dt, .gx .detail-list dt { color:var(--muted); }
+.gx dd { margin:0; }
+
+/* Round 16 (Business Overview v5): the blended summary -- source-badged
+   cards on the v5 pastels, honest "Data needed" states, the glance
+   headline and the next-moves list. */
+.gx .ov-glance-label { text-transform:uppercase; letter-spacing:1.5px; font-size:10px;
+  color:var(--muted); margin:6px 0 4px; }
+.gx .ov-glance { font-size:26px; letter-spacing:-.7px; margin:0 0 6px; }
+.gx .ov-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:13px; margin:14px 0 22px; }
+.gx .ov-card { position:relative; }
+.gx .ov-head { display:flex; align-items:center; gap:6px; flex-wrap:wrap; }
+.gx .ov-label { font-size:12px; color:var(--muted); letter-spacing:.3px; margin-right:2px; }
+.gx .ov-badge { display:inline-grid; place-items:center; min-width:18px; height:18px;
+  padding:0 3px; border-radius:5px; border:1px solid var(--border2);
+  background:var(--surface); color:var(--accent); font-size:10px; font-weight:700; }
+.gx .ov-card .metric { font-size:28px; margin:10px 0 6px; }
+.gx .ov-muted { color:var(--muted); font-size:20px; letter-spacing:0; }
+.gx .ov-needed small { display:block; line-height:1.5; }
+.gx .ov-delta { display:inline-block; font-size:11px; color:var(--muted);
+  background:var(--inset); border-radius:6px; padding:3px 8px; margin:0 0 7px; }
+.gx .ov-delta.pos { color:var(--pos); background:#17705614; }
+.gx .ov-delta.neg { color:var(--neg); background:#b33d4e12; }
+[data-theme="dark"] .gx .ov-delta.pos { background:#78dabb1f; }
+[data-theme="dark"] .gx .ov-delta.neg { background:#ffa3b31f; }
+.gx .ov-blue { background:var(--t-info); border-color:var(--t-info-bd); }
+.gx .ov-green { background:var(--t-ok); border-color:var(--t-ok-bd); }
+.gx .ov-purple { background:var(--t-alt); border-color:var(--t-alt-bd); }
+.gx .ov-orange { background:var(--t-warn); border-color:var(--t-warn-bd); }
+[data-theme="dark"] .gx .ov-blue { background:#16263e; border-color:#24395a; }
+[data-theme="dark"] .gx .ov-green { background:#132d24; border-color:#1e4436; }
+[data-theme="dark"] .gx .ov-purple { background:#241f38; border-color:#372f52; }
+[data-theme="dark"] .gx .ov-orange { background:#31251a; border-color:#4a3826; }
+[data-theme="dark"] .gx .ov-badge { background:var(--inset); }
+.gx .ov-cat { text-transform:uppercase; letter-spacing:1px; font-size:10px;
+  color:var(--neg); font-weight:600; }
+.gx .ov-card .metric { white-space:normal; }
+@media (max-width:1100px) { .gx .ov-grid { grid-template-columns:1fr 1fr; } }
+@media (max-width:560px) { .gx .ov-grid { grid-template-columns:1fr 1fr; gap:10px; }
+  .gx .ov-card .metric { font-size:22px; } }
+@media (max-width:400px) { .gx .ov-grid { grid-template-columns:1fr; } }
+
+/* Round 15: the Meta tab's labeled control row (Result event / Campaign
+   scope / Compare), prototype-shaped over the same server mechanics. */
+.gx .rangebar { display:flex; align-items:flex-end; gap:18px; flex-wrap:wrap; }
+.gx .ctl-field { display:grid; gap:6px; }
+.gx .ctl-label { text-transform:uppercase; letter-spacing:1px; font-size:10px;
+  color:var(--muted); }
+.gx .rangeform { display:flex; align-items:flex-end; gap:18px; flex-wrap:wrap; }
+
+/* Round 14: the campaign workspace popup -- the existing campaign page,
+   opened over the Meta tab so the viewer keeps their filters and scroll.
+   The fragment inside is the server's own render; only the frame is new. */
+dialog.gx-campaign { background:var(--bg); color:var(--text); border:1px solid var(--border);
+  border-radius:17px; padding:0; margin:auto; width:min(1180px,calc(100vw - 40px));
+  max-width:none; height:calc(100dvh - 48px); max-height:calc(100dvh - 48px);
+  box-shadow:0 24px 90px rgba(20,35,56,.24); display:flex; flex-direction:column; }
+dialog.gx-campaign::backdrop { background:rgba(11,25,61,.44); backdrop-filter:blur(3px); }
+.gx-camp-head { flex:none; padding:16px 24px; border-bottom:1px solid var(--border); display:flex;
+  justify-content:space-between; align-items:center; gap:20px; background:var(--surface);
+  border-radius:17px 17px 0 0; }
+.gx-camp-head .label { text-transform:uppercase; letter-spacing:1.5px; font-size:10px; color:var(--muted); }
+.gx-camp-head h2 { font-size:20px; margin:2px 0 0; }
+.gx-camp-nav { flex:none; display:flex; gap:18px; padding:0 24px; border-bottom:1px solid var(--border);
+  background:var(--surface); overflow-x:auto; }
+.gx-camp-nav:empty { display:none; }
+.gx-camp-nav button { padding:11px 0; border:0; background:none; border-bottom:2px solid transparent;
+  white-space:nowrap; font-size:13px; color:var(--muted); cursor:pointer; font:inherit; }
+.gx-camp-nav button.on { color:var(--text); border-bottom-color:var(--accent); font-weight:600; }
+.gx-camp-body { flex:1; min-height:0; padding:20px 24px 40px; overflow:auto;
+  overscroll-behavior:contain; scrollbar-gutter:stable; }
+.gx-camp-body > h1 { display:none; }   /* the dialog head carries the name */
+.gx-camp-body .crail { display:none; }   /* the dialog's pills replace the page's own rail */
+.gx-camp-body .cpage { display:block; }
+.gx-camp-loading { padding:60px 24px; text-align:center; color:var(--muted); }
+@media (max-width:900px) {
+  dialog.gx-campaign { width:100vw; height:100dvh; max-height:100dvh; margin:0; border-radius:0; border:0; }
+  .gx-camp-head { border-radius:0; padding:14px 16px; }
+  .gx-camp-nav { padding:0 16px; top:63px; }
+  .gx-camp-body { padding:16px 16px 32px; }
+}
+
+/* The right-side inspector drawer, the Add creative dialog, the toast. */
+dialog.gx-drawer, dialog.gx-upload { background:var(--surface); color:var(--text); border:1px solid var(--border); border-radius:17px; padding:0; margin:auto; max-width:none; max-height:92dvh; box-shadow:0 24px 90px rgba(20,35,56,.2); }
+dialog.gx-drawer::backdrop, dialog.gx-upload::backdrop { background:rgba(11,25,61,.44); backdrop-filter:blur(3px); }
+.gx-modal-head { padding:20px 24px; border-bottom:1px solid var(--border); display:flex; justify-content:space-between; align-items:center; gap:20px; }
+.gx-modal-head h2 { font-size:23px; margin:0; }
+.gx-modal-head p { font-size:11px; color:var(--muted); margin:5px 0 0; }
+.gx-modal-head .label { text-transform:uppercase; letter-spacing:1.5px; font-size:10px; color:var(--muted); }
+.gx-icon-btn { height:36px; width:36px; border:1px solid var(--border); border-radius:8px; background:var(--surface); color:var(--text); cursor:pointer; font:inherit; }
+.gx-modal-foot { padding:16px 24px; border-top:1px solid var(--border); display:flex; justify-content:space-between; gap:12px; background:var(--surface); position:sticky; bottom:0; }
+.gx-modal-foot .btn { margin-top:0; }
+dialog.gx-drawer { width:min(550px,calc(100vw - 30px)); margin-right:15px; margin-left:auto; max-height:calc(100dvh - 30px); height:calc(100dvh - 30px); }
+.gx-drawer-body { padding:24px; overflow:auto; }
+.gx-drawer-body h3 { font-size:17px; margin:20px 0 12px; }
+.gx-drawer-body p { font-size:13px; color:var(--muted); }
+.gx-evidence-row { padding:12px 0; border-bottom:1px solid var(--border); display:flex; justify-content:space-between; font-size:12px; gap:20px; }
+.gx-evidence-row span { color:var(--muted); }
+dialog.gx-upload { width:min(760px,calc(100vw - 30px)); }
+.gx-upload-body { padding:24px; max-height:65dvh; overflow:auto; }
+.gx-drop { padding:30px 20px; text-align:center; border:1px dashed var(--accent); border-radius:12px; background:var(--inset); }
+.gx-drop h3 { font-size:20px; margin:0; }
+.gx-drop p { font-size:12px; color:var(--muted); margin:10px 0 20px; }
+.gx-drop.hot { outline:2px solid var(--accent); }
+.gx-drop input { max-width:100%; font-size:12px; }
+.gx-file-row { display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--border); padding:14px 0; font-size:12px; }
+.gx-file-icon { height:36px; width:36px; background:var(--inset); display:grid; place-items:center; border-radius:7px; color:var(--accent); font-size:11px; flex:none; }
+.gx-file-row small { display:block; color:var(--muted); }
+.gx-file-row .err { color:var(--neg); }
+.gx-channel { padding:16px; border:1px solid var(--border); border-radius:9px; display:flex; gap:13px; align-items:start; margin:10px 0; font-size:13px; cursor:pointer; }
+.gx-channel small { display:block; color:var(--muted); font-size:11px; margin-top:5px; }
+.gx-channel input { accent-color:var(--accent); margin-top:4px; }
+.gx-channel.off { opacity:.55; cursor:default; }
+.gx-check-plan { padding:12px; background:var(--inset); border-radius:8px; font-size:12px; margin:10px 0; }
+.gx-inline-note { background:var(--inset); border-radius:7px; padding:12px; font-size:11px; color:var(--muted); margin-top:18px; }
+.gx-toast { position:fixed; bottom:22px; left:50%; transform:translateX(-50%); background:var(--text); color:var(--surface); border-radius:8px; padding:12px 20px; box-shadow:0 8px 30px rgba(0,0,0,.13); z-index:100; max-width:90vw; font-size:12px; }
+
+@media (max-width:1100px) {
+  .gx .kpi { padding:16px; }
+  .gx .kpi .metric { font-size:27px; }
+  .gx .overview-grid { grid-template-columns:1fr; }
+}
+@media (max-width:760px) {
+  .gx .page-head { align-items:start; flex-wrap:wrap; gap:15px; }
+  .gx .page-head h1 { font-size:25px; }
+  .gx .actions { width:100%; justify-content:space-between; }
+  .gx .worktabs { gap:22px; margin-bottom:17px; }
+  .gx .kpis { grid-template-columns:1fr 1fr; gap:10px; }
+  .gx .kpi { padding:15px; }
+  .gx .toolbar input { width:100%; }
+  .gx .toolbar select { flex:1; }
+  .gx .queue-layout { grid-template-columns:1fr; gap:15px; }
+  .gx .queue-menu { flex-direction:row; overflow:auto; gap:3px; }
+  .gx .queue-menu button { white-space:nowrap; font-size:11px; padding:10px; gap:10px; }
+  .gx .finding { align-items:start; gap:10px; flex-wrap:wrap; }
+  .gx .asset-grid { grid-template-columns:1fr 1fr; gap:12px; }
+  .gx .asset-art { height:145px; padding:15px; }
+  .gx .asset-art strong { font-size:20px; }
+  .gx .asset-info { padding:12px; }
+  .gx .asset-info h3 { font-size:12px; }
+  dialog.gx-drawer { width:100vw; height:100dvh; max-height:100dvh; margin:0; border-radius:0; }
+  dialog.gx-upload { width:100vw; max-height:100dvh; height:100dvh; border:0; border-radius:0; }
+  .gx-upload-body { padding:20px; max-height:calc(100dvh - 155px); }
+  .gx-modal-head { padding:16px 20px; }
+  .gx-modal-head h2 { font-size:20px; }
+  .gx-modal-foot { padding:14px 20px; }
+}
+
+/* Round 17: source by source (Business Overview v5). The prototype's
+   biz-* components, scoped under .gx, on the shared tokens. */
+.gx .biz-heading { display:flex; align-items:center; justify-content:space-between;
+  gap:18px; margin:30px 0 18px; }
+.gx .biz-heading h2 { font-size:23px; margin-top:6px; }
+.gx .biz-source-chips { display:inline-flex; align-items:center; gap:4px;
+  vertical-align:middle; }
+.gx .biz-source-chips > span { display:inline-grid; place-items:center;
+  min-width:21px; height:21px; padding:0 4px; border-radius:6px;
+  background:var(--surface); border:1px solid var(--border); font-size:10px;
+  font-weight:700; color:var(--accent); }
+.gx .biz-platform { margin-top:14px; padding:0; overflow:hidden; }
+.gx .biz-platform > summary { list-style:none; padding:24px; display:flex;
+  align-items:center; justify-content:space-between; gap:15px; cursor:pointer;
+  background:var(--surface); }
+.gx .biz-platform > summary::-webkit-details-marker { display:none; }
+.gx .biz-platform[open] > summary { border-bottom:1px solid var(--border); }
+.gx .biz-platform-title { display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
+.gx .biz-platform-title b { font-size:19px; letter-spacing:-.5px; }
+.gx .biz-platform-title small { font-size:11px; color:var(--muted); }
+.gx .biz-expand { color:var(--accent); font-size:11px; }
+.gx .biz-platform-body { padding:24px; background:var(--bg); }
+.gx .biz-platform-kpis { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
+.gx .biz-platform-kpis > div { border:1px solid var(--border); border-radius:10px;
+  padding:19px; background:var(--surface); }
+.gx .biz-platform-kpis span { font-size:11px; color:var(--muted); }
+.gx .biz-platform-kpis strong { display:block; font-size:26px; letter-spacing:-.8px;
+  font-weight:600; margin-top:13px; }
+.gx .biz-rolling-head { display:flex; justify-content:space-between; align-items:center;
+  gap:20px; margin:28px 0 14px; flex-wrap:wrap; }
+.gx .biz-rolling-head h3 { font-size:17px; }
+.gx .biz-rolling-head p { margin-top:6px; }
+.gx .biz-rolling { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
+.gx .biz-rolling > button { display:flex; align-items:flex-start; flex-direction:column;
+  gap:13px; text-align:left; border:1px solid var(--border); border-radius:10px;
+  background:var(--surface); padding:18px; cursor:pointer; font:inherit;
+  color:inherit; transition:border-color .15s; }
+.gx .biz-rolling > button:hover { border-color:var(--accent); }
+.gx .biz-rolling > button > span:first-child { font-size:11px; color:var(--muted); }
+.gx .biz-rolling strong { font-size:29px; font-weight:600; letter-spacing:-1px; }
+.gx .biz-trend { min-width:0; margin-top:24px; }
+.gx .biz-trend svg { display:block; width:100%; margin:20px 0 10px; }
+.gx .biz-trend svg text { font-size:9px; fill:var(--muted); }
+.gx .biz-trend .text-btn { font-size:11px; }
+.gx .biz-strategy { margin:28px 0 0; padding:20px; background:var(--surface);
+  border:1px solid var(--border); border-radius:12px; }
+.gx .biz-strategy .biz-rolling-head { margin-top:0; }
+.gx .biz-strategy td:first-child { min-width:225px; }
+.gx .biz-strategy .text-btn { font:inherit; font-size:13px; }
+.gx .biz-platform-body > .btn { margin-top:22px; display:inline-block; }
+.gx .gx-strat-row { display:flex; justify-content:space-between; align-items:center;
+  gap:15px; border-top:1px solid var(--border); padding:10px 0; font-size:13px; }
+.gx .gx-strat-row select { max-width:260px; }
+.gx-drawer-body ul { margin:6px 0 12px 18px; font-size:12px; color:var(--muted); }
+@media (max-width:900px) {
+  .gx .biz-platform-kpis, .gx .biz-rolling { grid-template-columns:1fr 1fr; }
+  .gx .biz-heading { align-items:flex-start; flex-direction:column; }
+  .gx .biz-heading h2 { font-size:21px; }
+  .gx .biz-platform > summary, .gx .biz-platform-body { padding:17px; }
+  .gx .biz-strategy { padding:12px; }
+}
+@media (max-width:560px) {
+  .gx .biz-platform-kpis, .gx .biz-rolling { gap:9px; }
+  .gx .biz-platform-kpis > div, .gx .biz-rolling > button { padding:13px; }
+  .gx .biz-platform-kpis strong, .gx .biz-rolling strong { font-size:24px; }
+}
+@media (max-width:400px) {
+  .gx .biz-platform-kpis, .gx .biz-rolling { grid-template-columns:1fr; }
+}
+
+/* Round 18: paired customer charts and the performance pulse. */
+.gx .biz-paired { display:grid; grid-template-columns:1fr 1fr; gap:22px; margin:24px 0; }
+.gx .biz-paired .biz-trend { margin-top:0; }
+.gx .biz-unavailable { grid-column:1/-1; display:flex; gap:20px; align-items:center;
+  justify-content:space-between; flex-wrap:wrap; }
+.gx .biz-unavailable p { color:var(--muted); margin-top:8px; max-width:560px; }
+.gx .biz-pulse { margin:0 0 24px; }
+.gx .pulse-tabs { display:flex; gap:6px; flex-wrap:wrap; align-items:center; }
+.gx .pulse-tab { display:inline; }
+.gx .pulse-tabs .tabpill { cursor:pointer; font:inherit; font-size:12px; }
+@media (max-width:900px) { .gx .biz-paired { grid-template-columns:1fr; } }
+
+/* Round 18/19: budget checkpoint rows on the Overview. */
+.gx .bov-pace-row { display:grid; grid-template-columns:110px 1fr auto 140px;
+  gap:14px; align-items:center; padding:13px 0; border-top:1px solid var(--border);
+  font-size:13px; }
+.gx .bov-pace-name { font-weight:600; }
+.gx .bov-pace-nums { color:var(--muted); font-variant-numeric:tabular-nums; }
+.gx .bov-pace-chip { font-size:10px; text-transform:uppercase; letter-spacing:1px;
+  font-weight:700; padding:4px 9px; border-radius:99px; background:var(--inset); }
+.gx .bov-tone-pos { color:var(--pos); }
+.gx .bov-tone-neg { color:var(--neg); }
+.gx .bov-tone-warn { color:var(--warn); }
+.gx .bov-tone-muted { color:var(--muted); }
+.gx .bov-pace-bar { display:block; height:6px; border-radius:99px; background:var(--inset);
+  overflow:hidden; }
+.gx .bov-pace-bar > span { display:block; height:100%; border-radius:99px;
+  background:var(--accent); }
+@media (max-width:700px) { .gx .bov-pace-row { grid-template-columns:1fr auto; }
+  .gx .bov-pace-bar { grid-column:1/-1; } }
+
+/* Round 20: GA4 v3 -- sub-tab row, key-event bar, small multiples. */
+.gx .ga-areas { margin:18px 0 16px; }
+.gx .ga-eventbar { display:flex; align-items:center; gap:16px; flex-wrap:wrap;
+  margin:14px 0 4px; }
+.gx .sm-grid { display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:14px; }
+.gx .sm-chart { border:1px solid var(--border); border-radius:10px; padding:14px 16px;
+  background:var(--surface); min-width:0; }
+.gx .sm-head { display:flex; justify-content:space-between; align-items:center;
+  gap:12px; font-size:12px; font-weight:600; margin-bottom:8px; }
+.gx .sm-head strong { font-size:17px; letter-spacing:-.4px; font-variant-numeric:tabular-nums; }
+.gx .sm-chart svg { display:block; width:100%; }
+.gx .sm-chart svg text { font-size:9px; fill:var(--muted); }
+.gx .sm-days summary { font-size:11px; color:var(--accent); cursor:pointer; margin-top:8px; }
+.gx .sm-days table { margin-top:8px; }
+@media (max-width:760px) { .gx .sm-grid { grid-template-columns:1fr; } }
+
+/* Round 22: real image thumbnails on library cards; the name tile
+   stays behind as the fallback when the bytes cannot load. */
+.gx .asset-art.has-img { position:relative; overflow:hidden; }
+.gx .asset-art.has-img img { position:absolute; inset:0; width:100%; height:100%;
+  object-fit:cover; background:var(--surface); }
+
+/* Overview: keep context below the change chip, with readable card hierarchy. */
+.gx .ov-card > small { display:block; font-size:12px; line-height:1.6; }
+/* Round 415: the platform lead count beside the CRM headline (Leads mode). */
+.gx .ov-card .ov-plat { display:block; margin-top:4px; color:var(--muted); }
+.gx .ov-card .ov-plat b { font-weight:650; font-variant-numeric:tabular-nums; color:var(--text, inherit); }
+.gx .ov-card .metric { font-weight:650; font-variant-numeric:tabular-nums; }
+.gx .ov-card .metric.ov-muted { font-size:22px; font-weight:500; }
+.gx .ov-label { font-size:13px; }
+/* Round 413: the Leads mode secondary revenue card, smaller and muted below the grid. */
+.gx .ov-also { margin:-8px 0 22px; max-width:320px; }
+.gx .ov-also-head { font-size:12px; font-weight:600; color:var(--muted); letter-spacing:.3px; margin:0 0 6px; }
+.gx .ov-also-card { padding:12px 14px; opacity:.88; box-shadow:none; }
+.gx .ov-also-card .metric { font-size:20px; margin:6px 0 4px; }
+.gx .ov-also-card > small { font-size:11.5px; }
+@media (max-width:560px) { .gx .ov-also { max-width:none; } .gx .ov-also-card .metric { font-size:18px; } }
+.gx .ov-delta { font-size:12px; }
+
+/* Round 23: the v5 budget checkpoint and the business outcome banner. */
+.gx .bov-checkpoint .bov-pace-big { margin:14px 0 12px; font-size:15px; color:var(--muted); }
+.gx .bov-checkpoint .bov-pace-big strong { font-size:34px; letter-spacing:-1.2px;
+  color:var(--text); font-variant-numeric:tabular-nums; margin-right:6px; }
+.gx .bov-pace-track { position:relative; height:10px; border-radius:99px;
+  background:var(--inset); overflow:visible; }
+.gx .bov-pace-fill { position:absolute; inset:0 auto 0 0; border-radius:99px;
+  background:var(--accent); }
+.gx .bov-pace-mark { position:absolute; top:-4px; bottom:-4px; width:2px;
+  background:var(--text); opacity:.65; }
+.gx .bov-pace-scale { display:flex; justify-content:space-between; font-size:12px;
+  color:var(--muted); margin:9px 0 4px; }
+.gx .bov-pace-grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:14px; }
+.gx .bov-pace-card { border:1px solid var(--border); border-radius:10px; padding:15px 17px;
+  display:flex; flex-direction:column; gap:9px; align-items:flex-start; }
+.gx .bov-pace-card .bov-pace-name { font-weight:600; font-size:14px; }
+.gx .bov-outcome { background:var(--inset); margin-top:22px; }
+.gx .bov-outcome h2 { font-size:26px; letter-spacing:-.8px; margin:10px 0 12px; }
+.gx .bov-outcome .btn { margin-top:16px; display:inline-block; }
+.gx .ov-stages { display:grid; grid-template-columns:1fr 1fr 1fr; gap:22px; margin-top:20px; }
+.gx .ov-stage { border-top:3px solid var(--border); padding-top:9px; font-size:13px;
+  color:var(--muted); }
+.gx .ov-stage-blue { border-top-color:#3F83E8; }
+.gx .ov-stage-green { border-top-color:#177056; }
+.gx .ov-stage-purple { border-top-color:#8a6bc5; }
+.shopify-form .fld { display:block; margin:10px 0; font-size:12px; color:var(--muted); }
+.shopify-form .fld span { display:block; margin-bottom:5px; }
+.shopify-form input { width:100%; max-width:420px; }
+@media (max-width:700px) { .gx .bov-pace-grid, .gx .ov-stages { grid-template-columns:1fr; } }
+
+/* Round 26: the v5 Meta arrangement. */
+.gx .mv5-grid { display:grid; grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);
+  gap:18px; align-items:stretch; margin:14px 0; }
+.gx .mv5-grid > .card { margin:0; }
+.gx .mv5-title { font-size:1.3rem; margin:2px 0 10px; }
+.gx .mv5-ev { display:flex; align-items:center; justify-content:space-between;
+  gap:12px; padding:11px 0; border-bottom:1px solid var(--rule); font-size:.92rem; }
+.gx .mv5-ev:last-of-type { border-bottom:0; }
+.gx .mv5-ev b { font-size:1rem; }
+.gx .mv5-intro { display:flex; align-items:end; justify-content:space-between;
+  gap:14px; margin:16px 0 4px; flex-wrap:wrap; }
+.gx .mv5-intro h2 { font-size:1.45rem; margin:0; }
+.gx .mv5-intro p { margin:4px 0 0; }
+.gx .text-btn { background:none; border:0; padding:0; color:var(--accent);
+  font:inherit; font-weight:600; cursor:pointer; text-decoration:none;
+  display:inline-block; margin-top:10px; }
+@media (max-width: 900px) { .gx .mv5-grid { grid-template-columns:1fr; } }
+
+/* Review alignment: clear campaign affordance and side-by-side next moves. */
+.gx .gx-campaign-name { text-align:left; font:inherit; font-weight:600; }
+.gx .gx-campaign-name + .muted { display:block; margin-top:5px; font-size:12px; }
+.gx .ov-moves { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+.gx .ov-moves .decision { margin:0; }
+.gx-drawer .ov-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin:20px 0; }
+.gx-drawer .tile { padding:16px; background:var(--surface); border:1px solid var(--border); border-radius:12px; }
+.gx-drawer .t-label { color:var(--muted); font-size:13px; }
+.gx-drawer .t-value { font-size:24px; font-weight:650; margin-top:8px; }
+@media(max-width:800px) { .gx .ov-moves { grid-template-columns:1fr; } }
+
+.gx .worktabs > span { display:inline-flex; align-items:center; padding:11px 0; border-bottom:2px solid var(--accent); font-size:13px; }
+.gx .worktabs > span.wt-later { border-bottom-color:transparent; color:var(--muted); cursor:default; }
+.gx .gx-gads-results .tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:14px; }
+/* 2026-09-14 (Jefe): in dark mode this tile rendered as a near white card
+   with near white text on it, so the Spend figure was invisible. --soft is
+   defined nowhere in the product, so the hardcoded light blue fallback
+   always won and could never follow the theme. Tiles 2 and 3 beside it
+   already mix into --surface, which does follow it. This now matches them. */
+.gx .gx-gads-results .tile:nth-child(1) { background:color-mix(in srgb,var(--accent) 8%,var(--surface)); }
+.gx .gx-gads-results .tile:nth-child(2) { background:color-mix(in srgb,var(--pos) 8%,var(--surface)); }
+.gx .gx-gads-results .tile:nth-child(3) { background:color-mix(in srgb,#8a6bc5 10%,var(--surface)); }
+
+/* Round 111: GA4 Overview, the Looker Studio template layout Jefe liked.
+   One filter bar, two KPI rows, one overlaid trend, three breakdowns, the
+   funnel and the landing page table on the first screen. Violet is the
+   series colour here (the September brand accent); status colours keep
+   their meaning (--pos good, --neg bad). */
+:root { --ov-a:#6A4DF5; --ov-a2:#B4A5FB; --ov-a3:#D9D1FD; --ov-pri:#9AA6B6; }
+[data-theme="dark"] { --ov-a:#9C88FF; --ov-a2:#6C58D6; --ov-a3:#3E3478; --ov-pri:#6E7E96; }
+.gx .ov { display:flex; flex-direction:column; gap:16px; margin-top:6px; }
+.gx .ov-bar { display:flex; flex-wrap:wrap; align-items:flex-end; gap:12px 16px;
+  padding:12px 16px; border:1px solid var(--border); border-radius:12px;
+  background:var(--surface); box-shadow:var(--shadow); }
+.gx .ov-f { display:flex; flex-direction:column; gap:4px; min-width:150px; }
+.gx .ov-f span { font-size:10.5px; font-weight:700; letter-spacing:.06em;
+  text-transform:uppercase; color:var(--muted); }
+.gx .ov-f select { min-height:36px; padding:0 10px; border-radius:8px;
+  border:1px solid var(--border2); background:var(--bg); color:var(--text); font:inherit; }
+.gx .ov-f select:disabled { opacity:.55; }
+.gx .ov-clear { font-size:12.5px; color:var(--accent); align-self:center; }
+.gx .ov-fnote { font-size:12px; color:var(--muted); align-self:center; flex:1 1 260px; }
+.gx .ov-kpis { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.gx .ov-card { border:1px solid var(--border); border-radius:12px; background:var(--surface);
+  padding:16px 18px; min-width:0; box-shadow:var(--shadow); }
+.gx .ov-card h3 { font-size:13px; font-weight:700; margin:0 0 12px; letter-spacing:-.1px; }
+.gx .ov-kgroup { display:flex; gap:14px; align-items:center; }
+.gx .ov-ico { flex:none; width:44px; height:44px; border-radius:12px; display:grid;
+  place-items:center; background:var(--ov-a); }
+.gx .ov-ico svg { width:22px; height:22px; fill:none; stroke:#fff; stroke-width:2;
+  stroke-linecap:round; }
+.gx .ov-kgrid { flex:1; display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:12px; }
+.gx .ov-k { display:flex; flex-direction:column; gap:3px; min-width:0; }
+.gx .ov-kl { font-size:11.5px; color:var(--muted); white-space:nowrap; overflow:hidden;
+  text-overflow:ellipsis; }
+.gx .ov-kv { font-size:22px; font-weight:700; letter-spacing:-.6px;
+  font-variant-numeric:tabular-nums; }
+.gx .ov-kn { font-size:10.5px; color:var(--muted); }
+.gx .ov-chip { font-style:normal; font-size:9.5px; border:1px solid var(--border2);
+  border-radius:999px; padding:0 6px; margin-left:2px; }
+.gx .ov-d { font-size:11.5px; font-weight:600; font-variant-numeric:tabular-nums; }
+.gx .ov-d.up { color:var(--pos); } .gx .ov-d.down { color:var(--neg); }
+.gx .ov-d.flat, .gx .ov-d.none { color:var(--muted); font-weight:500; }
+/* Queue H4: the prior range named next to every change; small, muted, and it
+   drops below the number in narrow rows instead of widening them. */
+.gx .ov-vs { display:inline-block; font-size:10px; font-weight:400; color:var(--muted);
+  white-space:nowrap; max-width:100%; overflow:hidden; text-overflow:ellipsis; vertical-align:baseline; }
+.gx .ov-hb .ov-d, .gx .ov-dk .ov-d { text-align:right; }
+.gx .ov-hb .ov-vs, .gx .ov-dk .ov-vs, .gx .ov-table .ov-vs { display:block; }
+.gx .ov-head { display:flex; justify-content:space-between; align-items:center; gap:12px;
+  flex-wrap:wrap; margin-bottom:6px; }
+.gx .ov-head h3 { margin:0; }
+.gx .ov-pills { display:flex; gap:6px; flex-wrap:wrap; }
+.gx .ov-pill { font-size:12px; padding:5px 11px; border-radius:999px;
+  border:1px solid var(--border); color:var(--muted); text-decoration:none; }
+.gx .ov-pill.on { background:var(--ov-a); border-color:var(--ov-a); color:#fff; }
+.gx .ov-legend { display:flex; gap:16px; flex-wrap:wrap; font-size:11.5px; color:var(--muted);
+  margin:4px 0 6px; }
+.gx .ov-lg::before { content:""; display:inline-block; width:18px; height:0;
+  border-top:3px solid var(--ov-a); margin-right:6px; vertical-align:middle; }
+.gx .ov-lg.pri::before { border-top:2px dashed var(--ov-pri); }
+.gx .ov-lg.none::before { border-top:2px dotted var(--border2); }
+.gx .ov-lg.mk::before { width:0; height:12px; border-top:0; border-left:2px dashed var(--warn); }
+.gx .ov-trend { display:block; width:100%; height:auto; }
+.gx .ov-grid { stroke:var(--rule); fill:none; }
+.gx .ov-ax { font-size:10.5px; fill:var(--muted); }
+.gx .ov-line { fill:none; stroke:var(--ov-a); stroke-width:2.6; stroke-linejoin:round; }
+.gx .ov-line-pri { fill:none; stroke:var(--ov-pri); stroke-width:1.8; stroke-dasharray:6 5; }
+.gx .ov-area { fill:var(--ov-a); opacity:.09; }
+.gx .ov-dot { fill:var(--ov-a); opacity:0; }
+.gx .ov-dot:hover { opacity:1; }
+.gx .ov-mark path { stroke:var(--warn); stroke-width:1.5; stroke-dasharray:3 4; }
+.gx .ov-mark circle { fill:var(--warn); }
+/* Round 486: a change logged in the prior period, on the prior line's day. */
+.gx .ov-mark.pri path { stroke:var(--ov-pri); stroke-dasharray:2 4; }
+.gx .ov-mark.pri circle { fill:var(--surface); stroke:var(--ov-pri); stroke-width:1.5; }
+.gx .ov-lg.pmk::before { width:0; height:12px; border-top:0; border-left:2px dotted var(--ov-pri); }
+.gx .ov-cmpnote { margin:-6px 0 0; padding:8px 12px; border-left:3px solid var(--warn);
+  border-radius:6px; background:var(--trackbg); font-size:12.5px; line-height:1.45;
+  color:var(--text); overflow-wrap:anywhere; }
+.gx .ov-row3 { display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:16px; }
+.gx .ov-row2 { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.9fr); gap:16px; }
+.gx .ov-hb { display:grid; grid-template-columns:minmax(80px,1.1fr) minmax(60px,1.4fr) auto auto;
+  gap:8px; align-items:center; padding:5px 0; }
+.gx .ov-bl { font-size:12.5px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.gx .ov-bt { height:9px; border-radius:6px; background:var(--trackbg); overflow:hidden; }
+.gx .ov-bt i { display:block; height:100%; border-radius:6px; background:var(--ov-a); }
+.gx .ov-hb b { font-size:12.5px; font-variant-numeric:tabular-nums; text-align:right; }
+.gx .ov-hb.ov-gone .ov-bl, .gx .ov-hb.ov-gone b { color:var(--muted, #6b7280); } /* round 482: stopped this period */
+.gx .ov-donut { display:flex; gap:14px; align-items:center; flex-wrap:wrap; }
+.gx .ov-donut svg { width:120px; height:120px; flex:none; }
+/* Round 870: the legend goes under the donut when the card is too narrow to hold both (a
+   phone), so a device row with its change and "vs" range never pushes the page sideways. */
+.gx .ov-donut > div { flex:1; display:flex; flex-direction:column; gap:8px; min-width:min(100%,200px); }
+.gx .ov-dk { display:grid; grid-template-columns:12px 1fr auto auto; gap:8px; align-items:center;
+  font-size:12.5px; }
+.gx .ov-dk i { width:10px; height:10px; border-radius:3px; display:block; }
+/* Round 871: a long prior range ("vs Dec 25, 2025 to Dec 31, 2025") wraps under the change
+   instead of running into the next card on a wide screen. */
+.gx .ov-dk .ov-vs { white-space:normal; }
+.gx .ov-s1 { stroke:var(--ov-a); } .gx i.ov-s1 { background:var(--ov-a); }
+.gx .ov-s2 { stroke:var(--ov-a2); } .gx i.ov-s2 { background:var(--ov-a2); }
+.gx .ov-s3 { stroke:var(--ov-a3); } .gx i.ov-s3 { background:var(--ov-a3); }
+.gx .ov-s4 { stroke:var(--ov-pri); } .gx i.ov-s4 { background:var(--ov-pri); }
+.gx .ov-funnel { display:flex; flex-direction:column; gap:8px; align-items:center; }
+.gx .ov-fs { width:100%; display:flex; flex-direction:column; align-items:center; gap:2px; }
+.gx .ov-fb { display:flex; justify-content:space-between; gap:10px; padding:9px 14px;
+  border-radius:8px; background:var(--ov-a); color:#fff; font-size:12.5px; min-width:150px; }
+.gx .ov-fs:nth-child(2) .ov-fb { opacity:.9; } .gx .ov-fs:nth-child(3) .ov-fb { opacity:.8; }
+.gx .ov-fs:nth-child(4) .ov-fb { opacity:.7; } .gx .ov-fs:nth-child(n+5) .ov-fb { opacity:.62; }
+.gx .ov-fs em { font-style:normal; font-size:11px; color:var(--muted); }
+.gx .ov-tablewrap { overflow-x:auto; }
+/* Round 416: leads by type fits a phone without scrolling (four short columns). */
+.gx .bov-leadtypes table.tbl { min-width:0; }
+@media (max-width:560px) { .gx .bov-leadtypes table.tbl td, .gx .bov-leadtypes table.tbl th { padding:10px 6px; white-space:normal; } }
+.gx .ov-table { width:100%; border-collapse:collapse; font-size:12.5px; }
+.gx .ov-table th { text-align:left; font-size:10.5px; letter-spacing:.05em; text-transform:uppercase;
+  color:var(--muted); font-weight:700; padding:6px 8px; border-bottom:1px solid var(--border); }
+.gx .ov-table td { padding:7px 8px; border-bottom:1px solid var(--rule); }
+.gx .ov-table .n { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.gx .ov-pg { max-width:320px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.gx .ov-empty, .gx .ov-foot { font-size:12px; color:var(--muted); }
+.gx .ov-foot { margin-top:8px; }
+.gx .ov-how summary { font-size:12px; color:var(--accent); cursor:pointer; }
+.gx .ov-how p { font-size:12px; color:var(--muted); margin-top:6px; max-width:820px; }
+@media (max-width:1100px) { .gx .ov-kpis { grid-template-columns:1fr; }
+  .gx .ov-row3 { grid-template-columns:1fr 1fr; } .gx .ov-row2 { grid-template-columns:1fr; } }
+@media (max-width:720px) { .gx .ov-row3 { grid-template-columns:1fr; }
+  .gx .ov-kgrid { grid-template-columns:1fr 1fr; } }
+
+/* Round 158: revenue by source per product (portal/product_revenue.py). */
+.rbs { display:flex; flex-direction:column; gap:12px; margin-top:14px; }
+.rbs-actions { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; }
+.rbs-total { margin:0; }
+.rbs-cols, .rbs-prod > summary { display:grid; grid-template-columns:minmax(0,2.4fr) repeat(4, minmax(0,1fr)); gap:8px;
+  align-items:baseline; padding:8px 10px; }
+.rbs-cols { font-size:11.5px; color:var(--muted); border-bottom:1px solid var(--border); }
+.rbs-prod { border-bottom:1px solid var(--border); }
+.rbs-prod > summary { cursor:pointer; list-style:none; }
+.rbs-prod > summary::-webkit-details-marker { display:none; }
+.rbs-prod > summary .rbs-name::before { content:"\25B8"; display:inline-block; width:14px; color:var(--muted); }
+.rbs-prod[open] > summary .rbs-name::before { content:"\25BE"; }
+.rbs-prod > summary:hover { background:var(--surface); }
+.rbs-name { font-weight:600; overflow-wrap:anywhere; }
+.rbs .n { text-align:right; font-variant-numeric:tabular-nums; }
+.rbs-drill { padding:4px 10px 14px 24px; display:flex; flex-direction:column; gap:10px; }
+.rbs-sub caption { text-align:left; font-size:11.5px; color:var(--muted); padding:4px 0; }
+.rbs-acct small { display:block; color:var(--muted); font-size:11px; }
+.rbs-check, .rbs-renew { border-top:1px solid var(--border); padding-top:10px; }
+.rbs-check h3, .rbs-renew h3 { margin:0 0 6px; font-size:15px; }
+.rbs-lines th { text-align:left; font-weight:500; }
+@media (max-width:640px) {
+  .rbs-cols { display:none; }
+  .rbs-prod > summary { grid-template-columns:1fr 1fr; }
+  .rbs-prod > summary .rbs-name { grid-column:1 / -1; }
+  .rbs-prod > summary .n:nth-child(3)::before { content:"Items "; color:var(--muted); }
+  .rbs-prod > summary .n:nth-child(4)::before { content:"Transactions "; color:var(--muted); }
+  .rbs-prod > summary .n:nth-child(5)::before { content:"Share "; color:var(--muted); }
+  .rbs-drill { padding-left:6px; }
+}
+
+/* Round 112: the GA4 Products sub tab (portal/product_graph.py). */
+.pg { display:flex; flex-direction:column; gap:14px; }
+.pg-head { display:flex; justify-content:space-between; align-items:baseline; gap:12px; }
+.pg-head h2 { margin:0; font-size:17px; }
+.pg-strip { display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:10px; }
+.pg-strip div { border:1px solid var(--border); border-radius:10px; padding:10px 12px; background:var(--surface); }
+.pg-strip small { display:block; font-size:11.5px; color:var(--muted); }
+.pg-strip em { display:block; font-style:normal; font-size:11px; color:var(--muted); margin-top:2px; }
+.pg-strip b { font-size:19px; font-weight:650; }
+.pg-legend { display:flex; flex-wrap:wrap; gap:14px; font-size:11.5px; color:var(--muted); }
+.pg-legend span { display:inline-flex; align-items:center; gap:6px; }
+.pg-legend .pg-m { width:10px; height:10px; border-radius:3px; display:inline-block; }
+.pg-mix { display:flex; width:160px; height:10px; border-radius:999px; overflow:hidden; background:var(--trackbg); }
+.pg-m { display:block; height:100%; }
+.pg-paid { background:var(--ov-a, #6A4DF5); }
+.pg-organic { background:#1F9D74; }
+.pg-direct { background:#3F83E8; }
+.pg-owned { background:#D98E1C; }
+.pg-other { background:var(--sknode); }
+.pg-table td { vertical-align:middle; }
+.pg-name b { display:block; font-size:13px; }
+.pg-name small { display:block; color:var(--muted); font-size:11px; margin:1px 0 4px; }
+.pg-flag { display:inline-block; font-size:10.5px; font-weight:700; padding:2px 7px; border-radius:999px; margin:2px 4px 0 0;
+           background:var(--t-info); color:var(--muted); cursor:help; }
+.pg-f-organic_hero, .pg-f-under_advertised { background:var(--t-ok); color:var(--t-ok-ink); }
+.pg-f-over_pushed, .pg-f-spend_no_sales { background:var(--t-err); color:var(--t-err-ink); }
+.pg-f-leaky_page, .pg-f-checkout_drop, .pg-f-ad_dependent { background:var(--t-warn); color:var(--t-warn-ink); }
+.pg-um { font-size:12.5px; color:var(--muted); }
+.pg-um summary { cursor:pointer; }
+
+/* Round 198: the Performance redesign (Google Ads and Microsoft Ads). */
+.gx [data-metric='spend'] { --pv:var(--m-spend); } .gx [data-metric='conv'] { --pv:var(--m-conv); }
+.gx [data-metric='cpa'] { --pv:var(--m-cpa); } .gx [data-metric='clicks'] { --pv:var(--m-clicks); }
+.gx [data-metric='imp'] { --pv:var(--m-imp); } .gx [data-metric='value'] { --pv:var(--m-value); }
+.gx .gx-gads-results .tiles.pv-main { grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); margin-bottom:12px; }
+.gx .gx-gads-results .tiles.pv-more { grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin-bottom:6px; }
+.gx .gx-gads-results .tile.pv-tile { background:color-mix(in srgb,var(--pv) 7%,var(--surface));
+  border:1px solid color-mix(in srgb,var(--pv) 22%,var(--border)); border-top:3px solid var(--pv); }
+.gx .gx-gads-results .tile.pv-small { padding:12px 14px; }
+.gx .gx-gads-results .tile.pv-small .t-value { font-size:20px; margin:6px 0 2px; letter-spacing:-.4px; }
+.gx .tile .t-chips { display:flex; flex-wrap:wrap; gap:6px; }
+.gx .pv-verdict { font-size:15px; line-height:1.5; margin:4px 0 16px; max-width:80ch; color:var(--text); }
+.gx .pv-target { white-space:nowrap; }
+.gx .gx-conv-pick select { max-width:100%; min-width:min(100%,26rem); white-space:normal; text-overflow:clip; }
+.gx .gx-conv-pick .ctl-field { max-width:100%; min-width:0; }
+.gx .pv-trend[data-metric] .spark { stroke:var(--pv); }
+.gx .pv-trend[data-metric] .dot { fill:var(--pv); stroke:var(--surface); }
+.gx .pv-trend[data-metric] stop { stop-color:var(--pv); }
+.gx .pv-funnel h2 { margin:0 0 12px; font-size:15px; }
+.gx .pv-steps { list-style:none; margin:0; padding:0; display:grid; gap:10px; }
+.gx .pv-step { display:block; }
+.gx .pv-step .pv-rate { margin-top:4px; }
+.gx .pv-step[data-role='spend'] { --pv:var(--m-spend); } .gx .pv-step[data-role='cpa'] { --pv:var(--m-cpa); }
+.gx .pv-step[data-role='imp'] { --pv:var(--m-imp); } .gx .pv-step[data-role='value'] { --pv:var(--m-value); }
+/* Round 210: the funnel's steps in their metrics' colors. */
+.gx .pv-step[data-role='clicks'] { --pv:var(--m-clicks); } .gx .pv-step[data-role='conv'] { --pv:var(--m-conv); }
+.gx .pv-bar { display:flex; justify-content:space-between; align-items:center; gap:10px; min-width:min(100%,180px);
+  padding:9px 12px; border-radius:8px; background:color-mix(in srgb,var(--pv) 14%,var(--surface));
+  border-left:4px solid var(--pv); font-size:13px; }
+.gx .pv-step-v { font-variant-numeric:tabular-nums; font-size:15px; }
+.gx .pv-rate { font-size:12px; color:var(--muted); display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
+.gx .gx-truth .pv-gap { margin:10px 0 0; font-size:13px; }
+.gx .gx-truth .tiles { grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); }
+.gx .gx-fresh { margin:18px 0 0; font-size:12px; }
+@media (max-width:560px) { .gx .pv-bar { min-width:100%; width:100% !important; } .gx .pv-verdict { font-size:14px; } }
+.gx .actions .pv-quiet { font-size:13px; color:var(--accent); padding:6px 4px; background:none; border:0; cursor:pointer; text-decoration:underline; text-underline-offset:3px; }
+.gx .gx-fresh a { color:var(--accent); }
+.gx .gx-gads-perf { align-items:start; }
+.gx .pv-bar { box-sizing:border-box; }
+
+/* Round 198b: the campaign table and where the money went. */
+.gx .pv-status { display:inline-block; padding:1px 7px; border-radius:999px; font-size:11px; border:1px solid var(--border); }
+.gx .pv-status[data-st='enabled'] { color:var(--pos); border-color:var(--pos-bd); }
+.gx .pv-status[data-st='paused'] { color:var(--muted); }
+.gx .pv-status[data-st='removed'] { color:var(--neg); border-color:var(--neg-bd); }
+.gx .pv-vs { font-variant-numeric:tabular-nums; padding:1px 6px; border-radius:6px; }
+.gx .pv-vs.up { color:var(--pos); background:color-mix(in srgb,var(--pos) 10%,transparent); }
+.gx .pv-vs.down { color:var(--neg); background:color-mix(in srgb,var(--neg) 10%,transparent); }
+.gx .pv-eff { min-width:150px; }
+.gx .pv-eff-bars { display:grid; gap:2px; margin-bottom:4px; }
+.gx .pv-eff-bars i { display:block; height:5px; border-radius:3px; min-width:2px; }
+.gx .pv-eff-bars i[data-k='s'] { background:var(--m-spend); }
+.gx .pv-eff-bars i[data-k='c'] { background:var(--m-conv); }
+.gx .pv-eff-t { font-size:11.5px; color:var(--muted); }
+.gx .pv-eff-flag .pv-eff-t { color:var(--neg); font-weight:600; }
+.gx .pv-money h2 { margin:0 0 4px; }
+.gx .pv-money-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; margin-top:12px; }
+.gx .pv-money-grid > div { min-width:0; border:1px solid var(--border); border-radius:10px; padding:12px 14px; }
+.gx .pv-money-grid > div[data-pv-working] { border-top:3px solid var(--pos); }
+.gx .pv-money-grid > div[data-pv-leaking] { border-top:3px solid var(--neg); }
+.gx .pv-money h3 { margin:0 0 8px; font-size:13px; }
+.gx .pv-money ul { list-style:none; margin:0; padding:0; display:grid; gap:8px; }
+.gx .pv-money li { display:flex; flex-wrap:wrap; gap:4px 10px; align-items:baseline; font-size:13px; }
+.gx .pv-term { font-weight:600; overflow-wrap:anywhere; }
+.gx .pv-said { color:var(--muted); font-variant-numeric:tabular-nums; }
+.gx .pv-fix { font-size:12px; color:var(--accent); }
+.gx [data-gx-campaigns] td:first-child { min-width:170px; }
+
+/* Round 200: the trend with change marks and the changes in this window. */
+.gx .pv-combo .pv-bar-spend { fill:color-mix(in srgb,var(--m-spend) 70%,transparent); }
+.gx .pv-combo .pv-bar-spend:hover { fill:var(--m-spend); }
+.gx .pv-combo .pv-line-cpa { fill:none; stroke:var(--m-cpa); stroke-width:2.2; stroke-linejoin:round; }
+.gx .pv-combo .pv-dot-cpa { fill:var(--m-cpa); }
+.gx .pv-combo .pv-ax-cpa { fill:var(--m-cpa); }
+.gx .pv-legend { display:flex; gap:16px; font-size:12px; color:var(--muted); margin:6px 0 4px; }
+.gx .pv-legend span::before { content:""; display:inline-block; width:12px; height:8px; border-radius:2px; margin-right:6px; vertical-align:0; }
+.gx .pv-legend span[data-k='spend']::before { background:var(--m-spend); }
+.gx .pv-legend span[data-k='cpa']::before { background:var(--m-cpa); height:3px; vertical-align:2px; }
+.gx .pv-changes { list-style:none; margin:14px 0 0; padding:0; display:grid; gap:10px; }
+.gx .pv-change { display:flex; gap:12px; align-items:flex-start; padding:10px 12px; border:1px solid var(--border); border-radius:10px; }
+.gx .pv-change > div { min-width:0; }
+.gx .pv-change-n { flex:none; width:22px; height:22px; border-radius:50%; display:grid; place-items:center; font-size:11px; font-weight:700; background:var(--inset); }
+.gx .pv-change-said { margin:4px 0 0; font-size:12.5px; color:var(--muted); }
+.gx .pv-change:target { border-color:var(--accent); }
+.gx .pv-fu { display:inline-block; margin-left:8px; padding:1px 8px; border-radius:999px; font-size:11px; color:var(--warn); border:1px solid color-mix(in srgb,var(--warn) 40%,transparent); text-decoration:none; }
+.gx .pv-fu:hover { background:color-mix(in srgb,var(--warn) 10%,transparent); }
+
+/* Round 873: the Overview's pulse frame keeps its placeholder height only
+   while it loads. In Leads mode the frame holds the pulse alone, so its
+   placeholder is shorter (540 px, 300 on a phone); once Turbo marks the
+   frame complete it takes its content's height, so nothing leaves an empty
+   band under the pulse. */
+@media (max-width:640px) { #ov-pulse.ov-pulse-leads:not([complete]) { min-height:300px !important; } }
+#ov-pulse[complete] { min-height:0 !important; }
+/* Round 874: a card head's h3 sits at the top of its card. base.css gives every h3 26px above it,
+   which left an empty band over Leads by type, the performance pulse and the trend cards. */
+.gx .card-head h3 { margin:0; }
+/* Round 874: once loaded, the Leads by type frame ends at its card (no band under it). */
+#ov-leadtypes[complete] { min-height:0 !important; }
+/* Round 874: the same 20px space other cards keep, before the performance pulse (its card has no top margin). */
+#ov-leadtypes { margin-bottom:20px; }
+/* Round 875: once loaded, the Overview's takeaways and source by source frames end at their content
+   (their placeholders are taller than the loaded content at 1280, which left a band under each). */
+#ov-takeaways[complete], #ov-sources[complete] { min-height:0 !important; }
+/* Round 876: once loaded, Meta Performance's money, changes and expected frames end at their content.
+   An empty "Where the money went" card is about 95 px, so the 200 px placeholder left a band under it. */
+#pv-money[complete], #pv-changes[complete], #pv-expected[complete] { min-height:0 !important; }
+/* Round 877: a card that opens with its h3 starts at its padding. base.css gives every h3 26px above it,
+   which left an empty band at the top of cards such as GA4's Demographics, Devices and Users by region,
+   and Leads by type while it loads. :where keeps this below any card's own h3 rule. */
+.gx :where(.card > h3:first-child, .card > .sl-handle:first-child + h3, .card > style:first-child + h3,
+    .card > .sl-handle:first-child + style + h3) { margin-top:0; }
+
+/* Round 878: the GA4 Funnel card opens with its Primary bottleneck card, a card inside the card. The inner
+   card kept base.css's 20px top margin, so a band sat over it, and the Funnel title row touched its bottom.
+   The stages row sat 2px under the funnel pills, and the short note under it wrapped at 44ch. :where keeps
+   all of this below any card's own rule. */
+.gx :where(.card > .card.leak:first-child, .card > .sl-handle:first-child + .card.leak) { margin-top:0; }
+.gx :where(.card > .card.leak + *) { margin-top:20px; }
+.gx :where(.card .fsbar) { margin-top:12px; }
+.gx :where(.card .fsbar + .fsnote) { max-width:none; margin-left:0; margin-right:0; }
+
+/* Round 879: three Overview spacing faults found in Chromium.
+   1. The Customer revenue card wraps its title in a div, so round 877's rule missed it and base.css's 26px
+      h3 margin left a band over the title. first-of-type, because the layout controls put a hidden handle
+      button first in the card once their script runs.
+   2. On a phone (420px and under) base.css lets every link break anywhere, so in a card head the flex row
+      squeezed "Add customer data" into a 59px column, broken mid word over three lines.
+   3. Next moves sits in the Overview's narrow side column at 1280, where its three side by side moves were
+      92px wide and "Open measurement" broke over three lines. The moves stack when their card is narrower
+      than 560px, as they already do on a phone; side by side they drop the separator lines, which only
+      the first two had. :where keeps 1 and 2 below any card's own rule. */
+.gx :where(.biz-unavailable > div:first-of-type > h3:first-child) { margin-top:0; }
+.gx :where(.card-head > .text-btn) { flex:none; white-space:nowrap; }
+.gx .card:has(> .ov-moves) { container-type:inline-size; }
+@container (max-width:560px) { .gx .ov-moves { grid-template-columns:1fr; } }
+@container (min-width:561px) { .gx .ov-moves .decision { border:0; padding-bottom:0; } }
+
+/* Round 880: dark theme text that fell below a readable contrast (measured in Chromium).
+   1. Links with no colour of their own kept the browser's #0000EE: Takeaways' Open (1.5:1), "How we group
+      your traffic" (1.9:1), and on Key events Download CSV, Select all, Clear and Open key events in GA4
+      (1.7:1), and Compare areas (1.9:1). In the dark theme they take the accent, as every styled link in
+      the workspace does. The rule sits wholly in :where, so it has no weight: any link or button with a
+      colour of its own keeps it, and only the browser's default gives way. The light theme is unchanged.
+   2. The GA4 Overview's selected comparison pills print white on the dark theme's light violet: 2.85:1.
+      Dark text there reads at about 6.9:1.
+   3. The GA4 Overview's funnel bars faded with opacity, which faded their white text too: in the dark
+      theme every bar was under 3:1 (2.3:1 on the last), and in the light theme the last bar was about
+      2.6:1. The text now stays solid and only the bar's colour steps toward the card. The light theme
+      steps stay at 4.5:1 or better; the dark theme uses its deeper violet, so its steps get darker and
+      read at 5.2:1 or better. The bars still narrow step by step. */
+:where([data-theme="dark"] .gx a:link, [data-theme="dark"] .gx a:visited) { color:var(--accent); }
+[data-theme="dark"] .gx .ov-pill.on { color:var(--bg); }
+.gx .ov-fs:nth-child(n) .ov-fb { opacity:1; }
+.gx .ov-fs:nth-child(2) .ov-fb { background:color-mix(in srgb, var(--ov-a) 97%, var(--surface)); }
+.gx .ov-fs:nth-child(3) .ov-fb { background:color-mix(in srgb, var(--ov-a) 95%, var(--surface)); }
+.gx .ov-fs:nth-child(n+4) .ov-fb { background:color-mix(in srgb, var(--ov-a) 93%, var(--surface)); }
+[data-theme="dark"] .gx .ov-fs:nth-child(n) .ov-fb { background:var(--ov-a2); }
+[data-theme="dark"] .gx .ov-fs:nth-child(2) .ov-fb { background:color-mix(in srgb, var(--ov-a2) 94%, var(--surface)); }
+[data-theme="dark"] .gx .ov-fs:nth-child(3) .ov-fb { background:color-mix(in srgb, var(--ov-a2) 88%, var(--surface)); }
+[data-theme="dark"] .gx .ov-fs:nth-child(n+4) .ov-fb { background:color-mix(in srgb, var(--ov-a2) 82%, var(--surface)); }
+
+/* Round 881: the GA4 Acquisition small multiples drew their series in the light theme's colours on the dark
+   card: Engaged sessions #177056 at 2.7:1, New users #965B13 at 2.9:1, Key events #8a6bc5 at 3.8:1, for the
+   label, the line and the dots. They now draw through these variables; the dark theme takes its own
+   positive, warning and violet. Sessions keeps the accent. dashboard.py keeps each hex as the fallback. */
+.gx { --sm-sessions:#3F83E8; --sm-engaged:#177056; --sm-key-events:#8a6bc5; --sm-new-users:#965B13; }
+[data-theme="dark"] .gx { --sm-engaged:var(--pos); --sm-key-events:var(--m-spend); --sm-new-users:var(--warn); }
+
+/* Round 882: on a phone the Overview's source by source cards squeezed their "Explore ↓" into 39 to 47px,
+   so the arrow dropped to a second line and the three cards placed it differently. It keeps one line. */
+.gx :where(.biz-expand) { white-space:nowrap; flex:none; }

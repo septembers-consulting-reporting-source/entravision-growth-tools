@@ -1,0 +1,477 @@
+﻿category_id,xref_id,name,path,depth,is_leaf,selectable_by_merchant,assignable,positive_keywords,negative_keywords,rsa_headlines,rsa_descriptions
+6988880,6988880,Professional Services,Professional Services,1,false,false,true,0,0,0,0
+2161662,2569,Acting Agencies,Professional Services > Acting Agencies,2,true,true,true,23,118,8,4
+2161663,35,Advertising Materials,Professional Services > Advertising Materials,2,false,false,true,0,0,0,0
+2161664,37,Advertising Displays & Exhibits,Professional Services > Advertising Materials > Advertising Displays & Exhibits,3,true,true,true,55,95,7,4
+2161665,36,Advertising Specialties,Professional Services > Advertising Materials > Advertising Specialties,3,true,true,true,68,102,4,3
+2161672,30,Copying & Printing Services,Professional Services > Copying & Printing Services,2,false,false,true,0,0,0,0
+2161673,31,4-Color Printing,Professional Services > Copying & Printing Services > 4-Color Printing,3,true,true,true,14,100,7,4
+2161674,32,Binding Services,Professional Services > Copying & Printing Services > Binding Services,3,true,true,true,45,97,6,4
+2161675,33,Business Card Printing,Professional Services > Copying & Printing Services > Business Card Printing,3,true,true,true,23,120,8,4
+2161676,34,Calendar Printing,Professional Services > Copying & Printing Services > Calendar Printing,3,true,true,true,15,118,7,4
+2161678,39,Commercial Printing Services,Professional Services > Copying & Printing Services > Commercial Printing Services,3,true,true,true,11,97,6,4
+2161680,2322,Copying Services,Professional Services > Copying & Printing Services > Copying Services,3,true,true,true,46,102,8,4
+2161683,1141,Fast Copying Services,Professional Services > Copying & Printing Services > Fast Copying Services,3,true,true,true,12,117,6,4
+2161684,1142,Fast Printing Services,Professional Services > Copying & Printing Services > Fast Printing Services,3,true,true,true,16,108,4,4
+2161686,42,Letterheads & Envelopes Printing,Professional Services > Copying & Printing Services > Letterheads & Envelopes Printing,3,true,true,true,21,114,6,4
+2161687,1143,Magazine Printing,Professional Services > Copying & Printing Services > Magazine Printing,3,true,true,true,15,113,7,4
+2161688,1144,Manuscript & Manual Printing,Professional Services > Copying & Printing Services > Manuscript & Manual Printing,3,true,true,true,10,116,7,4
+2161689,56,Printing Services,Professional Services > Copying & Printing Services > Printing Services,3,true,true,true,34,125,6,4
+2161690,43,Program & Newsletter Printing,Professional Services > Copying & Printing Services > Program & Newsletter Printing,3,true,true,true,23,116,7,4
+2161725,58,Screen Printing Services,Professional Services > Copying & Printing Services > Screen Printing Services,3,true,true,true,27,102,5,4
+2161702,50,Janitorial Services,Professional Services > Janitorial Services,2,false,false,true,0,0,0,0
+9265845,9265845,Janitorial Services - General,Professional Services > Janitorial Services > Janitorial Services - General,3,true,true,true,10,129,12,4
+9265846,9265846,Janitorial Equipment,Professional Services > Janitorial Services > Janitorial Equipment,3,true,true,true,8,122,8,4
+9265847,9265847,Janitorial Supplies,Professional Services > Janitorial Services > Janitorial Supplies,3,true,true,true,9,119,8,4
+9265848,9265848,Janitorial Cleaning Services,Professional Services > Janitorial Services > Janitorial Cleaning Services,3,true,true,true,6,129,7,4
+2161706,52,Marketing Services,Professional Services > Marketing Services,2,false,false,true,0,0,0,0
+2161707,2593,Direct Mail Marketing,Professional Services > Marketing Services > Direct Mail Marketing,3,true,true,true,19,118,7,4
+2284670,2646,Marketing Services - General,Professional Services > Marketing Services > Marketing Services - General,3,true,true,true,29,115,4,4
+2846955,2846955,Classified Marketing,Professional Services > Marketing Services > Classified Marketing,3,true,true,true,14,99,7,4
+2847462,2847462,Print Advertising,Professional Services > Marketing Services > Print Advertising,3,true,true,true,14,108,6,4
+4461461,4461461,Event Marketing,Professional Services > Marketing Services > Event Marketing,3,true,true,true,8,442,4,4
+4461560,4461560,Political Advertising,Professional Services > Marketing Services > Political Advertising,3,true,true,true,15,104,5,4
+9611474,,Digital Marketing,Professional Services > Marketing Services > Digital Marketing,3,false,false,true,0,0,0,0
+2161708,2395,Mobile Marketing,Professional Services > Marketing Services > Digital Marketing > Mobile Marketing,4,true,true,true,20,114,4,4
+2161709,2396,Search Engine Marketing,Professional Services > Marketing Services > Digital Marketing > Search Engine Marketing,4,true,true,true,44,100,7,4
+2846956,2846956,Content Marketing/Audience Targeting,Professional Services > Marketing Services > Digital Marketing > Content Marketing/Audience Targeting,4,true,true,true,27,100,7,4
+2846957,2846957,Email Marketing,Professional Services > Marketing Services > Digital Marketing > Email Marketing,4,true,true,true,14,99,8,4
+2847466,2847466,Search Engine Optimization,Professional Services > Marketing Services > Digital Marketing > Search Engine Optimization,4,true,true,true,26,118,8,4
+2847467,2847467,Social Media Marketing,Professional Services > Marketing Services > Digital Marketing > Social Media Marketing,4,true,true,true,14,109,7,4
+2847508,2847508,Video Advertising,Professional Services > Marketing Services > Digital Marketing > Video Advertising,4,true,true,true,11,109,6,4
+4461559,4461559,Display Advertising,Professional Services > Marketing Services > Digital Marketing > Display Advertising,4,true,true,true,28,105,8,4
+9611475,,Digital Marketing - General,Professional Services > Marketing Services > Digital Marketing > Digital Marketing - General,4,true,true,true,9,139,11,4
+2161728,60,Signage,Professional Services > Signage,2,false,false,true,0,0,0,0
+2161729,1160,Boat Lettering,Professional Services > Signage > Boat Lettering,3,true,true,true,35,145,12,4
+2161730,1161,Electric Signs,Professional Services > Signage > Electric Signs,3,true,true,true,31,136,12,4
+2161731,61,Indoor Signs,Professional Services > Signage > Indoor Signs,3,true,true,true,28,131,12,4
+2161732,1163,Magnetic Signs & Decals,Professional Services > Signage > Magnetic Signs & Decals,3,true,true,true,25,127,12,4
+2161733,62,Outdoor Signs,Professional Services > Signage > Outdoor Signs,3,true,true,true,43,133,12,4
+2161734,63,Sign Maintenance & Repairs,Professional Services > Signage > Sign Maintenance & Repairs,3,true,true,true,22,128,12,4
+2161735,1159,Signage Banners,Professional Services > Signage > Signage Banners,3,true,true,true,31,143,12,4
+2161736,1162,Signage Flags,Professional Services > Signage > Signage Flags,3,true,true,true,21,133,12,4
+2161737,1164,Truck & Van Lettering,Professional Services > Signage > Truck & Van Lettering,3,true,true,true,35,133,12,4
+2161738,1165,Wood Signs,Professional Services > Signage > Wood Signs,3,true,true,true,30,136,12,4
+2284673,2649,Signage - General,Professional Services > Signage > Signage - General,3,true,true,true,28,129,12,4
+12860740,,LED Signs,Professional Services > Signage > LED Signs,3,true,true,true,26,129,12,4
+2162347,1511,Professional Engineers,Professional Services > Professional Engineers,2,false,false,true,0,0,0,0
+2162349,1513,Chemical Engineers,Professional Services > Professional Engineers > Chemical Engineers,3,true,true,true,11,113,7,4
+2162350,1514,Civil Engineers,Professional Services > Professional Engineers > Civil Engineers,3,true,true,true,15,113,6,4
+2162351,1515,Electrical Engineers,Professional Services > Professional Engineers > Electrical Engineers,3,true,true,true,17,113,7,4
+2162352,1516,Environmental Engineers,Professional Services > Professional Engineers > Environmental Engineers,3,true,true,true,23,107,6,4
+2162353,1517,Genetic Engineers,Professional Services > Professional Engineers > Genetic Engineers,3,true,true,true,15,109,6,4
+2162356,1520,Industrial Engineers,Professional Services > Professional Engineers > Industrial Engineers,3,true,true,true,15,112,5,4
+2162357,1521,Materials Engineers,Professional Services > Professional Engineers > Materials Engineers,3,true,true,true,10,114,7,4
+2162358,1522,Mechanical Engineers,Professional Services > Professional Engineers > Mechanical Engineers,3,true,true,true,12,112,6,4
+2162359,1523,Sanitary Engineers,Professional Services > Professional Engineers > Sanitary Engineers,3,true,true,true,21,109,6,4
+2162360,1524,Structural Engineers,Professional Services > Professional Engineers > Structural Engineers,3,true,true,true,21,114,7,4
+2162361,1525,Systems Engineers,Professional Services > Professional Engineers > Systems Engineers,3,true,true,true,23,114,5,4
+2284751,2726,Professional Engineers - General,Professional Services > Professional Engineers > Professional Engineers - General,3,true,true,true,9,110,7,4
+2162424,301,Adult Day Care Centers,Professional Services > Adult Day Care Centers,2,true,true,true,21,133,4,4
+2162624,2555,Interior Decorators & Designers,Professional Services > Interior Decorators & Designers,2,false,false,true,0,0,0,0
+2162625,2556,Commercial Interior Designers,Professional Services > Interior Decorators & Designers > Commercial Interior Designers,3,true,true,true,26,104,9,4
+2162626,2557,Office Space Planners,Professional Services > Interior Decorators & Designers > Office Space Planners,3,true,true,true,11,101,12,4
+2162627,2558,Residential Interior Designers,Professional Services > Interior Decorators & Designers > Residential Interior Designers,3,true,true,true,27,99,9,4
+2284780,2756,Interior Decorators & Designers - General,Professional Services > Interior Decorators & Designers > Interior Decorators & Designers - General,3,true,true,true,30,125,10,4
+2162663,332,Pest Control Services,Professional Services > Pest Control Services,2,false,false,true,0,0,0,0
+2162664,1728,Commercial Pest Control Services,Professional Services > Pest Control Services > Commercial Pest Control Services,3,true,true,true,26,123,3,4
+2162665,1729,Indoor Pest Control Services,Professional Services > Pest Control Services > Indoor Pest Control Services,3,true,true,true,24,114,7,4
+2162666,1730,Insect Pest Control Services,Professional Services > Pest Control Services > Insect Pest Control Services,3,true,true,true,34,109,4,4
+2162667,379,Lawn Spraying,Professional Services > Pest Control Services > Lawn Spraying,3,true,true,true,22,109,8,4
+2162668,1731,Outdoor Pest Control Services,Professional Services > Pest Control Services > Outdoor Pest Control Services,3,true,true,true,30,113,5,4
+2162669,378,Pest Control Insecticides,Professional Services > Pest Control Services > Pest Control Insecticides,3,true,true,true,31,103,7,4
+2162670,1732,Pest Control Supplies,Professional Services > Pest Control Services > Pest Control Supplies,3,true,true,true,19,103,7,4
+2162671,380,Residential Pest Control Services,Professional Services > Pest Control Services > Residential Pest Control Services,3,true,true,true,43,112,4,4
+2162672,381,Rodent Pest Control Services,Professional Services > Pest Control Services > Rodent Pest Control Services,3,true,true,true,72,107,4,4
+2162673,382,Termite Inspection & Control Services,Professional Services > Pest Control Services > Termite Inspection & Control Services,3,true,true,true,33,106,4,4
+2284785,2761,Pest Control Services - General,Professional Services > Pest Control Services > Pest Control Services - General,3,true,true,true,25,122,6,4
+8284718,8284718,Bed Bug Services,Professional Services > Pest Control Services > Bed Bug Services,3,false,false,true,0,0,0,0
+8290840,8290840,Bed Bug Treatment Services,Professional Services > Pest Control Services > Bed Bug Services > Bed Bug Treatment Services,4,true,true,true,6,123,8,4
+8290841,8290841,Bed Bug Companies,Professional Services > Pest Control Services > Bed Bug Services > Bed Bug Companies,4,true,true,true,9,123,8,4
+8290842,8290842,Bed Bug Extermination Services,Professional Services > Pest Control Services > Bed Bug Services > Bed Bug Extermination Services,4,true,true,true,8,133,8,4
+8290843,8290843,Bed Bug Pest Control,Professional Services > Pest Control Services > Bed Bug Services > Bed Bug Pest Control,4,true,true,true,5,123,7,4
+8290845,8290845,Bed Bug Fumigation,Professional Services > Pest Control Services > Bed Bug Services > Bed Bug Fumigation,4,true,true,true,4,124,7,4
+8290846,8290846,Bed Bug Removal,Professional Services > Pest Control Services > Bed Bug Services > Bed Bug Removal,4,true,true,true,6,123,8,4
+8290847,8290847,Bed Bug Heat Treatment,Professional Services > Pest Control Services > Bed Bug Services > Bed Bug Heat Treatment,4,true,true,true,9,127,7,4
+8572681,8572681,Bee Removal,Professional Services > Pest Control Services > Bee Removal,3,true,true,true,9,98,12,4
+2162999,557,Videographers,Professional Services > Videographers,2,false,false,true,0,0,0,0
+2288853,2288853,Wedding Videographer,Professional Services > Videographers > Wedding Videographer,3,true,true,true,26,107,7,4
+2288867,2288867,Videographers - General,Professional Services > Videographers > Videographers - General,3,true,true,true,13,103,7,4
+2288870,2288870,Event Videographer,Professional Services > Videographers > Event Videographer,3,true,true,true,13,106,8,4
+2163010,575,Babysitting Services,Professional Services > Babysitting Services,2,true,true,true,15,127,7,4
+2163012,565,Child Care Centers,Professional Services > Child Care Centers,2,false,false,true,0,0,0,0
+2163013,1880,Infant Day Cares,Professional Services > Child Care Centers > Infant Day Cares,3,true,true,true,18,137,6,4
+2284827,2803,Child Care Centers - General,Professional Services > Child Care Centers > Child Care Centers - General,3,true,true,true,18,110,5,4
+2163020,571,Delivery Services,Professional Services > Delivery Services,2,false,false,true,0,0,0,0
+2161691,44,Couriers & Delivery Services,Professional Services > Delivery Services > Couriers & Delivery Services,3,true,true,true,35,110,7,4
+2163022,1882,Local Delivery Services,Professional Services > Delivery Services > Local Delivery Services,3,true,true,true,13,104,8,4
+2163024,1883,National Delivery Services,Professional Services > Delivery Services > National Delivery Services,3,true,true,true,22,103,7,4
+2163025,1884,Overnight Delivery Services,Professional Services > Delivery Services > Overnight Delivery Services,3,true,true,true,28,101,6,4
+2163026,1885,Same Day Delivery Services,Professional Services > Delivery Services > Same Day Delivery Services,3,true,true,true,13,101,6,4
+2163027,1886,Worldwide Delivery Services,Professional Services > Delivery Services > Worldwide Delivery Services,3,true,true,true,40,104,7,4
+9625189,,No-Contact Delivery Services,Professional Services > Delivery Services > No-Contact Delivery Services,3,true,true,true,7,130,11,4
+2163029,590,Funeral & Cemetery Services,Professional Services > Funeral & Cemetery Services,2,false,false,true,0,0,0,0
+2163030,1889,Cremation Services,Professional Services > Funeral & Cemetery Services > Cremation Services,3,true,true,true,24,137,12,4
+2163031,1890,Funeral Arrangements,Professional Services > Funeral & Cemetery Services > Funeral Arrangements,3,true,true,true,16,150,12,4
+2163032,1891,Funeral Directors,Professional Services > Funeral & Cemetery Services > Funeral Directors,3,true,true,true,13,170,12,4
+2163033,1892,Funeral Pre-Planning & Pre-Paying,Professional Services > Funeral & Cemetery Services > Funeral Pre-Planning & Pre-Paying,3,true,true,true,37,173,12,4
+2163386,1992,Gravestone Engraving Services,Professional Services > Funeral & Cemetery Services > Gravestone Engraving Services,3,true,true,true,19,157,12,4
+2284830,2806,Funeral & Cemetery Services - General,Professional Services > Funeral & Cemetery Services > Funeral & Cemetery Services - General,3,true,true,true,40,172,12,4
+2284866,2842,Grave Markers & Monuments,Professional Services > Funeral & Cemetery Services > Grave Markers & Monuments,3,true,true,true,21,153,12,4
+6988935,6988935,Coffins,Professional Services > Funeral & Cemetery Services > Coffins,3,true,true,true,21,146,12,4
+6988937,6988937,Gravestones,Professional Services > Funeral & Cemetery Services > Gravestones,3,true,true,true,24,135,12,4
+7270564,7270564,Caskets,Professional Services > Funeral & Cemetery Services > Caskets,3,true,true,true,22,147,12,4
+8315632,8315632,Funeral Urns,Professional Services > Funeral & Cemetery Services > Funeral Urns,3,false,false,true,0,0,0,0
+8315633,8315633,Adult Urns,Professional Services > Funeral & Cemetery Services > Funeral Urns > Adult Urns,4,true,true,true,9,108,7,4
+8315634,8315634,Baby Urns,Professional Services > Funeral & Cemetery Services > Funeral Urns > Baby Urns,4,true,true,true,8,106,8,4
+8315635,8315635,Biodegradable Urns,Professional Services > Funeral & Cemetery Services > Funeral Urns > Biodegradable Urns,4,true,true,true,6,106,8,4
+8315660,8315660,Small Urns,Professional Services > Funeral & Cemetery Services > Funeral Urns > Small Urns,4,true,true,true,17,111,11,4
+8315662,8315662,Urn Boxes,Professional Services > Funeral & Cemetery Services > Funeral Urns > Urn Boxes,4,true,true,true,20,110,13,4
+8315665,8315665,Wooden Urns,Professional Services > Funeral & Cemetery Services > Funeral Urns > Wooden Urns,4,true,true,true,11,114,12,4
+8315668,8315668,Ceramic Urns,Professional Services > Funeral & Cemetery Services > Funeral Urns > Ceramic Urns,4,true,true,true,8,159,12,4
+8315670,8315670,Large Urns,Professional Services > Funeral & Cemetery Services > Funeral Urns > Large Urns,4,true,true,true,12,110,11,4
+8315672,8315672,Medium Urns,Professional Services > Funeral & Cemetery Services > Funeral Urns > Medium Urns,4,true,true,true,6,109,7,4
+8315674,8315674,Purple Urns,Professional Services > Funeral & Cemetery Services > Funeral Urns > Purple Urns,4,true,true,true,13,115,12,4
+8315675,8315675,Marble & Stone Urns,Professional Services > Funeral & Cemetery Services > Funeral Urns > Marble & Stone Urns,4,true,true,true,17,113,12,4
+8315677,8315677,Urns For Two,Professional Services > Funeral & Cemetery Services > Funeral Urns > Urns For Two,4,true,true,true,19,108,12,4
+9906902,,Urn Jewelry,Professional Services > Funeral & Cemetery Services > Funeral Urns > Urn Jewelry,4,false,false,true,0,0,0,0
+9943280,,Custom Urns,Professional Services > Funeral & Cemetery Services > Funeral Urns > Custom Urns,4,true,true,true,18,91,12,4
+9943281,,Burial Urns,Professional Services > Funeral & Cemetery Services > Funeral Urns > Burial Urns,4,true,true,true,15,106,12,4
+9943282,,Funeral Urns - General,Professional Services > Funeral & Cemetery Services > Funeral Urns > Funeral Urns - General,4,true,true,true,19,109,12,4
+9943283,,Glass Urns,Professional Services > Funeral & Cemetery Services > Funeral Urns > Glass Urns,4,true,true,true,15,122,12,4
+9943285,,Metal Urns,Professional Services > Funeral & Cemetery Services > Funeral Urns > Metal Urns,4,true,true,true,17,112,12,4
+9874713,,Virtual Funerals,Professional Services > Funeral & Cemetery Services > Virtual Funerals,3,true,true,true,11,178,12,4
+2163041,594,Laundry & Dry Cleaners,Professional Services > Laundry & Dry Cleaners,2,false,false,true,0,0,0,0
+2163083,605,Laundromats,Professional Services > Laundry & Dry Cleaners > Laundromats,3,true,true,true,17,133,15,4
+6988957,6988957,Laundry Services,Professional Services > Laundry & Dry Cleaners > Laundry Services,3,true,true,true,15,109,13,4
+9774343,,Laundry Pickup & Delivery,Professional Services > Laundry & Dry Cleaners > Laundry Pickup & Delivery,3,true,true,true,18,108,11,4
+2163043,595,Locksmiths,Professional Services > Locksmiths,2,false,false,true,0,0,0,0
+2163044,1898,Auto Lockouts,Professional Services > Locksmiths > Auto Lockouts,3,true,true,true,12,120,15,4
+2163045,596,Commercial Lock Installation,Professional Services > Locksmiths > Commercial Lock Installation,3,true,true,true,7,140,15,4
+2163047,1899,Home Lockouts,Professional Services > Locksmiths > Home Lockouts,3,true,true,true,10,126,15,4
+2163048,1900,Residential Locksmiths,Professional Services > Locksmiths > Residential Locksmiths,3,true,true,true,7,154,15,4
+2284834,2810,Locksmiths - General,Professional Services > Locksmiths > Locksmiths - General,3,true,true,true,28,143,15,4
+6645646,6645646,24-Hour Locksmiths,Professional Services > Locksmiths > 24-Hour Locksmiths,3,true,true,true,15,179,15,4
+6645647,6645647,Commercial Lock Repairs & Services,Professional Services > Locksmiths > Commercial Lock Repairs & Services,3,true,true,true,7,115,15,4
+6645648,6645648,Emergency Locksmiths,Professional Services > Locksmiths > Emergency Locksmiths,3,true,true,true,6,156,15,4
+6988938,6988938,Car Locksmiths,Professional Services > Locksmiths > Car Locksmiths,3,true,true,true,10,117,8,4
+2163065,2575,Nanny Service,Professional Services > Nanny Service,2,true,true,true,33,124,8,4
+2163073,600,Photographers,Professional Services > Photographers,2,false,false,true,0,0,0,0
+2163074,1909,Commercial Photographers,Professional Services > Photographers > Commercial Photographers,3,true,true,true,19,97,6,4
+2163075,1910,Digital Photographers,Professional Services > Photographers > Digital Photographers,3,true,true,true,16,109,7,4
+2163076,1911,Fashion Photographers,Professional Services > Photographers > Fashion Photographers,3,true,true,true,14,103,7,4
+2163078,1912,Portrait Photographers,Professional Services > Photographers > Portrait Photographers,3,true,true,true,26,99,7,4
+2163079,602,Wedding & Special Events Photographers,Professional Services > Photographers > Wedding & Special Events Photographers,3,true,true,true,26,105,5,4
+2284837,2813,Photographers - General,Professional Services > Photographers > Photographers - General,3,true,true,true,27,106,8,4
+9164521,9164570,Drone Photographers,Professional Services > Photographers > Drone Photographers,3,true,true,true,6,112,13,4
+10822252,,Quinceanera Photographers,Professional Services > Photographers > Quinceanera Photographers,3,true,true,true,23,145,12,4
+10822253,,Sweet Sixteen Photographers,Professional Services > Photographers > Sweet Sixteen Photographers,3,true,true,true,11,145,12,4
+2163080,593,Private Investigators,Professional Services > Private Investigators,2,true,true,true,28,124,7,4
+2163149,1047,Land Surveyors,Professional Services > Land Surveyors,2,true,true,true,24,134,7,4
+2163173,625,Religious Services,Professional Services > Religious Services,2,false,false,true,0,0,0,0
+2163178,1930,Christian Churches,Professional Services > Religious Services > Christian Churches,3,true,true,true,12,159,10,4
+2163180,1932,Evangelical Churches,Professional Services > Religious Services > Evangelical Churches,3,true,true,true,12,157,10,4
+2163188,1940,Online Churches,Professional Services > Religious Services > Online Churches,3,true,true,true,12,123,10,4
+2163189,1941,Pentecostal Churches,Professional Services > Religious Services > Pentecostal Churches,3,true,true,true,12,158,9,4
+2163191,1943,Religious Organizations,Professional Services > Religious Services > Religious Organizations,3,true,true,true,16,167,11,4
+4255371,4255371,"Religion & Spirituality, Custom Categories","Professional Services > Religious Services > Religion & Spirituality, Custom Categories",3,false,false,true,0,0,0,0
+4255553,4255553,"Religion & Spirituality, Merchant Brand Category 001","Professional Services > Religious Services > Religion & Spirituality, Custom Categories > Religion & Spirituality, Merchant Brand Category 001",4,true,true,true,0,0,0,0
+4255554,4255554,"Religion & Spirituality, Merchant Brand Category 002","Professional Services > Religious Services > Religion & Spirituality, Custom Categories > Religion & Spirituality, Merchant Brand Category 002",4,true,true,true,0,0,0,0
+4255555,4255555,"Religion & Spirituality, Merchant Brand Category 003","Professional Services > Religious Services > Religion & Spirituality, Custom Categories > Religion & Spirituality, Merchant Brand Category 003",4,true,true,true,0,0,0,0
+4255556,4255556,"Religion & Spirituality, Merchant Brand Category 004","Professional Services > Religious Services > Religion & Spirituality, Custom Categories > Religion & Spirituality, Merchant Brand Category 004",4,true,true,true,0,0,0,0
+4255557,4255557,"Religion & Spirituality, Merchant Brand Category 005","Professional Services > Religious Services > Religion & Spirituality, Custom Categories > Religion & Spirituality, Merchant Brand Category 005",4,true,true,true,0,0,0,0
+4255558,4255558,"Religion & Spirituality, Merchant Competitor Category 001","Professional Services > Religious Services > Religion & Spirituality, Custom Categories > Religion & Spirituality, Merchant Competitor Category 001",4,true,true,true,0,0,0,0
+4255559,4255559,"Religion & Spirituality, Merchant Competitor Category 002","Professional Services > Religious Services > Religion & Spirituality, Custom Categories > Religion & Spirituality, Merchant Competitor Category 002",4,true,true,true,0,0,0,0
+4255560,4255560,"Religion & Spirituality, Merchant Competitor Category 003","Professional Services > Religious Services > Religion & Spirituality, Custom Categories > Religion & Spirituality, Merchant Competitor Category 003",4,true,true,true,0,0,0,0
+4255561,4255561,"Religion & Spirituality, Merchant Competitor Category 004","Professional Services > Religious Services > Religion & Spirituality, Custom Categories > Religion & Spirituality, Merchant Competitor Category 004",4,true,true,true,0,0,0,0
+4255562,4255562,"Religion & Spirituality, Merchant Competitor Category 005","Professional Services > Religious Services > Religion & Spirituality, Custom Categories > Religion & Spirituality, Merchant Competitor Category 005",4,true,true,true,0,0,0,0
+4255563,4255563,"Religion & Spirituality, Merchant Specific Category 001","Professional Services > Religious Services > Religion & Spirituality, Custom Categories > Religion & Spirituality, Merchant Specific Category 001",4,true,true,true,0,0,0,0
+4255564,4255564,"Religion & Spirituality, Merchant Specific Category 002","Professional Services > Religious Services > Religion & Spirituality, Custom Categories > Religion & Spirituality, Merchant Specific Category 002",4,true,true,true,0,0,0,0
+4255565,4255565,"Religion & Spirituality, Merchant Specific Category 003","Professional Services > Religious Services > Religion & Spirituality, Custom Categories > Religion & Spirituality, Merchant Specific Category 003",4,true,true,true,0,0,0,0
+4255566,4255566,"Religion & Spirituality, Merchant Specific Category 004","Professional Services > Religious Services > Religion & Spirituality, Custom Categories > Religion & Spirituality, Merchant Specific Category 004",4,true,true,true,0,0,0,0
+4255567,4255567,"Religion & Spirituality, Merchant Specific Category 005","Professional Services > Religious Services > Religion & Spirituality, Custom Categories > Religion & Spirituality, Merchant Specific Category 005",4,true,true,true,0,0,0,0
+2163316,716,Copy Machines & Supplies,Professional Services > Copy Machines & Supplies,2,false,false,true,0,0,0,0
+2163317,1967,All-In-One Copiers,Professional Services > Copy Machines & Supplies > All-In-One Copiers,3,true,true,true,19,106,6,4
+2163318,1968,Commercial Copiers,Professional Services > Copy Machines & Supplies > Commercial Copiers,3,true,true,true,20,110,6,4
+2163319,1969,Copy Machine Leasing,Professional Services > Copy Machines & Supplies > Copy Machine Leasing,3,true,true,true,14,100,5,4
+2163320,717,Copy Machines,Professional Services > Copy Machines & Supplies > Copy Machines,3,true,true,true,60,102,6,4
+2163321,1970,Copying Supplies,Professional Services > Copy Machines & Supplies > Copying Supplies,3,true,true,true,32,102,7,4
+2163462,732,Printers & Printing Supplies,Professional Services > Printers & Printing Supplies,2,false,false,true,0,0,0,0
+2163460,2525,POS Printers,Professional Services > Printers & Printing Supplies > POS Printers,3,true,true,true,27,105,8,4
+2163463,2060,All-In-One Printers,Professional Services > Printers & Printing Supplies > All-In-One Printers,3,true,true,true,25,110,5,4
+2163464,2061,Color Printers,Professional Services > Printers & Printing Supplies > Color Printers,3,true,true,true,23,110,7,4
+2163465,2062,Commercial Printers,Professional Services > Printers & Printing Supplies > Commercial Printers,3,true,true,true,26,116,6,4
+2163466,2063,Inkjet Printers,Professional Services > Printers & Printing Supplies > Inkjet Printers,3,true,true,true,11,113,7,4
+2163467,2064,Label Printers,Professional Services > Printers & Printing Supplies > Label Printers,3,true,true,true,24,127,5,4
+2163468,2065,Laser Printers,Professional Services > Printers & Printing Supplies > Laser Printers,3,true,true,true,22,118,8,4
+2163469,2066,Network Printers,Professional Services > Printers & Printing Supplies > Network Printers,3,true,true,true,10,118,8,4
+2163472,2069,Printer Faxes,Professional Services > Printers & Printing Supplies > Printer Faxes,3,true,true,true,14,112,6,4
+2163473,2070,Printer Ink Cartridges,Professional Services > Printers & Printing Supplies > Printer Ink Cartridges,3,true,true,true,28,119,8,4
+2163474,2071,Printer Rentals,Professional Services > Printers & Printing Supplies > Printer Rentals,3,true,true,true,22,105,7,4
+2163475,2072,Printer Leasing,Professional Services > Printers & Printing Supplies > Printer Leasing,3,true,true,true,11,109,7,4
+2163476,2073,Printer Scanners,Professional Services > Printers & Printing Supplies > Printer Scanners,3,true,true,true,20,111,5,4
+2163477,2075,Printers For Business,Professional Services > Printers & Printing Supplies > Printers For Business,3,true,true,true,16,91,5,4
+2163478,2076,Printers,Professional Services > Printers & Printing Supplies > Printers,3,true,true,true,18,119,8,4
+2284874,2850,Printing Supplies,Professional Services > Printers & Printing Supplies > Printing Supplies,3,true,true,true,29,104,8,4
+2163559,789,Piercing Studios,Professional Services > Piercing Studios,2,true,true,true,52,119,7,4
+2284888,2864,Tattoo Studios,Professional Services > Tattoo Studios,2,true,true,true,23,125,8,4
+2354620,2354620,Jobs,Professional Services > Jobs,2,false,false,true,0,0,0,0
+2162260,254,Job Boards,Professional Services > Jobs > Job Boards,3,true,true,true,20,104,5,4
+2162264,1464,Temporary Jobs,Professional Services > Jobs > Temporary Jobs,3,true,true,true,22,106,8,4
+2284736,2712,Consultant Jobs,Professional Services > Jobs > Consultant Jobs,3,true,true,true,31,104,8,4
+2354621,2354621,Shipyard Jobs,Professional Services > Jobs > Shipyard Jobs,3,true,true,true,147,119,7,4
+2354625,2354625,Nursing Jobs,Professional Services > Jobs > Nursing Jobs,3,true,true,true,108,132,12,4
+2354629,2354629,Truck Driving Jobs,Professional Services > Jobs > Truck Driving Jobs,3,true,true,true,59,180,12,4
+2606036,2606036,Engineering Jobs,Professional Services > Jobs > Engineering Jobs,3,true,true,true,11,107,7,4
+2606068,2606068,IT Jobs,Professional Services > Jobs > IT Jobs,3,true,true,true,22,105,8,4
+2767124,2767124,Truck Driving Owner/Operator Jobs,Professional Services > Jobs > Truck Driving Owner/Operator Jobs,3,true,true,true,12,99,6,4
+2843864,2843864,Medical Billing Jobs,Professional Services > Jobs > Medical Billing Jobs,3,true,true,true,12,115,12,4
+2843865,2843865,Business Analyst/Operations Jobs,Professional Services > Jobs > Business Analyst/Operations Jobs,3,true,true,true,24,107,4,3
+2843866,2843866,Programming Jobs,Professional Services > Jobs > Programming Jobs,3,true,true,true,24,105,5,4
+2850150,2850150,Health Insurance Jobs,Professional Services > Jobs > Health Insurance Jobs,3,true,true,true,18,102,3,3
+2887699,2887699,Sales Jobs,Professional Services > Jobs > Sales Jobs,3,true,true,true,30,102,5,4
+3547152,3547152,Customer Service Jobs,Professional Services > Jobs > Customer Service Jobs,3,true,true,true,16,107,7,4
+3547160,3547160,Administrative Jobs,Professional Services > Jobs > Administrative Jobs,3,true,true,true,26,107,6,3
+3733872,3733872,CDL Driver Jobs,Professional Services > Jobs > CDL Driver Jobs,3,true,true,true,41,200,12,4
+3751069,3751069,Long Haul Driver Jobs,Professional Services > Jobs > Long Haul Driver Jobs,3,true,true,true,24,131,4,3
+3751070,3751070,OTR Driver Jobs,Professional Services > Jobs > OTR Driver Jobs,3,true,true,true,28,131,6,3
+3751071,3751071,Regional Driver Jobs,Professional Services > Jobs > Regional Driver Jobs,3,true,true,true,22,131,6,3
+3950077,3950077,Entry Level Jobs,Professional Services > Jobs > Entry Level Jobs,3,true,true,true,16,113,7,4
+3950081,3950081,Local Jobs,Professional Services > Jobs > Local Jobs,3,true,true,true,22,108,8,4
+3959504,3959504,Factory Jobs,Professional Services > Jobs > Factory Jobs,3,true,true,true,9,151,12,4
+3959511,3959511,Manufacturing Jobs,Professional Services > Jobs > Manufacturing Jobs,3,true,true,true,6,151,12,4
+3959512,3959512,Production Jobs,Professional Services > Jobs > Production Jobs,3,true,true,true,7,164,12,4
+3961513,3961513,Equipment Operator Jobs,Professional Services > Jobs > Equipment Operator Jobs,3,true,true,true,13,108,4,4
+3961514,3961514,Industrial Jobs,Professional Services > Jobs > Industrial Jobs,3,true,true,true,7,110,5,4
+3962232,3962232,Light Industrial Jobs,Professional Services > Jobs > Light Industrial Jobs,3,true,true,true,8,109,4,4
+5942421,5942421,Machinist Jobs,Professional Services > Jobs > Machinist Jobs,3,true,true,true,12,110,8,4
+5942422,5942422,Pipefitting Jobs,Professional Services > Jobs > Pipefitting Jobs,3,true,true,true,11,112,8,4
+5942423,5942423,Welding Jobs,Professional Services > Jobs > Welding Jobs,3,true,true,true,25,113,8,4
+6680556,6680556,Longshoremen Jobs,Professional Services > Jobs > Longshoremen Jobs,3,true,true,true,9,150,8,4
+6680557,6680557,Paint Sprayer Jobs,Professional Services > Jobs > Paint Sprayer Jobs,3,true,true,true,8,139,8,4
+6680558,6680558,Sandblasting Jobs,Professional Services > Jobs > Sandblasting Jobs,3,true,true,true,7,145,8,4
+7025809,7025809,Accounting Jobs,Professional Services > Jobs > Accounting Jobs,3,true,true,true,15,127,10,4
+7025810,7025810,Junior Accountant Jobs,Professional Services > Jobs > Junior Accountant Jobs,3,true,true,true,9,96,8,4
+7025811,7025811,Senior Accountant Jobs,Professional Services > Jobs > Senior Accountant Jobs,3,true,true,true,5,109,7,4
+7025813,7025813,Accounting & Finance Jobs,Professional Services > Jobs > Accounting & Finance Jobs,3,true,true,true,7,99,8,4
+7025814,7025814,Accounting Job Opportunities,Professional Services > Jobs > Accounting Job Opportunities,3,true,true,true,6,92,5,4
+7025816,7025816,Bookkeeping Jobs,Professional Services > Jobs > Bookkeeping Jobs,3,true,true,true,10,148,8,4
+7025817,7025817,CPA Jobs,Professional Services > Jobs > CPA Jobs,3,true,true,true,16,99,8,4
+7025818,7025818,Forensic Accounting Jobs,Professional Services > Jobs > Forensic Accounting Jobs,3,true,true,true,5,108,6,4
+7270868,7270868,Roofers Wanted,Professional Services > Jobs > Roofers Wanted,3,true,true,true,6,93,8,4
+7270976,7270976,Roofing Jobs,Professional Services > Jobs > Roofing Jobs,3,true,true,true,8,84,8,4
+8507126,8507126,Artificial Intelligence Jobs,Professional Services > Jobs > Artificial Intelligence Jobs,3,true,true,true,0,0,0,0
+9873335,,Virtual Job Fairs,Professional Services > Jobs > Virtual Job Fairs,3,true,true,true,7,124,10,3
+11351645,,Electrician Jobs,Professional Services > Jobs > Electrician Jobs,3,true,true,true,13,108,12,4
+11583998,,Medical Assistant Jobs,Professional Services > Jobs > Medical Assistant Jobs,3,true,true,true,20,94,12,4
+11583999,,Medical Office Receptionist Jobs,Professional Services > Jobs > Medical Office Receptionist Jobs,3,true,true,true,25,96,12,4
+2420137,2420137,Small Business Development,Professional Services > Small Business Development,2,true,true,true,31,113,7,4
+2639847,2639847,Video Production,Professional Services > Video Production,2,false,false,true,0,0,0,0
+2161677,38,CD/DVD Duplications,Professional Services > Video Production > CD/DVD Duplications,3,true,true,true,39,124,8,4
+2647504,2647504,Industrial Video Production,Professional Services > Video Production > Industrial Video Production,3,true,true,true,41,115,8,4
+3583869,3583869,Corporate Video Production,Professional Services > Video Production > Corporate Video Production,3,true,true,true,18,100,7,4
+6988941,6988941,Video Production Companies,Professional Services > Video Production > Video Production Companies,3,true,true,true,8,126,7,4
+2709790,2709790,Medical Business Services,Professional Services > Medical Business Services,2,true,true,true,32,115,7,4
+2924449,2924449,CAD Design Company,Professional Services > CAD Design Company,2,true,true,true,29,101,6,4
+2980801,2980801,Commercial ATM Placement,Professional Services > Commercial ATM Placement,2,true,true,true,29,104,5,4
+3054389,3054389,Event Planning & Rentals,Professional Services > Event Planning & Rentals,2,false,false,true,0,0,0,0
+2162987,552,Party Planners,Professional Services > Event Planning & Rentals > Party Planners,3,true,true,true,22,125,12,4
+2162988,553,Party Rentals,Professional Services > Event Planning & Rentals > Party Rentals,3,true,true,true,13,101,10,4
+2162995,1877,Corporate Tent Rentals,Professional Services > Event Planning & Rentals > Corporate Tent Rentals,3,true,true,true,13,108,12,4
+2162996,1878,Private Party Tent Rentals,Professional Services > Event Planning & Rentals > Private Party Tent Rentals,3,true,true,true,11,112,12,4
+2284824,2799,Party Tent Rentals,Professional Services > Event Planning & Rentals > Party Tent Rentals,3,true,true,true,17,110,12,4
+2978104,2978104,Photo Booth Rentals,Professional Services > Event Planning & Rentals > Photo Booth Rentals,3,true,true,true,12,101,11,4
+2980803,2980803,Special Events ATM Placement,Professional Services > Event Planning & Rentals > Special Events ATM Placement,3,true,true,true,14,106,12,4
+10598599,,Corporate Event Planners,Professional Services > Event Planning & Rentals > Corporate Event Planners,3,true,true,true,21,121,12,4
+10598600,,Event Planners,Professional Services > Event Planning & Rentals > Event Planners,3,true,true,true,20,118,12,4
+11498538,,Mechanical Bull Rentals,Professional Services > Event Planning & Rentals > Mechanical Bull Rentals,3,true,true,true,21,86,12,4
+3054391,3054391,Venues,Professional Services > Venues,2,false,false,true,0,0,0,0
+2162998,556,Reception Halls,Professional Services > Venues > Reception Halls,3,true,true,true,14,111,14,4
+2967006,2967006,Bar Mitzvah Venues,Professional Services > Venues > Bar Mitzvah Venues,3,true,true,true,16,100,11,4
+2967007,2967007,Birthday Party Venue,Professional Services > Venues > Birthday Party Venue,3,true,true,true,14,100,7,4
+2967278,2967278,Private Dinner Functions,Professional Services > Venues > Private Dinner Functions,3,true,true,true,15,99,9,4
+2967279,2967279,Private Party & Event Venues,Professional Services > Venues > Private Party & Event Venues,3,true,true,true,18,102,9,4
+6865662,6865662,Wedding Venues,Professional Services > Venues > Wedding Venues,3,false,false,true,0,0,0,0
+2162976,2579,Indoor Wedding Venues,Professional Services > Venues > Wedding Venues > Indoor Wedding Venues,4,true,true,true,15,133,12,4
+2163000,558,Wedding Chapels,Professional Services > Venues > Wedding Venues > Wedding Chapels,4,true,true,true,11,102,12,4
+6865663,6865663,Wedding Venues - General,Professional Services > Venues > Wedding Venues > Wedding Venues - General,4,true,true,true,6,129,12,4
+8939126,8939126,Outdoor Wedding Venues,Professional Services > Venues > Wedding Venues > Outdoor Wedding Venues,4,true,true,true,8,120,12,4
+9110823,9110823,Ballrooms For Rent,Professional Services > Venues > Ballrooms For Rent,3,true,true,true,9,97,14,4
+9110824,9110824,Event Halls,Professional Services > Venues > Event Halls,3,true,true,true,8,103,15,4
+9110825,9110825,Event Rooms,Professional Services > Venues > Event Rooms,3,true,true,true,7,105,15,4
+9110826,9110826,Event Spaces,Professional Services > Venues > Event Spaces,3,true,true,true,8,103,13,4
+9110827,9110827,Event Venues,Professional Services > Venues > Event Venues,3,true,true,true,11,103,14,4
+9110828,9110828,Party Halls,Professional Services > Venues > Party Halls,3,true,true,true,8,102,15,4
+9110829,9110829,Party Rooms,Professional Services > Venues > Party Rooms,3,true,true,true,8,103,15,4
+9110830,9110830,Party Spaces,Professional Services > Venues > Party Spaces,3,true,true,true,8,103,14,4
+9110831,9110831,Party Venues,Professional Services > Venues > Party Venues,3,true,true,true,10,103,14,4
+10597341,,Corporate Event Venues,Professional Services > Venues > Corporate Event Venues,3,true,true,true,21,131,12,4
+10597342,,Conference & Meeting Rooms,Professional Services > Venues > Conference & Meeting Rooms,3,true,true,true,18,130,12,4
+3054394,3054394,Recruiting,Professional Services > Recruiting,2,false,false,true,0,0,0,0
+2162257,250,Employment Agencies,Professional Services > Recruiting > Employment Agencies,3,true,true,true,91,127,5,4
+2162259,1461,Executive Recruiters,Professional Services > Recruiting > Executive Recruiters,3,true,true,true,17,115,7,4
+2162494,1618,Nursing Employment Agencies,Professional Services > Recruiting > Nursing Employment Agencies,3,true,true,true,29,103,7,4
+2163015,1104,Career Counseling,Professional Services > Recruiting > Career Counseling,3,true,true,true,27,120,8,4
+2284738,2713,Executive Employment Agencies,Professional Services > Recruiting > Executive Employment Agencies,3,true,true,true,17,117,8,4
+2284739,2714,Temporary Employment Agencies,Professional Services > Recruiting > Temporary Employment Agencies,3,true,true,true,57,110,5,4
+2640772,2640772,Medical Recruiters,Professional Services > Recruiting > Medical Recruiters,3,true,true,true,90,101,8,4
+2855410,2855410,Medical Employment Services,Professional Services > Recruiting > Medical Employment Services,3,true,true,true,17,115,5,4
+5942420,5942420,Computer Numerical Control (CNC) Jobs,Professional Services > Recruiting > Computer Numerical Control (CNC) Jobs,3,true,true,true,27,108,8,4
+3057840,3057840,HR Services,Professional Services > HR Services,2,false,false,true,0,0,0,0
+2161666,27,Background Check Services,Professional Services > HR Services > Background Check Services,3,true,true,true,56,108,8,4
+2161701,1145,HR Management & Development,Professional Services > HR Services > HR Management & Development,3,true,true,true,22,102,8,4
+2161715,54,Payroll Services,Professional Services > HR Services > Payroll Services,3,true,true,true,42,99,5,4
+2161716,55,Pension & Benefit Services,Professional Services > HR Services > Pension & Benefit Services,3,true,true,true,29,96,7,4
+3837975,3837975,Labor Law Compliance Advisors,Professional Services > HR Services > Labor Law Compliance Advisors,3,true,true,true,6,119,7,4
+3057841,3057841,Office Services,Professional Services > Office Services,2,false,false,true,0,0,0,0
+2161693,46,Data Processing Services,Professional Services > Office Services > Data Processing Services,3,true,true,true,15,104,6,4
+2161696,49,File Storage,Professional Services > Office Services > File Storage,3,true,true,true,10,100,7,4
+2920918,2920918,Document Shredding,Professional Services > Office Services > Document Shredding,3,true,true,true,50,97,6,4
+8238810,8238810,Answering Services,Professional Services > Office Services > Answering Services,3,true,true,true,11,104,7,4
+8239886,8239886,24-Hour Answering Service,Professional Services > Office Services > 24-Hour Answering Service,3,true,true,true,6,110,8,4
+8239899,8239899,Voice Messaging Services,Professional Services > Office Services > Voice Messaging Services,3,true,true,true,5,112,7,4
+3057842,3057842,Billing Services,Professional Services > Billing Services,2,false,false,true,0,0,0,0
+2161667,28,Billing Services - General,Professional Services > Billing Services > Billing Services - General,3,true,true,true,21,106,8,4
+2161692,45,Credit Check & Collection Agencies,Professional Services > Billing Services > Credit Check & Collection Agencies,3,true,true,true,39,102,6,4
+3390923,3390923,Business Coaching,Professional Services > Business Coaching,2,true,true,true,34,109,8,4
+3794386,3794386,Recording Studios,Professional Services > Recording Studios,2,true,true,true,50,141,5,4
+3949947,3949947,Ice Dam Prevention Services,Professional Services > Ice Dam Prevention Services,2,true,true,true,6,143,6,4
+4255357,4255357,"Professional Services, Custom Categories","Professional Services > Professional Services, Custom Categories",2,false,false,true,0,0,0,0
+4255760,4255760,"Professional Services, Merchant Brand Category 001","Professional Services > Professional Services, Custom Categories > Professional Services, Merchant Brand Category 001",3,true,true,true,0,0,0,0
+4255761,4255761,"Professional Services, Merchant Brand Category 002","Professional Services > Professional Services, Custom Categories > Professional Services, Merchant Brand Category 002",3,true,true,true,0,0,0,0
+4255762,4255762,"Professional Services, Merchant Brand Category 003","Professional Services > Professional Services, Custom Categories > Professional Services, Merchant Brand Category 003",3,true,true,true,0,0,0,0
+4255763,4255763,"Professional Services, Merchant Brand Category 004","Professional Services > Professional Services, Custom Categories > Professional Services, Merchant Brand Category 004",3,true,true,true,0,0,0,0
+4255764,4255764,"Professional Services, Merchant Brand Category 005","Professional Services > Professional Services, Custom Categories > Professional Services, Merchant Brand Category 005",3,true,true,true,0,0,0,0
+4255765,4255765,"Professional Services, Merchant Competitor Category 001","Professional Services > Professional Services, Custom Categories > Professional Services, Merchant Competitor Category 001",3,true,true,true,0,0,0,0
+4255766,4255766,"Professional Services, Merchant Competitor Category 002","Professional Services > Professional Services, Custom Categories > Professional Services, Merchant Competitor Category 002",3,true,true,true,0,0,0,0
+4255767,4255767,"Professional Services, Merchant Competitor Category 003","Professional Services > Professional Services, Custom Categories > Professional Services, Merchant Competitor Category 003",3,true,true,true,0,0,0,0
+4255768,4255768,"Professional Services, Merchant Competitor Category 004","Professional Services > Professional Services, Custom Categories > Professional Services, Merchant Competitor Category 004",3,true,true,true,0,0,0,0
+4255769,4255769,"Professional Services, Merchant Competitor Category 005","Professional Services > Professional Services, Custom Categories > Professional Services, Merchant Competitor Category 005",3,true,true,true,0,0,0,0
+4255770,4255770,"Professional Services, Merchant Specific Category 001","Professional Services > Professional Services, Custom Categories > Professional Services, Merchant Specific Category 001",3,true,true,true,0,0,0,0
+4255771,4255771,"Professional Services, Merchant Specific Category 002","Professional Services > Professional Services, Custom Categories > Professional Services, Merchant Specific Category 002",3,true,true,true,0,0,0,0
+4255772,4255772,"Professional Services, Merchant Specific Category 003","Professional Services > Professional Services, Custom Categories > Professional Services, Merchant Specific Category 003",3,true,true,true,0,0,0,0
+4255773,4255773,"Professional Services, Merchant Specific Category 004","Professional Services > Professional Services, Custom Categories > Professional Services, Merchant Specific Category 004",3,true,true,true,0,0,0,0
+4255774,4255774,"Professional Services, Merchant Specific Category 005","Professional Services > Professional Services, Custom Categories > Professional Services, Merchant Specific Category 005",3,true,true,true,0,0,0,0
+5182518,5182518,Security Services,Professional Services > Security Services,2,false,false,true,0,0,0,0
+2161671,29,Commercial Security Services,Professional Services > Security Services > Commercial Security Services,3,true,true,true,20,102,8,4
+5182519,5182519,Bodyguard Services,Professional Services > Security Services > Bodyguard Services,3,true,true,true,11,214,12,3
+5185172,5185172,Security Consultants,Professional Services > Security Services > Security Consultants,3,true,true,true,4,212,5,2
+9106630,9106630,Armed Security Services,Professional Services > Security Services > Armed Security Services,3,true,true,true,6,211,12,4
+9106632,9106632,Executive Security Services,Professional Services > Security Services > Executive Security Services,3,true,true,true,4,210,12,4
+9106633,9106633,Home Security Services,Professional Services > Security Services > Home Security Services,3,true,true,true,5,211,12,4
+9106634,9106634,Residential Security Services,Professional Services > Security Services > Residential Security Services,3,true,true,true,6,211,12,4
+9106635,9106635,Security Patrol Services,Professional Services > Security Services > Security Patrol Services,3,true,true,true,3,210,12,4
+9106642,9106642,Building Security Services,Professional Services > Security Services > Building Security Services,3,true,true,true,5,130,13,4
+9106643,9106643,Security Guard Services,Professional Services > Security Services > Security Guard Services,3,true,true,true,8,130,13,4
+9106644,9106644,Security Services - General,Professional Services > Security Services > Security Services - General,3,true,true,true,5,132,12,4
+9106645,9106645,Security Agencies,Professional Services > Security Services > Security Agencies,3,true,true,true,5,210,12,4
+6584414,6584414,Elderly Care Services,Professional Services > Elderly Care Services,2,false,false,true,0,0,0,0
+6584416,6584416,Elderly Private Duty Care,Professional Services > Elderly Care Services > Elderly Private Duty Care,3,true,true,true,7,103,8,4
+9106593,9106593,Senior Companion Care,Professional Services > Elderly Care Services > Senior Companion Care,3,true,true,true,16,132,11,4
+9106594,9106594,Senior Assistance Services,Professional Services > Elderly Care Services > Senior Assistance Services,3,true,true,true,11,161,12,4
+9212057,9212057,Elderly Assistance Services,Professional Services > Elderly Care Services > Elderly Assistance Services,3,true,true,true,6,161,12,4
+9212068,9212068,In-Home Senior Assistance Services,Professional Services > Elderly Care Services > In-Home Senior Assistance Services,3,true,true,true,13,161,12,4
+6655311,6655311,Tattoo Removal,Professional Services > Tattoo Removal,2,false,false,true,0,0,0,0
+2162873,2463,Tattoo Removal - General,Professional Services > Tattoo Removal > Tattoo Removal - General,3,true,true,true,9,112,10,4
+6628356,6628356,Laser Tattoo Removal,Professional Services > Tattoo Removal > Laser Tattoo Removal,3,true,true,true,5,132,7,4
+6655360,6655360,Non-Laser Tattoo Removal,Professional Services > Tattoo Removal > Non-Laser Tattoo Removal,3,true,true,true,4,134,6,4
+6865686,6865686,Wedding Services,Professional Services > Wedding Services,2,false,false,true,0,0,0,0
+2162997,1879,Wedding Tent Rentals,Professional Services > Wedding Services > Wedding Tent Rentals,3,true,true,true,10,107,8,4
+2163004,560,Wedding Ministers,Professional Services > Wedding Services > Wedding Ministers,3,true,true,true,18,115,12,4
+2163005,561,Wedding Planners,Professional Services > Wedding Services > Wedding Planners,3,true,true,true,30,120,10,4
+2163007,563,Wedding Invitations,Professional Services > Wedding Services > Wedding Invitations,3,true,true,true,12,97,10,4
+2284825,2800,Wedding Services - General,Professional Services > Wedding Services > Wedding Services - General,3,true,true,true,16,100,11,4
+2284826,2801,Wedding Supplies,Professional Services > Wedding Services > Wedding Supplies,3,true,true,true,11,101,12,4
+6995765,6995765,Psychic Services,Professional Services > Psychic Services,2,false,false,true,0,0,0,0
+6995848,6995848,Psychics,Professional Services > Psychic Services > Psychics,3,true,true,true,25,133,12,4
+7007713,7007713,Mediums,Professional Services > Psychic Services > Mediums,3,true,true,true,14,188,12,4
+10863532,,Chakra Balancing & Aura Cleansing,Professional Services > Psychic Services > Chakra Balancing & Aura Cleansing,3,true,true,true,22,133,12,4
+6995854,6995854,Tailors,Professional Services > Tailors,2,false,false,true,0,0,0,0
+2163086,608,Tailors - General,Professional Services > Tailors > Tailors - General,3,true,true,true,7,113,8,4
+7007712,7007712,Clothing Repairs & Alterations,Professional Services > Tailors > Clothing Repairs & Alterations,3,true,true,true,8,109,7,4
+7007747,7007747,Men's Tailors,Professional Services > Tailors > Men's Tailors,3,true,true,true,10,117,8,4
+8262416,8262416,Dating & Personals,Professional Services > Dating & Personals,2,false,false,true,0,0,0,0
+8327516,8327516,"Dating & Personals, Custom Categories","Professional Services > Dating & Personals > Dating & Personals, Custom Categories",3,false,true,true,0,0,0,0
+8327563,8327563,"Dating & Personals, Merchant Brand Category 001","Professional Services > Dating & Personals > Dating & Personals, Custom Categories > Dating & Personals, Merchant Brand Category 001",4,true,true,true,0,0,0,0
+8327564,8327564,"Dating & Personals, Merchant Brand Category 002","Professional Services > Dating & Personals > Dating & Personals, Custom Categories > Dating & Personals, Merchant Brand Category 002",4,true,true,true,0,0,0,0
+8327566,8327566,"Dating & Personals, Merchant Brand Category 003","Professional Services > Dating & Personals > Dating & Personals, Custom Categories > Dating & Personals, Merchant Brand Category 003",4,true,true,true,0,0,0,0
+8327567,8327567,"Dating & Personals, Merchant Brand Category 004","Professional Services > Dating & Personals > Dating & Personals, Custom Categories > Dating & Personals, Merchant Brand Category 004",4,true,true,true,0,0,0,0
+8327568,8327568,"Dating & Personals, Merchant Brand Category 005","Professional Services > Dating & Personals > Dating & Personals, Custom Categories > Dating & Personals, Merchant Brand Category 005",4,true,true,true,0,0,0,0
+8327569,8327569,"Dating & Personals, Merchant Competitor Category 001","Professional Services > Dating & Personals > Dating & Personals, Custom Categories > Dating & Personals, Merchant Competitor Category 001",4,true,true,true,0,0,0,0
+8327570,8327570,"Dating & Personals, Merchant Competitor Category 002","Professional Services > Dating & Personals > Dating & Personals, Custom Categories > Dating & Personals, Merchant Competitor Category 002",4,true,true,true,0,0,0,0
+8327571,8327571,"Dating & Personals, Merchant Competitor Category 003","Professional Services > Dating & Personals > Dating & Personals, Custom Categories > Dating & Personals, Merchant Competitor Category 003",4,true,true,true,0,0,0,0
+8327572,8327572,"Dating & Personals, Merchant Competitor Category 004","Professional Services > Dating & Personals > Dating & Personals, Custom Categories > Dating & Personals, Merchant Competitor Category 004",4,true,true,true,0,0,0,0
+8327573,8327573,"Dating & Personals, Merchant Competitor Category 005","Professional Services > Dating & Personals > Dating & Personals, Custom Categories > Dating & Personals, Merchant Competitor Category 005",4,true,true,true,0,0,0,0
+8327574,8327574,"Dating & Personals, Merchant Specific Category 001","Professional Services > Dating & Personals > Dating & Personals, Custom Categories > Dating & Personals, Merchant Specific Category 001",4,true,true,true,0,0,0,0
+8327575,8327575,"Dating & Personals, Merchant Specific Category 002","Professional Services > Dating & Personals > Dating & Personals, Custom Categories > Dating & Personals, Merchant Specific Category 002",4,true,true,true,0,0,0,0
+8327576,8327576,"Dating & Personals, Merchant Specific Category 003","Professional Services > Dating & Personals > Dating & Personals, Custom Categories > Dating & Personals, Merchant Specific Category 003",4,true,true,true,0,0,0,0
+8327577,8327577,"Dating & Personals, Merchant Specific Category 004","Professional Services > Dating & Personals > Dating & Personals, Custom Categories > Dating & Personals, Merchant Specific Category 004",4,true,true,true,0,0,0,0
+8327578,8327578,"Dating & Personals, Merchant Specific Category 005","Professional Services > Dating & Personals > Dating & Personals, Custom Categories > Dating & Personals, Merchant Specific Category 005",4,true,true,true,0,0,0,0
+8308072,8308072,Adoption Agencies,Professional Services > Adoption Agencies,2,false,false,true,0,0,0,0
+2161774,85,Adoption Agencies - General,Professional Services > Adoption Agencies > Adoption Agencies - General,3,true,true,true,9,121,7,4
+8337171,8337171,Baby Adoptions,Professional Services > Adoption Agencies > Baby Adoptions,3,true,true,true,7,121,7,4
+8365540,8365540,Foster Care Agencies,Professional Services > Adoption Agencies > Foster Care Agencies,3,true,true,true,6,121,4,4
+8327967,8327967,Legal Translation Services,Professional Services > Legal Translation Services,2,true,true,true,9,117,8,4
+8966587,8966587,Legal Aid,Professional Services > Legal Aid,2,false,false,true,0,0,0,0
+8966594,8966594,Legal Aid - General,Professional Services > Legal Aid > Legal Aid - General,3,true,true,true,11,89,8,4
+8966595,8966595,Legal Aid For Children,Professional Services > Legal Aid > Legal Aid For Children,3,true,true,true,10,91,12,4
+8966596,8966596,Legal Aid For Divorce,Professional Services > Legal Aid > Legal Aid For Divorce,3,true,true,true,6,89,12,4
+8966597,8966597,Legal Aid For Domestic Violence,Professional Services > Legal Aid > Legal Aid For Domestic Violence,3,true,true,true,11,91,12,4
+8966608,8966608,Family Legal Aid,Professional Services > Legal Aid > Family Legal Aid,3,true,true,true,6,91,12,4
+8966609,8966609,Immigration Legal Aid,Professional Services > Legal Aid > Immigration Legal Aid,3,true,true,true,11,89,12,4
+8966611,8966611,Senior Legal Aid,Professional Services > Legal Aid > Senior Legal Aid,3,true,true,true,12,91,12,4
+8966612,8966612,Low Income Legal Aid,Professional Services > Legal Aid > Low Income Legal Aid,3,true,true,true,14,89,12,4
+8969627,8969627,Legal Aid For Abused Women,Professional Services > Legal Aid > Legal Aid For Abused Women,3,true,true,true,6,88,12,4
+8969628,8969628,Legal Aid For Child Custody,Professional Services > Legal Aid > Legal Aid For Child Custody,3,true,true,true,5,90,10,4
+8970584,8970584,Affordable Legal Aid,Professional Services > Legal Aid > Affordable Legal Aid,3,true,true,true,5,89,12,4
+8970585,8970585,Cheap Legal Aid,Professional Services > Legal Aid > Cheap Legal Aid,3,true,true,true,5,90,12,4
+9048934,9048934,Biohazard & Trauma Cleanup,Professional Services > Biohazard & Trauma Cleanup,2,false,false,true,0,0,0,0
+9048935,9048935,Biohazard Cleanup,Professional Services > Biohazard & Trauma Cleanup > Biohazard Cleanup,3,true,true,true,11,115,15,4
+9048936,9048936,Crime Scene Cleanup,Professional Services > Biohazard & Trauma Cleanup > Crime Scene Cleanup,3,true,true,true,9,116,12,4
+9048937,9048937,Death Cleanup,Professional Services > Biohazard & Trauma Cleanup > Death Cleanup,3,true,true,true,10,64,15,4
+9048938,9048938,Forensic Cleanup,Professional Services > Biohazard & Trauma Cleanup > Forensic Cleanup,3,true,true,true,7,125,15,4
+9048939,9048939,Hoarding Cleanup Services,Professional Services > Biohazard & Trauma Cleanup > Hoarding Cleanup Services,3,true,true,true,12,87,12,4
+9048940,9048940,Trauma Cleanup,Professional Services > Biohazard & Trauma Cleanup > Trauma Cleanup,3,true,true,true,5,116,15,4
+9578048,,Aviation Services,Professional Services > Aviation Services,2,false,false,true,0,0,0,0
+3153779,3153779,Aviation Services - General,Professional Services > Aviation Services > Aviation Services - General,3,true,true,true,8,92,12,4
+9578049,,Aviation Consulting,Professional Services > Aviation Services > Aviation Consulting,3,true,true,true,10,64,11,4
+9578050,,Aviation Maintenance,Professional Services > Aviation Services > Aviation Maintenance,3,true,true,true,12,95,11,4
+9635965,,Reimbursements For Remote Workers,Professional Services > Reimbursements For Remote Workers,2,false,false,true,0,0,0,0
+9635967,,Cell Phone Reimbursements,Professional Services > Reimbursements For Remote Workers > Cell Phone Reimbursements,3,true,true,true,12,131,12,4
+9635968,,Co-Working Space Stipend,Professional Services > Reimbursements For Remote Workers > Co-Working Space Stipend,3,true,true,true,4,134,12,4
+9635969,,Dependent Care Reimbursements,Professional Services > Reimbursements For Remote Workers > Dependent Care Reimbursements,3,true,true,true,8,134,12,4
+9737322,,Cleaning Services,Professional Services > Cleaning Services,2,false,false,true,0,0,0,0
+2161742,65,Window Cleaning Services,Professional Services > Cleaning Services > Window Cleaning Services,3,false,false,true,0,0,0,0
+2161743,66,Commercial Window Cleaning,Professional Services > Cleaning Services > Window Cleaning Services > Commercial Window Cleaning,4,true,true,true,21,139,7,4
+2161744,67,High-Rise Window Cleaning,Professional Services > Cleaning Services > Window Cleaning Services > High-Rise Window Cleaning,4,true,true,true,14,134,5,4
+2161745,68,Residential Window Cleaning,Professional Services > Cleaning Services > Window Cleaning Services > Residential Window Cleaning,4,true,true,true,22,150,6,4
+2284674,2650,Window Cleaning - General,Professional Services > Cleaning Services > Window Cleaning Services > Window Cleaning - General,4,true,true,true,18,100,8,4
+2163035,591,Residential Cleaning Services,Professional Services > Cleaning Services > Residential Cleaning Services,3,false,false,true,0,0,0,0
+2163036,592,Maid Services,Professional Services > Cleaning Services > Residential Cleaning Services > Maid Services,4,true,true,true,32,102,10,4
+2284831,2807,House Cleaning Services - General,Professional Services > Cleaning Services > Residential Cleaning Services > House Cleaning Services - General,4,true,true,true,25,107,7,4
+6988933,6988933,Housekeepers,Professional Services > Cleaning Services > Residential Cleaning Services > Housekeepers,4,true,true,true,12,103,8,4
+8981741,8981741,Affordable House Cleaning Services,Professional Services > Cleaning Services > Residential Cleaning Services > Affordable House Cleaning Services,4,true,true,true,6,91,11,4
+8981742,8981742,Cheap House Cleaning Services,Professional Services > Cleaning Services > Residential Cleaning Services > Cheap House Cleaning Services,4,true,true,true,5,90,12,4
+8981743,8981743,Domestic Helpers,Professional Services > Cleaning Services > Residential Cleaning Services > Domestic Helpers,4,true,true,true,8,103,14,4
+8981744,8981744,Housekeepers Wanted,Professional Services > Cleaning Services > Residential Cleaning Services > Housekeepers Wanted,4,true,true,true,8,95,12,4
+8981746,8981746,Same Day House Cleaning Services,Professional Services > Cleaning Services > Residential Cleaning Services > Same Day House Cleaning Services,4,true,true,true,6,89,11,4
+9265827,9265827,Commercial Cleaning Services,Professional Services > Cleaning Services > Commercial Cleaning Services,3,false,false,true,0,0,0,0
+9265840,9265840,Commercial Office Cleaning Services,Professional Services > Cleaning Services > Commercial Cleaning Services > Commercial Office Cleaning Services,4,true,true,true,9,154,11,4
+9265841,9265841,Medical Office Cleaning Services,Professional Services > Cleaning Services > Commercial Cleaning Services > Medical Office Cleaning Services,4,true,true,true,17,157,12,4
+9265843,9265843,Commercial Cleaning Services - General,Professional Services > Cleaning Services > Commercial Cleaning Services > Commercial Cleaning Services - General,4,true,true,true,15,123,8,4
+9265844,9265844,Office Cleaning Services,Professional Services > Cleaning Services > Commercial Cleaning Services > Office Cleaning Services,4,true,true,true,15,124,7,4
+9660682,,Antimicrobial Cleaning Services,Professional Services > Cleaning Services > Commercial Cleaning Services > Antimicrobial Cleaning Services,4,true,true,true,7,126,9,4
+9835311,,Construction Cleaning Services,Professional Services > Cleaning Services > Construction Cleaning Services,3,true,true,true,17,84,12,4
+9803353,,Engraving Services,Professional Services > Engraving Services,2,false,false,true,0,0,0,0
+2161695,48,Award & Trophy Engraving,Professional Services > Engraving Services > Award & Trophy Engraving,3,true,true,true,23,127,11,4
+6112344,6112344,Glass Engraving,Professional Services > Engraving Services > Glass Engraving,3,true,true,true,13,103,13,4
+9803355,,Glass Etching,Professional Services > Engraving Services > Glass Etching,3,true,true,true,9,104,14,4
+9803368,,Laser Engraving,Professional Services > Engraving Services > Laser Engraving,3,true,true,true,14,151,11,4
+9803369,,Engraving Services - General,Professional Services > Engraving Services > Engraving Services - General,3,true,true,true,15,159,11,4
+9803370,,Metal Engraving,Professional Services > Engraving Services > Metal Engraving,3,true,true,true,8,146,5,4
+10327153,,Snow Removal & Ice Control,Professional Services > Snow Removal & Ice Control,2,false,false,true,0,0,0,0
+10325129,,Snow Removal Services,Professional Services > Snow Removal & Ice Control > Snow Removal Services,3,true,true,true,24,100,12,4
+10327155,,De-Icing Services,Professional Services > Snow Removal & Ice Control > De-Icing Services,3,true,true,true,8,108,12,4
+10327157,,De-Icing Supplies & Delivery,Professional Services > Snow Removal & Ice Control > De-Icing Supplies & Delivery,3,true,true,true,22,118,12,4
+10327158,,Residential Snow Removal Services,Professional Services > Snow Removal & Ice Control > Residential Snow Removal Services,3,true,true,true,16,105,11,4
+10327159,,Commercial Snow Removal Services,Professional Services > Snow Removal & Ice Control > Commercial Snow Removal Services,3,true,true,true,12,100,11,4

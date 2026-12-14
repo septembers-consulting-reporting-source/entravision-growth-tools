@@ -1,0 +1,524 @@
+﻿category_id,category_name,asset_type,position,text,characters
+2161778,Community Centers,Headline,1,"Activities, Exhibits And More",29
+2161778,Community Centers,Headline,2,Check Our Schedule,18
+2161778,Community Centers,Headline,3,Community Activities,20
+2161778,Community Centers,Headline,4,Community Center,16
+2161778,Community Centers,Headline,5,Community Recreational Center,29
+2161778,Community Centers,Headline,6,Contact Us For Details,22
+2161778,Community Centers,Headline,7,Engaging Community Center,25
+2161778,Community Centers,Headline,8,Friendly & Attentive Service,28
+2161778,Community Centers,Headline,9,Fun And Interesting Activities,30
+2161778,Community Centers,Headline,10,Join Our Community,18
+2161778,Community Centers,Headline,11,Professional & Expert Service,29
+2161778,Community Centers,Headline,12,Programs For All Ages,21
+2161778,Community Centers,Description,1,Join Our Community Center Events. Check Our Membership Benefits.,64
+2161778,Community Centers,Description,2,Fun And Local Community Center. Check Our Season Schedule & Join.,65
+2161778,Community Centers,Description,3,Amazing Community Education Center For Children And Adults. Check Our Schedule!,79
+2161778,Community Centers,Description,4,Modern Community Recreation Center With Fun And Interesting Activities. Come By!,80
+2161780,Crisis Management & Hotlines,Headline,1,Commitment And Expertise,24
+2161780,Crisis Management & Hotlines,Headline,2,Crisis Hotline,14
+2161780,Crisis Management & Hotlines,Headline,3,Crisis Management Hotline,25
+2161780,Crisis Management & Hotlines,Headline,4,Crisis Management Services,26
+2161780,Crisis Management & Hotlines,Headline,5,Customized Service,18
+2161780,Crisis Management & Hotlines,Headline,6,Emergency And Other Situations,30
+2161780,Crisis Management & Hotlines,Headline,7,Emergency Crisis Management,27
+2161780,Crisis Management & Hotlines,Headline,8,Experienced & Friendly Team,27
+2161780,Crisis Management & Hotlines,Headline,9,Outstanding Customer Service,28
+2161780,Crisis Management & Hotlines,Headline,10,Processes & Solutions In Place,30
+2161780,Crisis Management & Hotlines,Headline,11,Professional & Expert Service,29
+2161780,Crisis Management & Hotlines,Headline,12,Specialists You Can Rely On,27
+2161780,Crisis Management & Hotlines,Description,1,Crisis Hotline For Home And Work. Confidential Support. Call Today.,67
+2161780,Crisis Management & Hotlines,Description,2,Confidential Crisis Management. Call Our Hotline For Help Today.,64
+2161780,Crisis Management & Hotlines,Description,3,Highly Trained Community Crisis Management For Those Unexpected Events. Call!,77
+2161780,Crisis Management & Hotlines,Description,4,Well Organized Crisis Management Pros With Experience. Contact Our Hotline!,75
+2161781,Disabled Services,Headline,1,Commitment And Expertise,24
+2161781,Disabled Services,Headline,2,Customized Service,18
+2161781,Disabled Services,Headline,3,Disability Community Services,29
+2161781,Disabled Services,Headline,4,Disability Service Center,25
+2161781,Disabled Services,Headline,5,Disabled Services,17
+2161781,Disabled Services,Headline,6,Experienced & Friendly Team,27
+2161781,Disabled Services,Headline,7,Expert & Reliable Services,26
+2161781,Disabled Services,Headline,8,Great Disability Organization,29
+2161781,Disabled Services,Headline,9,Knowledgeable And Informative,29
+2161781,Disabled Services,Headline,10,Outstanding Customer Service,28
+2161781,Disabled Services,Headline,11,Physical And Mental Challenges,30
+2161781,Disabled Services,Headline,12,Professional & Expert Service,29
+2161781,Disabled Services,Description,1,A Wide Range Of Services To People With Disabilities. Call Us Now!,66
+2161781,Disabled Services,Description,2,"First Class Home Care, Nursing & Support For The Disabled. Call Now!",68
+2161781,Disabled Services,Description,3,Supportive Children And Adult Disability Services By Trained Staff. Come By!,76
+2161781,Disabled Services,Description,4,Helpful Resources And Support At This Local Disability Center. Reach Out To Us Soon!,84
+2161786,Homeless Shelters & Services,Headline,1,Commitment And Expertise,24
+2161786,Homeless Shelters & Services,Headline,2,Customized Service,18
+2161786,Homeless Shelters & Services,Headline,3,Experienced & Friendly Team,27
+2161786,Homeless Shelters & Services,Headline,4,Expert & Reliable Services,26
+2161786,Homeless Shelters & Services,Headline,5,Homeless Assistance Agency,26
+2161786,Homeless Shelters & Services,Headline,6,Homeless Services,17
+2161786,Homeless Shelters & Services,Headline,7,Homeless Shelter,16
+2161786,Homeless Shelters & Services,Headline,8,"Meals, Beds And Services",24
+2161786,Homeless Shelters & Services,Headline,9,Outstanding Customer Service,28
+2161786,Homeless Shelters & Services,Headline,10,Professional & Quick Services,29
+2161786,Homeless Shelters & Services,Headline,11,Safe And Comfortable,20
+2161786,Homeless Shelters & Services,Headline,12,Solid Homeless Solutions,24
+2161786,Homeless Shelters & Services,Description,1,A Warm Meal And A Welcoming Place For Neighbors Without A Home. All Are Welcome.,80
+2161786,Homeless Shelters & Services,Description,2,Quality Shelters For The Homeless. Contact Us For More Information.,67
+2161786,Homeless Shelters & Services,Description,3,"Safe Homeless Shelter For Children, Families And Individuals. Volunteer Now!",76
+2161786,Homeless Shelters & Services,Description,4,Provides Shelter For The Homeless. Reach Out To Our Offices Today.,66
+2161788,Private Libraries,Headline,1,Books On All Themes,19
+2161788,Private Libraries,Headline,2,Commitment And Expertise,24
+2161788,Private Libraries,Headline,3,Customized Service,18
+2161788,Private Libraries,Headline,4,Experienced & Friendly Team,27
+2161788,Private Libraries,Headline,5,Fiction And Non-Fictional Work,30
+2161788,Private Libraries,Headline,6,Outstanding Customer Service,28
+2161788,Private Libraries,Headline,7,Private Home Library,20
+2161788,Private Libraries,Headline,8,Private Library,15
+2161788,Private Libraries,Headline,9,Private Library Location,24
+2161788,Private Libraries,Headline,10,Professional & Expert Service,29
+2161788,Private Libraries,Headline,11,Professional & Quick Services,29
+2161788,Private Libraries,Description,1,Outstanding Private Library For Academics And Individuals. Broaden Your Mind!,77
+2161788,Private Libraries,Description,2,"Beautiful, Local Private Library. Contact Us For More Information.",66
+2161788,Private Libraries,Description,3,Fantastic Private Library With A Vast Collection. Get Your Membership!,70
+2161788,Private Libraries,Description,4,Beautiful Private Library. Large Selection Of Books. Get In Touch With Us Today!,80
+2161789,Public Libraries,Headline,1,Commitment And Expertise,24
+2161789,Public Libraries,Headline,2,Customized Service,18
+2161789,Public Libraries,Headline,3,Experienced & Friendly Team,27
+2161789,Public Libraries,Headline,4,Offering Variety And Value,26
+2161789,Public Libraries,Headline,5,Outstanding Customer Service,28
+2161789,Public Libraries,Headline,6,Professional & Quick Services,29
+2161789,Public Libraries,Headline,7,Public Library,14
+2161789,Public Libraries,Headline,8,Public Library In Your Area,27
+2161789,Public Libraries,Headline,9,Public Library Near You,23
+2161789,Public Libraries,Headline,10,Welcoming Environment For All,29
+2161789,Public Libraries,Description,1,Public Library With Great Selection Of Books. Call For Information!,67
+2161789,Public Libraries,Description,2,"Beautiful, Local Public Library. Contact Us For More Information.",65
+2161789,Public Libraries,Description,3,Great Free Resources For People Of All Ages. Join Our Public Library Today!,75
+2161789,Public Libraries,Description,4,"Choose From A Huge Collection Of Books, DVDs & More. Visit Your Public Library!",79
+2284680,Libraries - General,Headline,1,Commitment And Expertise,24
+2284680,Libraries - General,Headline,2,Customized Service,18
+2284680,Libraries - General,Headline,3,Experienced & Friendly Team,27
+2284680,Libraries - General,Headline,4,Library In Your Area,20
+2284680,Libraries - General,Headline,5,Library Near You,16
+2284680,Libraries - General,Headline,6,Library Service,15
+2284680,Libraries - General,Headline,7,Local Library,13
+2284680,Libraries - General,Headline,8,Offering Variety And Value,26
+2284680,Libraries - General,Headline,9,Outstanding Customer Service,28
+2284680,Libraries - General,Headline,10,Professional & Expert Service,29
+2284680,Libraries - General,Headline,11,Professional & Quick Services,29
+2284680,Libraries - General,Headline,12,Welcoming Environment For All,29
+2284680,Libraries - General,Description,1,"Choose From Our Amazing Collection Of Books, Magazines, DVDs & More. Join Today!",80
+2284680,Libraries - General,Description,2,Great Free Resources For People Of All Ages. Join Your Local Library Today!,75
+2284680,Libraries - General,Description,3,Borrow Great Books And Magazines From Our Library. Call Us Today!,65
+2284680,Libraries - General,Description,4,Great Collection Of Written And Digital Materials. Call Today!,62
+2161792,Senior Citizen Services,Headline,1,Commitment And Expertise,24
+2161792,Senior Citizen Services,Headline,2,Customized Service,18
+2161792,Senior Citizen Services,Headline,3,Experienced & Friendly Team,27
+2161792,Senior Citizen Services,Headline,4,Friendly & Attentive Service,28
+2161792,Senior Citizen Services,Headline,5,Outstanding Customer Service,28
+2161792,Senior Citizen Services,Headline,6,Reliable And Customer Focused,29
+2161792,Senior Citizen Services,Headline,7,Senior Citizen Care,19
+2161792,Senior Citizen Services,Description,1,Recreational & Educational Programs For Senior Citizens. Call Us Now!,69
+2161792,Senior Citizen Services,Description,2,"Safe, Supportive & Cheerful Place For Senior Citizens. Visit Us Now!",68
+2161792,Senior Citizen Services,Description,3,Professional & Friendly Staff At Our Senior Citizen Care. Schedule An Appointment!,82
+2161792,Senior Citizen Services,Description,4,Senior Citizen Care. Friendly & Caring Staff. Call Today For A Consultation!,76
+2162396,City Halls,Headline,1,A Heart For Locals,18
+2162396,City Halls,Headline,2,City Administration Building,28
+2162396,City Halls,Headline,3,Commitment And Expertise,24
+2162396,City Halls,Headline,4,Customized Service,18
+2162396,City Halls,Headline,5,Experienced & Friendly Team,27
+2162396,City Halls,Headline,6,Fantastic Resources And Info,28
+2162396,City Halls,Headline,7,Local City Hall,15
+2162396,City Halls,Headline,8,Local Town Hall,15
+2162396,City Halls,Headline,9,Outstanding Customer Service,28
+2162396,City Halls,Headline,10,Professional & Expert Service,29
+2162396,City Halls,Headline,11,Specialists You Can Rely On,27
+2162396,City Halls,Headline,12,Town Council House,18
+2162396,City Halls,Description,1,Well Organized City Hall With Superb Service. Rely On Our Knowledgeable Staff!,78
+2162396,City Halls,Description,2,Local City And Town Hall Offices. Call Us For Community Information!,68
+2162396,City Halls,Description,3,Community City & Town Hall Offices. Call Today For More Information!,68
+2162396,City Halls,Description,4,Excellent Service To Our Community Is Our Goal. Ask Your Questions!,67
+2162400,Education Departments,Headline,1,Commitment And Expertise,24
+2162400,Education Departments,Headline,2,Customized Service,18
+2162400,Education Departments,Headline,3,Department Of Education,23
+2162400,Education Departments,Headline,4,Education Affairs Office,24
+2162400,Education Departments,Headline,5,Education Department Center,27
+2162400,Education Departments,Headline,6,Experienced & Friendly Team,27
+2162400,Education Departments,Headline,7,Government Educational Service,30
+2162400,Education Departments,Headline,8,Informative And Helpful,23
+2162400,Education Departments,Headline,9,Knowledgeable And Thorough,26
+2162400,Education Departments,Headline,10,Outstanding Customer Service,28
+2162400,Education Departments,Headline,11,Professional & Quick Services,29
+2162400,Education Departments,Headline,12,Specialists You Can Rely On,27
+2162400,Education Departments,Description,1,Department Of Education Service. Schedule An Appointment Today.,63
+2162400,Education Departments,Description,2,Local Department Of Education. Great Service. Contact Us Today.,63
+2162400,Education Departments,Description,3,Professional Government Educational Service With Accurate Information. Call Us!,79
+2162400,Education Departments,Description,4,Knowledgeable Education Department Office With Friendly Staff. Contact Us Soon!,79
+2162401,Employment Development Departments,Headline,1,Commitment And Expertise,24
+2162401,Employment Development Departments,Headline,2,Customized Service,18
+2162401,Employment Development Departments,Headline,3,EDD In Your Area,16
+2162401,Employment Development Departments,Headline,4,Employment Development,22
+2162401,Employment Development Departments,Headline,5,Experienced & Friendly Team,27
+2162401,Employment Development Departments,Headline,6,Expert & Reliable Services,26
+2162401,Employment Development Departments,Headline,7,Friendly & Helpful Service,26
+2162401,Employment Development Departments,Headline,8,Knowledgeable & Prompt Service,30
+2162401,Employment Development Departments,Headline,9,Outstanding Customer Service,28
+2162401,Employment Development Departments,Headline,10,Professional & Expert Service,29
+2162401,Employment Development Departments,Description,1,All Your Employment Development Resources In One Place. Call For An Appointment!,80
+2162401,Employment Development Departments,Description,2,Wide Variety Of Services For All Employment Needs. Call Us For Expert Advice!,77
+2162401,Employment Development Departments,Description,3,Local Workforce Development Office. Schedule An Appointment Today.,66
+2162401,Employment Development Departments,Description,4,Employment Development Department. Schedule An Appointment Today.,65
+2162403,Government Correctional Facilities,Headline,1,Commitment And Expertise,24
+2162403,Government Correctional Facilities,Headline,2,Correctional Facilities,23
+2162403,Government Correctional Facilities,Headline,3,Correctional Facility,21
+2162403,Government Correctional Facilities,Headline,4,Customized Service,18
+2162403,Government Correctional Facilities,Headline,5,Experienced & Friendly Team,27
+2162403,Government Correctional Facilities,Headline,6,Govt Correctional Facility,26
+2162403,Government Correctional Facilities,Headline,7,Modern Correctional Prison,26
+2162403,Government Correctional Facilities,Headline,8,Outstanding Customer Service,28
+2162403,Government Correctional Facilities,Headline,9,Professional & Expert Service,29
+2162403,Government Correctional Facilities,Headline,10,Specialists You Can Rely On,27
+2162403,Government Correctional Facilities,Headline,11,State And Federal Centers,25
+2162403,Government Correctional Facilities,Headline,12,Well Guarded And Protected,26
+2162403,Government Correctional Facilities,Description,1,"Government Correctional Facilities See Hours, Location & Contact Info.",70
+2162403,Government Correctional Facilities,Description,2,Government Correctional Facility. Contact Us For Services & Hours!,66
+2162403,Government Correctional Facilities,Description,3,State Of The Art Government Correctional Facility. Contact Our Staff!,69
+2162403,Government Correctional Facilities,Description,4,Professionally Run Correctional Department. Call For An Answer To Questions!,76
+2162405,Government Environment & Planning Offices,Headline,1,Commitment And Expertise,24
+2162405,Government Environment & Planning Offices,Headline,2,Customized Service,18
+2162405,Government Environment & Planning Offices,Headline,3,Environment & Planning,22
+2162405,Government Environment & Planning Offices,Headline,4,Experienced & Friendly Team,27
+2162405,Government Environment & Planning Offices,Headline,5,Government Environment Office,29
+2162405,Government Environment & Planning Offices,Headline,6,Government Planning Office,26
+2162405,Government Environment & Planning Offices,Headline,7,Outstanding Customer Service,28
+2162405,Government Environment & Planning Offices,Headline,8,Professional & Expert Service,29
+2162405,Government Environment & Planning Offices,Headline,9,Professional And Dependable,27
+2162405,Government Environment & Planning Offices,Headline,10,Proven Expertise & Reliability,30
+2162405,Government Environment & Planning Offices,Headline,11,Specialists You Can Rely On,27
+2162405,Government Environment & Planning Offices,Description,1,Environmental Planning Offices. Schedule An Appointment Today.,62
+2162405,Government Environment & Planning Offices,Description,2,Government Environmental Planners. Schedule An Appointment Today.,65
+2162405,Government Environment & Planning Offices,Description,3,Your One Stop Information Service For Environment & Planning. Call Us Today!,76
+2162405,Government Environment & Planning Offices,Description,4,"Concerns, Information & Applications For Environment & Planning Issues. Call Us!",80
+2162407,Government Transportation Agencies,Headline,1,Commitment And Expertise,24
+2162407,Government Transportation Agencies,Headline,2,Committed To Getting Results,28
+2162407,Government Transportation Agencies,Headline,3,Customized Service,18
+2162407,Government Transportation Agencies,Headline,4,Experienced & Friendly Team,27
+2162407,Government Transportation Agencies,Headline,5,Government Transport Agency,27
+2162407,Government Transportation Agencies,Headline,6,Outstanding Customer Service,28
+2162407,Government Transportation Agencies,Headline,7,Proven Expertise & Reliability,30
+2162407,Government Transportation Agencies,Headline,8,Transportation Agency,21
+2162407,Government Transportation Agencies,Headline,9,Transportation Office,21
+2162407,Government Transportation Agencies,Headline,10,Unique & Customized Solutions,29
+2162407,Government Transportation Agencies,Headline,11,We Give You Personal Attention,30
+2162407,Government Transportation Agencies,Description,1,Government Transportation Agency Addressing You Concerns & Issues. Call Us!,75
+2162407,Government Transportation Agencies,Description,2,Local Government Agency For All Transportation Matters. Call Us For Inquiries!,78
+2162407,Government Transportation Agencies,Description,3,Government Transportation Office. Schedule An Appointment Today.,64
+2162407,Government Transportation Agencies,Description,4,Transportation Department Office. Schedule An Appointment Today.,64
+2162409,Immigration Offices,Headline,1,Commitment And Expertise,24
+2162409,Immigration Offices,Headline,2,Customized Service,18
+2162409,Immigration Offices,Headline,3,Experienced & Friendly Team,27
+2162409,Immigration Offices,Headline,4,Expert & Reliable Services,26
+2162409,Immigration Offices,Headline,5,Friendly & Efficient Service,28
+2162409,Immigration Offices,Headline,6,Immigration Office,18
+2162409,Immigration Offices,Headline,7,Immigration Office Near You,27
+2162409,Immigration Offices,Headline,8,Local Immigration Office,24
+2162409,Immigration Offices,Headline,9,Outstanding Customer Service,28
+2162409,Immigration Offices,Headline,10,Professional And Knowledgeable,30
+2162409,Immigration Offices,Headline,11,Specialists You Can Rely On,27
+2162409,Immigration Offices,Description,1,Local Immigration Office At Your Service. Call Us For Information.,66
+2162409,Immigration Offices,Description,2,"Immigration Information, Issues, Policies & Applications. Call Our Office Today!",80
+2162409,Immigration Offices,Description,3,Immigration Office Information. Schedule An Appointment Today.,62
+2162409,Immigration Offices,Description,4,Office For Processing Immigration Applications. Call Us For An Appointment!,75
+2162411,Military & National Security Offices,Headline,1,Commitment And Expertise,24
+2162411,Military & National Security Offices,Headline,2,Customized Service,18
+2162411,Military & National Security Offices,Headline,3,Experienced & Friendly Team,27
+2162411,Military & National Security Offices,Headline,4,Government Security Company,27
+2162411,Military & National Security Offices,Headline,5,Military Security Agency,24
+2162411,Military & National Security Offices,Headline,6,Military Security Services,26
+2162411,Military & National Security Offices,Headline,7,National Security Agency,24
+2162411,Military & National Security Offices,Headline,8,Outstanding Customer Service,28
+2162411,Military & National Security Offices,Headline,9,Professional & Expert Service,29
+2162411,Military & National Security Offices,Headline,10,"Protection, Reports And More",28
+2162411,Military & National Security Offices,Headline,11,Specialists You Can Rely On,27
+2162411,Military & National Security Offices,Headline,12,Well Trained Officers,21
+2162411,Military & National Security Offices,Description,1,Military Security Firm For Domestic And Foreign Protection. Hire Our Experts!,77
+2162411,Military & National Security Offices,Description,2,Local Military Security Office. Schedule An Appointment Today.,62
+2162411,Military & National Security Offices,Description,3,Focused Army Security Service With Experienced Agents. Contact Us!,66
+2162411,Military & National Security Offices,Description,4,Local National Security Office. Schedule An Appointment Today.,62
+2162412,Native American Affairs Departments,Headline,1,American Affairs Admin Office,29
+2162412,Native American Affairs Departments,Headline,2,Commitment And Expertise,24
+2162412,Native American Affairs Departments,Headline,3,Customized Service,18
+2162412,Native American Affairs Departments,Headline,4,Experienced & Friendly Team,27
+2162412,Native American Affairs Departments,Headline,5,Helpful And Knowledgeable,25
+2162412,Native American Affairs Departments,Headline,6,Informative And Efficient,25
+2162412,Native American Affairs Departments,Headline,7,Native American Affair Office,29
+2162412,Native American Affairs Departments,Headline,8,Native American Affairs,23
+2162412,Native American Affairs Departments,Headline,9,Outstanding Customer Service,28
+2162412,Native American Affairs Departments,Headline,10,Professional & Expert Service,29
+2162412,Native American Affairs Departments,Description,1,Helpful Native American Affairs Department With Friendly Staff. Call Us!,72
+2162412,Native American Affairs Departments,Description,2,Administration Specialized In Native American Affairs. Contact Us!,66
+2162412,Native American Affairs Departments,Description,3,Native American Affairs Department. Schedule An Appointment Today.,66
+2162412,Native American Affairs Departments,Description,4,Native American Affairs Office. Schedule An Appointment Today.,62
+2162413,Personal & Public Safety Departments,Headline,1,Commitment And Expertise,24
+2162413,Personal & Public Safety Departments,Headline,2,Customized Service,18
+2162413,Personal & Public Safety Departments,Headline,3,Experienced & Friendly Team,27
+2162413,Personal & Public Safety Departments,Headline,4,Outstanding Customer Service,28
+2162413,Personal & Public Safety Departments,Headline,5,Personal Safety Agency,22
+2162413,Personal & Public Safety Departments,Headline,6,Personal Safety Department,26
+2162413,Personal & Public Safety Departments,Headline,7,Professional & Expert Service,29
+2162413,Personal & Public Safety Departments,Headline,8,Public Safety Department,24
+2162413,Personal & Public Safety Departments,Headline,9,Reputable & Well Established,28
+2162413,Personal & Public Safety Departments,Headline,10,Specialists You Can Rely On,27
+2162413,Personal & Public Safety Departments,Description,1,Personal & Public Safety Office. Schedule An Appointment With Us.,65
+2162413,Personal & Public Safety Departments,Description,2,Professional Service For Your Personal Safety Concerns. Call For An Appointment!,80
+2162413,Personal & Public Safety Departments,Description,3,Personal & Public Safety Services. Schedule An Appointment Today.,65
+2162413,Personal & Public Safety Departments,Description,4,Enhancing Public Safety Through Education & Prevention. Contact Us For Advice!,78
+2162416,Public Health Departments,Headline,1,"A Respected, Experienced Team",29
+2162416,Public Health Departments,Headline,2,Commitment And Expertise,24
+2162416,Public Health Departments,Headline,3,Committed To Better Health,26
+2162416,Public Health Departments,Headline,4,Customized Service,18
+2162416,Public Health Departments,Headline,5,Experienced & Friendly Team,27
+2162416,Public Health Departments,Headline,6,Outstanding Customer Service,28
+2162416,Public Health Departments,Headline,7,Professional & Quick Services,29
+2162416,Public Health Departments,Headline,8,Public Health Department,24
+2162416,Public Health Departments,Headline,9,Specialists You Can Rely On,27
+2162416,Public Health Departments,Description,1,Public Health Office Services. Schedule An Appointment Today.,61
+2162416,Public Health Departments,Description,2,Local Department Working Hard To Protect & Improve Health & Well-Being. Call Us!,80
+2162416,Public Health Departments,Description,3,Providing Public Health Programs & Services For The Community. Call Us Today!,77
+2162416,Public Health Departments,Description,4,Local Public Health Department. Schedule An Appointment With Us.,64
+2162418,State Government Offices,Headline,1,Commitment And Expertise,24
+2162418,State Government Offices,Headline,2,Customized Service,18
+2162418,State Government Offices,Headline,3,Experienced & Friendly Team,27
+2162418,State Government Offices,Headline,4,Information And Applications,28
+2162418,State Government Offices,Headline,5,Knowledgeable And Efficient,27
+2162418,State Government Offices,Headline,6,Outstanding Customer Service,28
+2162418,State Government Offices,Headline,7,Professional & Quick Services,29
+2162418,State Government Offices,Headline,8,Specialists You Can Rely On,27
+2162418,State Government Offices,Headline,9,State Government Agency,23
+2162418,State Government Offices,Headline,10,State Government Office,23
+2162418,State Government Offices,Headline,11,State Government Services,25
+2162418,State Government Offices,Description,1,Helpful State Government Office With Knowledgeable Staff. Contact Us!,69
+2162418,State Government Offices,Description,2,State Government Office Services. Schedule An Appointment Today.,64
+2162418,State Government Offices,Description,3,Local State Government Services. Schedule An Appointment With Us.,65
+2162418,State Government Offices,Description,4,Well Organized State Government Agency With Accurate Information. Reach Out To Us!,82
+2162399,Department of Motor Vehicles,Headline,1,Commitment And Expertise,24
+2162399,Department of Motor Vehicles,Headline,2,Customized Service,18
+2162399,Department of Motor Vehicles,Headline,3,DMV Department Offices,22
+2162399,Department of Motor Vehicles,Headline,4,DMV Service,11
+2162399,Department of Motor Vehicles,Headline,5,Efficient And Well Organized,28
+2162399,Department of Motor Vehicles,Headline,6,Experienced & Friendly Team,27
+2162399,Department of Motor Vehicles,Headline,7,Expert & Reliable Services,26
+2162399,Department of Motor Vehicles,Headline,8,Great Customer Service,22
+2162399,Department of Motor Vehicles,Headline,9,Local DMV Service,17
+2162399,Department of Motor Vehicles,Headline,10,Online And In Person Services,29
+2162399,Department of Motor Vehicles,Headline,11,Professional & Quick Services,29
+2162399,Department of Motor Vehicles,Headline,12,State Motor Vehicle Department,30
+2162399,Department of Motor Vehicles,Description,1,Efficient DMV Location With Informative And Motivated Staff. Set An Appointment!,80
+2162399,Department of Motor Vehicles,Description,2,High-Quality Motor Vehicle Service. Schedule An Appointment Today!,66
+2162399,Department of Motor Vehicles,Description,3,Providing Motor Vehicle Services. Schedule An Appointment Today!,64
+2162399,Department of Motor Vehicles,Description,4,"Modern DMV Office For Registration, Driver's License And Other Services. Come!",78
+2162402,Fire Departments,Headline,1,Commitment And Expertise,24
+2162402,Fire Departments,Headline,2,Customized Service,18
+2162402,Fire Departments,Headline,3,Experienced & Friendly Team,27
+2162402,Fire Departments,Headline,4,Fire Department,15
+2162402,Fire Departments,Headline,5,Fire Department Office,22
+2162402,Fire Departments,Headline,6,Highly Trained Fire Fighters,28
+2162402,Fire Departments,Headline,7,Local Residents And Businesses,30
+2162402,Fire Departments,Headline,8,Outstanding Customer Service,28
+2162402,Fire Departments,Headline,9,Professional & Expert Service,29
+2162402,Fire Departments,Headline,10,State Of The Art Fire Station,29
+2162402,Fire Departments,Description,1,Fire Protection. Emergency Service. Contact Us Today For Information.,69
+2162402,Fire Departments,Description,2,Fire Department Emergency Services. Contact Us Today For Information!,69
+2162402,Fire Departments,Description,3,Emergency Assistance For Local Residents And Business. Call Our Fire Dept Now!,78
+2162402,Fire Departments,Description,4,Fire Department On Standby For Prevention And Other Services. Contact Us Now!,77
+2162414,Police Departments,Headline,1,Commitment And Expertise,24
+2162414,Police Departments,Headline,2,Customized Service,18
+2162414,Police Departments,Headline,3,Experienced & Friendly Team,27
+2162414,Police Departments,Headline,4,For Residents And Businesses,28
+2162414,Police Departments,Headline,5,Motivated Police Office,23
+2162414,Police Departments,Headline,6,Outstanding Customer Service,28
+2162414,Police Departments,Headline,7,Police Department,17
+2162414,Police Departments,Headline,8,Prevention And Intervention,27
+2162414,Police Departments,Headline,9,Professional & Expert Service,29
+2162414,Police Departments,Headline,10,Professional & Quick Services,29
+2162414,Police Departments,Headline,11,Professional Police Agency,26
+2162414,Police Departments,Description,1,Official Police Subdivision To Serve And Protect. Call Our Station!,67
+2162414,Police Departments,Description,2,Police Law Enforcement Agency. Protect & Service. Contact Us For More Information.,82
+2162414,Police Departments,Description,3,Police Department With A Care For The Local Community. Contact Us!,66
+2162414,Police Departments,Description,4,Local Law Enforcement Agencies. Schedule An Appointment With Us.,64
+2162415,Post Offices,Headline,1,Commitment And Expertise,24
+2162415,Post Offices,Headline,2,Customized Service,18
+2162415,Post Offices,Headline,3,Experienced & Friendly Team,27
+2162415,Post Offices,Headline,4,General Post Office,19
+2162415,Post Offices,Headline,5,Government Postal Service,25
+2162415,Post Offices,Headline,6,Outstanding Customer Service,28
+2162415,Post Offices,Headline,7,"Packages, Letters And More",26
+2162415,Post Offices,Headline,8,Post Offices,12
+2162415,Post Offices,Headline,9,Professional & Expert Service,29
+2162415,Post Offices,Headline,10,Supplies And Services,21
+2162415,Post Offices,Description,1,Modern Post Office Location With Online And In Person Services. Come On In!,75
+2162415,Post Offices,Description,2,Great Local Post Office Services. Great Rates. Contact Us Today.,64
+2162415,Post Offices,Description,3,Efficient Post Office Location With Motivated Staff. Reach Out To Us Today!,75
+2162415,Post Offices,Description,4,We Offer A Range Of Postal Services. Visit Our Local Office Branch Today.,73
+2162417,Social Services,Headline,1,Commitment And Expertise,24
+2162417,Social Services,Headline,2,Customized Service,18
+2162417,Social Services,Headline,3,Experienced & Friendly Team,27
+2162417,Social Services,Headline,4,"Forms, Applications And More",28
+2162417,Social Services,Headline,5,Friendly & Attentive Service,28
+2162417,Social Services,Headline,6,Knowledgeable And Helpful,25
+2162417,Social Services,Headline,7,Outstanding Customer Service,28
+2162417,Social Services,Headline,8,Reliable And Customer Focused,29
+2162417,Social Services,Headline,9,Social Service Department,25
+2162417,Social Services,Headline,10,Social Services,15
+2162417,Social Services,Headline,11,Social Services Center,22
+2162417,Social Services,Description,1,Informative Social Service Office With Friendly Staff. Set An Appointment Now!,78
+2162417,Social Services,Description,2,Local Social Services Offices. Schedule An Appointment With Us Today.,69
+2162417,Social Services,Description,3,Local Social Services Department. Schedule An Appointment With Us.,66
+2162417,Social Services,Description,4,Online And In-Person Social Service Organization With Accurate Info. Reach Out To Us!,85
+2163088,Animal Shelters,Headline,1,Animal Shelters,15
+2163088,Animal Shelters,Headline,2,Cat And Dog Rescue Shelter,26
+2163088,Animal Shelters,Headline,3,"Cats, Dogs And Other Animals",28
+2163088,Animal Shelters,Headline,4,Customized Solutions,20
+2163088,Animal Shelters,Headline,5,Efficient Pet Rescue Shelter,28
+2163088,Animal Shelters,Headline,6,Highly Qualified Staff,22
+2163088,Animal Shelters,Headline,7,Outstanding Customer Service,28
+2163088,Animal Shelters,Headline,8,Prompt & Reliable Services,26
+2163088,Animal Shelters,Headline,9,Reliable And Customer Focused,29
+2163088,Animal Shelters,Headline,10,Trusted & Dedicated Team,24
+2163088,Animal Shelters,Headline,11,Various Breeds And Ages,23
+2163088,Animal Shelters,Description,1,Quality Animal Shelter Service. Friendly & Caring. Call Us Today!,65
+2163088,Animal Shelters,Description,2,Gentle & Friendly Animal Shelter. Great Service. Contact Us Today.,66
+2163088,Animal Shelters,Description,3,It Can Only Be A Home When Paws Walk On Your Floors. Visit Our Animal Shelter!,78
+2163088,Animal Shelters,Description,4,"Cute Kittens, Puppies And Pets Of All Ages. Fill Out An Adoption Application!",77
+2956128,Food Banks,Headline,1,Amazing Food Bank Program,25
+2956128,Food Banks,Headline,2,Assisting A Community In Need,29
+2956128,Food Banks,Headline,3,Charitable Food Bank Location,29
+2956128,Food Banks,Headline,4,Commitment And Expertise,24
+2956128,Food Banks,Headline,5,Customized Service,18
+2956128,Food Banks,Headline,6,Experienced & Friendly Team,27
+2956128,Food Banks,Headline,7,Food Bank Service,17
+2956128,Food Banks,Headline,8,For Individuals And Families,28
+2956128,Food Banks,Headline,9,Outstanding Customer Service,28
+2956128,Food Banks,Headline,10,Soup Kitchens,13
+2956128,Food Banks,Headline,11,Specialists You Can Rely On,27
+2956128,Food Banks,Description,1,Emergency Food Bank Handout For Communities In Need. Support This Non-Profit!,77
+2956128,Food Banks,Description,2,Well Organized Soup Kitchen For Our Homeless Population. Donate Your Time Soon!,79
+2956128,Food Banks,Description,3,Local Food Bank. Providing Hot Meals For The Needy. Contact Us!,63
+2956128,Food Banks,Description,4,Neighborhood Soup Kitchen. Get A Hot Meal Today. Contact Us Today!,66
+2161776,Business & Labor Organizations,Headline,1,Business & Labor Organization,29
+2161776,Business & Labor Organizations,Headline,2,Business Organization,21
+2161776,Business & Labor Organizations,Headline,3,Commitment And Expertise,24
+2161776,Business & Labor Organizations,Headline,4,Committed To Getting Results,28
+2161776,Business & Labor Organizations,Headline,5,Customized Service,18
+2161776,Business & Labor Organizations,Headline,6,Experienced & Friendly Team,27
+2161776,Business & Labor Organizations,Headline,7,Friendly And Professional,25
+2161776,Business & Labor Organizations,Headline,8,Labor Organization,18
+2161776,Business & Labor Organizations,Headline,9,Local And Knowledgeable,23
+2161776,Business & Labor Organizations,Headline,10,Outstanding Customer Service,28
+2161776,Business & Labor Organizations,Headline,11,Professional & Supportive,25
+2161776,Business & Labor Organizations,Description,1,Discover The Many Benefits Of Our Business & Labor Organization. Call Today!,76
+2161776,Business & Labor Organizations,Description,2,Local Business & Labor Organization Helping Your Business Succeed. Contact Us!,78
+2161776,Business & Labor Organizations,Description,3,Provides Resources For Businesses. Succeed In Your Business Or Career.,70
+2161776,Business & Labor Organizations,Description,4,Business & Labor Organization. Check Our Membership Benefits.,61
+2161777,Chambers of Commerce,Headline,1,Chamber Of Commerce,19
+2161777,Chambers of Commerce,Headline,2,Chamber Of Commerce Near You,28
+2161777,Chambers of Commerce,Headline,3,Commitment And Expertise,24
+2161777,Chambers of Commerce,Headline,4,Customized Service,18
+2161777,Chambers of Commerce,Headline,5,Experienced & Friendly Team,27
+2161777,Chambers of Commerce,Headline,6,Local Chamber Of Commerce,25
+2161777,Chambers of Commerce,Headline,7,Making Communities Better,25
+2161777,Chambers of Commerce,Headline,8,Outstanding Customer Service,28
+2161777,Chambers of Commerce,Headline,9,Professional & Expert Service,29
+2161777,Chambers of Commerce,Headline,10,Specialists You Can Rely On,27
+2161777,Chambers of Commerce,Headline,11,Welcoming Environment For All,29
+2161777,Chambers of Commerce,Description,1,Local Chamber Of Commerce Service. Succeed In Your Business. Call Us!,69
+2161777,Chambers of Commerce,Description,2,Chamber Of Commerce Membership. Call Us For Benefits Information.,65
+2161777,Chambers of Commerce,Description,3,Committed To Improving The Quality Of Life In Your Community. Call Us Today!,76
+2161777,Chambers of Commerce,Description,4,Your Dedicated Resource For Local Businesses. Call To Inquire About Membership!,79
+2161779,Community Clubs & Organizations,Headline,1,Commitment And Expertise,24
+2161779,Community Clubs & Organizations,Headline,2,Community Club,14
+2161779,Community Clubs & Organizations,Headline,3,Community Clubs Near You,24
+2161779,Community Clubs & Organizations,Headline,4,Community Organization,22
+2161779,Community Clubs & Organizations,Headline,5,Customized Service,18
+2161779,Community Clubs & Organizations,Headline,6,Experienced & Friendly Team,27
+2161779,Community Clubs & Organizations,Headline,7,Experts Within Our Field,24
+2161779,Community Clubs & Organizations,Headline,8,Happiness Through Involvement,29
+2161779,Community Clubs & Organizations,Headline,9,Local And Knowledgeable,23
+2161779,Community Clubs & Organizations,Headline,10,Local Community Organizations,29
+2161779,Community Clubs & Organizations,Headline,11,Meet New Like-Minded Friends,28
+2161779,Community Clubs & Organizations,Headline,12,Outstanding Customer Service,28
+2161779,Community Clubs & Organizations,Description,1,Community Club & Organization. Check Our Season Schedule & Join.,64
+2161779,Community Clubs & Organizations,Description,2,Embrace Your Community With A Variety Of Fun Events. Call Our Club To Sign Up!,78
+2161779,Community Clubs & Organizations,Description,3,Join Our Community Club Events. Check Our Membership Benefits.,62
+2161779,Community Clubs & Organizations,Description,4,Activities To Support & Enhance Your Local Community. Call Our Organization!,76
+2161784,Fundraising Organizations,Headline,1,Commitment And Expertise,24
+2161784,Fundraising Organizations,Headline,2,Customized Service,18
+2161784,Fundraising Organizations,Headline,3,Experienced & Friendly Team,27
+2161784,Fundraising Organizations,Headline,4,Experts Within Our Field,24
+2161784,Fundraising Organizations,Headline,5,Fundraising Organization,24
+2161784,Fundraising Organizations,Headline,6,Great Resources For Your Needs,30
+2161784,Fundraising Organizations,Headline,7,Happiness Through Involvement,29
+2161784,Fundraising Organizations,Headline,8,Outstanding Customer Service,28
+2161784,Fundraising Organizations,Headline,9,Professional Fundraisers,24
+2161784,Fundraising Organizations,Headline,10,Reputable & Well Established,28
+2161784,Fundraising Organizations,Description,1,Experienced Fundraising Consultants To Make Your Event A Success. Call Today!,77
+2161784,Fundraising Organizations,Description,2,Raise Funds & Create Awareness For Your Cause With Our Organization. Call Us!,77
+2161784,Fundraising Organizations,Description,3,"Fundraising Is Not Rocket Science, But A Challenge Worth Our Effort!",68
+2161784,Fundraising Organizations,Description,4,Trust Us To Raise Funds For Your Organization. Contact Us Today!,64
+2161785,Historical Societies,Headline,1,Commitment And Expertise,24
+2161785,Historical Societies,Headline,2,Customized Service,18
+2161785,Historical Societies,Headline,3,Experienced & Friendly Team,27
+2161785,Historical Societies,Headline,4,Friendly & Inclusive Community,30
+2161785,Historical Societies,Headline,5,Historical Society,18
+2161785,Historical Societies,Headline,6,Historical Society Memberships,30
+2161785,Historical Societies,Headline,7,Local Historical Society,24
+2161785,Historical Societies,Headline,8,Outstanding Customer Service,28
+2161785,Historical Societies,Headline,9,Professional & Expert Service,29
+2161785,Historical Societies,Headline,10,Professional & Quick Services,29
+2161785,Historical Societies,Headline,11,Welcoming Environment For All,29
+2161785,Historical Societies,Description,1,Historical Society & Organization. Sign Up For A Membership. Call Us.,69
+2161785,Historical Societies,Description,2,Historical Society Membership. Contact Us Now To Check Our Benefits.,68
+2161785,Historical Societies,Description,3,Preserving Our Heritage For Future Generations. Call To Become A Member Today!,78
+2161785,Historical Societies,Description,4,Local Society Dedicated To Preserving Our History. Ask For Membership Today!,76
+2161790,Political Organizations,Headline,1,Commitment And Expertise,24
+2161790,Political Organizations,Headline,2,Customized Service,18
+2161790,Political Organizations,Headline,3,Embracing People Just Like You,30
+2161790,Political Organizations,Headline,4,Experienced & Friendly Team,27
+2161790,Political Organizations,Headline,5,Friendly And Professional,25
+2161790,Political Organizations,Headline,6,Great Resources For Your Needs,30
+2161790,Political Organizations,Headline,7,Local Political Organization,28
+2161790,Political Organizations,Headline,8,Meet New Like-Minded Friends,28
+2161790,Political Organizations,Headline,9,Outstanding Customer Service,28
+2161790,Political Organizations,Headline,10,Political Organization,22
+2161790,Political Organizations,Headline,11,Political Party Organization,28
+2161790,Political Organizations,Description,1,Meet With People Who Share Your Political Interests. Call Us To Join Today!,75
+2161790,Political Organizations,Description,2,Local Political Organizations. Become An Affiliate. Call Us Today.,66
+2161790,Political Organizations,Description,3,Political Organization Services. Contact Us For More Information.,65
+2161790,Political Organizations,Description,4,Become A Member Of Our Informative & Dedicated Political Organization. Call Us!,79
+2161795,Youth Organizations & Centers,Headline,1,A Fun Time For Everyone,23
+2161795,Youth Organizations & Centers,Headline,2,Commitment And Expertise,24
+2161795,Youth Organizations & Centers,Headline,3,Customized Service,18
+2161795,Youth Organizations & Centers,Headline,4,Experienced & Friendly Team,27
+2161795,Youth Organizations & Centers,Headline,5,Experts Within Our Field,24
+2161795,Youth Organizations & Centers,Headline,6,Outstanding Customer Service,28
+2161795,Youth Organizations & Centers,Headline,7,Trusted & Local Expert,22
+2161795,Youth Organizations & Centers,Headline,8,Welcoming Environment For All,29
+2161795,Youth Organizations & Centers,Headline,9,Youth Center,12
+2161795,Youth Organizations & Centers,Headline,10,Youth Center In Your Area,25
+2161795,Youth Organizations & Centers,Headline,11,Youth Organization,18
+2161795,Youth Organizations & Centers,Headline,12,Youth Organization Near You,27
+2161795,Youth Organizations & Centers,Description,1,Join Our Youth Center. Fun Events. Check Our Membership Benefits.,65
+2161795,Youth Organizations & Centers,Description,2,Discover The Enjoyment Of Belonging To An Active Youth Center. Call Us To Join!,79
+2161795,Youth Organizations & Centers,Description,3,Local Youth Center & Organization. Check Our Season Schedule & Join.,68
+2161795,Youth Organizations & Centers,Description,4,Meet Like-Minded Friends & Learn New Activities. Join Our Youth Organization!,77
+3153778,Railroad Services,Headline,1,Commitment And Expertise,24
+3153778,Railroad Services,Headline,2,Construction And Maintenance,28
+3153778,Railroad Services,Headline,3,Customized Service,18
+3153778,Railroad Services,Headline,4,Experienced & Friendly Team,27
+3153778,Railroad Services,Headline,5,Outstanding Customer Service,28
+3153778,Railroad Services,Headline,6,Professional & Expert Service,29
+3153778,Railroad Services,Headline,7,Prompt & Reliable Services,26
+3153778,Railroad Services,Headline,8,Railroad Contractors,20
+3153778,Railroad Services,Headline,9,Railroad Services,17
+3153778,Railroad Services,Headline,10,Thorough Railroad Repairs,25
+3153778,Railroad Services,Description,1,Fast & Reliable Railroad Services. Contact Us Today For An Estimate!,68
+3153778,Railroad Services,Description,2,Professional Railroad Contractors. Great Service. Call For Pricing!,67
+3153778,Railroad Services,Description,3,Railroad Maintenance & Repairs. Fast & Efficient. Call Us Today!,64
+3153778,Railroad Services,Description,4,Skilled Railroad Contractor With A Keen Eye For Proper Assessment. Consult Us!,78

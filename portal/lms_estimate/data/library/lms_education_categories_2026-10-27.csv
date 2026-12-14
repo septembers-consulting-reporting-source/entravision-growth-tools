@@ -1,0 +1,302 @@
+﻿category_id,xref_id,name,path,depth,is_leaf,selectable_by_merchant,assignable,positive_keywords,negative_keywords,rsa_headlines,rsa_descriptions
+2162172,218,Education,Education,1,false,false,true,0,0,0,0
+2161800,93,Computer Training,Education > Computer Training,2,true,true,true,28,154,12,4
+2162173,219,Colleges,Education > Colleges,2,false,false,true,0,0,0,0
+2162174,2542,Christian Colleges,Education > Colleges > Christian Colleges,3,true,true,true,14,110,12,4
+2162175,1413,Community Colleges,Education > Colleges > Community Colleges,3,true,true,true,14,120,11,4
+2162176,1414,Graduate Business Schools,Education > Colleges > Graduate Business Schools,3,true,true,true,17,101,10,4
+2162177,1415,Private Colleges & Universities,Education > Colleges > Private Colleges & Universities,3,true,true,true,11,99,11,4
+2162178,1416,Public Colleges & Universities,Education > Colleges > Public Colleges & Universities,3,true,true,true,19,99,8,4
+2162179,1417,Study Abroad Programs,Education > Colleges > Study Abroad Programs,3,true,true,true,19,98,11,4
+2162180,1418,Universities,Education > Colleges > Universities,3,true,true,true,23,108,11,4
+2284727,2703,Colleges - General,Education > Colleges > Colleges - General,3,true,true,true,19,118,12,4
+2551405,2551405,Business Schools,Education > Colleges > Business Schools,3,true,true,true,30,128,9,4
+2552274,2552274,Master of Arts in Communication & Digital Media (CDM),Education > Colleges > Master of Arts in Communication & Digital Media (CDM),3,true,true,true,26,110,12,4
+2552275,2552275,Master of Science in Occupational Therapy (MSOT),Education > Colleges > Master of Science in Occupational Therapy (MSOT),3,true,true,true,24,112,12,4
+2751389,2751389,Master of Divinity,Education > Colleges > Master of Divinity,3,true,true,true,21,162,12,4
+2752030,2752030,Master of Arts in Religious Studies,Education > Colleges > Master of Arts in Religious Studies,3,true,true,true,20,161,12,4
+2752031,2752031,Master of Arts in Marriage & Family Therapy,Education > Colleges > Master of Arts in Marriage & Family Therapy,3,true,true,true,30,108,11,4
+2752032,2752032,Master of Arts in Leadership Development,Education > Colleges > Master of Arts in Leadership Development,3,true,true,true,15,109,10,4
+2757492,2757492,Chiropractic Education,Education > Colleges > Chiropractic Education,3,true,true,true,14,112,10,4
+2757494,2757494,Master of Science in Sports Science & Rehabilitation,Education > Colleges > Master of Science in Sports Science & Rehabilitation,3,true,true,true,37,109,12,4
+2757944,2757944,Bachelor of Science in Human Biology,Education > Colleges > Bachelor of Science in Human Biology,3,true,true,true,15,113,12,4
+2757945,2757945,Bachelor of Science in Life Science,Education > Colleges > Bachelor of Science in Life Science,3,true,true,true,15,111,11,4
+2759550,2759550,Radiology Education Programs,Education > Colleges > Radiology Education Programs,3,true,true,true,17,113,11,4
+2759551,2759551,Acupuncture Education Programs,Education > Colleges > Acupuncture Education Programs,3,true,true,true,12,114,11,4
+2764423,2764423,Doctor of Chiropractic,Education > Colleges > Doctor of Chiropractic,3,true,true,true,17,112,7,4
+2764549,2764549,Anthropology Degree,Education > Colleges > Anthropology Degree,3,true,true,true,31,111,11,4
+2764551,2764551,Communication Degree,Education > Colleges > Communication Degree,3,true,true,true,15,111,12,4
+2764552,2764552,Economics Degree,Education > Colleges > Economics Degree,3,true,true,true,21,111,12,4
+2764554,2764554,Journalism Degree,Education > Colleges > Journalism Degree,3,true,true,true,15,111,11,4
+2764555,2764555,Political Science Degree,Education > Colleges > Political Science Degree,3,true,true,true,23,111,9,4
+2765553,2765553,Sociology Degree,Education > Colleges > Sociology Degree,3,true,true,true,21,111,11,4
+2780809,2780809,Art Degree,Education > Colleges > Art Degree,3,true,true,true,20,140,11,4
+2780810,2780810,Biology Degree,Education > Colleges > Biology Degree,3,true,true,true,24,147,11,4
+2780811,2780811,Chemistry Degree,Education > Colleges > Chemistry Degree,3,true,true,true,24,147,12,4
+2780812,2780812,Computer Science Degree,Education > Colleges > Computer Science Degree,3,true,true,true,36,160,9,4
+2780813,2780813,Earth Science Degree,Education > Colleges > Earth Science Degree,3,true,true,true,23,147,10,4
+2780814,2780814,English Degree,Education > Colleges > English Degree,3,true,true,true,23,147,11,4
+2780815,2780815,Exercise Science Degree,Education > Colleges > Exercise Science Degree,3,true,true,true,24,147,9,4
+2780895,2780895,Geoenvironmental Degree,Education > Colleges > Geoenvironmental Degree,3,true,true,true,23,147,11,4
+2780897,2780897,History Degree,Education > Colleges > History Degree,3,true,true,true,23,147,12,4
+2781418,2781418,Management Degree,Education > Colleges > Management Degree,3,true,true,true,23,147,11,4
+2781419,2781419,Marketing Degree,Education > Colleges > Marketing Degree,3,true,true,true,24,157,11,4
+2781420,2781420,Mathematics Degree,Education > Colleges > Mathematics Degree,3,true,true,true,23,146,11,4
+2781421,2781421,Physics Degree,Education > Colleges > Physics Degree,3,true,true,true,23,147,11,4
+2781422,2781422,Psychology Degree,Education > Colleges > Psychology Degree,3,true,true,true,30,146,10,4
+2781423,2781423,Social Work Degree,Education > Colleges > Social Work Degree,3,true,true,true,23,147,9,4
+2781424,2781424,Software Engineering Degree,Education > Colleges > Software Engineering Degree,3,true,true,true,23,147,11,4
+2781425,2781425,Spanish Degree,Education > Colleges > Spanish Degree,3,true,true,true,22,147,10,4
+2786531,2786531,Geographical Info Systems Degree (GIS),Education > Colleges > Geographical Info Systems Degree (GIS),3,true,true,true,28,147,12,4
+2786532,2786532,International Studies Degree,Education > Colleges > International Studies Degree,3,true,true,true,23,147,11,4
+2786534,2786534,Logistics Management Degree,Education > Colleges > Logistics Management Degree,3,true,true,true,23,146,7,3
+2786536,2786536,Supply Chain Management Degree,Education > Colleges > Supply Chain Management Degree,3,true,true,true,35,145,10,4
+2786540,2786540,Information Systems Degree,Education > Colleges > Information Systems Degree,3,true,true,true,23,148,11,4
+2786549,2786549,Interdisciplinary Arts Degree,Education > Colleges > Interdisciplinary Arts Degree,3,true,true,true,23,147,10,4
+2787550,2787550,Elementary Education Degree,Education > Colleges > Elementary Education Degree,3,true,true,true,28,146,11,4
+2787559,2787559,Middle Level Education Degree,Education > Colleges > Middle Level Education Degree,3,true,true,true,12,147,11,4
+2787560,2787560,Public Administration Degree,Education > Colleges > Public Administration Degree,3,true,true,true,31,151,10,4
+2787561,2787561,Secondary Education Degree,Education > Colleges > Secondary Education Degree,3,true,true,true,23,147,10,4
+2787571,2787571,Special Education Degree,Education > Colleges > Special Education Degree,3,true,true,true,22,146,8,4
+2787609,2787609,Art Education Degree,Education > Colleges > Art Education Degree,3,true,true,true,23,147,11,4
+2787610,2787610,Information Technology for Business Education Degree,Education > Colleges > Information Technology for Business Education Degree,3,true,true,true,30,145,9,4
+2787611,2787611,Pre-Forensic Program,Education > Colleges > Pre-Forensic Program,3,true,true,true,14,147,9,4
+2787612,2787612,Pre-Law Program,Education > Colleges > Pre-Law Program,3,true,true,true,15,147,7,4
+2787613,2787613,Pre-Med Program,Education > Colleges > Pre-Med Program,3,true,true,true,16,146,11,4
+2787614,2787614,Pre-Pharmacy Program,Education > Colleges > Pre-Pharmacy Program,3,true,true,true,16,145,11,4
+2787615,2787615,Pre-Physical Therapy Program,Education > Colleges > Pre-Physical Therapy Program,3,true,true,true,10,147,11,4
+2789724,2789724,Criminal Justice Degree,Education > Colleges > Criminal Justice Degree,3,true,true,true,23,143,10,4
+2789725,2789725,Engineering Degree,Education > Colleges > Engineering Degree,3,true,true,true,23,142,11,4
+3059966,3059966,Business Analytics Degree,Education > Colleges > Business Analytics Degree,3,true,true,true,14,101,9,4
+3164778,3164778,Master of Arts,Education > Colleges > Master of Arts,3,true,true,true,39,148,12,4
+3164780,3164780,Master of Science,Education > Colleges > Master of Science,3,true,true,true,36,104,11,4
+3508049,3508049,Master's Degree,Education > Colleges > Master's Degree,3,true,true,true,15,102,12,4
+3508050,3508050,Graduate Degree Programs,Education > Colleges > Graduate Degree Programs,3,true,true,true,14,104,12,4
+3970285,3970285,Theatre Degree,Education > Colleges > Theatre Degree,3,true,true,true,7,180,8,4
+3970287,3970287,Liberal Arts Degree,Education > Colleges > Liberal Arts Degree,3,true,true,true,7,180,9,4
+3970288,3970288,Kinesiology Degree,Education > Colleges > Kinesiology Degree,3,true,true,true,7,180,8,4
+3970289,3970289,Gaming Degree,Education > Colleges > Gaming Degree,3,true,true,true,13,177,8,4
+3970290,3970290,Animation Degree,Education > Colleges > Animation Degree,3,true,true,true,11,180,6,4
+4031168,4031168,Master of Information Systems,Education > Colleges > Master of Information Systems,3,true,true,true,32,144,8,4
+4031169,4031169,Master of Management,Education > Colleges > Master of Management,3,true,true,true,16,144,7,4
+8917833,8917833,Associate's Degree In Education,Education > Colleges > Associate's Degree In Education,3,true,true,true,7,116,12,4
+8917834,8917834,Bachelor's Degree In Education,Education > Colleges > Bachelor's Degree In Education,3,true,true,true,7,128,12,4
+8917835,8917835,Doctorate In Education,Education > Colleges > Doctorate In Education,3,true,true,true,6,116,12,4
+8917836,8917836,EdD Degree,Education > Colleges > EdD Degree,3,true,true,true,6,118,12,4
+8917837,8917837,Master's Degree In Education,Education > Colleges > Master's Degree In Education,3,true,true,true,6,116,11,4
+8917838,8917838,PhD In Education,Education > Colleges > PhD In Education,3,true,true,true,5,114,12,4
+10576416,,Golf Colleges,Education > Colleges > Golf Colleges,3,true,true,true,10,190,12,4
+13202858,,Master of Arts in Theology,Education > Colleges > Master of Arts in Theology,3,true,true,true,11,162,12,4
+2162182,220,Driving Schools,Education > Driving Schools,2,false,false,true,0,0,0,0
+2162183,1419,Bus Driving Schools,Education > Driving Schools > Bus Driving Schools,3,true,true,true,15,105,12,4
+2162184,1420,Defensive Driving Schools,Education > Driving Schools > Defensive Driving Schools,3,true,true,true,12,106,11,4
+2162187,1423,Race Car Driving Schools,Education > Driving Schools > Race Car Driving Schools,3,true,true,true,17,108,7,4
+2162188,1424,Truck Driving Schools,Education > Driving Schools > Truck Driving Schools,3,true,true,true,28,104,9,4
+2284728,2704,Driving Schools - General,Education > Driving Schools > Driving Schools - General,3,true,true,true,11,105,12,4
+5435753,5435753,Harley Davidson Riding Academy,Education > Driving Schools > Harley Davidson Riding Academy,3,true,true,true,12,127,11,4
+2162195,227,Language Schools,Education > Language Schools,2,true,true,true,12,98,10,4
+2162199,230,Music Lessons,Education > Music Lessons,2,false,false,true,0,0,0,0
+2162200,1425,Group Music Instruction,Education > Music Lessons > Group Music Instruction,3,true,true,true,17,102,5,4
+2162202,1427,Piano Lessons,Education > Music Lessons > Piano Lessons,3,true,true,true,33,106,3,4
+6165217,6165217,Music Lessons - General,Education > Music Lessons > Music Lessons - General,3,true,true,true,15,134,14,4
+6165219,6165219,Guitar Lessons,Education > Music Lessons > Guitar Lessons,3,true,true,true,14,159,14,4
+6165224,6165224,Singing Lessons,Education > Music Lessons > Singing Lessons,3,true,true,true,8,118,13,4
+6165228,6165228,Vocal Lessons,Education > Music Lessons > Vocal Lessons,3,true,true,true,21,115,14,4
+9388468,,Adult Music Lessons,Education > Music Lessons > Adult Music Lessons,3,true,true,true,10,141,11,4
+9388470,,Cello Lessons,Education > Music Lessons > Cello Lessons,3,true,true,true,0,0,0,0
+9388471,,Children's Music Lessons,Education > Music Lessons > Children's Music Lessons,3,true,true,true,11,136,12,4
+9388476,,Music Schools,Education > Music Lessons > Music Schools,3,true,true,true,11,135,13,4
+9393095,,Music Instructors,Education > Music Lessons > Music Instructors,3,true,true,true,10,135,12,4
+9401264,,Electric Guitar Lessons,Education > Music Lessons > Electric Guitar Lessons,3,true,true,true,10,133,14,4
+2162203,232,Online Education,Education > Online Education,2,true,true,true,26,142,12,4
+2162204,233,Preschools,Education > Preschools,2,false,false,true,0,0,0,0
+2162205,234,Montessori Preschools,Education > Preschools > Montessori Preschools,3,true,true,true,12,115,12,4
+2284731,2707,Preschools - General,Education > Preschools > Preschools - General,3,true,true,true,19,106,9,4
+2162206,235,Professional Training & Development,Education > Professional Training & Development,2,false,false,true,0,0,0,0
+2162207,2390,First Response Education,Education > Professional Training & Development > First Response Education,3,true,true,true,20,102,6,4
+2162261,1462,Job Training Services,Education > Professional Training & Development > Job Training Services,3,true,true,true,30,98,5,4
+2162262,2565,OSHA Training & Certification,Education > Professional Training & Development > OSHA Training & Certification,3,true,true,true,43,102,5,4
+2284732,2708,Professional Training & Development - General,Education > Professional Training & Development > Professional Training & Development - General,3,true,true,true,29,96,5,4
+2162208,236,K-12 Schools,Education > K-12 Schools,2,false,false,true,0,0,0,0
+2162193,225,Kindergartens,Education > K-12 Schools > Kindergartens,3,true,true,true,8,103,10,4
+2162198,229,Montessori Schools,Education > K-12 Schools > Montessori Schools,3,true,true,true,16,112,12,4
+2162209,237,Boarding Schools,Education > K-12 Schools > Boarding Schools,3,true,true,true,11,100,8,4
+2162210,1428,Catholic Schools,Education > K-12 Schools > Catholic Schools,3,true,true,true,17,106,10,4
+2162211,238,Charter Schools,Education > K-12 Schools > Charter Schools,3,true,true,true,21,103,11,4
+2162212,239,Elementary Schools,Education > K-12 Schools > Elementary Schools,3,true,true,true,8,103,8,4
+2162213,240,High Schools,Education > K-12 Schools > High Schools,3,true,true,true,13,134,12,4
+2162214,241,Home School Education,Education > K-12 Schools > Home School Education,3,true,true,true,14,113,10,4
+2162215,1429,Magnet Schools,Education > K-12 Schools > Magnet Schools,3,true,true,true,14,106,11,4
+2162216,248,Middle Schools,Education > K-12 Schools > Middle Schools,3,true,true,true,8,102,8,4
+2162217,242,Private Schools,Education > K-12 Schools > Private Schools,3,true,true,true,14,106,10,4
+2162218,1430,Public Schools,Education > K-12 Schools > Public Schools,3,true,true,true,9,99,11,4
+2162219,1431,Religious Schools,Education > K-12 Schools > Religious Schools,3,true,true,true,7,106,11,4
+2162220,1432,Special Education,Education > K-12 Schools > Special Education,3,true,true,true,18,158,9,4
+2284733,2709,Secondary Schools,Education > K-12 Schools > Secondary Schools,3,true,true,true,7,108,11,4
+4127134,4127134,Parochial Schools,Education > K-12 Schools > Parochial Schools,3,true,true,true,10,110,10,4
+4127159,4127159,Private Preparatory Schools,Education > K-12 Schools > Private Preparatory Schools,3,true,true,true,8,107,10,4
+4127161,4127161,Preparatory Schools,Education > K-12 Schools > Preparatory Schools,3,true,true,true,9,115,11,4
+9359761,,Christian Schools,Education > K-12 Schools > Christian Schools,3,true,true,true,7,111,11,4
+11362368,,Pre-Kindergartens,Education > K-12 Schools > Pre-Kindergartens,3,true,true,true,10,129,12,4
+2162222,243,Tutoring & Test Preparation,Education > Tutoring & Test Preparation,2,false,false,true,0,0,0,0
+2162223,244,After-School Tutoring,Education > Tutoring & Test Preparation > After-School Tutoring,3,true,true,true,19,123,9,4
+2162224,1434,College Tutoring,Education > Tutoring & Test Preparation > College Tutoring,3,true,true,true,15,127,12,4
+2162225,1435,Computer Tutoring,Education > Tutoring & Test Preparation > Computer Tutoring,3,true,true,true,15,130,10,4
+2162226,1436,Elementary School Tutoring,Education > Tutoring & Test Preparation > Elementary School Tutoring,3,true,true,true,24,124,9,4
+2162227,1437,English Tutoring,Education > Tutoring & Test Preparation > English Tutoring,3,true,true,true,13,126,12,4
+2162228,1438,Foreign Language Tutoring,Education > Tutoring & Test Preparation > Foreign Language Tutoring,3,true,true,true,18,109,10,4
+2162229,245,High School Tutoring,Education > Tutoring & Test Preparation > High School Tutoring,3,true,true,true,14,125,11,4
+2162230,1439,Language Tutoring,Education > Tutoring & Test Preparation > Language Tutoring,3,true,true,true,25,99,12,4
+2162231,1440,Math Tutoring,Education > Tutoring & Test Preparation > Math Tutoring,3,true,true,true,28,121,11,4
+2162232,1441,Middle School Tutoring,Education > Tutoring & Test Preparation > Middle School Tutoring,3,true,true,true,20,120,11,4
+2162234,1443,Preschool Tutoring,Education > Tutoring & Test Preparation > Preschool Tutoring,3,true,true,true,27,124,11,4
+2162235,1444,Private Tutoring,Education > Tutoring & Test Preparation > Private Tutoring,3,true,true,true,13,127,12,4
+2162236,1445,Science Tutoring,Education > Tutoring & Test Preparation > Science Tutoring,3,true,true,true,49,126,11,4
+2162237,1446,Test Preparation Tutoring,Education > Tutoring & Test Preparation > Test Preparation Tutoring,3,true,true,true,31,102,8,4
+2162238,1447,Typing Tutoring,Education > Tutoring & Test Preparation > Typing Tutoring,3,true,true,true,24,125,11,4
+2284734,2710,Tutoring & Test Preparation - General,Education > Tutoring & Test Preparation > Tutoring & Test Preparation - General,3,true,true,true,11,131,11,4
+2317711,2317711,Junior High School Tutoring,Education > Tutoring & Test Preparation > Junior High School Tutoring,3,true,true,true,11,120,7,4
+2317712,2317712,Kindergarten Tutoring,Education > Tutoring & Test Preparation > Kindergarten Tutoring,3,true,true,true,11,124,12,4
+2320043,2320043,Sign Language Tutoring,Education > Tutoring & Test Preparation > Sign Language Tutoring,3,true,true,true,12,100,11,4
+3076897,3076897,GED Test Preparation,Education > Tutoring & Test Preparation > GED Test Preparation,3,true,true,true,18,103,10,4
+3862320,3862320,High School Equivalency Test Preparation,Education > Tutoring & Test Preparation > High School Equivalency Test Preparation,3,true,true,true,14,112,11,4
+9633704,,Online Homework Help,Education > Tutoring & Test Preparation > Online Homework Help,3,true,true,true,8,95,10,4
+9633705,,Online Math Tutoring,Education > Tutoring & Test Preparation > Online Math Tutoring,3,true,true,true,7,101,12,4
+9633706,,Online Science Tutoring,Education > Tutoring & Test Preparation > Online Science Tutoring,3,true,true,true,7,101,12,4
+9633707,,Online Tutoring,Education > Tutoring & Test Preparation > Online Tutoring,3,true,true,true,18,97,12,4
+2162239,246,Professional & Continuing Education,Education > Professional & Continuing Education,2,false,false,true,0,0,0,0
+2162240,1448,Adult Schools,Education > Professional & Continuing Education > Adult Schools,3,true,true,true,26,108,11,4
+2162247,1453,HVAC Schools,Education > Professional & Continuing Education > HVAC Schools,3,true,true,true,20,117,10,4
+2162249,1455,Massage Therapy Schools,Education > Professional & Continuing Education > Massage Therapy Schools,3,true,true,true,25,128,12,4
+2162251,1457,Paralegal Schools,Education > Professional & Continuing Education > Paralegal Schools,3,true,true,true,19,102,11,4
+2162252,1458,Real Estate Courses,Education > Professional & Continuing Education > Real Estate Courses,3,true,true,true,13,115,12,4
+2284735,2711,Vocational Schools,Education > Professional & Continuing Education > Vocational Schools,3,true,true,true,30,114,10,4
+2967528,2967528,Medical Spa Training,Education > Professional & Continuing Education > Medical Spa Training,3,true,true,true,9,101,11,4
+3860459,3860459,Veterinary Assistant Training,Education > Professional & Continuing Education > Veterinary Assistant Training,3,true,true,true,21,146,11,4
+3860461,3860461,Building & Construction Trade Schools,Education > Professional & Continuing Education > Building & Construction Trade Schools,3,true,true,true,14,163,11,4
+5256104,5256104,Welding Schools,Education > Professional & Continuing Education > Welding Schools,3,true,true,true,17,176,12,4
+10326218,,Beauty Schools,Education > Professional & Continuing Education > Beauty Schools,3,false,false,true,0,0,0,0
+2162243,2509,Cosmetology Schools,Education > Professional & Continuing Education > Beauty Schools > Cosmetology Schools,4,true,true,true,15,116,11,4
+10326226,,Esthetician Schools,Education > Professional & Continuing Education > Beauty Schools > Esthetician Schools,4,true,true,true,20,118,12,4
+10326227,,Beauty Schools - General,Education > Professional & Continuing Education > Beauty Schools > Beauty Schools - General,4,true,true,true,16,121,12,4
+10326258,,Hair Stylist Training,Education > Professional & Continuing Education > Beauty Schools > Hair Stylist Training,4,true,true,true,20,122,12,4
+10326261,,Barber Schools,Education > Professional & Continuing Education > Beauty Schools > Barber Schools,4,true,true,true,20,125,12,4
+10326262,,Nail Technician Schools,Education > Professional & Continuing Education > Beauty Schools > Nail Technician Schools,4,true,true,true,22,123,12,4
+10326265,,Makeup Artist Training,Education > Professional & Continuing Education > Beauty Schools > Makeup Artist Training,4,true,true,true,22,123,12,4
+10326219,,Automotive Schools,Education > Professional & Continuing Education > Automotive Schools,3,false,false,true,0,0,0,0
+10326266,,Auto Mechanic Schools,Education > Professional & Continuing Education > Automotive Schools > Auto Mechanic Schools,4,true,true,true,23,132,12,4
+10326220,,Electrical Technician Training,Education > Professional & Continuing Education > Electrical Technician Training,3,false,false,true,0,0,0,0
+10326223,,Industrial Electrical Technician Training,Education > Professional & Continuing Education > Electrical Technician Training > Industrial Electrical Technician Training,4,true,true,true,14,131,12,4
+10326281,,Electrical Technician Training - General,Education > Professional & Continuing Education > Electrical Technician Training > Electrical Technician Training - General,4,true,true,true,24,128,10,4
+10436537,,Healthcare Courses,Education > Professional & Continuing Education > Healthcare Courses,3,false,false,true,0,0,0,0
+2162245,1451,Dental Hygienist Education,Education > Professional & Continuing Education > Healthcare Courses > Dental Hygienist Education,4,true,true,true,14,119,11,4
+2162250,1456,Nursing Schools,Education > Professional & Continuing Education > Healthcare Courses > Nursing Schools,4,true,true,true,31,120,8,4
+2420134,2420134,Health Professionals Education,Education > Professional & Continuing Education > Healthcare Courses > Health Professionals Education,4,true,true,true,26,118,8,4
+2842569,2842569,Certified Nursing Assistants,Education > Professional & Continuing Education > Healthcare Courses > Certified Nursing Assistants,4,true,true,true,24,98,11,4
+2842570,2842570,Advanced Medical Assistants,Education > Professional & Continuing Education > Healthcare Courses > Advanced Medical Assistants,4,true,true,true,17,98,11,4
+3915373,3915373,EKG Technician Training,Education > Professional & Continuing Education > Healthcare Courses > EKG Technician Training,4,true,true,true,20,115,10,4
+3915374,3915374,Phlebotomy Technician Training,Education > Professional & Continuing Education > Healthcare Courses > Phlebotomy Technician Training,4,true,true,true,20,119,11,4
+10095358,,Allied Health Career Programs,Education > Professional & Continuing Education > Healthcare Courses > Allied Health Career Programs,4,true,true,true,14,95,12,4
+10326283,,Medical Billing & Coding Schools,Education > Professional & Continuing Education > Healthcare Courses > Medical Billing & Coding Schools,4,true,true,true,24,131,12,4
+10436621,,Medical Administration Courses,Education > Professional & Continuing Education > Healthcare Courses > Medical Administration Courses,4,true,true,true,20,128,11,4
+10436623,,Healthcare Courses - General,Education > Professional & Continuing Education > Healthcare Courses > Healthcare Courses - General,4,true,true,true,9,117,12,4
+11358722,,Accounting Certificate Courses,Education > Professional & Continuing Education > Accounting Certificate Courses,3,true,true,true,31,138,12,4
+2767125,2767125,Military Chaplaincy Training Program,Education > Military Chaplaincy Training Program,2,true,true,true,40,109,8,4
+3056719,3056719,Supplemental Programs & Materials,Education > Supplemental Programs & Materials,2,false,false,true,0,0,0,0
+2162197,228,Literacy Programs,Education > Supplemental Programs & Materials > Literacy Programs,3,true,true,true,20,100,11,4
+2162221,1433,Study Guides,Education > Supplemental Programs & Materials > Study Guides,3,true,true,true,12,97,10,4
+3889548,3889548,Law Schools,Education > Law Schools,2,false,false,true,0,0,0,0
+3893810,3893810,Technology Law Schools,Education > Law Schools > Technology Law Schools,3,true,true,true,12,103,10,4
+3893818,3893818,Business Law Studies,Education > Law Schools > Business Law Studies,3,true,true,true,7,111,10,4
+3893820,3893820,Graduate Law Programs,Education > Law Schools > Graduate Law Programs,3,true,true,true,8,112,9,4
+3889570,3889570,International Relations Studies,Education > International Relations Studies,2,false,false,true,0,0,0,0
+3893807,3893807,Global Security Studies,Education > International Relations Studies > Global Security Studies,3,true,true,true,8,126,10,4
+3893824,3893824,War Studies,Education > International Relations Studies > War Studies,3,true,true,true,7,160,9,4
+4255359,4255359,"Education, Custom Categories","Education > Education, Custom Categories",2,false,false,true,0,0,0,0
+4255711,4255711,"Education, Merchant Brand Category 001","Education > Education, Custom Categories > Education, Merchant Brand Category 001",3,true,true,true,0,0,0,0
+4255712,4255712,"Education, Merchant Brand Category 002","Education > Education, Custom Categories > Education, Merchant Brand Category 002",3,true,true,true,0,0,0,0
+4255713,4255713,"Education, Merchant Brand Category 004","Education > Education, Custom Categories > Education, Merchant Brand Category 004",3,true,true,true,0,0,0,0
+4255714,4255714,"Education, Merchant Brand Category 003","Education > Education, Custom Categories > Education, Merchant Brand Category 003",3,true,true,true,0,0,0,0
+4255715,4255715,"Education, Merchant Brand Category 005","Education > Education, Custom Categories > Education, Merchant Brand Category 005",3,true,true,true,0,0,0,0
+4255716,4255716,"Education, Merchant Competitor Category 001","Education > Education, Custom Categories > Education, Merchant Competitor Category 001",3,true,true,true,0,0,0,0
+4255717,4255717,"Education, Merchant Competitor Category 002","Education > Education, Custom Categories > Education, Merchant Competitor Category 002",3,true,true,true,0,0,0,0
+4255718,4255718,"Education, Merchant Competitor Category 003","Education > Education, Custom Categories > Education, Merchant Competitor Category 003",3,true,true,true,0,0,0,0
+4255719,4255719,"Education, Merchant Competitor Category 004","Education > Education, Custom Categories > Education, Merchant Competitor Category 004",3,true,true,true,0,0,0,0
+4255720,4255720,"Education, Merchant Competitor Category 005","Education > Education, Custom Categories > Education, Merchant Competitor Category 005",3,true,true,true,0,0,0,0
+4255721,4255721,"Education, Merchant Specific Category 002","Education > Education, Custom Categories > Education, Merchant Specific Category 002",3,true,true,true,0,0,0,0
+4255727,4255727,"Education, Merchant Specific Category 001","Education > Education, Custom Categories > Education, Merchant Specific Category 001",3,true,true,true,0,0,0,0
+4255728,4255728,"Education, Merchant Specific Category 003","Education > Education, Custom Categories > Education, Merchant Specific Category 003",3,true,true,true,0,0,0,0
+4255729,4255729,"Education, Merchant Specific Category 004","Education > Education, Custom Categories > Education, Merchant Specific Category 004",3,true,true,true,0,0,0,0
+4255730,4255730,"Education, Merchant Specific Category 005","Education > Education, Custom Categories > Education, Merchant Specific Category 005",3,true,true,true,0,0,0,0
+6820907,6820907,Culinary Schools,Education > Culinary Schools,2,false,false,true,0,0,0,0
+2162244,1450,Culinary Schools - General,Education > Culinary Schools > Culinary Schools - General,3,true,true,true,6,101,12,4
+6823902,6823902,Culinary Academies,Education > Culinary Schools > Culinary Academies,3,true,true,true,4,92,12,4
+6823903,6823903,Culinary Classes,Education > Culinary Schools > Culinary Classes,3,true,true,true,8,96,12,4
+6823904,6823904,Culinary Colleges,Education > Culinary Schools > Culinary Colleges,3,false,true,true,5,95,10,4
+6823905,6823905,Culinary Arts Schools,Education > Culinary Schools > Culinary Arts Schools,3,true,true,true,7,93,12,4
+6823906,6823906,Culinary Degree Programs,Education > Culinary Schools > Culinary Degree Programs,3,true,true,true,6,94,12,4
+6823907,6823907,Culinary Institutes,Education > Culinary Schools > Culinary Institutes,3,true,true,true,8,96,12,4
+6823908,6823908,Culinary Programs,Education > Culinary Schools > Culinary Programs,3,true,true,true,7,97,11,4
+6823909,6823909,Culinary Universities,Education > Culinary Schools > Culinary Universities,3,false,true,true,6,99,10,4
+6823910,6823910,International Culinary Schools,Education > Culinary Schools > International Culinary Schools,3,true,true,true,8,96,9,4
+6823911,6823911,Schools That Offer Culinary Arts,Education > Culinary Schools > Schools That Offer Culinary Arts,3,true,true,true,7,97,10,4
+6828165,6828165,Chef Courses,Education > Culinary Schools > Chef Courses,3,true,true,true,12,102,12,4
+6828166,6828166,Chef Education,Education > Culinary Schools > Chef Education,3,true,true,true,5,97,12,4
+6828167,6828167,Chef Schools,Education > Culinary Schools > Chef Schools,3,true,true,true,11,95,12,4
+6828169,6828169,Cooking Colleges,Education > Culinary Schools > Cooking Colleges,3,true,true,true,8,96,11,4
+6822166,6822166,Cooking Classes,Education > Cooking Classes,2,false,false,true,0,0,0,0
+6831441,6831441,Adult Cooking Classes,Education > Cooking Classes > Adult Cooking Classes,3,true,true,true,9,104,8,4
+6831443,6831443,Children's Cooking Classes,Education > Cooking Classes > Children's Cooking Classes,3,true,true,true,11,100,8,4
+6831445,6831445,Cooking Classes - General,Education > Cooking Classes > Cooking Classes - General,3,true,true,true,10,92,10,4
+6831458,6831458,Summer Cooking Classes,Education > Cooking Classes > Summer Cooking Classes,3,true,true,true,5,96,12,4
+6831459,6831459,Summer Culinary Classes,Education > Cooking Classes > Summer Culinary Classes,3,true,true,true,6,95,12,4
+6940098,6940098,Cooking Classes For Beginners,Education > Cooking Classes > Cooking Classes For Beginners,3,true,true,true,6,135,7,4
+6940101,6940101,Cooking Workshops,Education > Cooking Classes > Cooking Workshops,3,true,true,true,5,111,7,4
+6940104,6940104,Fun Cooking Classes,Education > Cooking Classes > Fun Cooking Classes,3,true,true,true,4,112,7,4
+6940105,6940105,Grilling Classes,Education > Cooking Classes > Grilling Classes,3,true,true,true,5,127,6,4
+6953216,6953216,Mother-Daughter Cooking Classes,Education > Cooking Classes > Mother-Daughter Cooking Classes,3,true,true,true,16,141,12,4
+6953223,6953223,Private Cooking Classes,Education > Cooking Classes > Private Cooking Classes,3,true,true,true,4,121,5,4
+6953224,6953224,Private Cooking Lessons,Education > Cooking Classes > Private Cooking Lessons,3,true,true,true,4,123,5,4
+6953227,6953227,Free Baking Classes,Education > Cooking Classes > Free Baking Classes,3,true,true,true,5,117,5,4
+6953228,6953228,Free Cooking Classes,Education > Cooking Classes > Free Cooking Classes,3,true,true,true,6,117,6,4
+6953229,6953229,Free Cooking Courses,Education > Cooking Classes > Free Cooking Courses,3,true,true,true,4,115,6,4
+6953230,6953230,Free Cooking Lessons,Education > Cooking Classes > Free Cooking Lessons,3,true,true,true,5,115,6,4
+6961085,6961085,Sushi Making Classes,Education > Cooking Classes > Sushi Making Classes,3,true,true,true,6,125,5,4
+8572336,8572336,STEM,Education > STEM,2,false,false,true,0,0,0,0
+8572352,8572352,STEM Classes,Education > STEM > STEM Classes,3,true,true,true,8,99,11,4
+8572353,8572353,STEM Courses,Education > STEM > STEM Courses,3,true,true,true,5,99,11,4
+8572354,8572354,STEM Programs,Education > STEM > STEM Programs,3,true,true,true,16,99,12,4
+8572355,8572355,STEM Schools,Education > STEM > STEM Schools,3,true,true,true,8,114,12,4
+9264378,9264378,STEM Camps,Education > STEM > STEM Camps,3,true,true,true,13,99,12,4
+9264379,9264379,STEM After School Programs,Education > STEM > STEM After School Programs,3,true,true,true,7,115,11,4
+9264380,9264380,STEM Elementary Schools,Education > STEM > STEM Elementary Schools,3,true,true,true,7,119,13,4
+9264381,9264381,STEM High Schools,Education > STEM > STEM High Schools,3,true,true,true,13,103,11,4
+9264382,9264382,STEM Middle Schools,Education > STEM > STEM Middle Schools,3,true,true,true,4,120,14,4
+9264383,9264383,STEAM Schools,Education > STEM > STEAM Schools,3,true,true,true,9,112,12,4
+9481747,,STEM Summer Camps,Education > STEM > STEM Summer Camps,3,true,true,true,9,105,12,4
+9737332,,STEM Summer Programs,Education > STEM > STEM Summer Programs,3,true,true,true,9,101,12,4
+9737333,,Online STEM Programs,Education > STEM > Online STEM Programs,3,true,true,true,13,94,14,4
+9737334,,STEM College Programs,Education > STEM > STEM College Programs,3,true,true,true,6,102,10,4
+9058868,9058868,Tax Preparation Courses,Education > Tax Preparation Courses,2,true,true,true,0,0,0,0
+9605920,,High School College Credit Courses,Education > High School College Credit Courses,2,false,false,true,0,0,0,0
+9606265,,Dual Enrollment,Education > High School College Credit Courses > Dual Enrollment,3,true,true,true,10,119,12,4
+9606266,,AP Courses,Education > High School College Credit Courses > AP Courses,3,true,true,true,7,117,12,4
+9606267,,Online Dual Enrollment,Education > High School College Credit Courses > Online Dual Enrollment,3,true,true,true,5,117,11,4
+10324981,,IT Schools,Education > IT Schools,2,false,false,true,0,0,0,0
+2162248,1454,IT Schools - General,Education > IT Schools > IT Schools - General,3,true,true,true,19,115,11,4
+8507121,8507121,Artificial Intelligence,Education > IT Schools > Artificial Intelligence,3,false,false,true,0,0,0,0
+8507143,8507143,AI Classes,Education > IT Schools > Artificial Intelligence > AI Classes,4,true,true,true,10,116,11,4
+8507148,8507148,Artificial Intelligence Training,Education > IT Schools > Artificial Intelligence > Artificial Intelligence Training,4,true,true,true,4,119,12,4
+8964907,8964907,Algorithm Courses,Education > IT Schools > Artificial Intelligence > Algorithm Courses,4,true,true,true,7,115,12,4
+10326290,,Cyber Security Training,Education > IT Schools > Cyber Security Training,3,true,true,true,20,133,11,4
+10435069,,"Arts, Media & Entertainment Studies","Education > Arts, Media & Entertainment Studies",2,false,false,true,0,0,0,0
+2162246,1452,Fashion Design Schools,"Education > Arts, Media & Entertainment Studies > Fashion Design Schools",3,true,true,true,18,117,11,4
+10435070,,3D Animation & Game Design Courses,"Education > Arts, Media & Entertainment Studies > 3D Animation & Game Design Courses",3,true,true,true,14,95,12,4
+10435072,,Filmmaking Courses,"Education > Arts, Media & Entertainment Studies > Filmmaking Courses",3,true,true,true,22,100,12,4
+10435073,,Interactive Media Courses,"Education > Arts, Media & Entertainment Studies > Interactive Media Courses",3,true,true,true,13,98,11,4
+10435075,,VFX Courses,"Education > Arts, Media & Entertainment Studies > VFX Courses",3,true,true,true,14,101,12,4
+10436619,,Art & Design Schools,"Education > Arts, Media & Entertainment Studies > Art & Design Schools",3,true,true,true,12,121,12,4
+10436620,,Photography Courses,"Education > Arts, Media & Entertainment Studies > Photography Courses",3,true,true,true,23,148,11,4
+10568993,,Marketing & Advertising Courses,Education > Marketing & Advertising Courses,2,false,false,true,0,0,0,0
+10568994,,Marketing Courses,Education > Marketing & Advertising Courses > Marketing Courses,3,true,true,true,0,0,0,0
+10568996,,Programmatic Courses,Education > Marketing & Advertising Courses > Programmatic Courses,3,true,true,true,12,117,12,4

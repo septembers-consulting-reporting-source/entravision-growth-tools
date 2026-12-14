@@ -1,0 +1,195 @@
+.gs-modal{--gs-bg:light-dark(#fff,#18202d);--gs-text:light-dark(#142338,#e8effb);--gs-muted:light-dark(#5e6f85,#a9b9d0);--gs-soft:light-dark(#f1f5fa,#101722);--gs-border:light-dark(#dce4ee,#344257);color-scheme:light dark;color:var(--gs-text);background:var(--gs-bg);font:14px/1.5 Inter,system-ui,sans-serif;width:min(1100px,calc(100vw - 44px));max-width:none;max-height:90dvh;border:1px solid var(--gs-border);border-radius:18px;padding:0;box-shadow:0 30px 110px #0005;overflow:auto}
+.gs-modal::backdrop{background:#0b162c88;backdrop-filter:blur(4px)}.gs-modal *{box-sizing:border-box}.gs-modal h2,.gs-modal h3,.gs-modal p{margin:0}.gs-modal h2{font-size:24px;letter-spacing:-.6px;font-weight:550}.gs-modal h3{font-size:15px;font-weight:550}.gs-modal button,.gs-modal input,.gs-modal textarea,.gs-modal select{font:inherit;color:inherit}.gs-modal button{cursor:pointer}.gs-modal button:disabled{cursor:default;opacity:.5}.gs-top{padding:20px 26px;display:flex;gap:15px;align-items:center;border-bottom:1px solid var(--gs-border);background:var(--gs-bg);position:sticky;top:0;z-index:3}.gs-top small{color:var(--gs-muted)}.gs-top>div:first-child{flex:1}.gs-close{border:1px solid var(--gs-border);background:var(--gs-bg);border-radius:8px;padding:7px 13px}.gs-shell{display:grid;grid-template-columns:190px minmax(0,1fr)}.gs-steps{padding:25px 15px;background:var(--gs-soft);display:flex;flex-direction:column;gap:9px}.gs-steps button{border:0;background:transparent;text-align:left;padding:11px;color:var(--gs-muted);border-radius:8px}.gs-steps button[aria-current=step]{background:var(--gs-bg);color:var(--gs-text);box-shadow:0 3px 12px #0001}.gs-steps span{font-size:11px;display:inline-grid;place-items:center;border-radius:50%;width:22px;height:22px;margin-right:8px;background:var(--gs-bg)}.gs-body{padding:26px;min-width:0}.gs-fields{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:18px 0}.gs-field{display:grid;align-content:start;gap:6px;font-size:12px;color:var(--gs-muted)}.gs-field input,.gs-field select,.gs-field textarea{min-width:0;width:100%;border:1px solid var(--gs-border);background:var(--gs-bg);padding:10px;border-radius:8px;color:var(--gs-text)}.gs-field textarea{min-height:108px;resize:vertical}.gs-field small,.gs-muted{font-size:12px;color:var(--gs-muted)}.gs-full{grid-column:1/-1}.gs-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.gs-between{justify-content:space-between}.gs-btn{padding:9px 14px;border:1px solid var(--gs-border);background:var(--gs-bg);border-radius:8px;font-size:12px;min-height:38px}.gs-primary{background:#3f83e8;color:#fff!important;border-color:#3f83e8}.gs-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;border-top:1px solid var(--gs-border);padding:17px 26px;position:sticky;bottom:0;background:var(--gs-bg);z-index:2}.gs-choice{border:1px solid var(--gs-border);border-radius:12px;padding:20px;background:var(--gs-bg);text-align:left;min-width:0}.gs-choice[aria-pressed=true]{border-color:#3f83e8;box-shadow:inset 0 0 0 1px #3f83e8}.gs-choice strong{display:block;font-size:17px;margin-bottom:5px;font-weight:550}.gs-chip{font-size:11px;padding:3px 7px;border-radius:5px;background:var(--gs-soft);color:var(--gs-muted);display:inline-block}.gs-banner{padding:13px 15px;border-left:3px solid #3f83e8;background:var(--gs-soft);border-radius:0 8px 8px 0;margin:15px 0;font-size:12px}.gs-errors{color:light-dark(#9c302b,#ffb1a8);background:light-dark(#fff2f0,#382127);padding:12px 16px;border-radius:8px;font-size:12px;margin-bottom:15px}.gs-errors:empty{display:none}.gs-preview{background:var(--gs-soft);padding:20px;border-radius:12px;margin:18px 0}.gs-preview h3{color:light-dark(#225bbc,#a6caff);font-size:19px;margin:10px 0}.gs-preview p{font-size:13px}.gs-drop{padding:24px;text-align:center;border:1px dashed #3f83e8;border-radius:12px;background:var(--gs-soft);margin:18px 0}.gs-drop[data-over=true]{outline:2px solid #3f83e8}.gs-drop input{max-width:100%;font-size:12px}.gs-media{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:12px;margin:16px 0}.gs-asset{border:1px solid var(--gs-border);border-radius:10px;padding:10px;min-width:0}.gs-asset img,.gs-asset video{width:100%;height:104px;object-fit:contain;border-radius:6px;background:var(--gs-soft)}.gs-asset p{font-size:12px;overflow-wrap:anywhere;margin:7px 0}.gs-asset select{width:100%;font-size:12px;padding:5px;background:var(--gs-bg);border:1px solid var(--gs-border);border-radius:6px;margin:5px 0}.gs-asset label{font-size:12px;display:flex;gap:6px;align-items:center}.gs-asset small{display:block;font-size:11px;color:var(--gs-muted)}.gs-modal input[type=checkbox]{accent-color:#3f83e8}.gs-detailrow{display:grid;grid-template-columns:1fr 1.3fr;gap:15px;font-size:13px;padding:12px 0;border-bottom:1px solid var(--gs-border);overflow-wrap:anywhere}.gs-detailrow span:first-child{color:var(--gs-muted)}.gs-audit{display:grid;grid-template-columns:200px minmax(0,1fr);min-height:470px}.gs-categories{background:var(--gs-soft);padding:20px 12px}.gs-categories button{border:0;background:transparent;text-align:left;width:100%;padding:10px;border-radius:7px;font-size:12px}.gs-categories button[aria-pressed=true]{background:var(--gs-bg)}.gs-findings{padding:24px;min-width:0}.gs-finding{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:15px;padding:17px 0;border-bottom:1px solid var(--gs-border)}.gs-finding p{font-size:12px;color:var(--gs-muted);margin-top:5px}.gs-inspect{margin-top:20px;border:1px solid #3f83e8;border-radius:12px;padding:18px}.gs-inspect p{font-size:12px;color:var(--gs-muted);margin:9px 0}.gs-empty{padding:22px;color:var(--gs-muted);font-size:13px}.gs-status{font-size:12px;color:light-dark(#12634f,#8fe0c6);padding:10px 26px;min-height:20px}.gs-status:empty{display:none}.gs-status-bad{color:light-dark(#a50e0e,#f6aea9);background:light-dark(#fce8e6,#3a1c1a);border-block:1px solid light-dark(#f4b4ae,#5d2a26);font-weight:600}.gs-status:focus-visible{outline:2px solid currentColor;outline-offset:-2px}.gs-crop{width:100%;max-height:270px;object-fit:contain;background:var(--gs-soft);border-radius:10px}.gs-checkrow{display:flex;gap:8px;font-size:12px;margin:15px 0}.gs-job{font-size:12px;color:var(--gs-muted);margin:12px 0}.gs-modal a{color:#3f83e8}
+@media(max-width:700px){.gs-modal{width:100vw;max-height:100dvh;height:100dvh;border-radius:0;border:0;margin:0}.gs-top{padding:16px}.gs-top h2{font-size:20px}.gs-shell,.gs-audit{grid-template-columns:1fr}.gs-steps{flex-direction:row;flex-wrap:wrap;padding:12px;gap:3px}.gs-steps button{padding:6px;font-size:11px}.gs-steps span{display:none}.gs-body,.gs-findings{padding:17px}.gs-fields{grid-template-columns:1fr}.gs-foot{padding:14px 17px}.gs-categories{display:flex;gap:5px;flex-wrap:wrap;padding:12px}.gs-categories button{width:auto;font-size:11px;padding:7px}.gs-detailrow{grid-template-columns:1fr;gap:5px}.gs-media{grid-template-columns:1fr 1fr}.gs-finding{grid-template-columns:1fr}.gs-field input,.gs-field select,.gs-field textarea{font-size:16px}.gs-top small{font-size:11px}}
+
+/* Round 10, from the reviewed UX pack (verified against base.css before
+   applying). Bind the builder dialog to the portal's OWN theme variables
+   instead of a free-floating light-dark() palette, and center the native
+   dialog -- the base stylesheet's universal margin reset was pinning it
+   to the corner (the same defect round 9 fixed on the creative wizard).
+   Theme and spacing only: no behavior, no write paths. */
+.gs-modal {
+  --gs-bg:var(--surface); --gs-text:var(--text); --gs-muted:var(--muted);
+  --gs-soft:var(--inset); --gs-border:var(--border2);
+  color-scheme:light;
+  margin:auto;
+  width:min(1120px,calc(100vw - 48px));
+  max-height:calc(100dvh - 48px);
+  font-family:inherit;
+  overscroll-behavior:contain;
+}
+[data-theme="dark"] .gs-modal { color-scheme:dark; }
+.gs-modal .gs-top { padding:20px 24px; }
+.gs-modal .gs-body { padding:28px; }
+.gs-modal .gs-choice { transition:border-color .15s,background .15s; }
+.gs-modal .gs-choice[aria-pressed="true"] { background:var(--gs-soft); }
+.gs-modal .gs-btn,.gs-modal .gs-close { min-height:44px; }
+.gs-modal :is(button,input,select,textarea,a):focus-visible {
+  outline:3px solid var(--accent); outline-offset:3px;
+}
+.gs-modal .gs-steps button { min-height:44px; }
+@media(max-width:700px) {
+  .gs-modal { width:100vw; height:100dvh; max-height:100dvh; margin:0; border-radius:0; }
+  .gs-modal .gs-top { padding:16px; }
+  .gs-modal .gs-body { padding:18px; }
+  .gs-modal .gs-foot { padding-bottom:calc(14px + env(safe-area-inset-bottom)); }
+}
+@media(prefers-reduced-motion:reduce) {
+  .gs-modal .gs-choice { transition:none; }
+}
+/* Round 22 (the UX pack's builder layout): steps across the top, the
+   live summary on the right. Only the builder gets gs-topsteps; the
+   audit and queue keep their own frames. */
+.gs-shell.gs-topsteps{grid-template-columns:minmax(0,1fr) 280px;grid-template-areas:"steps steps" "body summary"}
+.gs-topsteps .gs-steps{grid-area:steps;flex-direction:row;gap:14px;justify-content:space-between;padding:13px 24px;border-bottom:1px solid var(--gs-border);overflow-x:auto;background:var(--gs-bg)}
+.gs-topsteps .gs-steps button{padding:7px 9px;white-space:nowrap;font-size:12px}
+.gs-topsteps .gs-body{grid-area:body}
+.gs-summary{grid-area:summary;background:var(--gs-soft);border-left:1px solid var(--gs-border);padding:26px 22px;min-width:0}
+.gs-summary h3{font-size:14px;margin:0 0 15px}
+.gs-summary dl{display:grid;gap:2px;font-size:12px;margin:0}
+.gs-summary dt{color:var(--gs-muted);font-size:10px;text-transform:uppercase;letter-spacing:.8px;margin-top:11px}
+.gs-summary dd{margin:0;overflow-wrap:anywhere}
+.gs-summary .gs-muted{margin-top:18px;line-height:1.5}
+@media(max-width:700px){.gs-shell.gs-topsteps{grid-template-columns:1fr;grid-template-areas:"steps" "body" "summary"}.gs-topsteps .gs-steps{padding:10px 16px;gap:8px}.gs-summary{border-left:0;border-top:1px solid var(--gs-border);padding:16px}.gs-summary dl{grid-template-columns:1fr 1fr;gap:2px 18px}}
+
+/* Round 34: Performance Max leaves this dialog for its own builder, so the
+   choice that does it is an anchor rather than a button. It has to read as
+   one of the two choices, not as a link somebody missed: the builder opens
+   as a modal over the page, so a link placed anywhere behind it is a link
+   nobody sees. That is how the new builder shipped invisible. */
+/* Round 35: the popup opens on the campaign type. Six tiles, three
+   across, and the ones September cannot build carry that on their face
+   instead of opening a form that dies at publish. */
+.gs-modal .gs-types { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin:20px 0; }
+.gs-modal .gs-type { border:1px solid var(--gs-border); border-radius:12px; padding:18px; background:var(--gs-bg); text-align:left; min-width:0; display:block; }
+.gs-modal .gs-type strong { display:block; font-size:16px; font-weight:550; margin-bottom:6px; }
+.gs-modal .gs-type span { display:block; font-size:12px; color:var(--gs-muted); line-height:1.45; }
+.gs-modal .gs-type em { display:inline-block; margin-top:9px; font-style:normal; font-size:11px; padding:3px 7px; border-radius:5px; background:var(--gs-soft); color:var(--gs-muted); }
+.gs-modal .gs-type:hover { border-color:#3f83e8; }
+.gs-modal .gs-type[aria-pressed="true"] { border-color:#3f83e8; box-shadow:inset 0 0 0 1px #3f83e8; background:var(--gs-soft); }
+.gs-modal .gs-type-off strong { color:var(--gs-muted); }
+.gs-modal .gs-typeline { display:flex; align-items:center; gap:10px; margin:16px 0 4px; font-size:12px; color:var(--gs-muted); }
+.gs-modal .gs-typeline strong { color:var(--gs-text); font-size:14px; font-weight:550; }
+@media (max-width:700px){ .gs-modal .gs-types { grid-template-columns:1fr; } }
+/* Round 35: the Performance Max builder mounts INSIDE this dialog. It
+   brings its own steps, its own scroll and its own chrome, so the host
+   gives it the width and gets out of the way. */
+.gs-modal .gs-pmaxhost { padding:0; }
+.gs-modal .gs-pmaxhost .pmaxv2 { padding:22px 26px; }
+@media (max-width:700px){ .gs-modal .gs-pmaxhost .pmaxv2 { padding:16px; } }
+/* The popup already says Create campaign and names the client. The v2
+   builder's own page header repeated both, which is what a page looks
+   like when it is dropped into a dialog without being told it is in one.
+   Its account line and Refresh control stay; the duplicate title goes. */
+.gs-modal .gs-pmaxhost .pmaxv2-head { padding:0 0 10px; margin:0 0 14px; background:transparent; border:0; border-bottom:1px solid var(--gs-border); border-radius:0; }
+.gs-modal .gs-pmaxhost .pmaxv2-head > div:first-child > small:first-child,
+.gs-modal .gs-pmaxhost .pmaxv2-head h2 { display:none; }
+
+/* Round 45: the Search builder matches Performance Max. The rail with its
+   "N to fix" badges, the combined Campaign step's section heads and bidding
+   cards, the ad group tabs, and the per line copy rows with character
+   counters all mirror pmax-v2.css, drawn with the dialog's own variables. */
+.gs-railshell{min-width:0}
+.gs-rail{display:flex;gap:8px;flex-wrap:wrap;padding:14px 24px 0}
+.gs-step{flex:1 1 170px;min-width:0;display:flex;gap:10px;align-items:center;text-align:left;padding:12px 14px;min-height:56px;background:var(--gs-bg);border:1px solid var(--gs-border);border-radius:10px;color:var(--gs-muted)}
+.gs-step.is-current{border-color:#3f83e8;color:var(--gs-text);background:var(--gs-soft)}
+.gs-step.is-done .gs-stepno{background:light-dark(#12805c,#1f9d74);border-color:transparent;color:#fff}
+.gs-stepno{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700;background:var(--gs-soft);border:1px solid var(--gs-border)}
+.gs-steptext{min-width:0;display:grid;gap:1px}
+.gs-steplabel{font-size:13px;font-weight:600;color:var(--gs-text)}
+.gs-stepnote{font-size:11px;color:var(--gs-muted)}
+.gs-section{font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--gs-muted);margin:26px 0 10px;border-top:1px solid var(--gs-border);padding-top:18px}
+.gs-choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0}
+.gs-choices .gs-choice{display:grid;gap:4px;padding:16px}
+.gs-choices .gs-choice strong{font-size:14px;margin-bottom:0}
+.gs-choices .gs-choice span{font-size:12px;color:var(--gs-muted)}
+.gs-choices .gs-choice:disabled{border-style:dashed;background:var(--gs-soft);opacity:1;cursor:not-allowed}
+.gs-choices .gs-choice:disabled strong{color:var(--gs-muted)}
+.gs-warn{color:light-dark(#9c302b,#ffb1a8)!important}
+.gs-copy{margin:14px 0;padding:14px;border:1px solid var(--gs-border);border-radius:10px}
+.gs-copy header{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:10px}
+.gs-copy header h5{margin:0 auto 0 0;font-size:13px;font-weight:600}
+.gs-copy header small{color:var(--gs-muted);font-size:11px}
+.gs-line{display:flex;gap:8px;align-items:center;margin:6px 0}
+.gs-line input{flex:1;min-width:0;padding:9px 12px;min-height:42px;background:var(--gs-soft);border:1px solid var(--gs-border);border-radius:8px;color:var(--gs-text)}
+.gs-count{flex:none;width:62px;text-align:right;font-size:11px;font-variant-numeric:tabular-nums;color:var(--gs-muted)}
+.gs-count.is-over{color:light-dark(#9c302b,#ffb1a8);font-weight:700}
+.gs-chip-ok{background:light-dark(#e7f5ee,#173328);color:light-dark(#12805c,#8fe0c6)}
+.gs-chip-warn{background:light-dark(#fdf2e3,#3a2d1c);color:light-dark(#8f5f14,#ffd9a0)}
+.gs-tabs{display:flex;gap:8px;flex-wrap:wrap}
+.gs-tab{display:flex;gap:8px;align-items:center;max-width:100%;padding:9px 14px;min-height:44px;border-radius:999px;font-size:12px;background:var(--gs-bg);border:1px solid var(--gs-border);color:var(--gs-text)}
+.gs-tab.is-current{border-color:#3f83e8;background:var(--gs-soft)}
+.gs-tabname{font-weight:600;max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gs-dot{flex:none;width:8px;height:8px;border-radius:50%;background:var(--gs-muted)}
+.gs-dot.is-ok{background:light-dark(#12805c,#1f9d74)}
+.gs-grouptools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0 0 14px}
+.gs-grouptools .gs-tabs{flex:1 1 240px}
+.gs-grouphead{display:flex;gap:14px;align-items:end;flex-wrap:wrap;margin-bottom:8px}
+.gs-grouphead .gs-field{flex:1 1 260px}
+.gs-grouppanel{border:1px solid var(--gs-border);border-radius:12px;padding:18px;min-width:0}
+@media(max-width:700px){.gs-rail{padding:10px 16px 0}.gs-step{flex:1 1 100%;min-height:48px;padding:9px 12px}.gs-choices{grid-template-columns:1fr}.gs-line{flex-wrap:wrap}.gs-line input{flex:1 1 100%;font-size:16px}.gs-count{width:auto;text-align:left}.gs-tabname{max-width:150px}}
+/* Round 46: reuse a saved account text asset from a copy block header. */
+.gs-saved{margin-left:auto;max-width:230px;font-size:12px;padding:6px 8px;background:var(--gs-bg);border:1px solid var(--gs-border);border-radius:7px;color:var(--gs-text)}
+@media(max-width:700px){.gs-saved{margin-left:0;max-width:100%;width:100%}}
+/* Round 47: conversion action multi-select and budget type cards. */
+.gs-convlist{display:grid;gap:2px;margin:10px 0;border:1px solid var(--gs-border);border-radius:10px;padding:10px}
+.gs-convrow{display:flex;gap:8px;align-items:center;font-size:13px;padding:7px 6px;border-radius:7px}
+.gs-convrow:hover{background:var(--gs-soft)}
+.gs-convrow input{accent-color:#3f83e8}
+
+/* Round 48: Manage campaign nav, Assets and Keywords views. */
+.gs-manage{position:relative;margin-bottom:16px}
+.gs-managebtn{border:1px solid var(--gs-border);background:var(--gs-bg);border-radius:8px;padding:9px 14px;font-size:13px;font-weight:550}
+.gs-managemenu{position:absolute;z-index:5;margin-top:6px;background:var(--gs-bg);border:1px solid var(--gs-border);border-radius:10px;box-shadow:0 12px 40px #0003;padding:6px;min-width:200px;display:grid;gap:2px}
+.gs-manageitem{border:0;background:transparent;text-align:left;padding:10px 12px;border-radius:7px;font-size:13px}
+.gs-manageitem:hover{background:var(--gs-soft)}
+.gs-manageitem.is-current{background:var(--gs-soft);font-weight:550}
+.gs-chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.gs-chipbtn{border:1px solid var(--gs-border);background:var(--gs-bg);border-radius:20px;padding:6px 13px;font-size:12px}
+.gs-chipbtn.is-on{background:#3f83e8;color:#fff;border-color:#3f83e8}
+.gs-colrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}
+.gs-colbtn{border:1px solid var(--gs-border);background:var(--gs-bg);border-radius:8px;padding:6px 12px;font-size:12px}
+.gs-colbtn.is-on{background:var(--gs-soft);border-color:#3f83e8;box-shadow:inset 0 0 0 1px #3f83e8}
+.gs-rangepick{margin-left:auto}
+.gs-rangepick select{padding:7px;border:1px solid var(--gs-border);border-radius:8px;background:var(--gs-bg)}
+.gs-tablewrap{overflow-x:auto;margin-top:14px;border:1px solid var(--gs-border);border-radius:10px}
+.gs-table{border-collapse:collapse;width:100%;font-size:12px;min-width:520px}
+.gs-table th,.gs-table td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--gs-border);white-space:nowrap}
+.gs-table th{background:var(--gs-soft);color:var(--gs-muted);font-weight:550;position:sticky;top:0}
+.gs-table tbody tr:last-child td{border-bottom:0}
+.gs-unavail{border:1px solid var(--gs-border);border-radius:10px;padding:16px;background:var(--gs-soft);margin:14px 0}
+.gs-unavail strong{display:block;margin-bottom:6px}
+
+/* Round 50 (Jefe): Manage campaign picker + drill-down data views. */
+.gs-managegrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:20px 0}
+.gs-managetile{border:1px solid var(--gs-border);background:var(--gs-bg);border-radius:12px;padding:16px;text-align:left;display:grid;gap:6px;min-height:100px;cursor:pointer}
+.gs-managetile:hover{border-color:#3f83e8;background:var(--gs-soft)}
+.gs-managetile strong{font-weight:550;font-size:15px}
+.gs-crumbs{display:flex;gap:8px;align-items:center;font-size:12px;color:var(--gs-muted);margin-bottom:14px;flex-wrap:wrap}
+.gs-crumb{border:0;background:transparent;color:#3f83e8;padding:0;cursor:pointer;font-size:12px;text-decoration:underline}
+.gs-crumb-sep{color:var(--gs-muted)}
+.gs-crumb-scope{color:var(--gs-text);background:var(--gs-soft);padding:2px 8px;border-radius:6px}
+.gs-drilllink{border:0;background:transparent;color:#3f83e8;text-decoration:underline;padding:0;cursor:pointer;font:inherit;text-align:left}
+.gs-drilllink:hover{color:#2a6fd0}
+.gs-drill{display:flex;gap:8px;align-items:center;font:inherit}
+.gs-filter input{min-width:220px}
+.gs-sortth{border:0;background:transparent;font:inherit;color:inherit;cursor:pointer;padding:0}
+.gs-colsbox{border:1px solid var(--gs-border);border-radius:10px;padding:14px;margin:12px 0;background:var(--gs-soft)}
+.gs-colsboxhead{display:flex;gap:10px;align-items:center;margin-bottom:12px}
+.gs-colsboxhead h4{margin:0;flex:1}
+.gs-colgroups{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;margin-bottom:14px}
+.gs-colgroup h4{font-size:12px;color:var(--gs-muted);margin:0 0 6px;font-weight:550}
+.gs-colpick{display:flex;gap:6px;font-size:12px;padding:3px 0;align-items:center}
+.gs-colorder h4{font-size:12px;color:var(--gs-muted);margin:0 0 6px;font-weight:550}
+.gs-orderlist{list-style:none;padding:0;margin:0;display:grid;gap:4px}
+.gs-orderrow{display:flex;gap:8px;align-items:center;padding:6px 10px;border:1px solid var(--gs-border);background:var(--gs-bg);border-radius:7px;font-size:12px}
+.gs-orderrow>span:first-child{flex:1}
+.gs-orderctrls{display:flex;gap:4px}
+.gs-orderctrls button{min-height:26px;padding:2px 8px;font-size:11px}
+
+/* Round 67: the builder saying it could not start, instead of an empty panel
+   that looks the same as one still loading. */
+.gs-boot-failed { border: 1px solid var(--border); border-radius: 12px; padding: 20px 22px; background: var(--surface); color: var(--text); }
+.gs-boot-failed strong { display: block; margin-bottom: 6px; }
+.gs-boot-failed p { margin: 0 0 6px; color: var(--muted); font-size: 13px; }
+.gs-boot-failed a { color: var(--accent); }

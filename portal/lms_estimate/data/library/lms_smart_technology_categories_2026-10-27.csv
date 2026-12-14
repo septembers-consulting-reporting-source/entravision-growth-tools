@@ -1,0 +1,83 @@
+﻿category_id,xref_id,name,path,depth,is_leaf,selectable_by_merchant,assignable,positive_keywords,negative_keywords,rsa_headlines,rsa_descriptions
+6576832,6576832,Smart Technology,Smart Technology,1,false,false,true,0,0,0,0
+6576833,6576833,Smart Refrigerators,Smart Technology > Smart Refrigerators,2,false,false,true,0,0,0,0
+6576836,6576836,Samsung Family Hub 2.0,Smart Technology > Smart Refrigerators > Samsung Family Hub 2.0,3,true,true,true,16,112,12,4
+6576837,6576837,LG Smart InstaView,Smart Technology > Smart Refrigerators > LG Smart InstaView,3,true,true,true,12,110,12,4
+6576842,6576842,Siri/iPhone,Smart Technology > Siri/iPhone,2,true,true,true,7,145,12,4
+6583693,6583693,Smartphones,Smart Technology > Smartphones,2,false,false,true,0,0,0,0
+6583704,6583704,iPhone 8,Smart Technology > Smartphones > iPhone 8,3,true,true,true,5,117,12,4
+6583707,6583707,iPhone X,Smart Technology > Smartphones > iPhone X,3,true,true,true,9,114,12,4
+6583708,6583708,Refurbished iPhones,Smart Technology > Smartphones > Refurbished iPhones,3,true,true,true,10,108,12,4
+6711938,6711938,HTC Smartphones,Smart Technology > Smartphones > HTC Smartphones,3,true,true,true,5,140,12,4
+6711940,6711940,LG Smartphones,Smart Technology > Smartphones > LG Smartphones,3,true,true,true,8,140,12,4
+6711941,6711941,Motorola Smartphones,Smart Technology > Smartphones > Motorola Smartphones,3,true,true,true,5,141,9,4
+6711942,6711942,Samsung Galaxy Smartphones,Smart Technology > Smartphones > Samsung Galaxy Smartphones,3,true,true,true,11,147,12,4
+6600058,6600058,Digital Wallet Services,Smart Technology > Digital Wallet Services,2,true,true,true,10,125,12,4
+6600076,6600076,Smart Ranges & Ovens,Smart Technology > Smart Ranges & Ovens,2,false,false,true,0,0,0,0
+6600084,6600084,GE Cafe Range Baking Drawer,Smart Technology > Smart Ranges & Ovens > GE Cafe Range Baking Drawer,3,true,true,true,5,125,12,4
+6600085,6600085,GE Profile Electric Convection,Smart Technology > Smart Ranges & Ovens > GE Profile Electric Convection,3,true,true,true,5,114,9,4
+6600086,6600086,GE Profile Electric Double Oven,Smart Technology > Smart Ranges & Ovens > GE Profile Electric Double Oven,3,true,true,true,5,107,12,4
+6600087,6600087,GE Profile Gas Double Oven,Smart Technology > Smart Ranges & Ovens > GE Profile Gas Double Oven,3,true,true,true,4,112,10,4
+6600088,6600088,GE Profile Slide In Gas Range,Smart Technology > Smart Ranges & Ovens > GE Profile Slide In Gas Range,3,true,true,true,8,115,12,4
+6604053,6604053,LG Gas Double Oven Convection,Smart Technology > Smart Ranges & Ovens > LG Gas Double Oven Convection,3,true,true,true,8,99,12,4
+6604055,6604055,LG Induction Slide in Range,Smart Technology > Smart Ranges & Ovens > LG Induction Slide in Range,3,true,true,true,4,102,12,4
+6604056,6604056,Samsung Flex Duo Slide In Gas,Smart Technology > Smart Ranges & Ovens > Samsung Flex Duo Slide In Gas,3,true,true,true,8,113,12,4
+6604057,6604057,Samsung Electric Double Oven,Smart Technology > Smart Ranges & Ovens > Samsung Electric Double Oven,3,true,true,true,12,140,12,4
+6604788,6604788,Samsung Freestanding Gas Range,Smart Technology > Smart Ranges & Ovens > Samsung Freestanding Gas Range,3,true,true,true,4,120,12,4
+6604789,6604789,Samsung Induction Range,Smart Technology > Smart Ranges & Ovens > Samsung Induction Range,3,true,true,true,17,128,12,4
+6604790,6604790,GE Cafe Induction Range,Smart Technology > Smart Ranges & Ovens > GE Cafe Induction Range,3,true,true,true,5,116,12,4
+6604791,6604791,GE Profile Dual Fuel Double,Smart Technology > Smart Ranges & Ovens > GE Profile Dual Fuel Double,3,true,true,true,6,117,12,4
+6604792,6604792,GE Cafe Gas Range Double Oven,Smart Technology > Smart Ranges & Ovens > GE Cafe Gas Range Double Oven,3,true,true,true,4,115,12,4
+6604793,6604793,GE Profile Gas Convection Oven,Smart Technology > Smart Ranges & Ovens > GE Profile Gas Convection Oven,3,true,true,true,6,114,9,4
+6604794,6604794,GE Profile Induction Range,Smart Technology > Smart Ranges & Ovens > GE Profile Induction Range,3,true,true,true,4,123,10,4
+6604795,6604795,GE Profile Dual Fuel Range,Smart Technology > Smart Ranges & Ovens > GE Profile Dual Fuel Range,3,true,true,true,5,113,12,4
+6604796,6604796,GE Cafe Dual Fuel Double Oven,Smart Technology > Smart Ranges & Ovens > GE Cafe Dual Fuel Double Oven,3,true,true,true,5,114,10,4
+6604797,6604797,Smart TV,Smart Technology > Smart TV,2,false,false,true,0,0,0,0
+6604821,6604821,LG Smart TV,Smart Technology > Smart TV > LG Smart TV,3,true,true,true,7,120,12,4
+6604837,6604837,Philips Smart TV,Smart Technology > Smart TV > Philips Smart TV,3,true,true,true,5,120,12,4
+6604839,6604839,Samsung Smart TV,Smart Technology > Smart TV > Samsung Smart TV,3,true,true,true,6,120,10,4
+6604846,6604846,Smart TV - General,Smart Technology > Smart TV > Smart TV - General,3,true,true,true,10,126,12,4
+6610549,6610549,Smart Vacuums,Smart Technology > Smart Vacuums,2,true,true,true,5,124,12,4
+6622256,6622256,Smart Washer & Dryer Sets,Smart Technology > Smart Washer & Dryer Sets,2,true,true,true,5,110,12,4
+6622264,6622264,Smart Washers,Smart Technology > Smart Washers,2,true,true,true,12,154,12,4
+6651159,6651159,Smart Beds,Smart Technology > Smart Beds,2,false,false,true,0,0,0,0
+6651160,6651160,Smart Beds - General,Smart Technology > Smart Beds > Smart Beds - General,3,true,true,true,9,179,12,4
+6709856,6709856,Smart Pillows,Smart Technology > Smart Beds > Smart Pillows,3,true,true,true,7,183,11,4
+6653584,6653584,Smart Lighting,Smart Technology > Smart Lighting,2,false,false,true,0,0,0,0
+6653609,6653609,Smart Led Light Bulbs,Smart Technology > Smart Lighting > Smart Led Light Bulbs,3,true,true,true,5,103,12,4
+6653610,6653610,Smart Light Bulbs,Smart Technology > Smart Lighting > Smart Light Bulbs,3,true,true,true,12,144,12,4
+6653612,6653612,Smart Lighting - General,Smart Technology > Smart Lighting > Smart Lighting - General,3,true,true,true,14,139,12,4
+6653613,6653613,Smart Outdoor Lighting,Smart Technology > Smart Lighting > Smart Outdoor Lighting,3,true,true,true,17,142,11,4
+6653585,6653585,Smart Thermostats,Smart Technology > Smart Thermostats,2,false,false,true,0,0,0,0
+6653598,6653598,Smart Thermostats - General,Smart Technology > Smart Thermostats > Smart Thermostats - General,3,true,true,true,9,112,12,4
+6653601,6653601,3rd Generation Nest Learning Thermostats,Smart Technology > Smart Thermostats > 3rd Generation Nest Learning Thermostats,3,true,true,true,7,106,11,4
+6653602,6653602,ecobee Smart Thermostats,Smart Technology > Smart Thermostats > ecobee Smart Thermostats,3,true,true,true,8,126,12,4
+6653604,6653604,ecobee3 Smart Thermostats,Smart Technology > Smart Thermostats > ecobee3 Smart Thermostats,3,true,true,true,9,119,12,4
+6653605,6653605,ecobee3 lite Smart Thermostats,Smart Technology > Smart Thermostats > ecobee3 lite Smart Thermostats,3,true,true,true,5,125,12,4
+6709852,6709852,Smart Blinds,Smart Technology > Smart Blinds,2,true,true,true,10,217,12,4
+6709854,6709854,Smart Bathrooms,Smart Technology > Smart Bathrooms,2,true,true,true,22,216,12,4
+6734999,6734999,"Smart Technology, Custom Categories","Smart Technology > Smart Technology, Custom Categories",2,false,false,true,0,0,0,0
+6735043,6735043,"Smart Technology, Merchant Brand Category 001","Smart Technology > Smart Technology, Custom Categories > Smart Technology, Merchant Brand Category 001",3,true,true,true,0,0,0,0
+6735044,6735044,"Smart Technology, Merchant Brand Category 002","Smart Technology > Smart Technology, Custom Categories > Smart Technology, Merchant Brand Category 002",3,true,true,true,0,0,0,0
+6735045,6735045,"Smart Technology, Merchant Brand Category 003","Smart Technology > Smart Technology, Custom Categories > Smart Technology, Merchant Brand Category 003",3,true,true,true,0,0,0,0
+6735046,6735046,"Smart Technology, Merchant Brand Category 004","Smart Technology > Smart Technology, Custom Categories > Smart Technology, Merchant Brand Category 004",3,true,true,true,0,0,0,0
+6735047,6735047,"Smart Technology, Merchant Brand Category 005","Smart Technology > Smart Technology, Custom Categories > Smart Technology, Merchant Brand Category 005",3,true,true,true,0,0,0,0
+6735048,6735048,"Smart Technology, Merchant Competitor Category 001","Smart Technology > Smart Technology, Custom Categories > Smart Technology, Merchant Competitor Category 001",3,true,true,true,0,0,0,0
+6735049,6735049,"Smart Technology, Merchant Competitor Category 002","Smart Technology > Smart Technology, Custom Categories > Smart Technology, Merchant Competitor Category 002",3,true,true,true,0,0,0,0
+6735050,6735050,"Smart Technology, Merchant Competitor Category 003","Smart Technology > Smart Technology, Custom Categories > Smart Technology, Merchant Competitor Category 003",3,true,true,true,0,0,0,0
+6735051,6735051,"Smart Technology, Merchant Competitor Category 004","Smart Technology > Smart Technology, Custom Categories > Smart Technology, Merchant Competitor Category 004",3,true,true,true,0,0,0,0
+6735052,6735052,"Smart Technology, Merchant Competitor Category 005","Smart Technology > Smart Technology, Custom Categories > Smart Technology, Merchant Competitor Category 005",3,true,true,true,0,0,0,0
+6735053,6735053,"Smart Technology, Merchant Specific Category 001","Smart Technology > Smart Technology, Custom Categories > Smart Technology, Merchant Specific Category 001",3,true,true,true,0,0,0,0
+6735054,6735054,"Smart Technology, Merchant Specific Category 002","Smart Technology > Smart Technology, Custom Categories > Smart Technology, Merchant Specific Category 002",3,true,true,true,0,0,0,0
+6735055,6735055,"Smart Technology, Merchant Specific Category 003","Smart Technology > Smart Technology, Custom Categories > Smart Technology, Merchant Specific Category 003",3,true,true,true,0,0,0,0
+6735056,6735056,"Smart Technology, Merchant Specific Category 004","Smart Technology > Smart Technology, Custom Categories > Smart Technology, Merchant Specific Category 004",3,true,true,true,0,0,0,0
+6735057,6735057,"Smart Technology, Merchant Specific Category 005","Smart Technology > Smart Technology, Custom Categories > Smart Technology, Merchant Specific Category 005",3,true,true,true,0,0,0,0
+8567540,8567540,Smart Homes,Smart Technology > Smart Homes,2,false,false,true,0,0,0,0
+8567577,8567577,Smart Home Control,Smart Technology > Smart Homes > Smart Home Control,3,true,true,true,4,86,11,4
+8567578,8567578,Smart Homes - General,Smart Technology > Smart Homes > Smart Homes - General,3,true,true,true,15,92,12,4
+8567579,8567579,Smart Houses,Smart Technology > Smart Homes > Smart Houses,3,true,true,true,12,97,15,4
+9373229,,Smart Homes Installation,Smart Technology > Smart Homes > Smart Homes Installation,3,true,true,true,8,96,13,4
+9362483,,Drones,Smart Technology > Drones,2,false,false,true,0,0,0,0
+9362508,,Drones - General,Smart Technology > Drones > Drones - General,3,true,true,true,19,151,12,4
+9362509,,Fishing Drones,Smart Technology > Drones > Fishing Drones,3,true,true,true,10,183,12,4
+9362512,,Flying Drones,Smart Technology > Drones > Flying Drones,3,true,true,true,8,153,12,4

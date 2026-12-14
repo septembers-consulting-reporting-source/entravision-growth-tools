@@ -1,0 +1,5 @@
+/* Round 12: the Add creative dialog rides the prototype styles in
+   account.css (gx-upload, gx-drop, gx-file-row, gx-channel,
+   gx-check-plan). Only the wizard's own status line lives here. */
+.cw-status { padding: 0 24px 14px; margin: 0; color: var(--muted);
+  font-size: .85rem; }

@@ -1,0 +1,66 @@
+/* 2026-09-14 (Jefe): these referenced design tokens that are defined
+   nowhere in the product, so the hardcoded fallback always won and the
+   colour could never follow the theme. Some fallbacks were light and some
+   were dark, so each was wrong in one mode and right in the other by
+   accident. Mapped to the real tokens in base.css. */
+/* September, the shared location picker (round 41). One look for both
+   builders. */
+.geo-panel { display: grid; gap: 12px; border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+.geo-h { font-weight: 600; font-size: 13px; }
+.geo-presets { display: grid; gap: 8px; }
+.geo-radio { display: flex; gap: 8px; align-items: flex-start; font-size: 13px; line-height: 1.35; }
+.geo-radio input { margin-top: 2px; flex: none; }
+.geo-muted { color: var(--muted, #9a9aa5); font-size: 12px; }
+.geo-bad { color: var(--neg); }
+.geo-none { font-style: italic; }
+.geo-optlink { justify-self: start; border: 0; background: none; color: var(--accent, #7c5cff); font: inherit; font-size: 13px; cursor: pointer; padding: 2px 0; }
+.geo-options { display: grid; gap: 8px; border-top: 1px solid var(--border); padding-top: 10px; }
+.geo-options-h { font-weight: 600; font-size: 13px; }
+
+.geo-custom { display: grid; gap: 12px; border: 1px solid var(--border); border-radius: 8px; padding: 12px; }
+.geo-summary { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 620px) { .geo-summary { grid-template-columns: 1fr; } }
+.geo-open { justify-self: start; border: 1px dashed var(--border); background: transparent; color: var(--accent, #7c5cff); border-radius: 8px; padding: 8px 14px; font: inherit; font-size: 13px; cursor: pointer; }
+.geo-tabs { display: flex; gap: 8px; padding: 12px 18px 0; }
+.geo-tab { border: 1px solid var(--border); background: transparent; color: inherit; border-radius: 8px; padding: 6px 14px; font: inherit; font-size: 13px; cursor: pointer; }
+.geo-tab.is-on { border-color: var(--accent, #7c5cff); }
+.geo-searchbox input, .geo-radrow input, .geo-radrow select { padding: 9px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: inherit; font: inherit; }
+.geo-searchbox input { width: 100%; }
+.geo-searchbox { display: grid; gap: 4px; margin-bottom: 12px; }
+
+/* The modal sits above the Create campaign dialog, covering the builder. */
+.geo-overlay { position: fixed; inset: 0; z-index: 45; background: rgba(10,10,14,.55); display: flex; align-items: center; justify-content: center; padding: 24px; }
+.geo-modal { background: var(--surface, #fff); color: inherit; border-radius: 14px; width: min(760px, 100%); max-height: min(84vh, 760px); display: flex; flex-direction: column; box-shadow: 0 24px 60px rgba(0,0,0,.4); overflow: hidden; }
+.geo-modal-head { display: flex; align-items: center; justify-content: space-between; padding: 16px 18px; border-bottom: 1px solid var(--border); }
+.geo-modal-head strong { font-size: 15px; }
+.geo-close { border: 0; background: none; color: inherit; font-size: 22px; line-height: 1; cursor: pointer; }
+.geo-modal-body { padding: 14px 18px; overflow-y: auto; }
+.geo-modal-foot { padding: 12px 18px; border-top: 1px solid var(--border); display: flex; justify-content: flex-end; }
+.geo-done { border: 1px solid var(--accent, #7c5cff); background: var(--accent, #7c5cff); color: #fff; border-radius: 8px; padding: 9px 20px; font: inherit; font-size: 13px; cursor: pointer; }
+.geo-radplace { flex: 1; min-width: 180px; }
+.geo-radplace input { width: 100%; }
+@media (max-width: 560px) { .geo-overlay { padding: 0; } .geo-modal { max-height: 100vh; border-radius: 0; width: 100%; } }
+
+.geo-results { min-height: 0; }
+.geo-matches { width: 100%; border-collapse: collapse; font-size: 13px; }
+.geo-matches th { text-align: left; font-weight: 500; color: var(--muted, #9a9aa5); padding: 4px 8px; border-bottom: 1px solid var(--border); }
+.geo-matches td { padding: 7px 8px; border-bottom: 1px solid var(--border); vertical-align: top; }
+.geo-m-type { color: var(--muted, #9a9aa5); font-size: 11px; }
+.geo-m-reach { white-space: nowrap; }
+.geo-m-actions { white-space: nowrap; text-align: right; }
+.geo-link { border: 0; background: none; color: var(--accent, #7c5cff); font: inherit; font-size: 13px; cursor: pointer; padding: 0 6px; }
+
+.geo-lists { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 620px) { .geo-lists { grid-template-columns: 1fr; } }
+.geo-list-h { font-size: 12px; font-weight: 600; margin-bottom: 6px; }
+.geo-chips { display: grid; gap: 6px; }
+.geo-chip { display: flex; align-items: center; gap: 8px; border: 1px solid var(--border); border-radius: 8px; padding: 6px 8px; }
+.geo-chip-main { display: grid; min-width: 0; flex: 1; }
+.geo-chip-name { font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.geo-chip-meta { font-size: 11px; color: var(--muted, #9a9aa5); }
+.geo-chip-x { border: 0; background: none; color: inherit; font-size: 16px; line-height: 1; cursor: pointer; padding: 0 2px; }
+
+.geo-radius { display: grid; gap: 10px; }
+.geo-radrow { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; }
+.geo-radrow label { display: grid; gap: 4px; font-size: 12px; }
+.geo-btn { border: 1px solid var(--accent, #7c5cff); background: transparent; color: var(--accent, #7c5cff); border-radius: 8px; padding: 9px 16px; font: inherit; font-size: 13px; cursor: pointer; }

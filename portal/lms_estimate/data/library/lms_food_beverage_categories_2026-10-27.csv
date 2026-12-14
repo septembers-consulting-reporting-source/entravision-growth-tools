@@ -1,0 +1,242 @@
+﻿category_id,xref_id,name,path,depth,is_leaf,selectable_by_merchant,assignable,positive_keywords,negative_keywords,rsa_headlines,rsa_descriptions
+2162373,285,Food & Beverage,Food & Beverage,1,false,false,true,0,0,0,0
+2162390,1535,Fish & Seafood Dealers,Food & Beverage > Fish & Seafood Dealers,2,true,true,true,23,127,12,4
+2163194,627,Restaurants,Food & Beverage > Restaurants,2,false,false,true,0,0,0,0
+2163197,630,Bagel Shops,Food & Beverage > Restaurants > Bagel Shops,3,true,true,true,10,120,14,4
+2163207,637,Bistro Restaurants,Food & Beverage > Restaurants > Bistro Restaurants,3,true,true,true,9,116,11,4
+2163209,639,Brunch Restaurants,Food & Beverage > Restaurants > Brunch Restaurants,3,true,true,true,12,117,12,4
+2163215,645,Caribbean Restaurants,Food & Beverage > Restaurants > Caribbean Restaurants,3,true,true,true,15,177,12,4
+2163223,711,Chicago-Style Pizzerias,Food & Beverage > Restaurants > Chicago-Style Pizzerias,3,true,true,true,13,120,10,4
+2163224,649,Chinese Restaurants,Food & Beverage > Restaurants > Chinese Restaurants,3,true,true,true,15,120,11,4
+2163225,650,Coffee Shops,Food & Beverage > Restaurants > Coffee Shops,3,true,true,true,12,120,11,4
+2163226,651,College Scene Restaurants,Food & Beverage > Restaurants > College Scene Restaurants,3,true,true,true,11,113,11,4
+2163230,1953,Delis,Food & Beverage > Restaurants > Delis,3,true,true,true,18,125,12,4
+2163231,654,Dessert Restaurants,Food & Beverage > Restaurants > Dessert Restaurants,3,true,true,true,11,109,11,4
+2163236,659,Waterfront Restaurants,Food & Beverage > Restaurants > Waterfront Restaurants,3,true,true,true,16,118,12,4
+2163239,662,Fast Food Restaurants,Food & Beverage > Restaurants > Fast Food Restaurants,3,true,true,true,9,115,11,4
+2163242,665,French Restaurants,Food & Beverage > Restaurants > French Restaurants,3,true,true,true,11,125,11,4
+2163243,666,Fusion Restaurants,Food & Beverage > Restaurants > Fusion Restaurants,3,true,true,true,10,118,11,4
+2163244,667,German Restaurants,Food & Beverage > Restaurants > German Restaurants,3,true,true,true,12,116,11,4
+2163247,670,Hamburger Restaurants,Food & Beverage > Restaurants > Hamburger Restaurants,3,true,true,true,13,109,11,4
+2163248,671,Health Food Restaurants,Food & Beverage > Restaurants > Health Food Restaurants,3,true,true,true,13,108,10,4
+2163249,672,Hot Dog Shops,Food & Beverage > Restaurants > Hot Dog Shops,3,true,true,true,13,125,11,4
+2163252,675,Indian Restaurants,Food & Beverage > Restaurants > Indian Restaurants,3,true,true,true,14,119,10,4
+2163253,707,Inexpensive Restaurants,Food & Beverage > Restaurants > Inexpensive Restaurants,3,true,true,true,20,114,12,4
+2163256,678,Japanese Restaurants,Food & Beverage > Restaurants > Japanese Restaurants,3,true,true,true,13,118,11,4
+2163257,679,Juices & Smoothies Bars,Food & Beverage > Restaurants > Juices & Smoothies Bars,3,true,true,true,19,123,11,4
+2163259,681,Korean Restaurants,Food & Beverage > Restaurants > Korean Restaurants,3,true,true,true,14,119,11,4
+2163261,682,Late Night Restaurants,Food & Beverage > Restaurants > Late Night Restaurants,3,true,true,true,15,115,10,4
+2163262,683,Latin Restaurants,Food & Beverage > Restaurants > Latin Restaurants,3,true,true,true,13,109,11,4
+2163264,1954,Margaritas Restaurants,Food & Beverage > Restaurants > Margaritas Restaurants,3,true,true,true,11,118,11,4
+2163265,685,Mediterranean Restaurants,Food & Beverage > Restaurants > Mediterranean Restaurants,3,true,true,true,12,116,10,4
+2163266,686,Mexican Restaurants,Food & Beverage > Restaurants > Mexican Restaurants,3,true,true,true,11,107,9,4
+2163267,710,New York Style Pizzerias,Food & Beverage > Restaurants > New York Style Pizzerias,3,true,true,true,10,119,11,4
+2163270,689,Pan Asian Restaurants,Food & Beverage > Restaurants > Pan Asian Restaurants,3,true,true,true,12,123,10,4
+2163281,1963,Restaurant Guides & Reviews,Food & Beverage > Restaurants > Restaurant Guides & Reviews,3,true,true,true,14,106,11,4
+2163283,694,Romantic Restaurants,Food & Beverage > Restaurants > Romantic Restaurants,3,true,true,true,19,143,12,4
+2163285,697,Soup Restaurants,Food & Beverage > Restaurants > Soup Restaurants,3,true,true,true,11,121,10,4
+2163287,699,Southwestern Restaurants,Food & Beverage > Restaurants > Southwestern Restaurants,3,true,true,true,12,118,10,4
+2163288,700,Spanish Restaurants,Food & Beverage > Restaurants > Spanish Restaurants,3,true,true,true,12,110,11,4
+2163290,702,Sushi Restaurants,Food & Beverage > Restaurants > Sushi Restaurants,3,true,true,true,12,114,11,4
+2163291,703,Tapas Restaurants,Food & Beverage > Restaurants > Tapas Restaurants,3,true,true,true,10,107,11,4
+2163292,704,Thai Restaurants,Food & Beverage > Restaurants > Thai Restaurants,3,true,true,true,16,119,10,4
+2163295,705,Vegetarian Restaurants,Food & Beverage > Restaurants > Vegetarian Restaurants,3,true,true,true,10,117,11,4
+2163296,706,Vietnamese Restaurants,Food & Beverage > Restaurants > Vietnamese Restaurants,3,true,true,true,11,121,11,4
+6909407,6909407,Chinese Food Delivery,Food & Beverage > Restaurants > Chinese Food Delivery,3,true,true,true,14,104,12,4
+6909408,6909408,Hamburgers Delivery,Food & Beverage > Restaurants > Hamburgers Delivery,3,true,true,true,24,106,15,4
+6909409,6909409,Italian Food Delivery,Food & Beverage > Restaurants > Italian Food Delivery,3,true,true,true,8,140,12,4
+6909411,6909411,Mexican Food To Go,Food & Beverage > Restaurants > Mexican Food To Go,3,true,true,true,6,103,12,4
+6909412,6909412,Thai Food Delivery & To Go,Food & Beverage > Restaurants > Thai Food Delivery & To Go,3,true,true,true,9,111,11,4
+6909414,6909414,Vegetarian Food Delivery & To Go,Food & Beverage > Restaurants > Vegetarian Food Delivery & To Go,3,true,true,true,10,102,11,4
+7454146,7454146,Mexican Food Delivery,Food & Beverage > Restaurants > Mexican Food Delivery,3,true,true,true,11,105,11,4
+7454154,7454154,Mexican Restaurants That Deliver,Food & Beverage > Restaurants > Mexican Restaurants That Deliver,3,true,true,true,7,104,9,4
+8507340,8507340,Breakfast Restaurants,Food & Beverage > Restaurants > Breakfast Restaurants,3,false,false,true,0,0,0,0
+2163208,638,Breakfast Restaurants - General,Food & Beverage > Restaurants > Breakfast Restaurants > Breakfast Restaurants - General,4,true,true,true,33,125,12,4
+9118967,9118967,American Breakfast,Food & Beverage > Restaurants > Breakfast Restaurants > American Breakfast,4,true,true,true,11,104,15,4
+9118992,9118992,English Breakfast Restaurants,Food & Beverage > Restaurants > Breakfast Restaurants > English Breakfast Restaurants,4,true,true,true,30,98,12,4
+9119019,9119019,All Day Breakfast,Food & Beverage > Restaurants > Breakfast Restaurants > All Day Breakfast,4,true,true,true,5,155,14,4
+9122743,9122743,Affordable Breakfast,Food & Beverage > Restaurants > Breakfast Restaurants > Affordable Breakfast,4,true,true,true,7,157,13,4
+9122753,9122753,Breakfast Carryout,Food & Beverage > Restaurants > Breakfast Restaurants > Breakfast Carryout,4,true,true,true,4,162,12,4
+9122754,9122754,Breakfast Delivery,Food & Beverage > Restaurants > Breakfast Restaurants > Breakfast Delivery,4,true,true,true,9,162,12,4
+9122758,9122758,Breakfast To Go,Food & Beverage > Restaurants > Breakfast Restaurants > Breakfast To Go,4,true,true,true,13,160,13,4
+9370532,,Italian Restaurants With Delivery,Food & Beverage > Restaurants > Italian Restaurants With Delivery,3,true,true,true,10,108,9,4
+9370639,,Italian Food To Go,Food & Beverage > Restaurants > Italian Food To Go,3,true,true,true,9,139,12,4
+9370652,,Italian Food Takeout,Food & Beverage > Restaurants > Italian Food Takeout,3,true,true,true,9,139,12,4
+9370653,,Pasta Takeout,Food & Beverage > Restaurants > Pasta Takeout,3,true,true,true,7,141,12,4
+9370654,,Pasta Delivery,Food & Beverage > Restaurants > Pasta Delivery,3,true,true,true,9,146,12,4
+9660669,,Chinese Food To Go,Food & Beverage > Restaurants > Chinese Food To Go,3,true,true,true,9,104,11,4
+9660670,,Hamburgers To Go,Food & Beverage > Restaurants > Hamburgers To Go,3,true,true,true,12,106,12,4
+9784719,,Outdoor Restaurants,Food & Beverage > Restaurants > Outdoor Restaurants,3,true,true,true,13,110,12,4
+9784721,,Patio Restaurants,Food & Beverage > Restaurants > Patio Restaurants,3,true,true,true,12,110,11,4
+9784722,,Restaurants With Outdoor Seating,Food & Beverage > Restaurants > Restaurants With Outdoor Seating,3,true,true,true,12,110,9,4
+9784723,,Sidewalk Dining,Food & Beverage > Restaurants > Sidewalk Dining,3,true,true,true,5,108,12,4
+10491851,,Restaurants - General,Food & Beverage > Restaurants > Restaurants - General,3,true,true,true,16,128,12,4
+10491852,,Bar Scene Restaurants,Food & Beverage > Restaurants > Bar Scene Restaurants,3,true,true,true,7,130,12,4
+10491853,,Lunch Restaurants,Food & Beverage > Restaurants > Lunch Restaurants,3,true,true,true,16,131,12,4
+10491854,,Family Restaurants,Food & Beverage > Restaurants > Family Restaurants,3,true,true,true,16,141,12,4
+10496571,,American Restaurants,Food & Beverage > Restaurants > American Restaurants,3,true,true,true,16,136,12,4
+10496572,,Diners,Food & Beverage > Restaurants > Diners,3,true,true,true,16,140,12,4
+10496573,,Places To Eat,Food & Beverage > Restaurants > Places To Eat,3,true,true,true,15,114,12,4
+10496574,,Trendy Restaurants,Food & Beverage > Restaurants > Trendy Restaurants,3,true,true,true,11,121,12,4
+10496575,,Highly Rated Restaurants,Food & Beverage > Restaurants > Highly Rated Restaurants,3,true,true,true,16,130,12,4
+10511371,,Date Restaurants,Food & Beverage > Restaurants > Date Restaurants,3,true,true,true,18,124,12,4
+10511372,,Restaurants With Curbside Pickup,Food & Beverage > Restaurants > Restaurants With Curbside Pickup,3,true,true,true,12,120,11,4
+10511373,,Group Dining Restaurants,Food & Beverage > Restaurants > Group Dining Restaurants,3,true,true,true,12,103,12,4
+10511479,,Seafood Restaurants,Food & Beverage > Restaurants > Seafood Restaurants,3,true,true,true,18,111,12,4
+10511481,,Cajun Restaurants,Food & Beverage > Restaurants > Cajun Restaurants,3,true,true,true,14,129,12,4
+10534650,,Restaurants With A View,Food & Beverage > Restaurants > Restaurants With A View,3,true,true,true,16,106,12,4
+10534651,,Steak Restaurants,Food & Beverage > Restaurants > Steak Restaurants,3,true,true,true,11,116,12,4
+10547846,,Barbecue Restaurants,Food & Beverage > Restaurants > Barbecue Restaurants,3,true,true,true,17,98,12,4
+10547847,,Southern & Soul Restaurants,Food & Beverage > Restaurants > Southern & Soul Restaurants,3,true,true,true,20,141,12,4
+10547908,,Takeout Restaurants,Food & Beverage > Restaurants > Takeout Restaurants,3,true,true,true,23,84,12,4
+10547909,,Italian Restaurants,Food & Beverage > Restaurants > Italian Restaurants,3,true,true,true,13,145,12,4
+10547910,,Pizza Deliveries,Food & Beverage > Restaurants > Pizza Deliveries,3,true,true,true,17,145,12,4
+10547911,,Pizzerias,Food & Beverage > Restaurants > Pizzerias,3,true,true,true,16,135,12,4
+10547912,,Business Dining,Food & Beverage > Restaurants > Business Dining,3,true,true,true,21,104,12,4
+10551124,,Casual Restaurants,Food & Beverage > Restaurants > Casual Restaurants,3,true,true,true,15,135,12,4
+10551204,,Hotel Restaurants,Food & Beverage > Restaurants > Hotel Restaurants,3,true,true,true,8,164,12,4
+10551205,,Fine Dining Restaurants,Food & Beverage > Restaurants > Fine Dining Restaurants,3,true,true,true,15,132,12,4
+10551207,,Fireside Restaurants,Food & Beverage > Restaurants > Fireside Restaurants,3,true,true,true,13,140,12,4
+10551238,,All-Night Restaurants,Food & Beverage > Restaurants > All-Night Restaurants,3,true,true,true,17,152,12,4
+10561039,,Cafés,Food & Beverage > Restaurants > Cafés,3,true,true,true,16,128,12,4
+2163198,631,Bakeries,Food & Beverage > Bakeries,2,false,false,true,0,0,0,0
+2163199,1946,Bread Bakeries,Food & Beverage > Bakeries > Bread Bakeries,3,true,true,true,25,107,11,4
+6012478,6012478,Pastries,Food & Beverage > Bakeries > Pastries,3,true,true,true,13,87,12,4
+6984314,6984314,Cake Bakeries,Food & Beverage > Bakeries > Cake Bakeries,3,false,false,true,0,0,0,0
+2163202,633,Specialty Cake Shops,Food & Beverage > Bakeries > Cake Bakeries > Specialty Cake Shops,4,true,true,true,11,118,12,4
+2163203,1948,Wholesale Bakeries,Food & Beverage > Bakeries > Cake Bakeries > Wholesale Bakeries,4,true,true,true,15,106,11,4
+6984320,6984320,Birthday Cakes,Food & Beverage > Bakeries > Cake Bakeries > Birthday Cakes,4,true,true,true,30,95,12,4
+6984321,6984321,Cake Bakeries - General,Food & Beverage > Bakeries > Cake Bakeries > Cake Bakeries - General,4,true,true,true,8,130,12,4
+6984322,6984322,Cakes,Food & Beverage > Bakeries > Cake Bakeries > Cakes,4,true,true,true,10,137,13,4
+6984323,6984323,Cakes for Special Occasions,Food & Beverage > Bakeries > Cake Bakeries > Cakes for Special Occasions,4,true,true,true,16,143,12,4
+6984328,6984328,Wedding Cakes,Food & Beverage > Bakeries > Cake Bakeries > Wedding Cakes,4,true,true,true,14,132,13,4
+9395625,,Cupcakes,Food & Beverage > Bakeries > Cake Bakeries > Cupcakes,4,true,true,true,23,80,12,4
+9395626,,Custom Cakes,Food & Beverage > Bakeries > Cake Bakeries > Custom Cakes,4,true,true,true,18,160,12,4
+10710816,,Bakeries - General,Food & Beverage > Bakeries > Bakeries - General,3,true,true,true,14,86,12,4
+2163218,648,Caterers,Food & Beverage > Caterers,2,false,false,true,0,0,0,0
+2162966,1862,Bartenders,Food & Beverage > Caterers > Bartenders,3,true,true,true,11,132,11,4
+2163003,2581,Wedding Caterers,Food & Beverage > Caterers > Wedding Caterers,3,true,true,true,17,98,10,3
+5709801,5709801,Indian Catering Company,Food & Beverage > Caterers > Indian Catering Company,3,true,true,true,10,116,12,4
+10504757,,Restaurant Catering,Food & Beverage > Caterers > Restaurant Catering,3,true,true,true,16,86,12,4
+10504758,,Caterers - General,Food & Beverage > Caterers > Caterers - General,3,true,true,true,25,86,12,4
+10504759,,Corporate Catering,Food & Beverage > Caterers > Corporate Catering,3,true,true,true,14,91,12,4
+10504760,,Party & Special Event Catering,Food & Beverage > Caterers > Party & Special Event Catering,3,true,true,true,15,94,12,4
+10504761,,Wedding Catering,Food & Beverage > Caterers > Wedding Catering,3,true,true,true,17,96,12,4
+10504762,,Mexican Food Catering,Food & Beverage > Caterers > Mexican Food Catering,3,true,true,true,20,114,12,4
+10504763,,Italian Food Catering,Food & Beverage > Caterers > Italian Food Catering,3,true,true,true,9,114,12,4
+2163274,1956,Restaurant Equipment & Supplies,Food & Beverage > Restaurant Equipment & Supplies,2,false,false,true,0,0,0,0
+2163275,1957,Restaurant Catering Equipment,Food & Beverage > Restaurant Equipment & Supplies > Restaurant Catering Equipment,3,true,true,true,25,111,5,4
+2163277,1959,Restaurant Kitchen Equipment,Food & Beverage > Restaurant Equipment & Supplies > Restaurant Kitchen Equipment,3,true,true,true,35,124,7,4
+2163278,1960,Restaurant Equipment,Food & Beverage > Restaurant Equipment & Supplies > Restaurant Equipment,3,true,true,true,6,111,7,4
+2163279,1961,Used Restaurant Equipment & Supplies,Food & Beverage > Restaurant Equipment & Supplies > Used Restaurant Equipment & Supplies,3,true,true,true,21,114,7,4
+2163280,1962,Wholesale Restaurant Equipment & Supplies,Food & Beverage > Restaurant Equipment & Supplies > Wholesale Restaurant Equipment & Supplies,3,true,true,true,14,114,4,4
+2852764,2852764,Restaurant Food Suppliers,Food & Beverage > Restaurant Equipment & Supplies > Restaurant Food Suppliers,3,true,true,true,25,109,5,4
+6983265,6983265,Restaurant Supplies,Food & Beverage > Restaurant Equipment & Supplies > Restaurant Supplies,3,true,true,true,5,110,8,4
+6983266,6983266,Restaurant Tables,Food & Beverage > Restaurant Equipment & Supplies > Restaurant Tables,3,true,true,true,8,124,12,4
+7007716,7007716,Bar Equipment,Food & Beverage > Restaurant Equipment & Supplies > Bar Equipment,3,true,true,true,6,110,8,4
+7007717,7007717,Bar Supplies,Food & Beverage > Restaurant Equipment & Supplies > Bar Supplies,3,true,true,true,6,110,8,4
+9034933,9034933,Restaurant Booths,Food & Beverage > Restaurant Equipment & Supplies > Restaurant Booths,3,true,true,true,11,126,12,4
+9034934,9034934,Restaurant Chairs,Food & Beverage > Restaurant Equipment & Supplies > Restaurant Chairs,3,true,true,true,14,124,12,4
+9035007,9035007,Restaurant Furniture,Food & Beverage > Restaurant Equipment & Supplies > Restaurant Furniture,3,true,true,true,10,126,11,4
+11373185,,Walk-In Coolers,Food & Beverage > Restaurant Equipment & Supplies > Walk-In Coolers,3,true,true,true,24,116,12,4
+2284754,2730,Candy & Chocolate,Food & Beverage > Candy & Chocolate,2,true,true,true,24,133,10,4
+3056722,3056722,Grocery Stores & Markets,Food & Beverage > Grocery Stores & Markets,2,false,false,true,0,0,0,0
+2162377,292,Ethnic & Specialty Markets,Food & Beverage > Grocery Stores & Markets > Ethnic & Specialty Markets,3,true,true,true,18,117,12,4
+2162378,2246,Farmers' Markets,Food & Beverage > Grocery Stores & Markets > Farmers' Markets,3,true,true,true,11,107,11,4
+2162380,287,Drive-Thru Liquor Stores,Food & Beverage > Grocery Stores & Markets > Drive-Thru Liquor Stores,3,true,true,true,11,119,9,4
+2162381,288,Gourmet Stores,Food & Beverage > Grocery Stores & Markets > Gourmet Stores,3,true,true,true,17,115,11,4
+2162382,1530,Grocery Stores,Food & Beverage > Grocery Stores & Markets > Grocery Stores,3,true,true,true,12,106,10,4
+2162386,1531,Mini Marts & Convenience Stores,Food & Beverage > Grocery Stores & Markets > Mini Marts & Convenience Stores,3,true,true,true,16,111,12,4
+2162388,1533,Produce & Neighborhood Markets,Food & Beverage > Grocery Stores & Markets > Produce & Neighborhood Markets,3,true,true,true,11,110,10,4
+2163021,572,Grocery Delivery Services,Food & Beverage > Grocery Stores & Markets > Grocery Delivery Services,3,true,true,true,10,114,11,4
+2284755,2731,"Food, Wine & Liquor Stores","Food & Beverage > Grocery Stores & Markets > Food, Wine & Liquor Stores",3,true,true,true,11,153,12,4
+3112204,3112204,Community-Supported Agriculture,Food & Beverage > Grocery Stores & Markets > Community-Supported Agriculture,3,true,true,true,12,105,12,4
+6012576,6012576,Diet Food,Food & Beverage > Grocery Stores & Markets > Diet Food,3,true,true,true,10,117,12,4
+9782075,,Natural Grocery Stores,Food & Beverage > Grocery Stores & Markets > Natural Grocery Stores,3,true,true,true,16,118,12,4
+9783153,,Health Food Stores,Food & Beverage > Grocery Stores & Markets > Health Food Stores,3,true,true,true,14,118,11,4
+4255362,4255362,"Food & Beverage, Custom Categories","Food & Beverage > Food & Beverage, Custom Categories",2,false,false,true,0,0,0,0
+4255794,4255794,"Food & Beverage, Merchant Brand Category 001","Food & Beverage > Food & Beverage, Custom Categories > Food & Beverage, Merchant Brand Category 001",3,true,true,true,0,0,0,0
+4255795,4255795,"Food & Beverage, Merchant Brand Category 002","Food & Beverage > Food & Beverage, Custom Categories > Food & Beverage, Merchant Brand Category 002",3,true,true,true,0,0,0,0
+4255796,4255796,"Food & Beverage, Merchant Brand Category 003","Food & Beverage > Food & Beverage, Custom Categories > Food & Beverage, Merchant Brand Category 003",3,true,true,true,0,0,0,0
+4255797,4255797,"Food & Beverage, Merchant Brand Category 005","Food & Beverage > Food & Beverage, Custom Categories > Food & Beverage, Merchant Brand Category 005",3,true,true,true,0,0,0,0
+4255798,4255798,"Food & Beverage, Merchant Brand Category 004","Food & Beverage > Food & Beverage, Custom Categories > Food & Beverage, Merchant Brand Category 004",3,true,true,true,0,0,0,0
+4255799,4255799,"Food & Beverage, Merchant Competitor Category 004","Food & Beverage > Food & Beverage, Custom Categories > Food & Beverage, Merchant Competitor Category 004",3,true,true,true,0,0,0,0
+4255800,4255800,"Food & Beverage, Merchant Competitor Category 002","Food & Beverage > Food & Beverage, Custom Categories > Food & Beverage, Merchant Competitor Category 002",3,true,true,true,0,0,0,0
+4255801,4255801,"Food & Beverage, Merchant Competitor Category 003","Food & Beverage > Food & Beverage, Custom Categories > Food & Beverage, Merchant Competitor Category 003",3,true,true,true,0,0,0,0
+4255802,4255802,"Food & Beverage, Merchant Competitor Category 001","Food & Beverage > Food & Beverage, Custom Categories > Food & Beverage, Merchant Competitor Category 001",3,true,true,true,0,0,0,0
+4255803,4255803,"Food & Beverage, Merchant Competitor Category 005","Food & Beverage > Food & Beverage, Custom Categories > Food & Beverage, Merchant Competitor Category 005",3,true,true,true,0,0,0,0
+4255804,4255804,"Food & Beverage, Merchant Specific Category 001","Food & Beverage > Food & Beverage, Custom Categories > Food & Beverage, Merchant Specific Category 001",3,true,true,true,0,0,0,0
+4255805,4255805,"Food & Beverage, Merchant Specific Category 003","Food & Beverage > Food & Beverage, Custom Categories > Food & Beverage, Merchant Specific Category 003",3,true,true,true,0,0,0,0
+4255806,4255806,"Food & Beverage, Merchant Specific Category 002","Food & Beverage > Food & Beverage, Custom Categories > Food & Beverage, Merchant Specific Category 002",3,true,true,true,0,0,0,0
+4255807,4255807,"Food & Beverage, Merchant Specific Category 004","Food & Beverage > Food & Beverage, Custom Categories > Food & Beverage, Merchant Specific Category 004",3,true,true,true,0,0,0,0
+4255810,4255810,"Food & Beverage, Merchant Specific Category 005","Food & Beverage > Food & Beverage, Custom Categories > Food & Beverage, Merchant Specific Category 005",3,true,true,true,0,0,0,0
+6011926,6011926,Cheese,Food & Beverage > Cheese,2,false,false,true,0,0,0,0
+6012487,6012487,Brie,Food & Beverage > Cheese > Brie,3,true,true,true,7,165,12,4
+6012510,6012510,Cheddar,Food & Beverage > Cheese > Cheddar,3,true,true,true,15,190,12,4
+6012511,6012511,Cheese - General,Food & Beverage > Cheese > Cheese - General,3,true,true,true,6,179,12,4
+6012516,6012516,Goat Cheese,Food & Beverage > Cheese > Goat Cheese,3,true,true,true,7,178,12,4
+9033008,9033008,Parmesan Cheese,Food & Beverage > Cheese > Parmesan Cheese,3,true,true,true,17,187,12,4
+6011935,6011935,Food Oils,Food & Beverage > Food Oils,2,false,false,true,0,0,0,0
+6012720,6012720,Olive Oil,Food & Beverage > Food Oils > Olive Oil,3,true,true,true,14,113,11,4
+6012724,6012724,Sesame Oil,Food & Beverage > Food Oils > Sesame Oil,3,true,true,true,22,111,12,4
+6011936,6011936,Frozen Food,Food & Beverage > Frozen Food,2,false,false,true,0,0,0,0
+6012726,6012726,Frozen Desserts,Food & Beverage > Frozen Food > Frozen Desserts,3,true,true,true,17,103,12,4
+6012727,6012727,Frozen Food - General,Food & Beverage > Frozen Food > Frozen Food - General,3,true,true,true,12,108,12,4
+6011942,6011942,Meats,Food & Beverage > Meats,2,false,false,true,0,0,0,0
+2162385,290,Butcher Shops,Food & Beverage > Meats > Butcher Shops,3,true,true,true,17,106,12,4
+2284756,2732,Meat Shops,Food & Beverage > Meats > Meat Shops,3,true,true,true,15,115,11,4
+6012849,6012849,Smoked Beef Sausage,Food & Beverage > Meats > Smoked Beef Sausage,3,true,true,true,5,133,15,4
+6012851,6012851,Smoked Chicken Sausage,Food & Beverage > Meats > Smoked Chicken Sausage,3,true,true,true,4,116,10,4
+6012855,6012855,Smoked Pork Sausage,Food & Beverage > Meats > Smoked Pork Sausage,3,true,true,true,4,116,10,4
+8583615,8583615,Antibiotic-Free Beef,Food & Beverage > Meats > Antibiotic-Free Beef,3,true,true,true,8,102,11,4
+8583625,8583625,Free-Range Beef,Food & Beverage > Meats > Free-Range Beef,3,true,true,true,8,181,12,4
+8583642,8583642,Grass-Fed Chicken,Food & Beverage > Meats > Grass-Fed Chicken,3,true,true,true,16,106,12,4
+8583671,8583671,Game Meat,Food & Beverage > Meats > Game Meat,3,true,true,true,0,0,0,0
+8583714,8583714,Pasture Raised Beef,Food & Beverage > Meats > Pasture Raised Beef,3,true,true,true,9,102,12,4
+8583995,8583995,Beef Online,Food & Beverage > Meats > Beef Online,3,true,true,true,0,0,0,0
+8584501,8584501,Ham,Food & Beverage > Meats > Ham,3,false,false,true,0,0,0,0
+6711921,6711921,Christmas Ham,Food & Beverage > Meats > Ham > Christmas Ham,4,true,true,true,5,137,11,4
+6722885,6722885,Boneless Ham,Food & Beverage > Meats > Ham > Boneless Ham,4,true,true,true,11,142,12,4
+6722890,6722890,Italian Ham,Food & Beverage > Meats > Ham > Italian Ham,4,true,true,true,15,166,12,4
+9024151,9024151,100% Grass-Fed Beef,Food & Beverage > Meats > 100% Grass-Fed Beef,3,true,true,true,6,104,11,4
+9024152,9024152,Grass-Fed Halal Meat,Food & Beverage > Meats > Grass-Fed Halal Meat,3,true,true,true,4,101,12,4
+6011945,6011945,Pasta,Food & Beverage > Pasta,2,false,false,true,0,0,0,0
+6012799,6012799,Capellini,Food & Beverage > Pasta > Capellini,3,true,true,true,9,123,12,4
+6012814,6012814,Spaghetti,Food & Beverage > Pasta > Spaghetti,3,true,true,true,11,184,12,4
+6011950,6011950,Water Delivery,Food & Beverage > Water Delivery,2,false,false,true,0,0,0,0
+8490191,8490191,Water Delivery - General,Food & Beverage > Water Delivery > Water Delivery - General,3,true,true,true,10,128,12,4
+9625177,,Office Water Delivery,Food & Beverage > Water Delivery > Office Water Delivery,3,true,true,true,6,130,12,4
+9625188,,Water Can Delivery,Food & Beverage > Water Delivery > Water Can Delivery,3,true,true,true,8,124,11,4
+6012753,6012753,Sunflower Lecithin,Food & Beverage > Sunflower Lecithin,2,true,true,true,9,105,11,4
+6585990,6585990,Meal Delivery,Food & Beverage > Meal Delivery,2,false,false,true,0,0,0,0
+6585992,6585992,Food Subscription Boxes,Food & Beverage > Meal Delivery > Food Subscription Boxes,3,true,true,true,17,101,12,4
+9841012,,Diet Meal Delivery,Food & Beverage > Meal Delivery > Diet Meal Delivery,3,true,true,true,12,119,12,4
+9841013,,Meal Delivery - General,Food & Beverage > Meal Delivery > Meal Delivery - General,3,true,true,true,16,110,11,4
+10724539,,Organic Food Delivery,Food & Beverage > Meal Delivery > Organic Food Delivery,3,true,true,true,7,78,12,4
+6783094,6783094,Ice Machines,Food & Beverage > Ice Machines,2,true,true,true,12,154,13,4
+8583326,8583326,Organic Food,Food & Beverage > Organic Food,2,false,false,true,0,0,0,0
+8966414,8966414,Organic Food - General,Food & Beverage > Organic Food > Organic Food - General,3,true,true,true,13,92,12,4
+10523648,,Organic Food Online,Food & Beverage > Organic Food > Organic Food Online,3,true,true,true,20,120,12,4
+8583978,8583978,Eggs,Food & Beverage > Eggs,2,true,true,true,0,0,0,0
+8966635,8966635,Liquor & Spirits,Food & Beverage > Liquor & Spirits,2,false,false,true,0,0,0,0
+8507437,8507437,Bourbon,Food & Beverage > Liquor & Spirits > Bourbon,3,true,true,true,0,0,0,0
+8507461,8507461,Whiskey,Food & Beverage > Liquor & Spirits > Whiskey,3,true,true,true,0,0,0,0
+8966640,8966640,Liquor,Food & Beverage > Liquor & Spirits > Liquor,3,true,true,true,10,155,12,4
+9660655,,Baby Food,Food & Beverage > Baby Food,2,true,true,true,8,121,11,4
+9662070,,Food Delivery,Food & Beverage > Food Delivery,2,false,false,true,0,0,0,0
+6595081,6595081,Food Delivery - General,Food & Beverage > Food Delivery > Food Delivery - General,3,true,true,true,9,122,12,4
+9625174,,No-Contact Food Delivery Services,Food & Beverage > Food Delivery > No-Contact Food Delivery Services,3,true,true,true,7,120,12,4
+9720540,,Drinks,Food & Beverage > Drinks,2,false,false,true,0,0,0,0
+6011923,6011923,Beer,Food & Beverage > Drinks > Beer,3,false,false,true,0,0,0,0
+6352572,6352572,Beer - General,Food & Beverage > Drinks > Beer > Beer - General,4,true,true,true,38,118,12,4
+8507324,8507324,IPA,Food & Beverage > Drinks > Beer > IPA,4,true,true,true,0,0,0,0
+6011930,6011930,Energy Drinks,Food & Beverage > Drinks > Energy Drinks,3,true,true,true,0,0,0,0
+6011948,6011948,Soft Drinks,Food & Beverage > Drinks > Soft Drinks,3,false,false,true,0,0,0,0
+6011951,6011951,Wine,Food & Beverage > Drinks > Wine,3,false,false,true,0,0,0,0
+8507488,8507488,Order Wine,Food & Beverage > Drinks > Wine > Order Wine,4,true,true,true,7,148,13,4
+8507500,8507500,Wine - General,Food & Beverage > Drinks > Wine > Wine - General,4,true,true,true,15,149,12,4
+8507502,8507502,Wine Gifts,Food & Beverage > Drinks > Wine > Wine Gifts,4,true,true,true,25,85,12,4
+8507503,8507503,Wine Online,Food & Beverage > Drinks > Wine > Wine Online,4,true,true,true,11,149,12,4
+8507506,8507506,Wine Stores,Food & Beverage > Drinks > Wine > Wine Stores,4,true,true,true,7,170,12,4
+9720541,,Spiked Seltzer,Food & Beverage > Drinks > Spiked Seltzer,3,false,false,true,0,0,0,0
+9720543,,Spiked Lemonade,Food & Beverage > Drinks > Spiked Seltzer > Spiked Lemonade,4,true,true,true,16,106,10,4

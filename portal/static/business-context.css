@@ -1,0 +1,54 @@
+/* The business context dialog. Its own file so any page can carry it without
+   pulling in a whole tab's stylesheet. Round 83. */
+.bc-dialog{width:min(860px,calc(100vw - 32px));max-height:min(88vh,900px);
+  margin:auto;
+  border:1px solid var(--border,#DCE4ED);border-radius:16px;padding:0;
+  background:var(--surface,#fff);color:var(--text,#17283B);
+  box-shadow:0 24px 70px -24px rgba(16,32,56,.45);overflow:auto}
+.bc-dialog::backdrop{background:rgba(16,32,56,.45)}
+.bc-dialog>*{padding-left:28px;padding-right:28px}
+.bc-close-row{position:sticky;top:0;display:flex;justify-content:flex-end;
+  padding-top:14px;background:var(--surface,#fff);z-index:2;margin:0}
+.bc-close{border:0;background:none;color:var(--muted,#5D6E82);font-size:26px;
+  line-height:1;cursor:pointer;padding:0 2px;min-width:36px;min-height:36px}
+.bc-close:hover{color:var(--text,#17283B)}
+.bc-dialog h2{font-size:23px;font-weight:600;letter-spacing:-.6px;margin:4px 0 8px}
+.bc-lead{font-size:12px;color:var(--muted,#5D6E82);max-width:62ch;margin:0 0 14px;
+  line-height:1.6}
+.bc-error,.bc-missing{font-size:12px;border-radius:9px;padding:11px 14px;
+  margin:0 28px 14px;line-height:1.55}
+.bc-error{background:var(--t-err,#FCE8E6);border:1px solid var(--t-err-bd,#F4B4AE);
+  color:var(--t-err-ink,#A50E0E)}
+.bc-missing{background:var(--t-warn,#FEF7E0);
+  border:1px solid var(--t-warn-bd,#F9E5A1);color:var(--t-warn-ink,#7A5300)}
+.bc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:16px;margin-bottom:16px}
+.bc-field{display:grid;gap:6px;font-size:11px;letter-spacing:.05em;
+  text-transform:uppercase;color:var(--muted,#5D6E82)}
+.bc-field input,.bc-field textarea{width:100%;box-sizing:border-box;font:inherit;
+  font-size:13px;text-transform:none;letter-spacing:0;color:var(--text,#17283B);
+  background:var(--inset,#EDF3FB);border:1px solid var(--border2,#C6D2E1);
+  border-radius:8px;padding:10px 12px;resize:vertical;min-height:42px}
+.bc-field input:focus,.bc-field textarea:focus{outline:2px solid var(--accent,#3F83E8);
+  outline-offset:1px}
+.bc-note{font-size:11px;color:var(--muted,#5D6E82);line-height:1.6;max-width:70ch}
+.bc-actions{position:sticky;bottom:0;display:flex;gap:10px;flex-wrap:wrap;
+  padding:16px 0 22px;background:var(--surface,#fff);
+  border-top:1px solid var(--border,#DCE4ED);margin-top:8px}
+.bc-dialog form[method=post]{padding:0}
+/* The post form is a direct child, so zeroing its padding took the side gutter
+   off every field inside it and the labels ran off the left edge. Its own rows
+   carry the gutter instead. */
+.bc-grid,.bc-note,.bc-actions{padding-left:28px;padding-right:28px}
+@media(max-width:620px){.bc-dialog>*{padding-left:18px;padding-right:18px}
+  .bc-error,.bc-missing{margin-left:18px;margin-right:18px}
+  .bc-grid{grid-template-columns:1fr}}
+/* Round 84: scanning the site, and the account's own numbers. */
+.bc-scan{display:flex;gap:10px;align-items:end;flex-wrap:wrap;margin-bottom:12px}
+.bc-scan .bc-field{flex:1 1 280px;min-width:0}
+.bc-scan .btn{flex:0 0 auto}
+.bc-scan-status{font-size:11px;color:var(--muted,#5D6E82);line-height:1.6;
+  margin:0 28px 16px;max-width:76ch}
+.bc-from{display:block;font-size:10px;line-height:1.5;color:var(--muted,#5D6E82);
+  text-transform:none;letter-spacing:0;padding-top:2px}
+@media(max-width:620px){.bc-scan-status{margin-left:18px;margin-right:18px}}

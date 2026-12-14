@@ -1,0 +1,71 @@
+﻿category_id,xref_id,name,path,depth,is_leaf,selectable_by_merchant,assignable,positive_keywords,negative_keywords,rsa_headlines,rsa_descriptions
+3053586,3053586,Transportation & Storage,Transportation & Storage,1,false,false,true,0,0,0,0
+2161658,959,Vehicle Storage,Transportation & Storage > Vehicle Storage,2,false,false,true,0,0,0,0
+2161659,991,RV Storage,Transportation & Storage > Vehicle Storage > RV Storage,3,true,true,true,17,157,12,4
+2161660,960,Truck Parking & Storage,Transportation & Storage > Vehicle Storage > Truck Parking & Storage,3,true,true,true,27,118,10,4
+2284665,2641,Vehicle Storage - General,Transportation & Storage > Vehicle Storage > Vehicle Storage - General,3,true,true,true,26,119,11,4
+2161697,2403,Freight Transportation Services,Transportation & Storage > Freight Transportation Services,2,false,false,true,0,0,0,0
+2161698,2404,Container Depots,Transportation & Storage > Freight Transportation Services > Container Depots,3,true,true,true,20,102,12,4
+2161699,2405,Container Transportation,Transportation & Storage > Freight Transportation Services > Container Transportation,3,true,true,true,31,102,9,4
+2161700,2406,Hazardous Material Transportation,Transportation & Storage > Freight Transportation Services > Hazardous Material Transportation,3,true,true,true,14,105,11,4
+2161740,64,Trucking Companies,Transportation & Storage > Freight Transportation Services > Trucking Companies,3,true,true,true,30,141,12,4
+2161704,51,Logistics Companies,Transportation & Storage > Logistics Companies,2,false,false,true,0,0,0,0
+2161705,2594,Marine Logistics,Transportation & Storage > Logistics Companies > Marine Logistics,3,true,true,true,10,105,9,4
+2161741,2407,Warehousing,Transportation & Storage > Logistics Companies > Warehousing,3,true,true,true,75,126,11,4
+2284669,2645,Logistics Companies - General,Transportation & Storage > Logistics Companies > Logistics Companies - General,3,true,true,true,24,117,11,4
+2161726,59,Shipping Services,Transportation & Storage > Shipping Services,2,false,false,true,0,0,0,0
+2161727,1158,Packing & Crating Services,Transportation & Storage > Shipping Services > Packing & Crating Services,3,true,true,true,23,139,12,4
+2284672,2648,Shipping Services - General,Transportation & Storage > Shipping Services > Shipping Services - General,3,true,true,true,53,136,12,4
+2163037,599,Storage Solutions,Transportation & Storage > Storage Solutions,2,false,false,true,0,0,0,0
+2163038,1894,Outdoor Storage,Transportation & Storage > Storage Solutions > Outdoor Storage,3,true,true,true,20,128,12,4
+2163039,1895,Palletized Storage,Transportation & Storage > Storage Solutions > Palletized Storage,3,true,true,true,20,101,11,4
+2163040,1896,Portable Storage Containers,Transportation & Storage > Storage Solutions > Portable Storage Containers,3,true,true,true,16,130,12,4
+2284832,2808,Household Storage,Transportation & Storage > Storage Solutions > Household Storage,3,true,true,true,27,136,12,4
+6012948,6012948,Container Rentals,Transportation & Storage > Storage Solutions > Container Rentals,3,true,true,true,0,0,0,0
+2163051,577,Moving & Relocation Services,Transportation & Storage > Moving & Relocation Services,2,false,false,true,0,0,0,0
+2163052,578,Automobile Transport Companies,Transportation & Storage > Moving & Relocation Services > Automobile Transport Companies,3,true,true,true,32,139,12,4
+2163053,579,Commercial Movers,Transportation & Storage > Moving & Relocation Services > Commercial Movers,3,true,true,true,20,148,12,4
+2163054,1904,Home Movers,Transportation & Storage > Moving & Relocation Services > Home Movers,3,true,true,true,11,167,12,4
+2163055,580,Household Storage Facilities,Transportation & Storage > Moving & Relocation Services > Household Storage Facilities,3,true,true,true,18,129,12,4
+2163056,581,International Movers,Transportation & Storage > Moving & Relocation Services > International Movers,3,true,true,true,25,142,12,4
+2163057,582,Local Movers,Transportation & Storage > Moving & Relocation Services > Local Movers,3,true,true,true,18,156,12,4
+2163058,1905,Moving Boxes & Accessories,Transportation & Storage > Moving & Relocation Services > Moving Boxes & Accessories,3,true,true,true,29,147,12,4
+2163059,583,Moving Equipment Rentals,Transportation & Storage > Moving & Relocation Services > Moving Equipment Rentals,3,true,true,true,20,146,12,4
+2163060,584,Moving Truck Rentals,Transportation & Storage > Moving & Relocation Services > Moving Truck Rentals,3,true,true,true,14,168,12,4
+2163064,2512,Self Storage,Transportation & Storage > Moving & Relocation Services > Self Storage,3,true,true,true,26,153,12,4
+9739838,,Moving Companies,Transportation & Storage > Moving & Relocation Services > Moving Companies,3,true,true,true,25,159,12,4
+9739839,,Piano Movers,Transportation & Storage > Moving & Relocation Services > Piano Movers,3,true,true,true,20,187,12,4
+9739840,,Single Item Movers,Transportation & Storage > Moving & Relocation Services > Single Item Movers,3,true,true,true,6,145,12,4
+9739841,,Residential Movers,Transportation & Storage > Moving & Relocation Services > Residential Movers,3,true,true,true,11,162,12,4
+9739842,,Apartment Movers,Transportation & Storage > Moving & Relocation Services > Apartment Movers,3,true,true,true,6,141,7,4
+9739843,,Relocation Services,Transportation & Storage > Moving & Relocation Services > Relocation Services,3,true,true,true,11,159,12,4
+9759676,,Furniture Movers,Transportation & Storage > Moving & Relocation Services > Furniture Movers,3,true,true,true,13,170,12,4
+9759677,,National Movers,Transportation & Storage > Moving & Relocation Services > National Movers,3,true,true,true,13,160,12,4
+9759689,,Office Movers,Transportation & Storage > Moving & Relocation Services > Office Movers,3,true,true,true,9,165,12,4
+9759690,,Office Relocation Services,Transportation & Storage > Moving & Relocation Services > Office Relocation Services,3,true,true,true,6,163,12,4
+9773037,,Appliance Movers,Transportation & Storage > Moving & Relocation Services > Appliance Movers,3,true,true,true,15,157,12,4
+9773058,,Hot Tub Movers,Transportation & Storage > Moving & Relocation Services > Hot Tub Movers,3,true,true,true,18,150,12,4
+2810263,2810263,Warehouse Equipment & Supplies,Transportation & Storage > Warehouse Equipment & Supplies,2,false,false,true,0,0,0,0
+2161962,2485,Industrial Cylinders,Transportation & Storage > Warehouse Equipment & Supplies > Industrial Cylinders,3,true,true,true,21,122,9,4
+2161963,199,Industrial Equipment,Transportation & Storage > Warehouse Equipment & Supplies > Industrial Equipment,3,true,true,true,27,130,11,4
+2815667,2815667,Forklift Sales,Transportation & Storage > Warehouse Equipment & Supplies > Forklift Sales,3,true,true,true,70,103,11,4
+2815668,2815668,Material Handling,Transportation & Storage > Warehouse Equipment & Supplies > Material Handling,3,true,true,true,21,114,11,4
+2815669,2815669,Warehouse Equipment & Supplies - General,Transportation & Storage > Warehouse Equipment & Supplies > Warehouse Equipment & Supplies - General,3,true,true,true,34,110,11,4
+3018278,3018278,Forklift Rentals,Transportation & Storage > Warehouse Equipment & Supplies > Forklift Rentals,3,true,true,true,25,108,12,4
+3018279,3018279,Forklift Service,Transportation & Storage > Warehouse Equipment & Supplies > Forklift Service,3,true,true,true,37,107,11,4
+4255375,4255375,"Transportation & Storage, Custom Categories","Transportation & Storage > Transportation & Storage, Custom Categories",2,false,false,true,0,0,0,0
+4255497,4255497,"Transportation & Storage, Merchant Specific Category 005","Transportation & Storage > Transportation & Storage, Custom Categories > Transportation & Storage, Merchant Specific Category 005",3,true,true,true,0,0,0,0
+4255500,4255500,"Transportation & Storage, Merchant Specific Category 002","Transportation & Storage > Transportation & Storage, Custom Categories > Transportation & Storage, Merchant Specific Category 002",3,true,true,true,0,0,0,0
+4255501,4255501,"Transportation & Storage, Merchant Specific Category 004","Transportation & Storage > Transportation & Storage, Custom Categories > Transportation & Storage, Merchant Specific Category 004",3,true,true,true,0,0,0,0
+4255502,4255502,"Transportation & Storage, Merchant Specific Category 003","Transportation & Storage > Transportation & Storage, Custom Categories > Transportation & Storage, Merchant Specific Category 003",3,true,true,true,0,0,0,0
+4255503,4255503,"Transportation & Storage, Merchant Competitor Category 002","Transportation & Storage > Transportation & Storage, Custom Categories > Transportation & Storage, Merchant Competitor Category 002",3,true,true,true,0,0,0,0
+4255504,4255504,"Transportation & Storage, Merchant Competitor Category 003","Transportation & Storage > Transportation & Storage, Custom Categories > Transportation & Storage, Merchant Competitor Category 003",3,true,true,true,0,0,0,0
+4255505,4255505,"Transportation & Storage, Merchant Competitor Category 004","Transportation & Storage > Transportation & Storage, Custom Categories > Transportation & Storage, Merchant Competitor Category 004",3,true,true,true,0,0,0,0
+4255506,4255506,"Transportation & Storage, Merchant Competitor Category 005","Transportation & Storage > Transportation & Storage, Custom Categories > Transportation & Storage, Merchant Competitor Category 005",3,true,true,true,0,0,0,0
+4255507,4255507,"Transportation & Storage, Merchant Specific Category 001","Transportation & Storage > Transportation & Storage, Custom Categories > Transportation & Storage, Merchant Specific Category 001",3,true,true,true,0,0,0,0
+4255509,4255509,"Transportation & Storage, Merchant Brand Category 002","Transportation & Storage > Transportation & Storage, Custom Categories > Transportation & Storage, Merchant Brand Category 002",3,true,true,true,0,0,0,0
+4255510,4255510,"Transportation & Storage, Merchant Brand Category 003","Transportation & Storage > Transportation & Storage, Custom Categories > Transportation & Storage, Merchant Brand Category 003",3,true,true,true,0,0,0,0
+4255511,4255511,"Transportation & Storage, Merchant Brand Category 004","Transportation & Storage > Transportation & Storage, Custom Categories > Transportation & Storage, Merchant Brand Category 004",3,true,true,true,0,0,0,0
+4255512,4255512,"Transportation & Storage, Merchant Brand Category 005","Transportation & Storage > Transportation & Storage, Custom Categories > Transportation & Storage, Merchant Brand Category 005",3,true,true,true,0,0,0,0
+4255513,4255513,"Transportation & Storage, Merchant Competitor Category 001","Transportation & Storage > Transportation & Storage, Custom Categories > Transportation & Storage, Merchant Competitor Category 001",3,true,true,true,0,0,0,0
+4255831,4255831,"Transportation & Storage, Merchant Brand Category 001","Transportation & Storage > Transportation & Storage, Custom Categories > Transportation & Storage, Merchant Brand Category 001",3,true,true,true,0,0,0,0

@@ -1,0 +1,51 @@
+/* 2026-09-14 (Jefe): these referenced design tokens that are defined
+   nowhere in the product, so the hardcoded fallback always won and the
+   colour could never follow the theme. Some fallbacks were light and some
+   were dark, so each was wrong in one mode and right in the other by
+   accident. Mapped to the real tokens in base.css. */
+/* September, Demand Gen, Shopping and Display builders (round 39).
+   Lives inside the Create campaign dialog; the dialog owns the chrome. */
+.stdc { display: grid; gap: 16px; }
+.stdc-nav { display: flex; gap: 8px; flex-wrap: wrap; }
+.stdc-step { border: 1px solid var(--border); background: transparent; color: inherit;
+  border-radius: 999px; padding: 6px 14px; font: inherit; font-size: 13px; cursor: pointer; }
+.stdc-step.stdc-on { border-color: var(--accent, #7c5cff); }
+.stdc-body { display: grid; gap: 14px; }
+.stdc-body h3 { margin: 0; }
+.stdc-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 640px) { .stdc-row { grid-template-columns: 1fr; } }
+.stdc-field { display: grid; gap: 5px; font-size: 13px; }
+.stdc-field input, .stdc-field select, .stdc-field textarea {
+  padding: 8px 10px; border: 1px solid var(--border); border-radius: 8px;
+  background: var(--surface); color: inherit; font: inherit; }
+.stdc-field small, .stdc-muted { color: var(--muted, #9a9aa5); }
+.stdc-check { display: flex; gap: 8px; align-items: center; font-size: 13px; }
+.stdc-eu, .stdc-assets { border: 1px solid var(--border); border-radius: 10px;
+  padding: 10px 14px; display: grid; gap: 8px; }
+.stdc-asset { display: flex; gap: 8px; align-items: baseline; font-size: 13px; }
+.stdc-asset small { color: var(--muted, #9a9aa5); margin-left: auto; }
+.stdc-geo-type { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.stdc-chip { display: inline-flex; gap: 6px; align-items: center; border: 1px solid var(--border);
+  border-radius: 999px; padding: 2px 10px; margin: 2px; font-size: 13px; }
+.stdc-chip button { border: 0; background: none; color: inherit; cursor: pointer; }
+.stdc-btn { border: 1px solid var(--border); background: transparent; color: inherit;
+  border-radius: 8px; padding: 8px 14px; font: inherit; cursor: pointer; }
+.stdc-btn[disabled] { opacity: .5; cursor: not-allowed; }
+.stdc-primary { border-color: var(--accent, #7c5cff); }
+.stdc-foot { display: flex; gap: 10px; align-items: center; }
+.stdc-status { font-size: 13px; color: var(--muted, #9a9aa5); margin-left: auto; }
+.stdc-status.bad { color: var(--neg); }
+.stdc-issues { margin: 0; padding-left: 18px; display: grid; gap: 4px; font-size: 13px; }
+.stdc-verdict.good { color: var(--pos); }
+.stdc-verdict.bad { color: var(--neg); }
+.stdc-fix { font-size: 13px; color: var(--muted, #9a9aa5); margin: 2px 0 0 12px; }
+.stdc-gate, .stdc-unavail { border: 1px solid var(--border); border-left: 3px solid var(--warn, #e0b76f);
+  border-radius: 8px; padding: 10px 14px; font-size: 13px; }
+.stdc-channels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; font-size: 13px; }
+@media (max-width: 640px) { .stdc-channels { grid-template-columns: 1fr; } }
+
+/* Round 68: a catalog that was read and is genuinely empty, which is neither
+   a failure nor a choice. */
+.stdc-empty { border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; background: var(--inset); }
+.stdc-empty strong { display: block; margin-bottom: 4px; }
+.stdc-empty p { margin: 0; color: var(--muted); font-size: 13px; }

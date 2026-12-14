@@ -1,0 +1,112 @@
+﻿category_id,xref_id,name,path,depth,is_leaf,selectable_by_merchant,assignable,positive_keywords,negative_keywords,rsa_headlines,rsa_descriptions
+2163722,1086,Travel,Travel,1,false,false,true,0,0,0,0
+2162755,402,Bed & Breakfasts,Travel > Bed & Breakfasts,2,true,true,true,27,141,12,4
+2162756,403,Hotels,Travel > Hotels,2,false,false,true,0,0,0,0
+2162757,404,Beach Hotels,Travel > Hotels > Beach Hotels,3,true,true,true,83,161,11,4
+2162758,405,Boutique Hotels,Travel > Hotels > Boutique Hotels,3,true,true,true,32,160,12,4
+2162759,406,Budget Hotels,Travel > Hotels > Budget Hotels,3,true,true,true,27,145,12,4
+2162760,407,Business Travel Hotels,Travel > Hotels > Business Travel Hotels,3,true,true,true,52,168,12,4
+2162761,408,Luxury Hotels,Travel > Hotels > Luxury Hotels,3,true,true,true,57,148,9,4
+2162762,409,Romantic Hotels,Travel > Hotels > Romantic Hotels,3,true,true,true,36,166,12,4
+2162763,410,Suite Hotels,Travel > Hotels > Suite Hotels,3,true,true,true,26,151,12,4
+2284798,2774,Hotels - General,Travel > Hotels > Hotels - General,3,true,true,true,33,158,12,4
+2162764,411,Motels,Travel > Motels,2,true,true,true,54,163,12,4
+2162765,412,Resorts,Travel > Resorts,2,false,false,true,0,0,0,0
+2162766,1790,5 Star Resorts,Travel > Resorts > 5 Star Resorts,3,true,true,true,15,130,12,4
+2162768,413,Beach Resorts,Travel > Resorts > Beach Resorts,3,true,true,true,37,146,11,4
+2162769,1792,Family Resorts,Travel > Resorts > Family Resorts,3,true,true,true,20,129,12,4
+2162770,414,Golf Resorts,Travel > Resorts > Golf Resorts,3,true,true,true,21,130,11,4
+2162771,1793,Honeymoon Resorts,Travel > Resorts > Honeymoon Resorts,3,true,true,true,14,129,10,4
+2162772,1794,Mountain Resorts,Travel > Resorts > Mountain Resorts,3,true,true,true,11,131,10,4
+2162773,415,Ski Resorts,Travel > Resorts > Ski Resorts,3,true,true,true,29,128,10,4
+2284799,2775,Resorts - General,Travel > Resorts > Resorts - General,3,true,true,true,16,152,12,4
+6496637,6496637,All-Inclusive Resorts,Travel > Resorts > All-Inclusive Resorts,3,true,true,true,16,120,12,4
+2163724,2231,Airports,Travel > Airports,2,true,true,true,23,158,9,4
+2163725,2232,Bus Charters,Travel > Bus Charters,2,true,true,true,28,140,11,4
+2163726,2233,Bus Lines,Travel > Bus Lines,2,true,true,true,15,145,11,4
+2163728,2435,Car & Truck Rentals,Travel > Car & Truck Rentals,2,false,false,true,0,0,0,0
+2163730,2444,Car Rentals,Travel > Car & Truck Rentals > Car Rentals,3,true,true,true,33,129,12,4
+2163734,2438,Luxury Car Rentals,Travel > Car & Truck Rentals > Luxury Car Rentals,3,true,true,true,17,156,10,4
+2163736,2441,SUV Rentals,Travel > Car & Truck Rentals > SUV Rentals,3,true,true,true,12,160,12,4
+2163738,2440,Van Rentals,Travel > Car & Truck Rentals > Van Rentals,3,true,true,true,13,160,12,4
+2163740,1089,Cruises,Travel > Cruises,2,false,false,true,0,0,0,0
+2163741,2235,Dinner Cruises,Travel > Cruises > Dinner Cruises,3,true,true,true,24,123,11,4
+2284908,2884,Cruises - General,Travel > Cruises > Cruises - General,3,true,true,true,14,112,12,4
+6477109,6477109,Alaska Cruises,Travel > Cruises > Alaska Cruises,3,true,true,true,9,129,12,4
+6477120,6477120,Cruise Deals,Travel > Cruises > Cruise Deals,3,true,true,true,14,112,12,4
+6477121,6477121,Cruise Packages,Travel > Cruises > Cruise Packages,3,true,true,true,10,119,12,4
+10096692,,River Cruises,Travel > Cruises > River Cruises,3,true,true,true,19,111,12,4
+2163742,1090,Group Travel Services,Travel > Group Travel Services,2,true,true,true,22,141,10,4
+2163743,1091,Limousine Service,Travel > Limousine Service,2,false,false,true,0,0,0,0
+2163744,1092,Car & Limousine Airport Transportation,Travel > Limousine Service > Car & Limousine Airport Transportation,3,true,true,true,22,132,9,4
+2163745,1093,Limousine Rentals,Travel > Limousine Service > Limousine Rentals,3,true,true,true,18,128,10,4
+2163746,2238,Professional Car Services,Travel > Limousine Service > Professional Car Services,3,true,true,true,36,169,11,4
+2284909,2885,Limousine Service - General,Travel > Limousine Service > Limousine Service - General,3,true,true,true,24,151,10,4
+2163747,1094,Shuttle Services,Travel > Shuttle Services,2,true,true,true,22,125,12,4
+2163748,1095,Taxis,Travel > Taxis,2,false,false,true,0,0,0,0
+2163749,1096,Long Distance Taxi Cabs,Travel > Taxis > Long Distance Taxi Cabs,3,true,true,true,21,146,9,4
+2163750,1097,Taxi Airport Transportation,Travel > Taxis > Taxi Airport Transportation,3,true,true,true,41,139,12,4
+2284910,2886,Taxis - General,Travel > Taxis > Taxis - General,3,true,true,true,22,163,12,4
+2163751,1098,Tours,Travel > Tours,2,false,false,true,0,0,0,0
+2284911,2887,Tours - General,Travel > Tours > Tours - General,3,true,true,true,55,125,9,4
+6491922,6491922,Bike Tours,Travel > Tours > Bike Tours,3,true,true,true,17,143,12,4
+6491930,6491930,Guided Tours,Travel > Tours > Guided Tours,3,true,true,true,7,130,12,4
+2163753,1100,Travel Agencies,Travel > Travel Agencies,2,false,false,true,0,0,0,0
+2163754,2239,Corporate Travel Agencies,Travel > Travel Agencies > Corporate Travel Agencies,3,true,true,true,14,129,9,4
+2163755,2240,Online Travel Agencies,Travel > Travel Agencies > Online Travel Agencies,3,true,true,true,10,132,10,4
+2284912,2888,Travel Agencies - General,Travel > Travel Agencies > Travel Agencies - General,3,true,true,true,12,139,12,4
+2163756,1101,Travel Charters,Travel > Travel Charters,2,true,true,true,16,143,10,4
+2163757,2241,Travelers' Information,Travel > Travelers' Information,2,true,true,true,24,133,9,4
+2344388,2344388,Cabin Rentals,Travel > Cabin Rentals,2,true,true,true,44,180,12,4
+2505679,2505679,Private Jet Charter,Travel > Private Jet Charter,2,true,true,true,35,151,10,4
+2709789,2709789,Ferry Services,Travel > Ferry Services,2,true,true,true,31,147,8,4
+4255376,4255376,"Travel, Custom Categories","Travel > Travel, Custom Categories",2,false,false,true,0,0,0,0
+4255480,4255480,"Travel, Merchant Specific Category 004","Travel > Travel, Custom Categories > Travel, Merchant Specific Category 004",3,true,true,true,0,0,0,0
+4255481,4255481,"Travel, Merchant Specific Category 005","Travel > Travel, Custom Categories > Travel, Merchant Specific Category 005",3,true,true,true,0,0,0,0
+4255482,4255482,"Travel, Merchant Specific Category 003","Travel > Travel, Custom Categories > Travel, Merchant Specific Category 003",3,true,true,true,0,0,0,0
+4255483,4255483,"Travel, Merchant Specific Category 002","Travel > Travel, Custom Categories > Travel, Merchant Specific Category 002",3,true,true,true,0,0,0,0
+4255484,4255484,"Travel, Merchant Specific Category 001","Travel > Travel, Custom Categories > Travel, Merchant Specific Category 001",3,true,true,true,0,0,0,0
+4255485,4255485,"Travel, Merchant Competitor Category 001","Travel > Travel, Custom Categories > Travel, Merchant Competitor Category 001",3,true,true,true,0,0,0,0
+4255486,4255486,"Travel, Merchant Brand Category 005","Travel > Travel, Custom Categories > Travel, Merchant Brand Category 005",3,true,true,true,0,0,0,0
+4255487,4255487,"Travel, Merchant Competitor Category 002","Travel > Travel, Custom Categories > Travel, Merchant Competitor Category 002",3,true,true,true,0,0,0,0
+4255488,4255488,"Travel, Merchant Competitor Category 003","Travel > Travel, Custom Categories > Travel, Merchant Competitor Category 003",3,true,true,true,0,0,0,0
+4255493,4255493,"Travel, Merchant Competitor Category 004","Travel > Travel, Custom Categories > Travel, Merchant Competitor Category 004",3,true,true,true,0,0,0,0
+4255494,4255494,"Travel, Merchant Competitor Category 005","Travel > Travel, Custom Categories > Travel, Merchant Competitor Category 005",3,true,true,true,0,0,0,0
+4255495,4255495,"Travel, Merchant Brand Category 002","Travel > Travel, Custom Categories > Travel, Merchant Brand Category 002",3,true,true,true,0,0,0,0
+4255496,4255496,"Travel, Merchant Brand Category 001","Travel > Travel, Custom Categories > Travel, Merchant Brand Category 001",3,true,true,true,0,0,0,0
+4255498,4255498,"Travel, Merchant Brand Category 003","Travel > Travel, Custom Categories > Travel, Merchant Brand Category 003",3,true,true,true,0,0,0,0
+4255499,4255499,"Travel, Merchant Brand Category 004","Travel > Travel, Custom Categories > Travel, Merchant Brand Category 004",3,true,true,true,0,0,0,0
+9280462,9280462,Bus Rentals,Travel > Bus Rentals,2,false,false,true,0,0,0,0
+6988975,6988975,Bus Rentals - General,Travel > Bus Rentals > Bus Rentals - General,3,true,true,true,13,156,12,4
+9280464,9280464,Party Bus Rentals,Travel > Bus Rentals > Party Bus Rentals,3,true,true,true,20,159,13,4
+9693572,,Bachelor & Bachelorette Party Bus Rentals,Travel > Bus Rentals > Bachelor & Bachelorette Party Bus Rentals,3,true,true,true,6,165,8,4
+9693573,,Birthday Party Bus Rentals,Travel > Bus Rentals > Birthday Party Bus Rentals,3,true,true,true,6,163,9,4
+9693574,,Hourly Party Bus Rentals,Travel > Bus Rentals > Hourly Party Bus Rentals,3,true,true,true,6,158,12,4
+9619404,,Airlines,Travel > Airlines,2,false,false,true,0,0,0,0
+6988974,6988974,Low-Cost Airlines,Travel > Airlines > Low-Cost Airlines,3,true,true,true,8,133,12,4
+9619405,,Last Minute Flights,Travel > Airlines > Last Minute Flights,3,true,true,true,10,128,13,4
+9638039,,Bereavement Flights,Travel > Airlines > Bereavement Flights,3,true,true,true,13,131,11,4
+9638040,,Cheap Flights,Travel > Airlines > Cheap Flights,3,true,true,true,12,128,12,4
+9638042,,Discount International Flights,Travel > Airlines > Discount International Flights,3,true,true,true,13,128,10,4
+9638043,,Discount One-Way Flights,Travel > Airlines > Discount One-Way Flights,3,true,true,true,10,129,12,4
+9638044,,Inexpensive Flights,Travel > Airlines > Inexpensive Flights,3,true,true,true,13,128,12,4
+9857249,,Flights To Nowhere,Travel > Airlines > Flights To Nowhere,3,true,true,true,6,131,12,4
+10097414,,Flights,Travel > Airlines > Flights,3,true,true,true,24,112,12,4
+10097428,,One-Way Flights,Travel > Airlines > One-Way Flights,3,true,true,true,11,118,12,4
+9865005,,Vacations,Travel > Vacations,2,false,false,true,0,0,0,0
+9865009,,Virtual Vacations,Travel > Vacations > Virtual Vacations,3,true,true,true,11,144,11,4
+9865010,,Staycations,Travel > Vacations > Staycations,3,true,true,true,15,146,12,4
+9866234,,All-Inclusive Vacations,Travel > Vacations > All-Inclusive Vacations,3,true,true,true,15,151,11,4
+9866235,,Beach Vacations,Travel > Vacations > Beach Vacations,3,true,true,true,11,154,12,4
+9866236,,Ski Vacations,Travel > Vacations > Ski Vacations,3,true,true,true,12,153,12,4
+9866237,,Vacation Packages,Travel > Vacations > Vacation Packages,3,true,true,true,16,151,12,4
+9872214,,Golf Vacations,Travel > Vacations > Golf Vacations,3,true,true,true,20,160,12,4
+9872216,,Boating Vacations,Travel > Vacations > Boating Vacations,3,true,true,true,17,163,11,4
+9872217,,Adventure Vacations,Travel > Vacations > Adventure Vacations,3,true,true,true,22,154,12,4
+9872218,,Nature Vacations,Travel > Vacations > Nature Vacations,3,true,true,true,18,159,12,4
+9876324,,Biking Vacations,Travel > Vacations > Biking Vacations,3,true,true,true,15,175,12,4
+9876325,,Hiking Vacations,Travel > Vacations > Hiking Vacations,3,true,true,true,20,163,12,4
+9876326,,Horseback Riding Vacations,Travel > Vacations > Horseback Riding Vacations,3,true,true,true,14,168,12,4
+9876327,,Kayaking Vacations,Travel > Vacations > Kayaking Vacations,3,true,true,true,11,165,13,4
+9865012,,Vacation Rentals,Travel > Vacation Rentals,2,true,true,true,13,141,11,4
+9872213,,Houseboat Rentals,Travel > Houseboat Rentals,2,true,true,true,22,150,12,4

@@ -1,0 +1,126 @@
+﻿category_id,xref_id,name,path,depth,is_leaf,selectable_by_merchant,assignable,positive_keywords,negative_keywords,rsa_headlines,rsa_descriptions
+2163087,610,Pets,Pets,1,false,false,true,0,0,0,0
+2163089,611,Boarding Kennels,Pets > Boarding Kennels,2,false,false,true,0,0,0,0
+2163090,620,Cat Boarding,Pets > Boarding Kennels > Cat Boarding,3,true,true,true,29,138,12,4
+2163093,1914,Veterinary Boarding for Cats,Pets > Boarding Kennels > Veterinary Boarding for Cats,3,true,true,true,88,128,11,4
+2163094,1915,Veterinary Boarding for Dogs,Pets > Boarding Kennels > Veterinary Boarding for Dogs,3,true,true,true,88,128,11,4
+9390253,,Boarding Kennels - General,Pets > Boarding Kennels > Boarding Kennels - General,3,true,true,true,17,144,12,4
+2163096,622,Pet Breeders,Pets > Pet Breeders,2,false,false,true,0,0,0,0
+2163097,2499,Cat Breeders,Pets > Pet Breeders > Cat Breeders,3,true,true,true,29,105,11,4
+2163098,2500,Dog Breeders,Pets > Pet Breeders > Dog Breeders,3,true,true,true,30,105,12,4
+2163100,617,Pet Grooming,Pets > Pet Grooming,2,false,false,true,0,0,0,0
+2163101,1917,Cat Grooming,Pets > Pet Grooming > Cat Grooming,3,true,true,true,23,151,12,4
+2163102,1918,Dog Grooming,Pets > Pet Grooming > Dog Grooming,3,true,true,true,37,161,12,4
+2163103,1919,Flea & Tick Dips,Pets > Pet Grooming > Flea & Tick Dips,3,true,true,true,26,100,11,4
+2163104,624,Mobile Pet Grooming,Pets > Pet Grooming > Mobile Pet Grooming,3,true,true,true,30,105,12,4
+2163105,1920,Self-Service Pet Washing,Pets > Pet Grooming > Self-Service Pet Washing,3,true,true,true,18,140,12,4
+2284840,2816,Pet Grooming - General,Pets > Pet Grooming > Pet Grooming - General,3,true,true,true,33,163,12,4
+2163106,616,Pet Sitting Services,Pets > Pet Sitting Services,2,false,false,true,0,0,0,0
+2163099,623,Pet Daycare,Pets > Pet Sitting Services > Pet Daycare,3,true,true,true,24,125,10,4
+2163107,1102,Pet Walking Services,Pets > Pet Sitting Services > Pet Walking Services,3,true,true,true,19,105,12,4
+6257260,6257260,Cat Sitting Services,Pets > Pet Sitting Services > Cat Sitting Services,3,false,false,true,0,0,0,0
+6258161,6258161,Pet Boarding,Pets > Pet Sitting Services > Pet Boarding,3,true,true,true,17,145,15,4
+2163109,613,Veterinarians,Pets > Veterinarians,2,false,false,true,0,0,0,0
+2163110,1921,Emergency Veterinary Services,Pets > Veterinarians > Emergency Veterinary Services,3,true,true,true,28,130,12,4
+2163111,1922,Pet Medications,Pets > Veterinarians > Pet Medications,3,true,true,true,18,143,12,4
+2163113,1924,Spaying & Neutering Services,Pets > Veterinarians > Spaying & Neutering Services,3,true,true,true,16,101,15,4
+2163115,1926,Veterinarians for Large Animals,Pets > Veterinarians > Veterinarians for Large Animals,3,true,true,true,10,137,15,4
+2163117,619,Veterinary Hospitals,Pets > Veterinarians > Veterinary Hospitals,3,true,true,true,12,137,12,4
+2284842,2818,Veterinarians - General,Pets > Veterinarians > Veterinarians - General,3,true,true,true,47,131,12,4
+5921523,5921523,Animal Hospitals,Pets > Veterinarians > Animal Hospitals,3,true,true,true,12,102,13,4
+6258070,6258070,24-Hour Animal Hospitals,Pets > Veterinarians > 24-Hour Animal Hospitals,3,true,true,true,23,157,12,4
+6258077,6258077,Affordable Vets,Pets > Veterinarians > Affordable Vets,3,true,true,true,8,112,13,4
+6258078,6258078,Emergency Vet Clinics,Pets > Veterinarians > Emergency Vet Clinics,3,true,true,true,11,130,11,4
+6258089,6258089,Pet Clinics,Pets > Veterinarians > Pet Clinics,3,true,true,true,8,96,12,4
+6258092,6258092,Pet Doctors,Pets > Veterinarians > Pet Doctors,3,true,true,true,6,153,12,4
+6258111,6258111,Vet Hospitals,Pets > Veterinarians > Vet Hospitals,3,true,true,true,7,143,12,4
+6852341,6852341,Affordable Vet Clinics,Pets > Veterinarians > Affordable Vet Clinics,3,true,true,true,8,115,12,4
+6852342,6852342,Mobile Pet Clinics,Pets > Veterinarians > Mobile Pet Clinics,3,true,true,true,4,145,12,4
+6852343,6852343,Veterinary Clinics,Pets > Veterinarians > Veterinary Clinics,3,true,true,true,16,125,12,4
+2163427,754,Pet Stores,Pets > Pet Stores,2,false,false,true,0,0,0,0
+2163112,1923,Pet Nutritional Products & Accessories,Pets > Pet Stores > Pet Nutritional Products & Accessories,3,true,true,true,13,140,12,4
+2163428,2032,Bird Supplies,Pets > Pet Stores > Bird Supplies,3,true,true,true,29,134,12,4
+2163429,2033,Pet Birds,Pets > Pet Stores > Pet Birds,3,true,true,true,23,125,12,4
+2163430,2034,Cat Supplies,Pets > Pet Stores > Cat Supplies,3,true,true,true,40,151,12,4
+2163432,2036,Dog Supplies,Pets > Pet Stores > Dog Supplies,3,true,true,true,34,146,12,4
+2163433,2037,Dogs,Pets > Pet Stores > Dogs,3,true,true,true,24,144,11,4
+2163437,2042,Online Pet Supplies,Pets > Pet Stores > Online Pet Supplies,3,true,true,true,23,111,9,4
+2163439,2044,Pet & Feed Supply,Pets > Pet Stores > Pet & Feed Supply,3,true,true,true,5,127,12,4
+2163441,2046,Wholesale Pet Supplies,Pets > Pet Stores > Wholesale Pet Supplies,3,true,true,true,20,110,10,4
+2284870,2846,Pet Stores - General,Pets > Pet Stores > Pet Stores - General,3,true,true,true,44,160,12,4
+4255369,4255369,"Pets, Custom Categories","Pets > Pets, Custom Categories",2,false,false,true,0,0,0,0
+4255583,4255583,"Pets, Merchant Specific Category 005","Pets > Pets, Custom Categories > Pets, Merchant Specific Category 005",3,true,true,true,0,0,0,0
+4255606,4255606,"Pets, Merchant Brand Category 001","Pets > Pets, Custom Categories > Pets, Merchant Brand Category 001",3,true,true,true,0,0,0,0
+4255607,4255607,"Pets, Merchant Brand Category 002","Pets > Pets, Custom Categories > Pets, Merchant Brand Category 002",3,true,true,true,0,0,0,0
+4255608,4255608,"Pets, Merchant Brand Category 003","Pets > Pets, Custom Categories > Pets, Merchant Brand Category 003",3,true,true,true,0,0,0,0
+4255609,4255609,"Pets, Merchant Brand Category 004","Pets > Pets, Custom Categories > Pets, Merchant Brand Category 004",3,true,true,true,0,0,0,0
+4255610,4255610,"Pets, Merchant Brand Category 005","Pets > Pets, Custom Categories > Pets, Merchant Brand Category 005",3,true,true,true,0,0,0,0
+4255611,4255611,"Pets, Merchant Competitor Category 001","Pets > Pets, Custom Categories > Pets, Merchant Competitor Category 001",3,true,true,true,0,0,0,0
+4255612,4255612,"Pets, Merchant Competitor Category 002","Pets > Pets, Custom Categories > Pets, Merchant Competitor Category 002",3,true,true,true,0,0,0,0
+4255613,4255613,"Pets, Merchant Competitor Category 003","Pets > Pets, Custom Categories > Pets, Merchant Competitor Category 003",3,true,true,true,0,0,0,0
+4255614,4255614,"Pets, Merchant Competitor Category 004","Pets > Pets, Custom Categories > Pets, Merchant Competitor Category 004",3,true,true,true,0,0,0,0
+4255615,4255615,"Pets, Merchant Competitor Category 005","Pets > Pets, Custom Categories > Pets, Merchant Competitor Category 005",3,true,true,true,0,0,0,0
+4255616,4255616,"Pets, Merchant Specific Category 001","Pets > Pets, Custom Categories > Pets, Merchant Specific Category 001",3,true,true,true,0,0,0,0
+4255617,4255617,"Pets, Merchant Specific Category 003","Pets > Pets, Custom Categories > Pets, Merchant Specific Category 003",3,true,true,true,0,0,0,0
+4255618,4255618,"Pets, Merchant Specific Category 002","Pets > Pets, Custom Categories > Pets, Merchant Specific Category 002",3,true,true,true,0,0,0,0
+4255830,4255830,"Pets, Merchant Specific Category 004","Pets > Pets, Custom Categories > Pets, Merchant Specific Category 004",3,true,true,true,0,0,0,0
+6257256,6257256,Pet Funeral & Cemetery Services,Pets > Pet Funeral & Cemetery Services,2,false,false,true,0,0,0,0
+2163034,1893,Pet Funeral Services,Pets > Pet Funeral & Cemetery Services > Pet Funeral Services,3,true,true,true,28,141,7,4
+6257640,6257640,Pet Burial Services,Pets > Pet Funeral & Cemetery Services > Pet Burial Services,3,true,true,true,9,107,8,4
+6257645,6257645,Pet Cremation Services,Pets > Pet Funeral & Cemetery Services > Pet Cremation Services,3,true,true,true,29,110,12,4
+6257257,6257257,Pet Funeral & Cemetery Supplies,Pets > Pet Funeral & Cemetery Supplies,2,false,false,true,0,0,0,0
+2163385,1991,Pet Memorials,Pets > Pet Funeral & Cemetery Supplies > Pet Memorials,3,true,true,true,46,121,8,4
+6257647,6257647,Dog Memorial Markers,Pets > Pet Funeral & Cemetery Supplies > Dog Memorial Markers,3,true,true,true,7,104,8,4
+6257648,6257648,Dog Memorial Stones,Pets > Pet Funeral & Cemetery Supplies > Dog Memorial Stones,3,true,true,true,6,99,8,4
+6257649,6257649,Dog Memorials,Pets > Pet Funeral & Cemetery Supplies > Dog Memorials,3,true,true,true,15,111,8,4
+6257650,6257650,Personalized Pet Memorials,Pets > Pet Funeral & Cemetery Supplies > Personalized Pet Memorials,3,true,true,true,6,97,7,4
+6257654,6257654,Pet Engraved Memorial Stones,Pets > Pet Funeral & Cemetery Supplies > Pet Engraved Memorial Stones,3,true,true,true,7,99,8,4
+6257655,6257655,Pet Headstones,Pets > Pet Funeral & Cemetery Supplies > Pet Headstones,3,true,true,true,7,108,8,4
+6257660,6257660,Pet Memorial Stones,Pets > Pet Funeral & Cemetery Supplies > Pet Memorial Stones,3,true,true,true,7,99,8,4
+6257661,6257661,Pet Monuments,Pets > Pet Funeral & Cemetery Supplies > Pet Monuments,3,true,true,true,5,105,8,4
+6257662,6257662,Pet Tombstones,Pets > Pet Funeral & Cemetery Supplies > Pet Tombstones,3,true,true,true,9,99,8,4
+6257663,6257663,Pet Urns,Pets > Pet Funeral & Cemetery Supplies > Pet Urns,3,true,true,true,32,146,12,4
+6450447,6450447,Cat Grave Markers,Pets > Pet Funeral & Cemetery Supplies > Cat Grave Markers,3,true,true,true,5,111,7,4
+6257262,6257262,Dog Sitting Services,Pets > Dog Sitting Services,2,false,false,true,0,0,0,0
+6257888,6257888,Dog Boarding,Pets > Dog Sitting Services > Dog Boarding,3,true,true,true,33,139,12,4
+6257896,6257896,Dog Daycare,Pets > Dog Sitting Services > Dog Daycare,3,true,true,true,19,112,12,4
+6257903,6257903,Dog Sitters,Pets > Dog Sitting Services > Dog Sitters,3,true,true,true,14,135,15,4
+6257915,6257915,Overnight Dog Boarding,Pets > Dog Sitting Services > Overnight Dog Boarding,3,true,true,true,10,124,12,4
+6257264,6257264,Pet Food,Pets > Pet Food,2,false,false,true,0,0,0,0
+2163438,2043,Organic Pet Food,Pets > Pet Food > Organic Pet Food,3,true,true,true,20,142,12,4
+6257258,6257258,Bird Food,Pets > Pet Food > Bird Food,3,false,false,true,0,0,0,0
+6257664,6257664,Bird Food - General,Pets > Pet Food > Bird Food > Bird Food - General,4,true,true,true,30,146,12,4
+6257680,6257680,Wild Bird Food,Pets > Pet Food > Bird Food > Wild Bird Food,4,true,true,true,15,144,12,4
+6531826,6531826,Bird Pellets,Pets > Pet Food > Bird Food > Bird Pellets,4,true,true,true,11,155,12,4
+6257259,6257259,Cat Food,Pets > Pet Food > Cat Food,3,false,false,true,0,0,0,0
+6257694,6257694,Canned Cat Food,Pets > Pet Food > Cat Food > Canned Cat Food,4,true,true,true,15,142,12,4
+6257705,6257705,Cat Food - General,Pets > Pet Food > Cat Food > Cat Food - General,4,true,true,true,21,162,12,4
+6257739,6257739,Cat & Kitten Treats,Pets > Pet Food > Cat Food > Cat & Kitten Treats,4,true,true,true,18,156,12,4
+6257784,6257784,Kitten Food,Pets > Pet Food > Cat Food > Kitten Food,4,true,true,true,18,146,12,4
+6257261,6257261,Dog Food,Pets > Pet Food > Dog Food,3,false,false,true,0,0,0,0
+6257820,6257820,Diet Dog Food,Pets > Pet Food > Dog Food > Diet Dog Food,4,true,true,true,18,115,12,4
+6257827,6257827,Dog Food - General,Pets > Pet Food > Dog Food > Dog Food - General,4,true,true,true,29,171,12,4
+6570556,6570556,Bulk Dog & Puppy Food,Pets > Pet Food > Dog Food > Bulk Dog & Puppy Food,4,true,true,true,12,98,12,4
+6257265,6257265,Rabbit Food,Pets > Pet Food > Rabbit Food,3,false,false,true,0,0,0,0
+6257988,6257988,Bunny Food,Pets > Pet Food > Rabbit Food > Bunny Food,4,true,true,true,9,186,12,4
+6570557,6570557,Rabbit Food - General,Pets > Pet Food > Rabbit Food > Rabbit Food - General,4,true,true,true,26,146,12,4
+6257974,6257974,Healthy Pet Food,Pets > Pet Food > Healthy Pet Food,3,true,true,true,7,136,12,4
+6257975,6257975,Natural Pet Food,Pets > Pet Food > Natural Pet Food,3,true,true,true,17,126,12,4
+6257977,6257977,Pet Food - General,Pets > Pet Food > Pet Food - General,3,true,true,true,22,160,12,4
+6257979,6257979,Pet Food Online,Pets > Pet Food > Pet Food Online,3,true,true,true,6,110,11,4
+6257984,6257984,Pet Treats,Pets > Pet Food > Pet Treats,3,true,true,true,16,153,12,4
+6258165,6258165,Pet Services,Pets > Pet Services,2,false,false,true,0,0,0,0
+2162815,434,Pet Insurance,Pets > Pet Services > Pet Insurance,3,true,true,true,32,131,11,4
+2163095,618,Pet Adoption Agencies,Pets > Pet Services > Pet Adoption Agencies,3,true,true,true,60,126,12,4
+2163108,615,Pet Training,Pets > Pet Services > Pet Training,3,true,true,true,42,129,10,4
+3260218,3260218,Pet Waste Removal,Pets > Pet Services > Pet Waste Removal,3,true,true,true,22,111,11,4
+6661181,6661181,Pet Dental Services,Pets > Pet Dental Services,2,false,false,true,0,0,0,0
+6661182,6661182,Pet Tooth Extraction,Pets > Pet Dental Services > Pet Tooth Extraction,3,true,true,true,8,113,11,4
+6661210,6661210,Pet Dental Services - General,Pets > Pet Dental Services > Pet Dental Services - General,3,true,true,true,6,105,12,4
+6661211,6661211,Pet Dental Surgery,Pets > Pet Dental Services > Pet Dental Surgery,3,true,true,true,6,126,11,4
+6661212,6661212,Pet Dentists,Pets > Pet Dental Services > Pet Dentists,3,true,true,true,11,116,10,4
+6661213,6661213,Pet Teeth Cleaning,Pets > Pet Dental Services > Pet Teeth Cleaning,3,true,true,true,11,133,11,4
+11030977,,Aquarium & Fish Supplies,Pets > Aquarium & Fish Supplies,2,false,false,true,0,0,0,0
+2163435,2040,Fish Aquariums,Pets > Aquarium & Fish Supplies > Fish Aquariums,3,true,true,true,33,121,12,4
+2163440,2045,Tropical Fish Stores,Pets > Aquarium & Fish Supplies > Tropical Fish Stores,3,true,true,true,11,119,12,4
+6257933,6257933,Fish Food,Pets > Aquarium & Fish Supplies > Fish Food,3,true,true,true,10,124,12,4

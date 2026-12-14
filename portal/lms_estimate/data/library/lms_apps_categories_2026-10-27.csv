@@ -1,0 +1,47 @@
+﻿category_id,xref_id,name,path,depth,is_leaf,selectable_by_merchant,assignable,positive_keywords,negative_keywords,rsa_headlines,rsa_descriptions
+6585780,6585780,Apps,Apps,1,false,false,true,0,0,0,0
+6585867,6585867,Ride Sharing Apps,Apps > Ride Sharing Apps,2,false,false,true,0,0,0,0
+6585973,6585973,Uber,Apps > Ride Sharing Apps > Uber,3,true,true,true,24,105,12,4
+6586027,6586027,Bicycle-Sharing System,Apps > Ride Sharing Apps > Bicycle-Sharing System,3,true,true,true,5,129,12,4
+6586014,6586014,Pet Apps,Apps > Pet Apps,2,false,false,true,0,0,0,0
+6586016,6586016,Wag App,Apps > Pet Apps > Wag App,3,true,true,true,12,125,12,3
+6586017,6586017,Dog Walking Apps,Apps > Pet Apps > Dog Walking Apps,3,true,true,true,5,99,11,4
+6586019,6586019,Pet GPS,Apps > Pet Apps > Pet GPS,3,true,true,true,6,96,12,4
+6604031,6604031,Meal Delivery Apps,Apps > Meal Delivery Apps,2,true,true,true,10,104,12,4
+6604043,6604043,Streaming Apps,Apps > Streaming Apps,2,false,false,true,0,0,0,0
+6604051,6604051,Amazon Music,Apps > Streaming Apps > Amazon Music,3,true,true,true,12,110,12,4
+9902526,,Streaming Apps - General,Apps > Streaming Apps > Streaming Apps - General,3,true,true,true,0,0,0,0
+6734997,6734997,"Apps, Custom Categories","Apps > Apps, Custom Categories",2,false,false,true,0,0,0,0
+6735012,6735012,"Apps, Merchant Brand Category 001","Apps > Apps, Custom Categories > Apps, Merchant Brand Category 001",3,true,true,true,0,0,0,0
+6735013,6735013,"Apps, Merchant Brand Category 002","Apps > Apps, Custom Categories > Apps, Merchant Brand Category 002",3,true,true,true,0,0,0,0
+6735014,6735014,"Apps, Merchant Brand Category 003","Apps > Apps, Custom Categories > Apps, Merchant Brand Category 003",3,true,true,true,0,0,0,0
+6735015,6735015,"Apps, Merchant Brand Category 004","Apps > Apps, Custom Categories > Apps, Merchant Brand Category 004",3,true,true,true,0,0,0,0
+6735016,6735016,"Apps, Merchant Brand Category 005","Apps > Apps, Custom Categories > Apps, Merchant Brand Category 005",3,true,true,true,0,0,0,0
+6735017,6735017,"Apps, Merchant Competitor Category 001","Apps > Apps, Custom Categories > Apps, Merchant Competitor Category 001",3,true,true,true,0,0,0,0
+6735018,6735018,"Apps, Merchant Competitor Category 002","Apps > Apps, Custom Categories > Apps, Merchant Competitor Category 002",3,true,true,true,0,0,0,0
+6735019,6735019,"Apps, Merchant Competitor Category 003","Apps > Apps, Custom Categories > Apps, Merchant Competitor Category 003",3,true,true,true,0,0,0,0
+6735020,6735020,"Apps, Merchant Competitor Category 004","Apps > Apps, Custom Categories > Apps, Merchant Competitor Category 004",3,true,true,true,0,0,0,0
+6735021,6735021,"Apps, Merchant Competitor Category 005","Apps > Apps, Custom Categories > Apps, Merchant Competitor Category 005",3,true,true,true,0,0,0,0
+6735022,6735022,"Apps, Merchant Specific Category 001","Apps > Apps, Custom Categories > Apps, Merchant Specific Category 001",3,true,true,true,0,0,0,0
+6735023,6735023,"Apps, Merchant Specific Category 002","Apps > Apps, Custom Categories > Apps, Merchant Specific Category 002",3,true,true,true,0,0,0,0
+6735024,6735024,"Apps, Merchant Specific Category 003","Apps > Apps, Custom Categories > Apps, Merchant Specific Category 003",3,true,true,true,0,0,0,0
+6735025,6735025,"Apps, Merchant Specific Category 004","Apps > Apps, Custom Categories > Apps, Merchant Specific Category 004",3,true,true,true,0,0,0,0
+6735026,6735026,"Apps, Merchant Specific Category 005","Apps > Apps, Custom Categories > Apps, Merchant Specific Category 005",3,true,true,true,0,0,0,0
+8507038,8507038,Privacy Protection Apps,Apps > Privacy Protection Apps,2,true,true,true,10,140,12,4
+9253534,9253534,Diet Apps,Apps > Diet Apps,2,false,false,true,0,0,0,0
+8507035,8507035,Diet Apps - General,Apps > Diet Apps > Diet Apps - General,3,true,true,true,9,92,15,4
+9253538,9253538,Weight Loss Apps,Apps > Diet Apps > Weight Loss Apps,3,true,true,true,16,98,11,4
+9372085,,Health Apps,Apps > Health Apps,2,false,false,true,0,0,0,0
+8507037,8507037,Health Apps - General,Apps > Health Apps > Health Apps - General,3,true,true,true,8,102,12,4
+9372144,,Healthcare Apps,Apps > Health Apps > Healthcare Apps,3,true,true,true,8,98,13,4
+9372145,,Telemedicine Apps,Apps > Health Apps > Telemedicine Apps,3,true,true,true,8,98,12,4
+9372146,,Self-Help Apps,Apps > Health Apps > Self-Help Apps,3,true,true,true,10,110,11,4
+10099911,,Meditation Apps,Apps > Health Apps > Meditation Apps,3,true,true,true,11,112,11,4
+9372148,,Workout Apps,Apps > Workout Apps,2,false,false,true,0,0,0,0
+9636740,,Spinning Apps,Apps > Workout Apps > Spinning Apps,3,true,true,true,10,99,11,4
+9636742,,Workout Apps - General,Apps > Workout Apps > Workout Apps - General,3,true,true,true,12,90,11,4
+9636743,,Yoga Apps,Apps > Workout Apps > Yoga Apps,3,true,true,true,7,104,11,4
+9611477,,Video Conferencing,Apps > Video Conferencing,2,false,false,true,0,0,0,0
+9611478,,Video Conferencing - General,Apps > Video Conferencing > Video Conferencing - General,3,true,true,true,14,106,12,4
+9611483,,Cisco WebEx,Apps > Video Conferencing > Cisco WebEx,3,true,true,true,7,111,15,4
+9611484,,FaceTime,Apps > Video Conferencing > FaceTime,3,true,true,true,11,115,9,4

@@ -1,0 +1,70 @@
+﻿category_id,xref_id,name,path,depth,is_leaf,selectable_by_merchant,assignable,positive_keywords,negative_keywords,rsa_headlines,rsa_descriptions
+2162266,2398,Energy & Environment,Energy & Environment,1,false,false,true,0,0,0,0
+2161718,57,Waste Management,Energy & Environment > Waste Management,2,false,false,true,0,0,0,0
+2161723,1157,Municipal Waste Management,Energy & Environment > Waste Management > Municipal Waste Management,3,true,true,true,10,107,11,4
+2161901,1245,Environmental Cleanup Services,Energy & Environment > Waste Management > Environmental Cleanup Services,3,true,true,true,18,98,12,3
+6988931,6988931,Waste Management - General,Energy & Environment > Waste Management > Waste Management - General,3,true,true,true,7,140,11,4
+9515188,,Medical Waste Management,Energy & Environment > Waste Management > Medical Waste Management,3,true,true,true,0,0,0,0
+9835266,,Garbage Removal,Energy & Environment > Waste Management > Garbage Removal,3,true,true,true,15,147,11,4
+9835267,,Residential Waste Management,Energy & Environment > Waste Management > Residential Waste Management,3,true,true,true,16,164,12,4
+9835288,,Residential Garbage Removal,Energy & Environment > Waste Management > Residential Garbage Removal,3,true,true,true,15,92,11,4
+9835289,,Industrial Waste Management,Energy & Environment > Waste Management > Industrial Waste Management,3,true,true,true,12,155,11,3
+9835309,,Commercial Waste Management,Energy & Environment > Waste Management > Commercial Waste Management,3,true,true,true,18,159,12,4
+9835312,,Dumpster Rentals,Energy & Environment > Waste Management > Dumpster Rentals,3,true,true,true,19,85,11,4
+2161782,1185,Environmental Organizations & Services,Energy & Environment > Environmental Organizations & Services,2,true,true,true,16,105,12,4
+2162267,2408,Energy Auditing,Energy & Environment > Energy Auditing,2,true,true,true,27,104,9,4
+2162269,2573,Generators,Energy & Environment > Generators,2,false,false,true,0,0,0,0
+2815697,2815697,Portable Generators,Energy & Environment > Generators > Portable Generators,3,true,true,true,49,153,12,4
+2815698,2815698,Standby Generators,Energy & Environment > Generators > Standby Generators,3,true,true,true,26,153,10,4
+2918302,2918302,Residential Generators,Energy & Environment > Generators > Residential Generators,3,true,true,true,53,150,11,4
+2918303,2918303,Commercial Generators,Energy & Environment > Generators > Commercial Generators,3,true,true,true,34,150,11,4
+11362325,,Generator Repair,Energy & Environment > Generators > Generator Repair,3,true,true,true,19,150,12,4
+2992664,2992664,Fuel Services,Energy & Environment > Fuel Services,2,false,false,true,0,0,0,0
+2161620,993,Diesel Fuel Wholesale,Energy & Environment > Fuel Services > Diesel Fuel Wholesale,3,true,true,true,13,105,11,4
+2162674,333,Residential Fuel Oil Services,Energy & Environment > Fuel Services > Residential Fuel Oil Services,3,true,true,true,24,110,10,4
+2163482,2080,Propane Gas Suppliers,Energy & Environment > Fuel Services > Propane Gas Suppliers,3,true,true,true,20,123,10,4
+2284659,2635,Oil & Fuel Wholesalers,Energy & Environment > Fuel Services > Oil & Fuel Wholesalers,3,true,true,true,29,127,11,4
+2992685,2992685,Fleet Fuel Services,Energy & Environment > Fuel Services > Fleet Fuel Services,3,true,true,true,17,98,11,4
+2992694,2992694,Bulk Fuel Delivery,Energy & Environment > Fuel Services > Bulk Fuel Delivery,3,true,true,true,15,97,10,4
+2992749,2992749,Alternative Fuel Providers,Energy & Environment > Fuel Services > Alternative Fuel Providers,3,true,true,true,19,99,9,4
+3056720,3056720,Utilities,Energy & Environment > Utilities,2,false,false,true,0,0,0,0
+2161794,1195,Utility Services,Energy & Environment > Utilities > Utility Services,3,true,true,true,11,105,11,4
+2161892,1239,Electric Companies,Energy & Environment > Utilities > Electric Companies,3,true,true,true,29,127,9,4
+2162268,2410,Gas Companies,Energy & Environment > Utilities > Gas Companies,3,true,true,true,19,115,12,4
+4255360,4255360,"Energy & Environment, Custom Categories","Energy & Environment > Energy & Environment, Custom Categories",2,false,false,true,0,0,0,0
+4255731,4255731,"Energy & Environment, Merchant Brand Category 001","Energy & Environment > Energy & Environment, Custom Categories > Energy & Environment, Merchant Brand Category 001",3,true,true,true,0,0,0,0
+4255732,4255732,"Energy & Environment, Merchant Brand Category 002","Energy & Environment > Energy & Environment, Custom Categories > Energy & Environment, Merchant Brand Category 002",3,true,true,true,0,0,0,0
+4255733,4255733,"Energy & Environment, Merchant Brand Category 003","Energy & Environment > Energy & Environment, Custom Categories > Energy & Environment, Merchant Brand Category 003",3,true,true,true,0,0,0,0
+4255734,4255734,"Energy & Environment, Merchant Brand Category 004","Energy & Environment > Energy & Environment, Custom Categories > Energy & Environment, Merchant Brand Category 004",3,true,true,true,0,0,0,0
+4255735,4255735,"Energy & Environment, Merchant Brand Category 005","Energy & Environment > Energy & Environment, Custom Categories > Energy & Environment, Merchant Brand Category 005",3,true,true,true,0,0,0,0
+4255736,4255736,"Energy & Environment, Merchant Competitor Category 001","Energy & Environment > Energy & Environment, Custom Categories > Energy & Environment, Merchant Competitor Category 001",3,true,true,true,0,0,0,0
+4255737,4255737,"Energy & Environment, Merchant Competitor Category 002","Energy & Environment > Energy & Environment, Custom Categories > Energy & Environment, Merchant Competitor Category 002",3,true,true,true,0,0,0,0
+4255738,4255738,"Energy & Environment, Merchant Competitor Category 003","Energy & Environment > Energy & Environment, Custom Categories > Energy & Environment, Merchant Competitor Category 003",3,true,true,true,0,0,0,0
+4255739,4255739,"Energy & Environment, Merchant Competitor Category 004","Energy & Environment > Energy & Environment, Custom Categories > Energy & Environment, Merchant Competitor Category 004",3,true,true,true,0,0,0,0
+4255740,4255740,"Energy & Environment, Merchant Specific Category 001","Energy & Environment > Energy & Environment, Custom Categories > Energy & Environment, Merchant Specific Category 001",3,true,true,true,0,0,0,0
+4255742,4255742,"Energy & Environment, Merchant Competitor Category 005","Energy & Environment > Energy & Environment, Custom Categories > Energy & Environment, Merchant Competitor Category 005",3,true,true,true,0,0,0,0
+4255775,4255775,"Energy & Environment, Merchant Specific Category 002","Energy & Environment > Energy & Environment, Custom Categories > Energy & Environment, Merchant Specific Category 002",3,true,true,true,0,0,0,0
+4255776,4255776,"Energy & Environment, Merchant Specific Category 003","Energy & Environment > Energy & Environment, Custom Categories > Energy & Environment, Merchant Specific Category 003",3,true,true,true,0,0,0,0
+4255777,4255777,"Energy & Environment, Merchant Specific Category 004","Energy & Environment > Energy & Environment, Custom Categories > Energy & Environment, Merchant Specific Category 004",3,true,true,true,0,0,0,0
+4255778,4255778,"Energy & Environment, Merchant Specific Category 005","Energy & Environment > Energy & Environment, Custom Categories > Energy & Environment, Merchant Specific Category 005",3,true,true,true,0,0,0,0
+6988920,6988920,Recycling Centers,Energy & Environment > Recycling Centers,2,false,false,true,0,0,0,0
+2904315,2904315,Scrap Metal Recycling,Energy & Environment > Recycling Centers > Scrap Metal Recycling,3,true,true,true,40,99,12,4
+6988926,6988926,Recycling Centers - General,Energy & Environment > Recycling Centers > Recycling Centers - General,3,true,true,true,15,85,15,4
+8932034,8932034,Auto Recycling,Energy & Environment > Recycling Centers > Auto Recycling,3,true,true,true,7,118,12,4
+8932035,8932035,Car Disposal,Energy & Environment > Recycling Centers > Car Disposal,3,true,true,true,8,120,12,4
+8932036,8932036,Car Recycling,Energy & Environment > Recycling Centers > Car Recycling,3,true,true,true,8,118,11,4
+9401272,,Construction Waste Recycling & Disposal,Energy & Environment > Recycling Centers > Construction Waste Recycling & Disposal,3,true,true,true,5,100,10,4
+9401275,,Green Waste Recycling & Disposal,Energy & Environment > Recycling Centers > Green Waste Recycling & Disposal,3,true,true,true,6,100,12,4
+9401276,,Hazardous Waste Recycling & Disposal,Energy & Environment > Recycling Centers > Hazardous Waste Recycling & Disposal,3,true,true,true,9,98,10,4
+9401277,,Industrial Waste Recycling & Disposal,Energy & Environment > Recycling Centers > Industrial Waste Recycling & Disposal,3,true,true,true,5,100,10,4
+9401320,,Shredded Paper Recycling,Energy & Environment > Recycling Centers > Shredded Paper Recycling,3,true,true,true,6,97,10,4
+9402387,,Appliance Recycling & Disposal,Energy & Environment > Recycling Centers > Appliance Recycling & Disposal,3,true,true,true,0,0,0,0
+9402393,,Recycling Centers Open Now,Energy & Environment > Recycling Centers > Recycling Centers Open Now,3,true,true,true,8,85,12,4
+9830562,,Junk Removal & Hauling,Energy & Environment > Junk Removal & Hauling,2,false,false,true,0,0,0,0
+9830610,,Appliance Removal & Hauling,Energy & Environment > Junk Removal & Hauling > Appliance Removal & Hauling,3,true,true,true,21,121,12,4
+9830611,,Furniture Removal Services,Energy & Environment > Junk Removal & Hauling > Furniture Removal Services,3,true,true,true,16,102,11,4
+9830615,,Junk Removal & Hauling - General,Energy & Environment > Junk Removal & Hauling > Junk Removal & Hauling - General,3,true,true,true,28,98,13,4
+9830616,,Same-Day Junk Removal Services,Energy & Environment > Junk Removal & Hauling > Same-Day Junk Removal Services,3,true,true,true,9,94,12,4
+9830617,,Trash Hauling Services,Energy & Environment > Junk Removal & Hauling > Trash Hauling Services,3,true,true,true,11,100,12,4
+9835310,,Construction Waste Removals,Energy & Environment > Junk Removal & Hauling > Construction Waste Removals,3,true,true,true,10,84,11,4
+11373082,,Dirt Removal & Hauling,Energy & Environment > Junk Removal & Hauling > Dirt Removal & Hauling,3,true,true,true,31,117,12,4

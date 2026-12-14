@@ -1,0 +1,3753 @@
+{
+  "source_revision": "83825b263b8bee684dd6fcf36ec6a3d198586c47",
+  "source_repository": "septembers-consulting-reporting-source/september-reporting",
+  "date": "2026-12-14",
+  "files": [
+    {
+      "path": "portal/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/account_budget_change.py",
+      "sha256": "1ddf3f178cde1bfbb7282b3b265ea6a6330ab1901a7348f27b4ff7c595d14fa7",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/account_budget_proposal.py",
+      "sha256": "b1281d231a6faf611dbb4005786b17e2180b993c81e142f9f5ca4941c87ec33b",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/adflow_engine.py",
+      "sha256": "55dd1ea6e4f9bf36906659a8b221267d68bf6e6314ddc377fb4a2fb7de19ed9d",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/ads_audit.py",
+      "sha256": "f2e5c14bf43bbe9c684e391f60da302b892b5cf012cb06052b199bc981044bcd",
+      "role": "shared dependency, asset or verification",
+      "source_sha256": "bfae06320d9f8727d5442dcbd96cc4dc336950ba40d0b44b23dc362a4eb0f0c3",
+      "handoff_change": "Replace customer references with generic examples."
+    },
+    {
+      "path": "portal/ads_insights.py",
+      "sha256": "271f479a7f854a9d1f8c983f366b7b3c1509f2141beb0f3c4a7ce2549f5be510",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/ads_pages.py",
+      "sha256": "c2ca89c4d8d89b6f72c51e824a1b2d4ae20d0230bf62950275d9a19ec436901b",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/ads_platforms.py",
+      "sha256": "8eee3b0d93aea96266017a59b2ec42f801ad3f0a5a0ae5a40f427c153647f091",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/ads_reads.py",
+      "sha256": "b4ea4c020520ba8e89bd2561090c40d570851972608b5896e474becf08aa54d2",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/ads_store.py",
+      "sha256": "f9653074d1f15f6de821169def67735910b5c465533798424b9c632c8133dd36",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/agency_creds.py",
+      "sha256": "3836edcc46c061bfb3291c6a792f6268dac92dfc687ee4a926e058ccad6bd13c",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/angles.py",
+      "sha256": "8639c88894edd8109de7e27fb9b018d1df7678d1c4787056a6d87f4f0a5eca31",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/assignments.py",
+      "sha256": "14015b5be9e4f1be8e34dda02afbd077946a0f630564690f8c5c83184c0d1070",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/atomic_store.py",
+      "sha256": "c89d3bf5eb5c7ea4774073d4b95f8046c5d82746316172cbd3a3bf0cf00f5ad2",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/bid_modifiers.py",
+      "sha256": "64393e6cb9ac461c5fb8881685653f9cd84ef0986e60fed99e92c7f5ee0c77ac",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/briefs.py",
+      "sha256": "6254511b7564b4074c0f38f9b34d0e32268eefaf3ee22caae80ba38a8b8dfc7c",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/budget_reporting.py",
+      "sha256": "c7fe7ca1ef4a60ff11897d15fda25fb790f5d814d20518d38404b3925f5bea32",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/budget_ui.py",
+      "sha256": "ad4fd6d1f9fa4fa4820b57975bf056c2f556fdb0ed1041cc7bb281f9437cdfbd",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/budgets.py",
+      "sha256": "b85375ec312972c8dbf8c075e576801064eaf63ef2c8ce49ba04ac1044a50fa3",
+      "role": "shared dependency, asset or verification",
+      "source_sha256": "a1333c19e373a29b5334e200358dee651d369cd0043120c1c4a3d060c978431f",
+      "handoff_change": "Replace customer references with generic examples."
+    },
+    {
+      "path": "portal/business_dna.py",
+      "sha256": "2d0b6781de995711c3a01ec5f4b1ea7af7e2c9bfaf90e97612de8b5d0feca85d",
+      "role": "shared dependency, asset or verification",
+      "source_sha256": "a427db50871395f40dd10ca0b39b7c928e756e82ec600fbf8ede7f9404b7741a",
+      "handoff_change": "Replace customer references with generic examples."
+    },
+    {
+      "path": "portal/business_overview.py",
+      "sha256": "c5b00edf29efb8beefbe6be5aa554ed8493503a8d041e081fa7f4bbb2c207131",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/callrail_connect.py",
+      "sha256": "0a33c7c4ca66a067d221573d4cafea31c3f9301c85f27d494564c3c0f2f23805",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/campaign_journey.py",
+      "sha256": "eb833aa35c0385d1dc1de40e29a1494fbdc0585f5e02d9ccfc7515014534aa11",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/campaign_journey_view.py",
+      "sha256": "3e08bf46932716765bab11ab35a9e71c3435829df770fc7e205bf83996cb35f4",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/campaign_management/__init__.py",
+      "sha256": "0e0b77c7e40d050e8c30e509ee66405ed787b8a4e39f6af76434c54811ce9ab0",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/campaign_management/build/__init__.py",
+      "sha256": "8a9efdbf0c43600fa9a34aec6a31e3448f9b6b305bc32b71852ec5a8c4654f24",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/campaign_management/build/accept.py",
+      "sha256": "e045972a2abd20e592a8229d7e52c896f181c0459565499df7b581d16cf06581",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/campaign_management/build/build_sends.py",
+      "sha256": "435cf0b7ff06ee3048a771d135b980b25df089eb9d87f650b07c88f626d682b6",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/campaign_management/build/build_sets.py",
+      "sha256": "06ccaf463e11797f04f4057dbfcb9de896e1fbe6c7817496f442ee90e250346a",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/campaign_management/build/compile.py",
+      "sha256": "0e4a014683bcf08fb8ce092d254596f2c8c794e1f4c4eeeb034d36f2e25082fe",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/campaign_management/build/document.py",
+      "sha256": "4648180b90f8bb5dfcfa9cf43f4e7ef878c8b8b78f61ca81e117cfa1b3be8bde",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/campaign_management/build/page.py",
+      "sha256": "2661635b9d9740cb2a3cfab42582776a0eebc0fa3c4d79ecc6d93aa3a4cde40e",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/campaign_management/build/readback.py",
+      "sha256": "0aa60b43016597c50d5133e1990731e0f2b883f1c46d4de47338c7d734848374",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/campaign_split.py",
+      "sha256": "6dac66e81cf26fc876a253468283569f3d309cb36832f3ca7a08ed9a21750847",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/capi_param_builder/__init__.py",
+      "sha256": "20e6928035de057f802450963bc61a6995825e27b8c0679d536dbaf78a87090a",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/capi_param_builder/model/__init__.py",
+      "sha256": "9bf79ccb34015d2f8c0c011cbb7924e18b65871ffae3beaaca8c8c8f0d42b025",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/capi_param_builder/model/cookie_settings.py",
+      "sha256": "9926f92c45d2bdd3a241584980398046265d70f499411707186b535371ad2b5b",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/capi_param_builder/model/fbc_param_configs.py",
+      "sha256": "9563846d87fdf44bf7d2ea843389d8ad6fd7b73dcca712d245f878d5abe83651",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/capi_param_builder/model/plain_data_object.py",
+      "sha256": "2b971616cdab19db242d67dcb0739210c3869a82eeaf272f3d400e0fae32698c",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/capi_param_builder/param_builder.py",
+      "sha256": "a3c8ab1e86588336b28ca087fcf01ccce58db72bd30d638fd36e2c0fbebc0112",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/capi_param_builder/release_config.py",
+      "sha256": "f3f84dafd96a1680d5cd8cc745ecc6ebd92f86e04ea4a5e8077c5080788725b2",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/capi_param_builder/util/__init__.py",
+      "sha256": "51acb872421c37d25bfdb68537cabfc250bb6be5aa03fb3e53dc87245bca3f7c",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/capi_param_builder/util/etld_plus_one_resolver.py",
+      "sha256": "b3f068b5f6036a67337096af2c0fdda29d5a216b21568ebd8cd57b3f8eddb4ce",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/capi_param_builder/util/request_context_adaptor.py",
+      "sha256": "f7058be80d8650fc7b697d80752e76c220e7145fa22d2e482e8401a0add52782",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/channel_rules.py",
+      "sha256": "2d775491c68a324637fd410d19a588c913e6eb5841ef8fed1a2d2f853ae1fa64",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/channelmap.py",
+      "sha256": "bbb1f8ab4d5218eca30115f5e7a4219c287f694ec49b8e508959dc8e6b417d0c",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/client_reporting.py",
+      "sha256": "7920ed1c338c1e03a198ab8ba8fd5799d161f07044c3daf2762140ab7e095182",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/cm_host.py",
+      "sha256": "dbcfc26caf4db99cd8f1d5aeafd260aa7db4962682b37b755a3632409be73810",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/cm_validate.py",
+      "sha256": "1515f2ad84fe1ce3412bbd895849372083a0ae29601443c9ade6b84812b5e313",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/connection_match.py",
+      "sha256": "635b70623e20ecc0fece363a41c2c03fdcd228604c0e7e5056ce1e0fd8386325",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/connections_landing.py",
+      "sha256": "945eb2f94a620036c379f1d49c50f593eed7b04a19ce3cccf59971c1b592548c",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/conversion_imports.py",
+      "sha256": "b4b1ae62f6832e027bc73721bd398bb84fb6d361aa81ed5a48d0f9c50e4a4cb8",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/copy_doctrine.py",
+      "sha256": "3f41bb7dd279c552bf51d33a9fff6e991d39b438ead9b20c1ce3c6e0764f57c1",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/coverage.py",
+      "sha256": "f871f2167994381fa043d1e306dcaafef6c32f46a1fbe948302228847d0c7b1b",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/create_readback.py",
+      "sha256": "8d5e8676118b958c89374378ed14792d988b2261037c5beada36d15277161cfd",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/creative_lineage.py",
+      "sha256": "ff7ef3429983cebced766706744f8e7e77883872ac12e47512040088d2886ed5",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/cred_pin.py",
+      "sha256": "6c374c7a4fb1da4143b5c59d0ff8fcd2a6b2a248c194bf5a9d70ec2a8758f040",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/crm_join.py",
+      "sha256": "bf11b3d5b83813fb4a55ca4d51028ba9ea5e42e13d7aa5ba1eed36acfc85d00c",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/custom_connectors.py",
+      "sha256": "d303d67b3473b7d5258ea142517ac2df7f97c24039ead9ed55e6497538ca5dfb",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/customer_match.py",
+      "sha256": "bba0812b4d4b06787762ffee7bb0ca7bbe3ba0325846af0f5f94d08472218523",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/dashboard.py",
+      "sha256": "bd9fcfbddcb75b0b07a905840488e28085e33efbcace38da4bbb9e8f9b31c44b",
+      "role": "shared dependency, asset or verification",
+      "source_sha256": "e46e33a387d6f54ac8e64dce9305642dcbf68cbc3ae56f69f994b8df2c74dc80",
+      "handoff_change": "Replace customer references with generic examples."
+    },
+    {
+      "path": "portal/date_control.py",
+      "sha256": "c35375f96861303688f9927e76902638586d607f435497d1be9b15eec96705cd",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/delay_learning.py",
+      "sha256": "7ce918a1817b9a8bed8aeca82383bfea02d7b37d00163fd9907e22d4d8b603ec",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/diagnose.py",
+      "sha256": "283c278ade76a478d8de97cc9af0f8b1e882f66ca1a656b5a5fdab21b2af3728",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/evidence_ui.py",
+      "sha256": "cb2e99d315d214d4a52cba071e1e6ddc01c1043f37398b53f51ef7c923648bbe",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/fatigue.py",
+      "sha256": "f127b0d04fe478a16a71a94718b0107158f6ddbfc048a79d34920776fc5373ed",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/findings.py",
+      "sha256": "4530e4fa06f16bdb948f3ea19a0261a31a5cb5bb706bee31d4d9b71762212cab",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/ga4_admin.py",
+      "sha256": "189588ef8064720e750a6cd219bd03a7130d86a5129cbbc940e52496e7d31e8d",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/ga4_approval.py",
+      "sha256": "a2062414e9d95053b47ea80098a0abfc808ae17b2edb57f66d75acfe03702714",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/ga4_overview.py",
+      "sha256": "e56c0b403d963d3afdcac7cd63993e922ff76fc90b178c2b70d1f03931e65a91",
+      "role": "shared dependency, asset or verification",
+      "source_sha256": "4730e0decad7d85259e3b85fdc87637d958bd450fbf6614f8d7bdf67127862ff",
+      "handoff_change": "Replace customer references with generic examples."
+    },
+    {
+      "path": "portal/geo_holdout.py",
+      "sha256": "6d1c84f1ec9a868cbfae348bd7b94cae13d882c27a6fa29b52adc43c6de8154d",
+      "role": "shared dependency, asset or verification",
+      "source_sha256": "7f1ed1ab2a858d12decb42c72ee1073c8ce8f33a7d6b7a6c8743ad2b4ed1180d",
+      "handoff_change": "Replace customer references with generic examples."
+    },
+    {
+      "path": "portal/geo_search.py",
+      "sha256": "16a7e44f95b81760788d7abcbcbdace420c229487660536c322b1f178ed74ce8",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/geo_targeting.py",
+      "sha256": "3924cd93856b4f6b11c9c31029869deeff48f0f573ef42073b1f99b01c55e523",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/google_account_budget.py",
+      "sha256": "86e12558597670fe9327bc4b4731098c572890d14703d4e2f96e1f835a33e791",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/keyword_analysis.py",
+      "sha256": "f12f8afecc655329509d198992a736c9c92983488d1231d230b4477723c50f17",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/land_pass.py",
+      "sha256": "46722d37ea853a2566e8cee0636cb77ecb3c86e294fa69e8836a419b78367a91",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/.gitignore",
+      "sha256": "32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/HANDOFF.md",
+      "sha256": "647e4dc188bf1bd32b36b40f9fbe0942e8317f785abad316d461c9271cdd743f",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/README.md",
+      "sha256": "4c64441431aaf7bfc87262458fc0c31158a34a827162ce8467f1b4975075dde0",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/__init__.py",
+      "sha256": "896e20d0098dfd37b95f4cc29c00c6d66a66679410da5cc85ad5e4c8371e9e1f",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/actuals.py",
+      "sha256": "3d2af608b8d46a72321d10c345937fac9dd3c222f2dfeb821b70e76a5e2aba64",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/area.py",
+      "sha256": "1c560e5f704178ab961f8809cc3129a50209639bd8c35cc5795ea3a257ce67d1",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/build_defaults.py",
+      "sha256": "ec14d4450830a1a17e7652322f7863a0a8c0c4cc0a3e1f84c60c9db01e16bd09",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/ford_dealers_la.json",
+      "sha256": "f8c51b4982f27a087dd2e756ae71e0a6803ccf290c820c472bb68a400f984f51",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/geo/README.md",
+      "sha256": "5656fac070ba2d2ecaad6bb043eb4f33660a255503000f89bfeeebbb0e637603",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/geo/places_us_2026-10-30.csv",
+      "sha256": "c2cf9a56e818551c4c5148c1ba28e1d2ead49b14bc899ed3ff17900e80b6839a",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/geo/postal_us_2026-10-30.csv",
+      "sha256": "3592c98903b8152f55674958624379dd5b554285696b80e482dd43e22e122814",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/README.md",
+      "sha256": "b7f53a3619e8b7550e1c0ec314c5499bcff074371cd0258f362b99e2b847f70f",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_advocacy_ads_2026-10-27.csv",
+      "sha256": "c741b4690d3cddc22f6c0fd4a8ca7624387e2b4e826d15daf601ee4cc0c8b559",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_advocacy_categories_2026-10-27.csv",
+      "sha256": "f55b888efaf190ecbeb8516d2262e59272bdb59e1a3050af3eb64a05615f56df",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_advocacy_keywords_2026-10-27.csv",
+      "sha256": "85c7fccc5122151c7fc18ddd32cbd1d9d41de7613360b7f7d4d9a59fda690866",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_advocacy_library_2026-10-27.json",
+      "sha256": "eb536e4c107189ce60554756c5534455f42adba1f5837ba7b17073e524d746f5",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_advocacy_library_es_2026-11-15.json",
+      "sha256": "2dd674f61906cf7da59404e6be71faf876425b88746e3717fd5e7052d7090803",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_agriculture_ads_2026-10-27.csv",
+      "sha256": "fd14bcbf2bb9802b9bc149a04f2c98897d4a12bc84cf16e3ec74a30147beeba4",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_agriculture_categories_2026-10-27.csv",
+      "sha256": "a28551bbaba8c507dbe1aceb88b422af6941e45e5897d59fd1a597d29527a279",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_agriculture_keywords_2026-10-27.csv",
+      "sha256": "e4ea25d4719e8583dd589c76c49262d765edfcc6d114ad055ad81da288ee9305",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_agriculture_library_2026-10-27.json",
+      "sha256": "9043fa332f665e53aedcb6dc1e3a67da3a3a5610701802aa0e41a7c9f844c6c3",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_agriculture_library_es_2026-11-15.json",
+      "sha256": "ebd0f321a847e48387e397977826589da2de748ff7ea5b4fdc78a12c3748084a",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_apps_ads_2026-10-27.csv",
+      "sha256": "9c300bd1fd3f72c604f4f9b1124bb7cc33116fe54f1f03e59d4badf6b3145568",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_apps_categories_2026-10-27.csv",
+      "sha256": "31d155c0bc2e6d8b2fab21cf492ce96d671d7d2e8f9a7abef8fc4f9184168660",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_apps_keywords_2026-10-27.csv",
+      "sha256": "5e266f2e6ce84a441e3773c6ea765402e45caee1e76247b9b5f7d8b243e73c24",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_apps_library_2026-10-27.json",
+      "sha256": "ac2e8d53f7c6401e499b5ab0696cd94fc0976d89ea4dabd5998a5053cffac85c",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_apps_library_es_2026-11-15.json",
+      "sha256": "6e68af3c2c590ae0920588d32bb1ba3c463f52945d78cf45776d5e85b9ecd02e",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_arts_entertainment_ads_2026-10-27.csv",
+      "sha256": "f3c07281e045ebf94ea2ec4b5aa2f8a6bc908b15baa1edc5df7a02450226df47",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_arts_entertainment_categories_2026-10-27.csv",
+      "sha256": "b45bcdd786bf8bb86efe72dc51f390d56a696932524cfe0a92347c28b80eebec",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_arts_entertainment_keywords_2026-10-27.csv",
+      "sha256": "4d984472288102a98e7a4d95b4dd87c7c5d1fd9e0db60be5f9a3d6640c786bf5",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_arts_entertainment_library_2026-10-27.json",
+      "sha256": "09b488035dff968ea12dbc690346309b272b46ab265de2661b4829ff7f91cefd",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_arts_entertainment_library_es_2026-11-15.json",
+      "sha256": "9e88cf138a9d5d8d5e54ee482a7164a363fe471e040c6c5ab5e80c808ff8a701",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_automotive_ads_2026-10-27.csv",
+      "sha256": "8a7f59a17c7c6599c73fb0ec0cbeebb5580b81de6bc59278544d81d86633173f",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_automotive_categories_2026-10-27.csv",
+      "sha256": "18fe45d70dbb39cba19d971b33c9c168873c26ba37a8b972a7b804b713b2febd",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_automotive_keywords_2026-10-27.csv",
+      "sha256": "827801989a506014b822f9aeabe4039f7b33742bec13ea6b3be6b16c199ddac6",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_automotive_library_2026-10-27.json",
+      "sha256": "bd2d9900a095e7dbe6cb384554359c0a47378139f38dcda78cf4d0166495fe31",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_automotive_library_es_2026-11-10.json",
+      "sha256": "94083af4baaf1c03bd682f1174e512d6b20dc86eadd08f42d76763cd6cd5baa3",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_construction_repair_ads_2026-10-27.csv",
+      "sha256": "a127a59f89e9b29f1205b599e1965d5933c52e67e70b5575cc3baa74edb70839",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_construction_repair_categories_2026-10-27.csv",
+      "sha256": "120839f08c0cfcd65778e88e06972aa00986477a1e66510e17f78ccb376ec24a",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_construction_repair_keywords_2026-10-27.csv",
+      "sha256": "624f110449966ab64909fc414353a45af05a4b1ddeec1bf51a2fdef1dcd96b4d",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_construction_repair_library_2026-10-27.json",
+      "sha256": "49f2d87c59e385014b703a2bd508a20915dfa3350eec2ff5403b3d79873b92a6",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_construction_repair_library_es_2026-11-11.json",
+      "sha256": "ce0fb410051053b724e107470574b2be252d9349e2f27a7058264c8164bcf873",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_education_ads_2026-10-27.csv",
+      "sha256": "b19c77cfd8d40311b959aff795afc9ad8b7b1a650318622673d4d3ba73537f2e",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_education_categories_2026-10-27.csv",
+      "sha256": "0280e5a507d07e149b413d1be3bfcd44961a19f92c48a60463b4b1301de44124",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_education_keywords_2026-10-27.csv",
+      "sha256": "2239297456df805c5c4ebb4f19ee7606ec5d34df838c7e491459ddc334a26baa",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_education_library_2026-10-27.json",
+      "sha256": "b97f8b789aa5b26ee68a37ceb021e425fbcac2634020f3a2a016efc63a8d25af",
+      "role": "requested feature or connector",
+      "source_sha256": "9ae82b267c304e6bb1ef24b08efe27dfb5b4ce6ef08116adb7613d1ced058c2a",
+      "handoff_change": "Replace customer references with generic examples."
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_education_library_es_2026-11-14.json",
+      "sha256": "f2e924d2dcdb22eb5d03d39585237a580d9b81a65699b583f3e660eb76091787",
+      "role": "requested feature or connector",
+      "source_sha256": "dafb4071e4a5a8158b3b61360052242365beb475dedc5e53e4cd5664f5c54ea3",
+      "handoff_change": "Replace customer references with generic examples."
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_energy_environment_ads_2026-10-27.csv",
+      "sha256": "42a41613d597fd45bd0ab4f8581d285fd66a716b8cdc22bc0213fd29793b5566",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_energy_environment_categories_2026-10-27.csv",
+      "sha256": "a63741c7fbec8269afd7c0aaec53bea9b5483f919c83aac3c113c46fad4997ba",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_energy_environment_keywords_2026-10-27.csv",
+      "sha256": "29565557832b5674f556dc40461d2d1a2b0c3a1bf154f23682267206fb99ad6b",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_energy_environment_library_2026-10-27.json",
+      "sha256": "7945787ef36c8ef3bccf045e5abb5f73b30b691dc5b993c2cbfbca874503f444",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_energy_environment_library_es_2026-11-15.json",
+      "sha256": "9385318a98f37e5a39f52562a871ca4404393b55e12a59ee681eab19fcb04e9d",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_finance_insurance_ads_2026-10-27.csv",
+      "sha256": "b88c45121c2e706f099da97cf0be1ae0da924f3b06b80f614d78e610b5dc4912",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_finance_insurance_categories_2026-10-27.csv",
+      "sha256": "dac6c630dc10ae630f8286e63df071978f1de9140cfea48974df0f7170b04d68",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_finance_insurance_keywords_2026-10-27.csv",
+      "sha256": "1bf04b008f8e17d5e9d3374eba7caee4fb7b73484acfc51d285746e53a633ce5",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_finance_insurance_library_2026-10-27.json",
+      "sha256": "8ed59574dd0917fc851846c95cb70cde91eebef80bb9293bc4871988f90aba5a",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_finance_insurance_library_es_2026-11-14.json",
+      "sha256": "f13bbff9916ea65d3a516a7349a25557b54ed7f8dd5661041fca3788b61d1072",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_food_beverage_ads_2026-10-27.csv",
+      "sha256": "b10057b371728d0723be1066819dc2ef48250d0d024986ec2fa150af35aa0dd9",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_food_beverage_categories_2026-10-27.csv",
+      "sha256": "c28f256bd919d54ae3a24479c9205f6a596487f6253086ecde68b6333a98ee36",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_food_beverage_keywords_2026-10-27.csv",
+      "sha256": "ee3d98f30c85372e1e4700f85f51e416e18aab414d73a76db7bf9f687859ab0e",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_food_beverage_library_2026-10-27.json",
+      "sha256": "13f0a49fa1e75169e97450f152b7f274676adeb9ec2b56caa0569481b8b4dd25",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_food_beverage_library_es_2026-11-11.json",
+      "sha256": "acad41e0ff8afbaaf5d7ab04786e6e6e4cdd6cea088c11e29185f29fab96fe72",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_government_community_ads_2026-10-27.csv",
+      "sha256": "44718942a6d6988ec31db2b3934357f1643240aec8d594c7853fae0e7ceda81e",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_government_community_categories_2026-10-27.csv",
+      "sha256": "3e02a27c647776e0efa2ca292e1450ce991e311c6cf1eca8cfb1a68e6f01e13c",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_government_community_keywords_2026-10-27.csv",
+      "sha256": "55cfc26ce8f9b2cda97e8bc674ee8970bb5f364006e4f6eacc2413a11a274377",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_government_community_library_2026-10-27.json",
+      "sha256": "d17dd8b9e728eb4f06703bb8dc7d8f05daa3c616947cd9e07407698ddac782a5",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_government_community_library_es_2026-11-15.json",
+      "sha256": "d8bb90dcbea2af8a84ad9ff9f39dc463b74fbcb1a19cbd0a21963d85dd3c148d",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_green_technology_ads_2026-10-27.csv",
+      "sha256": "7038d5335fb8f80cdaf583223c4126c6d436beb9ceac7d113a9735a2888fedde",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_green_technology_categories_2026-10-27.csv",
+      "sha256": "43d4bdb9a68c75099202a65e643aa04520a5f79efd4adb93f3fb145d329c955d",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_green_technology_keywords_2026-10-27.csv",
+      "sha256": "03c7470d012a58bea8379fdf601a8212baf6a5568a0ce4bc7b1b8d1d82460770",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_green_technology_library_2026-10-27.json",
+      "sha256": "e25125e49c961e4fc7ca514c7e854c00d382daf8a2d6ff4bc2816c87f8225a8e",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_green_technology_library_es_2026-11-15.json",
+      "sha256": "246022cccc584d7c6bd563df87571c0625c862a40061181156d1259203eb6824",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_health_services_ads_2026-10-27.csv",
+      "sha256": "3f69c291f7b7eb772ea9a6bc9c5a7b94d88cf53d91b0d2dca64c27d997245f25",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_health_services_categories_2026-10-27.csv",
+      "sha256": "42d188a9b5076e768f2d4bf0394d025ce9fd07e56afebb460d7355cc8a982b5e",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_health_services_keywords_2026-10-27.csv",
+      "sha256": "d948f5b076aab0bd6ea0f51f2ff0ee37f5f928dd91b5a52042b042e636d1b379",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_health_services_library_2026-10-27.json",
+      "sha256": "2e5b4d7e2ec08c7ebca2c58b055e67128b5348713b5f604beb4276a946120add",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_health_services_library_es_2026-11-11.json",
+      "sha256": "8bd741441d21e46c71abd74274ea5aef686348e3a5631bc553a5de3c9114cfcf",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_home_garden_ads_2026-10-27.csv",
+      "sha256": "025acf366311120e697f733b0e497a45fc01f116a76bfeba28aa9a5b7e6a4021",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_home_garden_categories_2026-10-27.csv",
+      "sha256": "75e4f1db6b53e56b8c2d0d2846def360c18790a93d8a5edeadcd193dd2ebf382",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_home_garden_keywords_2026-10-27.csv",
+      "sha256": "9e3c477c3e85a2eb7d6fd4cd76708df7c4f03ab8cc11c85045c33874bd0997ab",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_home_garden_library_2026-10-27.json",
+      "sha256": "d2f7a629e31a870524e3ce3e189838cd516dafd7d7ee5b129385462a5705f40c",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_home_garden_library_es_2026-11-10.json",
+      "sha256": "4d36fee2e1502bd7e24fad1d6ffcf6b000bfaa9cf028db0e2d6ffbc7ea3e238a",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_industrial_goods_services_ads_2026-10-27.csv",
+      "sha256": "0d3872aa723aaba1ca2cc998ce23ccea8ab47c43a76b281af46ef7cc0d7eddab",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_industrial_goods_services_categories_2026-10-27.csv",
+      "sha256": "37d71d661efa5d42e2162e2311626040c2c314d397954a3f047bbb8b50c6b39c",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_industrial_goods_services_keywords_2026-10-27.csv",
+      "sha256": "a81ee582317862eb68c2bb298665d2b68cffdca9056a285659e8d142e63a93e2",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_industrial_goods_services_library_2026-10-27.json",
+      "sha256": "298b744dd389e25832dc240db6217ebf2d9c13a3581ac3cfbfe872c98c242778",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_industrial_goods_services_library_es_2026-11-15.json",
+      "sha256": "db90d9caea3a48a52a47d9acdbc865ba88bd2102aa5148d58d34f81f35e3bbe1",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_law_ads_2026-10-27.csv",
+      "sha256": "e8b53f885aa011c8f857abf054cca0729d80698f118e1fd2f2c4ed6584d39716",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_law_categories_2026-10-27.csv",
+      "sha256": "24e74dee07f09477a31ae933adbb2c09f093fd1e6e0b60b67c740a09fbec7a6b",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_law_keywords_2026-10-27.csv",
+      "sha256": "984fbc06e60ddc862322735b357e57edd89eca3843e4921608646bda754ce2bb",
+      "role": "requested feature or connector",
+      "source_sha256": "b19d17b5c11b5df9a7dfe04313cbba6d717ed0d8eaa1d5df1f481f4869a83b19",
+      "handoff_change": "Replace customer references with generic examples."
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_law_library_2026-10-27.json",
+      "sha256": "73bb65c900c34b5231a3704f1d1bc267a868f2da9e3c691dfe154850d32e431e",
+      "role": "requested feature or connector",
+      "source_sha256": "07e130e35d900a206fe1f4ef0a8c8588461c7435a44721ef45fa1104b9384243",
+      "handoff_change": "Replace customer references with generic examples."
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_law_library_es_2026-11-11.json",
+      "sha256": "e33a51bfa04ab4cc09da6143d25199131e8d140bad6747ab21e699f36d2bd486",
+      "role": "requested feature or connector",
+      "source_sha256": "7e241d5fbb6e7455e09762dc7ad5cf5ee9e9990b2261c914a56c03219f1e166b",
+      "handoff_change": "Replace customer references with generic examples."
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_pets_ads_2026-10-27.csv",
+      "sha256": "c27c510b480e7fd7f73f28cd37d6ce053ecb04edb4ec684ded20ac4c00557cd6",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_pets_categories_2026-10-27.csv",
+      "sha256": "151061ccca7a5d8bc54f6583c8ed5a84228024c681bf5c696a8e823368a1ff87",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_pets_keywords_2026-10-27.csv",
+      "sha256": "6b7268fd648a364edf10bbe6d0ab065b2315cac698f8c881266ecf4fa509bf19",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_pets_library_2026-10-27.json",
+      "sha256": "e3a6295ce72871e49e315ffe7ebab8e7273287ad5acf1a908a95178d2199982f",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_pets_library_es_2026-11-14.json",
+      "sha256": "f43e1d7aad314ce9c3b9834bcc81d84d733ff88c46cfac0fd3c913149220c96a",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_professional_services_ads_2026-10-27.csv",
+      "sha256": "a4b58094a25f15dcc0505e8a41247961700299cf921896437fa012c8183db445",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_professional_services_categories_2026-10-27.csv",
+      "sha256": "e0ced465fa7ddc5469ed99511d8ed33d0fdc27db804d0c42b446f8b3d2055ffc",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_professional_services_keywords_2026-10-27.csv",
+      "sha256": "84127f04ef2ccf8ece06ea5ca6e940db14771a3b75dc134c90f9a5476a4b5b6f",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_professional_services_library_2026-10-27.json",
+      "sha256": "8a7784c797e02de2971474186767e4c6781591da70a0a23d176ca0e928624581",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_professional_services_library_es_2026-11-11.json",
+      "sha256": "10a8da8033fde0ee3c268eccfd363907a2136703f5c5bdee6acda2498547c208",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_real_estate_ads_2026-10-27.csv",
+      "sha256": "55f91f6976f2ed6525f272cb4e1cf51cb290ae1d15af6fbd686eb21ae3583604",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_real_estate_categories_2026-10-27.csv",
+      "sha256": "680c53a52a51e19ef529b31b6dcf8b0af6fd298c8a48ad11ee4677ab66fb1c5c",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_real_estate_keywords_2026-10-27.csv",
+      "sha256": "2afe08cece5b4bfc4815c34932fcd840bdbe9d805ce0e971992a77171c7fdc2f",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_real_estate_library_2026-10-27.json",
+      "sha256": "516da9c6af357f3433b0f01fccec2e88e9ae0fa0c8fc6d13613393aa66c300cb",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_real_estate_library_es_2026-11-14.json",
+      "sha256": "d2a421bd90caae3f30eb60482b5f4311d0ba850e6db7bf815c049afaa9ed5013",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_shopping_ads_2026-10-27.csv",
+      "sha256": "dc735035b6157c4d1d7fb7ce1e26f8bdcb92d7a040724f59bc22f61caa1adde9",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_shopping_categories_2026-10-27.csv",
+      "sha256": "262b2453c65a21b6e50f1ed735f11b92d013abff87580a32ff0b6442ebe635b5",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_shopping_keywords_2026-10-27.csv",
+      "sha256": "3762df83d9581a585f90c4c3d9f5d0d4e090db3c6d4d00838257e21007619035",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_shopping_library_2026-10-27.json",
+      "sha256": "072de103ef97149387bbe21368687f288b3a26fa90d44d9b262225b3ff6c8ec7",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_shopping_library_es_2026-11-11.json",
+      "sha256": "2099ea5ebe0af8557183d9816824bb95355ad824a917a7f159607b436392de34",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_smart_technology_ads_2026-10-27.csv",
+      "sha256": "24a5216e5242141c541e3c8433024624d78579e7ecefeed4c5bbd039d5125d72",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_smart_technology_categories_2026-10-27.csv",
+      "sha256": "e7ce96d53f9feeca4f9591f9283f97efca2c918546c3c9da707e5eb279fc74df",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_smart_technology_keywords_2026-10-27.csv",
+      "sha256": "f2950719e61d0d3e70a5564635c79633601940083495290bf9251396a2e2564f",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_smart_technology_library_2026-10-27.json",
+      "sha256": "0ee055eb3f7093b614aafc2d2a297c79068dfda58e0ae58065f586f860389eb9",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_smart_technology_library_es_2026-11-15.json",
+      "sha256": "469318b44b8aa8877fdfb72b58acdfe05a287223080fa3f8153a9fc0021dcfc9",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_spa_beauty_ads_2026-10-27.csv",
+      "sha256": "fce1b1b1153421590e935a78447e194c02ee8315ecc85d20d8c036e03dba3c54",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_spa_beauty_categories_2026-10-27.csv",
+      "sha256": "41281240ff2a69e9200e5e32a4bc243064a8208822c001a9037af141d1e2a531",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_spa_beauty_keywords_2026-10-27.csv",
+      "sha256": "be57fa4b6aebc7ca30fc21f2e94023e8856fc4c7176db152d0b36298e3a3cc30",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_spa_beauty_library_2026-10-27.json",
+      "sha256": "9d0d643443ca5bb5b5ea6ac2193e48020270ab93ab7ee0f5366e41bd3b6cf527",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_spa_beauty_library_es_2026-11-14.json",
+      "sha256": "c80765b3ca51bc6ef729a3dd689ca4c5807e712592dd0e64335140fc1b0639d8",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_sports_recreation_ads_2026-10-27.csv",
+      "sha256": "9797808d584d2629294508d2c66be4b880a50e24f1ca5da9e9f64f64f3ef56e1",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_sports_recreation_categories_2026-10-27.csv",
+      "sha256": "b522c5f18b03cea684bc7f5372580d9facba5a7dff03d2d079dcd2de76629634",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_sports_recreation_keywords_2026-10-27.csv",
+      "sha256": "d7070c7260782d24cc1d34491ae015959f01df3df374b2a0017ab169d6b59092",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_sports_recreation_library_2026-10-27.json",
+      "sha256": "8a5158720a77f4cd42426c95b17396839a2f6c661aa4cfb157e3af4d90eb2f12",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_sports_recreation_library_es_2026-11-11.json",
+      "sha256": "56aed58b425711244fdd087dc8d00c91f2bb6e19adcb32229cc68558ce0271ef",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_technology_ads_2026-10-27.csv",
+      "sha256": "c19d3a7f5649eb874c3371671293da8b9c238b8a30815338d1c7c6995f1037f5",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_technology_categories_2026-10-27.csv",
+      "sha256": "60e18c120d30613a4b4be8ea9fa0bb3b18fd096ef28a0b79def2dae4848b25e3",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_technology_keywords_2026-10-27.csv",
+      "sha256": "cfd498d4707571bb4dff3dfa4d5f2bf0a5bf0c9faa9e6ebd3099b7552658eb74",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_technology_library_2026-10-27.json",
+      "sha256": "c8fe7a830004b20fcce82d573f30dc4f70691a68d1d574efbca784b71b46adb6",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_technology_library_es_2026-11-15.json",
+      "sha256": "230a680feb18bb263dedcedb9d5f5b677009276cd1fd0b36d817c71d0e05cfc0",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_transportation_storage_ads_2026-10-27.csv",
+      "sha256": "af3a01a18fe6962c001eb0eee1fbce50cef305885e30203d1d471da6a4439b41",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_transportation_storage_categories_2026-10-27.csv",
+      "sha256": "748b5b9ac51ca99d5dd7c2ce5463c1890e6fb9208bc0fe60c84be95b84eabfa2",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_transportation_storage_keywords_2026-10-27.csv",
+      "sha256": "e9a4a4b1168967017d25c6abce17bff2341f974f98850abf675a90fc2a576ea4",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_transportation_storage_library_2026-10-27.json",
+      "sha256": "038e1105fc89782d20392483326d907be9c53fbba4776cf96a1acdbd96b8a730",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_transportation_storage_library_es_2026-11-15.json",
+      "sha256": "3adc638afab4e2f7ad8f50c27b14c2d76a01fd70ee8f498b9caebf00671c4c17",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_travel_ads_2026-10-27.csv",
+      "sha256": "f8344d2dfaaeb2bfe80411bf12a3558533002e766cc0f7728a7947366bc32c27",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_travel_categories_2026-10-27.csv",
+      "sha256": "d74b683b82fcc501aca89b6df558b56699cec375b0a7cf18289eab874dc6bdb4",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_travel_keywords_2026-10-27.csv",
+      "sha256": "dee8aa6f4343c5e0fd6397885012fa502bbdc2dc69c5c7f87cb9eeca56bea2b7",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_travel_library_2026-10-27.json",
+      "sha256": "786d9e84f390ac0ccfd2cfa72c296a3c8339e4634e5dd511e4676ae9cf6db7eb",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/library/lms_travel_library_es_2026-11-14.json",
+      "sha256": "6a566fdd1eb3a537fb73ece66718930509bef2c4b0505b723a11085fc366bb00",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/zip/README.md",
+      "sha256": "9ed434d1b52c4bf2047efde761ff422b87b6e7d666e30d860b2e3656a3650fd6",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/data/zip/zip_reference_2026-10-16.json",
+      "sha256": "daa6933509fb392f5c83ac396dc1bc06f8e83820eb8776b285c8b79554c7f34c",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/demographics.py",
+      "sha256": "c2e60ae6646143e86f908d8d8a93338403324b067cf4b6bd59f29c4597c384a4",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/edits.py",
+      "sha256": "31d155a5267e1134606a421bd5d3a3ff62715dde72954383a7e809586a1b4259",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/estimates.py",
+      "sha256": "7ff65c53256f9a5e555190bdf25e51b7482ddf63db0565ae6eb823e631156949",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/exporter/lms_bulk_export.js",
+      "sha256": "023e7591dda344f5a381990977ae49f3e4661679f37e8a766a070b8479879e9a",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/exporter/lms_category_export.js",
+      "sha256": "d31e4e831ccf96f8e14e5b211915f340a959d475fb30a8bc107fa2917b452333",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/fonts/fraunces-latin-400-italic.woff2",
+      "sha256": "475b154af19c6b4ef371db22078b5044a078ce2467e11ef22a7b87f77837caf3",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/fonts/fraunces-latin-400-normal.woff2",
+      "sha256": "e558f39453a9c611908be04294b50dea5f21ae6c49b41c6e47f4115e91f90209",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/fonts/fraunces-latin-600-normal.woff2",
+      "sha256": "3a1de7711d147bad4422825045f87597fd77cca72e7c96d3b0a81735d00dda82",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/fonts/fraunces-latin-700-normal.woff2",
+      "sha256": "c38570d224b830056e69484bb9e768e1d3fa7ba4755c8891a3c6d366194d2ff3",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/fonts/inter-tight-latin-400-normal.woff2",
+      "sha256": "6f32da94d4f26e98cb6ccd97034d306aa38945322c816f54a93c7d15dc0905b8",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/fonts/inter-tight-latin-500-normal.woff2",
+      "sha256": "6c0019f88d5bc179f2c972998ed8c14e779254566da9081c5e29f364a0a0aeb6",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/fonts/inter-tight-latin-600-normal.woff2",
+      "sha256": "db1a039d03ed646ef6a899f9ff92bf2f6fe382a49f1b0992066e85caf88b5be9",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/fonts/inter-tight-latin-700-normal.woff2",
+      "sha256": "9c4f02f38678f2628292d66c4f7a1a6a06af7ffac4d279359b09074e7d0f1fe0",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/fonts/jetbrains-mono-latin-400-normal.woff2",
+      "sha256": "14425ba9c695763c1547f48a206b7aa60350a33ae23de09f0407877f3fcd89eb",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/fonts/jetbrains-mono-latin-500-normal.woff2",
+      "sha256": "cb182feeed4d798ff6961d3c79f7026279448fca0676438aaecb21f3fc39553a",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/forecast.py",
+      "sha256": "f04beb9dc49bacceaab76713c7059e6dd91fe0ea98d234b54dc7d211070e2874",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/geo.py",
+      "sha256": "1967b206900390848e94d18165aad578820f946ad4c2f05e21825a606284038d",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/library.py",
+      "sha256": "ea698c91463be094a984eac590181098c2dbcc9df476d9aa9b21146ed1b07156",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/match.py",
+      "sha256": "c038c68ee76958bbf84c66ee801d7eb8d38fe7df3ed57717282b7ed7d30249de",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/negatives.py",
+      "sha256": "b34cfe9dd6fa72ab3a96dce699928667b2b271faf83cc6b4e4078b684bb935aa",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/placemap.py",
+      "sha256": "fcd7dda62bb32ae2d7887ae6d2d2bb0e1d3d9ad040c1a272aed5b179c929c505",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/places.py",
+      "sha256": "2548d053258a29f7ffb1840a082b3c43436a0b0d4e9e133903a4cb752664c0a1",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/postal.py",
+      "sha256": "b6c3524aaa3d9e3a3154e65b9ae87dd4f6ef2df88908fd05b450a46cc43de155",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/push.py",
+      "sha256": "98a63fae230920b53d1b561a6faa08c761a060090caabbf56f3d6ef6f53648b0",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/render.py",
+      "sha256": "99ce9b2b94118a468f7217d984df5dfd7d632c2892cdd6cb96f43c4abcc7864a",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tests/check_actuals.py",
+      "sha256": "77584ce117633ab2c21471ca8948795162c6b59e8ba12d018cc577e0bf329454",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tests/check_area.py",
+      "sha256": "f1fe9e9e810e674f93fd9b5f2d380e5619364ba4519747cd213f402f070a6347",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tests/check_build_defaults.py",
+      "sha256": "c50e5580bbd28aad68140ffc902fd8bf6eb9eddcd708b4693bd7e36796257cda",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tests/check_demographics.py",
+      "sha256": "11170f683d21cefcb83a978655ce74ec0844ee3e7b0bc9c8284e6eb93a185004",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tests/check_edits.py",
+      "sha256": "8ab0607a9fcacb5fa084f9849f3c94e23b73e3d5fef46c5a7a13a23e0ed39c23",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tests/check_estimates.py",
+      "sha256": "097ce88b62b548467ee8cf01c2cc1eaed6d8aa998eb9bae16d7b6b4b98a2bffc",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tests/check_fixture.py",
+      "sha256": "f0ecde45db0d2ea46e7e05a1ff6679e72878886d85b6382d9b97d1b89ed97c24",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tests/check_geo.py",
+      "sha256": "67383d816e88de033074ef59ee24c7a0f024a9f05f3fc155ed8ee3a1d923fe53",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tests/check_handoff.py",
+      "sha256": "dc7f12ebb19fbd9ca3f8a1179082b78eede342bab095166ffcd2df1d306c6730",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tests/check_library.py",
+      "sha256": "68ec2301ecdc17847caba84497f6462d4930458ac09bed735c696fafc6fef453",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tests/check_library_es.py",
+      "sha256": "ed84f56b498ccda6aa1115ac9243dae07b7645b4208cbe2f357f0314f50b4bf1",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tests/check_match.py",
+      "sha256": "4cf0e89f22483003d546429db554172db16b02ca895d3857bc723e5c5f98eef2",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tests/check_package.py",
+      "sha256": "31df2fa95d2a2f4a6e8fed2363e536936dabb7a64a50069f93a8c8949922a42b",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tests/check_placemap.py",
+      "sha256": "aaeb44a2130ced99899766b6f0777348c02fe3d409bead502f5fe6043509f7f3",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tests/check_places.py",
+      "sha256": "656c4004fac16c5d74eacd040332396279c9875403964328445cc0b07814c8fe",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tests/check_postal.py",
+      "sha256": "56c04ad5fccb7bb20e33d0c521544e18228561c6e1d4b02b422dfbbbfd07c219",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tests/check_push.py",
+      "sha256": "ed380b0776efd3026215689cd205e7d267a4fec34a5e6a64ac3a7ff45ad2aa22",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tests/check_render.py",
+      "sha256": "bbfe35cb3a262ddca4e1764de0a4f487a56383ac4cf90b903427a9bf5dc96cdc",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tests/check_themes.py",
+      "sha256": "6a416c512d493a14b15f7fc014940dc43d46e9fcb6b830e7aa7a05b2b115ac3c",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tests/check_tracking.py",
+      "sha256": "a4065ab534a061661ecd2ef1177723064ba403dbcebcc815c91d6a50610d70fe",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tests/check_variants.py",
+      "sha256": "c3fec9fa276ed9772d2c2c3f032ae8f221f1cc48052a69b2c74e73536163b293",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tests/check_ziparea.py",
+      "sha256": "e7d3fd380a3a9e7fac5d64058d4fa36d8bac3540a50c589c975ad820d9bb6921",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tests/check_ziplocal.py",
+      "sha256": "5095f1e12056f3309af285f59c5b19f50e7466e2caddedc15cd950fddd8415eb",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tests/check_zipmap.py",
+      "sha256": "221dbc5bd728dee0c54841a0e55261088b597caf7ecd237b581c62c33627adda",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tests/check_zipradius.py",
+      "sha256": "3a760f1e91bbe5f23464113b00aa9ff12491f9b12a21a21c55bc0339ae051d20",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tests/fake_documents.py",
+      "sha256": "feed4da5c1adb264f7f70435aebf235ae281831ed3a18df106e4ae4070632692",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tests/run_all.py",
+      "sha256": "259554f247cac2296950cc3c269c4f7a409b7269832aa6ca1b2a1f303336647e",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/themes.py",
+      "sha256": "1a2d3ec9b38ef3a546301702b0f63d009647a077cb17bdc174e27646875d094b",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tools/build_geo.py",
+      "sha256": "50978d10f9813857ba9a52379926454526e14e9ee62b388d70e9160b96a801ee",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tools/build_places.py",
+      "sha256": "0ff9ecf2cfdb1d2878a9e8842d628bc1d14978b00967a1a549e2cd952863b2ad",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tools/build_postal.py",
+      "sha256": "5280ac4ff8b2dd7f03a096311ce0ab7fbe487a88462ded30b01a36fc3382f38d",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tools/check_translation.py",
+      "sha256": "a3054d3992e189161fac4c30ff481f8848aa417b371bf0ed20a9b9960c1e204f",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tools/ziplocal_parity.py",
+      "sha256": "2fe619ca65340fde7e4460ccfea89d22724f64eee5991fa68773b0d7c7ff5c10",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/tracking.py",
+      "sha256": "86e87e781218fbb9af314dfe1337f5bace22bc8cb327aecaf32379a1f0b0a1ee",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/variants.py",
+      "sha256": "2849d4bacc4e4b6b67e39d1ad263085293e3ed19da4df6c200f3d2099bed325f",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/ziplocal.py",
+      "sha256": "b3c127d239d085452be7fab875e87298de11ed917ccba8105b5ef415753c3713",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/zipmap.py",
+      "sha256": "5fc75d68399d44a7aeeb398aabf7c4f4a2602e14ffb7c6b042214ff31b024ba6",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_estimate/zipradius.py",
+      "sha256": "00a321f7173fef84e69b3f7308b41f4e964da70a3e44702039f7ea8bfbd0d69d",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_google.py",
+      "sha256": "6e2b61617bd4ac8c0dc179113dbd55146db5788cb1e54712a0e211dbf23e101e",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_google_send.py",
+      "sha256": "f9d0a0aef232351a6c1c46f7b1d05b8d719ad442b2a33ff88e4d92e5e70e9b61",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_host.py",
+      "sha256": "9addf2b4e004a84defb874189e50918941ad72e8e328f1b71103f57465c33dbb",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/lms_send.py",
+      "sha256": "789e4badf641e22d2f50910bc539e1283af53f9a946523ab3f160b73053f8994",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/loop_budget.py",
+      "sha256": "2d8c71fa389365961ede1d283218677c47d9b07700a4fa8ddecb67c146f3ce3a",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/loop_creative.py",
+      "sha256": "0dca7d4c00d7b367ae07af50bd763b6e5094529ff9652e23193db389c8328334",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/loop_hooks.py",
+      "sha256": "dfdd7bb45f34ca03aae69b3d0972fece2b1206edc415f940247fa5d208889237",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/loop_launch.py",
+      "sha256": "b73f9d0023c758521b5b99a2d9580ac54f67e2d0bfeea4d11e96d249f814bf18",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/loop_meta.py",
+      "sha256": "7691ce113fc924e5d9230b0aa165a2c2d7187e9f53c5e6219dfe1ae1842a294c",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/loop_page.py",
+      "sha256": "9d7282492836d0cad3397d351ca6bbed93efe9192fa1191376242dc6a659b2b6",
+      "role": "shared dependency, asset or verification",
+      "source_sha256": "728b3f90b8fc3342c8f34aeb5295d6ef0659013be23a46523eb3c1b89cc53a1e",
+      "handoff_change": "Replace customer references with generic examples."
+    },
+    {
+      "path": "portal/loop_pass4.py",
+      "sha256": "daa82818d2c45da373c29a10ae8e5b9f466d7da91ec5413d68177557cc153387",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/loop_registry.py",
+      "sha256": "2987058e598b24e0fc520ad18e67f712e21b534f279b6b311f8c4c526a4b740d",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/loop_search.py",
+      "sha256": "b889f9677a02611d398a73ed2d6bc91bfc69d75649dfab66392deda34511eeb2",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/loop_setup.py",
+      "sha256": "500556a93b8733e8e3be4d6de0a5efc4a8aa6a8d9cbf55b839caa4b908b31701",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/loops.py",
+      "sha256": "14fa10b24de27db385b3e3a6c5261aec6eb2de5b9996c31f7bb4fef95850def2",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/lost_answers.py",
+      "sha256": "085ea137285188506c6594f9991d3bd56dc1e1b7862522dccb9fd9e47f531478",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/manage_actions.py",
+      "sha256": "bd0198efb66609adf7c76a03e7185afce73881f5bfbcdeaacf3afc9ee180a053",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/manage_campaign.py",
+      "sha256": "9bdddbd46d9760cf84b303e03d7a3d174ce23689ef70f288fecbc9ef8bd060b4",
+      "role": "requested feature or connector",
+      "source_sha256": "678bbdcbd9b9aabad29ee2cf35d0b6b97f2ae7ea6f4efff05e53f5293a87f37b",
+      "handoff_change": "Replace customer references with generic examples."
+    },
+    {
+      "path": "portal/manage_land.py",
+      "sha256": "e9e796a957f3afa1b4b31afa2e4ecb591cb2fab2d1f5aaca6a77b069aed84daa",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/manage_workspace_reads.py",
+      "sha256": "96eee22ca79a42a65613c7f9f0c5d7aeabcd1dc2e303540a1ee4de7ee6a71908",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/measurement_mode.py",
+      "sha256": "845af573bacdca368d7c9c5f0504bd5ca486806221109ab5825a6ac738c9ad91",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/measurement_v2.py",
+      "sha256": "084b3cbb232563cc9f5b91bcd052a05a7ddca5c52d72ffa152c94fa9ca989667",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/message_assets.py",
+      "sha256": "3185bbe264aace570a8fc948510c0aeafd26fb23468257c6d494c53c611c0104",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/message_match.py",
+      "sha256": "b27a2b5a55710209840b9a377795213b325228e65ccdaa3c82196a9f9ea1338d",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/meta_audit.py",
+      "sha256": "20abd22f9c10db98e192c2e6fbcc444fa9e469e8a835734c8152729d137d2d23",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/meta_audit_read.py",
+      "sha256": "ba9f656b0aae6bfb9f17f6ce41047052329a5c224658c05277857c0044483b1b",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/meta_create.py",
+      "sha256": "e6e09918ea14b739ee737ade435a43e6daff6b68c1138fa8295794bc810c43fe",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/meta_create_api.py",
+      "sha256": "5548cdb768f92b20d7325e60f1a0097c5e69a608d9f9774bd18ee66b1113ff79",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/meta_create_flow.py",
+      "sha256": "e237a200fe71d21e2c56deaca2f0827328baee217c24114ed13d6d7733313454",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/meta_create_reads.py",
+      "sha256": "810f015b52c95b3c50f76e0049e9d27aa9ab0b39e0808448feb968f37f5ce7c7",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/meta_create_send.py",
+      "sha256": "65a11f2344a414d28c76debe6df5b46bbcff5b3e231112bd35a9f08a1c2e649f",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/meta_land_pass.py",
+      "sha256": "02241e6d6fdd2bbf6f1e29a8410797fdb63354011536985fee1c85f203e817ae",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/meta_manage.py",
+      "sha256": "dd8ef509636a4d09b166328d0a87d7529db057f0dfe67becb17a2db79662d987",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/meta_manage_api.py",
+      "sha256": "ab6e1bb4fbcfb7a290d789efbd7783fddb27fe8ebab9b9bae23a3190b9811dcd",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/meta_params.py",
+      "sha256": "147c49e233e1b4961274e06900744492dfe1141889989be8325135985be337a6",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/money.py",
+      "sha256": "f398df50420e77d69bf495ee6583da638e8a4a3c812fb4b5c0d78f1f19536e78",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/msads_auction.py",
+      "sha256": "b2034a6c65a4e82d362fcced7ba95bffaab0d43dde92d1e48ab4fa130548a236",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/msads_change.py",
+      "sha256": "01ca238b0dbec33c80265e14ea56f5e181cc32dd5b1226a2a2e86fd0084d4e9c",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/msads_columns.py",
+      "sha256": "704d118f751800f4024ae0dd11c02f170e8636414b8c243ca304ba193d38f6d1",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/msads_connect.py",
+      "sha256": "e5241bad9a13a47a2242deff1da6b528679974e0be3ce092e36460ab738377a4",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/msads_detail.py",
+      "sha256": "5a5b1e1ef9268158eeb8dc69eb085b2df07c5e2e118329a089f4b09682810e3c",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/msads_devices.py",
+      "sha256": "45e55550e6472c97dc1a948c52b37c4a388257b433e6a49fd8f650351126f221",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/msads_goals.py",
+      "sha256": "d9e3b2bb899837fe6de54819fad1b9ca3f79a267fde71d8ea4be08439494012d",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/msads_history.py",
+      "sha256": "e3bdbd66dfb605a9280d32745527a833e1cb0e127e5107ac1ffc1eadee75a6eb",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/msads_land.py",
+      "sha256": "9231e53b5163d65cb190da8c89e372961c75030f042f54e19e0c803184dc271f",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/msads_land_pass.py",
+      "sha256": "a580f747335970da810066f40e8762b3c3fc59ac7bcb12daf9a2ee93d9d56c83",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/msads_manage.py",
+      "sha256": "10c36688d70a2ce1c0b4903b0986dc50221a30cdc3ee2b58ec056a9f1b1de996",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/msads_terms.py",
+      "sha256": "e7a74ff3b2a5cfb3f6ae417d1ecc8e099bcacb6a128b7b6ef60a38aab4663570",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/negative_review.py",
+      "sha256": "d174519cf221d3c72836f1d4c6e8a179d65cb23af17f305ab51a5e31c63b77db",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/oauth_exchange.py",
+      "sha256": "8ab662ee9893d00d5072976a30d2da35a261328fa2dcaf8cf642aff2d0beb07a",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/optimization_api.py",
+      "sha256": "a68ca64ca9e94f1ecdd0027475318be1d1f6e71a633e264ec31b571cce4611a4",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/optimization_context.py",
+      "sha256": "fcc03d1646482487b7b56783c1ea1e39474748e21aec69a79027d9d4d6cb34e2",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/optimization_contracts.py",
+      "sha256": "fd7066928e1ad162410f685e81d91ac0e4487eb8f03239a17072b400b2df1093",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/optimization_engine.py",
+      "sha256": "6ef194d294ac60e151a1bfcb8d8de24b4a48c3c730c981925a747e6fa5f9c3bb",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/optimization_jobs.py",
+      "sha256": "954632235719d43543d355c2c5c0d88de521625669954047eaca8a7e5f442d98",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/optimization_negatives.py",
+      "sha256": "038ef924135198bebda1a31c3680e364ef490f35e772ffd20d36de41c2b60de1",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/optimization_page.py",
+      "sha256": "7feb2eb0a875351d78f5542e483f5e28c200474aba37b77487ffedfe43b73805",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/optimization_provider.py",
+      "sha256": "726b2dec0e9a025240f11e2d79e0f3d3021d00144ca15c9f6821a087645d00cb",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/optimization_ui.py",
+      "sha256": "29f9ba49292403cd32da9b2789476e0af2bc5c8dbbf26938ee8ee8f0f28e0d30",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/optimize.py",
+      "sha256": "df59703876d79c0b4eb22ec0e4c2e62c2d104e806324d18eca6e6cfab92d1444",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/pacing.py",
+      "sha256": "5ff5f4d7fe19f3ea35c216f3654bbb55403e87e57df47cc432a8060233c4759d",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/page_audit.py",
+      "sha256": "6c686075918d0b30823ea8e8d08b3850dff38c3db8022813bf71f07cf5af9c19",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/page_capture.py",
+      "sha256": "2dc32156247a39b65b4d6dbbdef2fef5c49a5bd58350d7cfaf75dcc486b1fda1",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/panels.py",
+      "sha256": "8a940cc926d7db6e3db025fe0d9a4de00c8314ddfd997f26674da901fce7924d",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/perf_view.py",
+      "sha256": "3a16ba56c83da5214a9b3ec959b73887d4be6895141a519f485446e82dead722",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/platform_registry.py",
+      "sha256": "53c483074a69c9e42b8bb78d73cdbc39be0b7589dd05f45b909142bead87531a",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/pmax_catalogs.py",
+      "sha256": "9710b4312f8311faa02c509ee8be03d8a8542636210255106da509991ba41d49",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/pmax_host.py",
+      "sha256": "b71831659d49528862b6bfeced12a4026f97a4502109452ec06ee6715b5b2607",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/pmax_lifecycle.py",
+      "sha256": "a6604bf1c188671e392d02b0c9bba4ddac94d19e9d77ff906485db61bc98c6c8",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/pmax_plan.py",
+      "sha256": "4c84ef02317a5564b74cb734e16591fefc9d39bef16eab50c5e938ed6b78790c",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/pmax_reporting.py",
+      "sha256": "b00e655d59962a61c9d0a3b1131ae4df298fb934f4c9159ac30efe5d69c83905",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/product_graph.py",
+      "sha256": "4cef195a9b2b7c664be481935011addc9758fde8dd674ef74a1c9257494abe6e",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/product_revenue.py",
+      "sha256": "114ba98569250d8fbe6711eb1a2082e0f68e17703b0a9e3bae5c5700cb30195c",
+      "role": "shared dependency, asset or verification",
+      "source_sha256": "92a83c8a07a35f310f7ae6e0cf15102b4b1a6f2c5787c02efc6230e82663764c",
+      "handoff_change": "Replace customer references with generic examples."
+    },
+    {
+      "path": "portal/reach_diagnosis.py",
+      "sha256": "76966ef39b37be6aac61ff6500a37e7ea194d9ac68c1333fc934f71168162c69",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/reach_evidence.py",
+      "sha256": "0ab89f30d2bc7a4aaecfeece236d37db28a3a525d816ca25b3dc54ed0106afb9",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/read_together.py",
+      "sha256": "18d9f10c5c46c28ae604b30b9c516ae1953cfabdfd988f595aad3c3c528236a8",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/requirements.txt",
+      "sha256": "b10f7ce16d8f85b048d5c1fe51e66c1842ed494b0300eb10f4e25e640e3fa11c",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/rules_bank.py",
+      "sha256": "0285c8742bc5646b2647b438620c0df324b89dc3a599f732b5d711d99237434b",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/search_policy.py",
+      "sha256": "8f6a1d52d5822d1496641d430535516f0751b3be1f5c20edab728ef0e79cb39d",
+      "role": "shared dependency, asset or verification",
+      "source_sha256": "0606bd1840c4eb0dc027ff50c7b9e8ca6a559bd58a912c2437e276d5eb350d5f",
+      "handoff_change": "Replace customer references with generic examples."
+    },
+    {
+      "path": "portal/setup_audit.py",
+      "sha256": "79b89d10175201e764f1dfd50fd94f74d5707a6c7f98757abe4414045708d319",
+      "role": "shared dependency, asset or verification",
+      "source_sha256": "5ebf38aadd21686780d00b8bb112b4ccd6bb0ef6101627d71f310d945c774122",
+      "handoff_change": "Replace customer references with generic examples."
+    },
+    {
+      "path": "portal/shopify_connect.py",
+      "sha256": "e9ffdd5d012e98f7aa7483df039e0cbb63e34c9c7ba4ec311f7b78a9492a2511",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/standard_host.py",
+      "sha256": "22dd85c39d8e439994f77408ba23923e6cfa82cee3cb479cb608a7a0a06cb042",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/standard_plans.py",
+      "sha256": "c5f0c1aac402bada23fff88abbf1b315ee2e5d82b33177f27b2d73c47c415b47",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/static/TURBO-LICENSE.txt",
+      "sha256": "df7ed2c131117bca49f256893cbb8103696b4f84b342009f4b2c41423d6621db",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/account.css",
+      "sha256": "c706d91cf4852ad6de3cdfaab7ae6ff3d213b504aec5a539523bd187da26f031",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/account.js",
+      "sha256": "48e93de0afba410c78e005baba694be6592fdda9c3e00d73669de59794b50729",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/adflow.css",
+      "sha256": "c2e9a01d1d837815ff890b81cf397b3237c6000dd0e1582082253f8a64000d80",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/adflow.js",
+      "sha256": "f3bdd20b1c1760629e71b71abb9430c5085c7c17aa34fc11c9e63b34fad42a9f",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/admin.css",
+      "sha256": "eca402dcc7f8dfe2f3907c880b6365a5a3a76de5c7e317d7aeb7247c395fcd7f",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/admin.js",
+      "sha256": "9f3532e071d7b687f84eb8afaab1ca753648f32da1005b8b2a82e4031ef2ba92",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/ads-workspace.css",
+      "sha256": "48cf1e62086896b7d55866e080018a242692f5826db172a6cc189031bf902ea6",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/ads-workspace.js",
+      "sha256": "987327d86bb7bccc41a04b1f1f628a3a8f10b0062dea9240e9c48618023be120",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/asset-picker.css",
+      "sha256": "00777f1757d42496d0e3bd9b48d1178fead84792d57721b2bca7c0b0c96dca91",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/asset-picker.js",
+      "sha256": "9843eb36868797771a04dc4ea2197a60dff3a60fad8e4110d77b92a37b0d850c",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/assignments.css",
+      "sha256": "45bfba2a4a009c94d47e2e6d23f7cdd55c89c9db8a7b36941213365e08a5b397",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/assignments.js",
+      "sha256": "ea4615016e35f00caf45e41398f2fe74137935518ca81af3e9738db3404df91a",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/base.css",
+      "sha256": "364f1a900e510b7f4dc1e351270db4b448896c04f4f19633c6163b16ee155ea7",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/brain.css",
+      "sha256": "480e47456a2082a35e2cbafe9576906d991b94c7317e6ecd579a548eead22124",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/brain.js",
+      "sha256": "94ca4fa3b69c807a0cb7069b72fd3cc9e57c579458949f02a590761a953b29f8",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/brand-color.js",
+      "sha256": "c61bc057fc088e2051e484dce3288241511e7b3966acda9ea95051c9c50e222a",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/budgets.css",
+      "sha256": "cc187cc2b86998b7147602f6d1965645bf5580839894b41ec9ef53801b1be88b",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/budgets.js",
+      "sha256": "8a0ee41c914b84d4385d27ccefdd60713b56a80405eac8d8977cd448c50664dd",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/business-context.css",
+      "sha256": "2ed1dd4bd377826050296d6f606677fb90067b873315da3ad24c506e64a21dcf",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/business-context.js",
+      "sha256": "80584ed7432ca468d349295a9a6335926fb2e79f5ca7d6595786c36b84363fa3",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/connections-status.js",
+      "sha256": "ab39b0d37421d29efafc90a8309aff2346c6cc26d472b5d313ceee6a97922a1a",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/conversion.css",
+      "sha256": "960fd5cea84c34185c6a109328bf15544ba2ce580ceb13e68aa77f17736dd13e",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/creative-intelligence.css",
+      "sha256": "33f59360434c11956d7fc375c4ff831c07f307235b67b83470df6c896e592307",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/creative-intelligence.js",
+      "sha256": "2a2b0507c7eef5ce04ca1d3c773787b0b56d3a2dee6ccfab5ab4cd4b7ffbded7",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/creative.css",
+      "sha256": "1de343cf9af4a8313ecc405b995152c4e42c20b16abc36910eeac3251c2046c5",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/creative.js",
+      "sha256": "fa77540ef5c6d4fa8457993bc76ecfe3d00f66768f2ddd9480ca0a532eb19754",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/dashboards.css",
+      "sha256": "e11fe8945d770bc15fd5599cec61519e267a462e7600d7c61d5842cc6c1e80ef",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/dashboards.js",
+      "sha256": "8020033ffde549b089fc877a725f75fedbee55d414ce381ce04c3e48db0d9b96",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/date-control.js",
+      "sha256": "e26a86571eaf9e5b8ef5848b3a62ed9b079b31abca2b27152f719f12078099dc",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/delivery.css",
+      "sha256": "b8bf9dd1acc46da2c13047dd0deff0bd9956f709ef717534f01b440ac45ec3ab",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/delivery.js",
+      "sha256": "970ca1a4321f61e9309014382e1471e4966038dad0af35e68e511e65b225f994",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/discovery-admin.css",
+      "sha256": "f00cd31ffc546271d27f380cd524c764a1c1f740295d83c7491928800106c0e5",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/discovery-admin.js",
+      "sha256": "bae518e5f8cc2edf6f21758f57493eb77e2af618908970ddab492d3306c6def3",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/event-relationships.css",
+      "sha256": "770c392cc3edefcc5e83f1e5629d539c3439bc6c175c73c89724c6910f9dd8ad",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/event-relationships.js",
+      "sha256": "6df689bc867d2f15d0f832b18f8bb0ba7b441e4d7391787265a2584aa9a1d9e7",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/experience.css",
+      "sha256": "94956d483510e1823eed3a0297397e5b15581be7ad17ceac522c64a4a18c853c",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/experience.js",
+      "sha256": "cc9e31dfc719a959a6c89f9042e35c093432d092f2159c695a3fdf59936658d8",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/fonts/LICENSE-Inter.txt",
+      "sha256": "8c8fa881d9091ee315d2c80d207bb73afd4e90a66c9782ca445c5642f25db6dc",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/fonts/LICENSE-JetBrains-Mono.txt",
+      "sha256": "bb1c26eb6fe1839e3759548777c8a35b9495ce4878a4b833b1b63d43ff313a4b",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/fonts/inter-5.1.0-latin-ext-wght-normal.woff2",
+      "sha256": "48f540fb71166bf65a0fe187a71fad500c43143d3e2e42038f527e38c786e90f",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/fonts/inter-5.1.0-latin-wght-normal.woff2",
+      "sha256": "f052ee44c3728dfd23aba8a4567150bc314d23903026fbb6ad089422c2df56af",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/fonts/jetbrains-mono-5.1.0-latin-400-normal.woff2",
+      "sha256": "7c53386f55c866c1b4c9309c4bcf74eda10896aab3a1780b0af5cc4976e27a27",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/fonts/jetbrains-mono-5.1.0-latin-500-normal.woff2",
+      "sha256": "4765dee1c0be507cde85c3de952bb24707b798f0e4002c360b9434d66c8bbc3c",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/geo-picker.css",
+      "sha256": "ffbab10dec34bc5c463a48c31d822e924ddbf58a4ee330c25c53fddba45d64ea",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/geo-picker.js",
+      "sha256": "28631c245d8e2504fa6089435fa22c60a2b3b6b28fa6fb53d38009639920b54c",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/globe-land.js",
+      "sha256": "287087323eb45e45eba9d2e05154e53a46183f2d8ce22838eaf1f1feb2874376",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/google-studio.css",
+      "sha256": "676308fe1e91cf2113b592193b4599f82556237e5b30832fe46979d7673a573f",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/google-studio.js",
+      "sha256": "793c5ac28aa86a5731538fee3b40fcf22bfa44f1dc9fed25ce4744d6a2b83d29",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/layout-controls.css",
+      "sha256": "87b1424d60d4f35c4d45acf1840e797260c983cf516761ec654e0f853909121a",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/layout-controls.js",
+      "sha256": "acb921eb6317c90ba17dcfcdb87885d228136931b064762ab4b26bdd91cc2b5b",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/lms-estimate.css",
+      "sha256": "07204d22297bd6a6a718589a5073debb6d056e4361950d3db799b9f5a0e723c5",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/manage-workspace-core.js",
+      "sha256": "aea18487d3d8d38a48ad9552bdc17222b2c9a87d1e9dc13fd57d571ec6d6b201",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/manage-workspace.css",
+      "sha256": "6e7843038c673dcd70b43f5b13bc9169088eba39cdf82da33f5f42d5a75c07a1",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/manage-workspace.js",
+      "sha256": "1cd187b9d982e2384b14767b6b9889b173b1f12d8897b3b1c056d95151c03ba6",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/manage.css",
+      "sha256": "cf6ea9c44cd78b7a836f647ff2b71c7d882a6982203478993e7281b5be68e124",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/manage.js",
+      "sha256": "8859323f2c16db2d333779c1efd23663f071626e73b2ce7bf4e11c4a9ba87212",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/message-match.css",
+      "sha256": "2fc93141ab5ae157b18adcd03dbc82ca97b8c909a4e55d8c67f232478b7749f3",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/message-match.js",
+      "sha256": "53ce191c42c9112ed14326fdc1fcd287311add365963baf8568e2e599f87d4e3",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/meta-create.css",
+      "sha256": "e8dc3ebcde2887b3aebb4e1863b4c0b87cec9d7099d03a9618e5553bc558d4d0",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/meta-create.js",
+      "sha256": "81c3e45b17e9936b386833c6b7e3651d3306dd5bf217c58bcaeb0d45c3d7944c",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/meta-manage.css",
+      "sha256": "0887454a2b2abf3622df10991a53afcbc4f64e9c007c6ce266e0bd3901d22fbc",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/meta-manage.js",
+      "sha256": "31bddc7529bc4f6817a799b6154e284bf7070f7954abd9f67670557d80911656",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/msads-manage-write.js",
+      "sha256": "61f223310b5bee68e8b280b85c89409c87fb6142880341ff65bc8df58869173a",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/negative-actions.js",
+      "sha256": "60e5c3b565172c9df52759f0ffe59708eb74dd255d427137633c323162893581",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/onboarding.css",
+      "sha256": "1974188575f0662fe10075ef320c8a94cb8381d67307032b666ebf2d898831a0",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/optimization-v7.css",
+      "sha256": "c4b3bf85a3e48fe32cba847b915a71d6b40aee5bb785b2e66a2311eaadb5e6a0",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/optimization-v7.js",
+      "sha256": "ce81fad8927668d51e8d85200a298bd6f14ea229e44e8ddbaa9896b0b4656698",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/pacing.css",
+      "sha256": "38a56ab2caacec320cfe028025c9acea978b850e18d74b459f9c3b4dc1ef5cba",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/pacing.js",
+      "sha256": "1d1588db62fcfe6a6fe7758b494264d302e98593323118c6081852f6873fbf85",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/panels.js",
+      "sha256": "b0411ce3cac0043a2eec532d0cc9c84b15d265caaaf386d29d622cbf34b66d32",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/pmax-v2.css",
+      "sha256": "cab77cf3dc6cb6c140a4172630ebc6bf7bf3995c261a398c4f695ef64ff5627d",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/pmax-v2.js",
+      "sha256": "63681eb3665405571215f17de0e46dd2f4c6045c152444e0416e3acb2e106357",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/report-builder-edit.css",
+      "sha256": "25d6a4271f3d918aa510d346cf0b06e95368ff86a96c12c5dfbb27e66c12eb1d",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/report-builder-edit.js",
+      "sha256": "8ac3fb194504b185cfce4055b6d0a37549127bdf859b596ce96b165b438c3bb1",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/report-builder.css",
+      "sha256": "85c5b782c53977a7d1b734042cc357aef72d294ae35b0f4b0d0a40ddcf2cad83",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/report-builder.js",
+      "sha256": "346121b392dd712d36d15e5627478561cbe02570349d0a7be5e64fa867be0bee",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/report-present.js",
+      "sha256": "c467ee3ea11f69313d293ec70be58eeeec2db81c577f400b67e5ef42fe1d7219",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/report-studio-editor.css",
+      "sha256": "2cde5b75ecdc272bf7b264916d4ecb9c34e90a0a1a35c1b0abccba9d881e1c6d",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/report-studio-editor.js",
+      "sha256": "516e55dae06aae261fbaed5815e0bffd98496c2042720c8db0abef8061edbea8",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/report-studio-view.js",
+      "sha256": "b58b672b390f5517fe227304f132b4a3df18e841920e757b1933ba44e01fe2c9",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/report-studio.css",
+      "sha256": "9d0791feb8d1e0f5c8a446f42fd673dfba194f958170f1e354f14798566b73b8",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/revenue-workspace.css",
+      "sha256": "bef40bbc51e2d99bcb48054441251b362de2fc8b08a0022c8114dbffd0243acc",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/revenue-workspace.js",
+      "sha256": "d3214d72d1ee02ebd9d44dbd58c8a0f70166caebe90c9ad7d60b97971ae4c49b",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/standard-campaigns.css",
+      "sha256": "46e1a0456f51307375fc2047b7b5853d52931c70fc78e5f4d2f4d1b42b167541",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/standard-campaigns.js",
+      "sha256": "85676db497de4c6fb1970f92ef461e46885ce385196b23ff4dada24fa3cf2277",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/studio-core.js",
+      "sha256": "fe3a815812cd326a330483360c42336db71564705282f992b1d9a2789fe583c5",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/turbo-provenance.json",
+      "sha256": "8d553c1a9e3ac8dd036edd651dc75e7a6a4641fbf80d0dbb411ac0aa7fa2ffcd",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/turbo.js",
+      "sha256": "9ad47ed85fe8a0338862b4bbc379810865cccb78dcdd1fa9fb0b2757798cbe1b",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/turbo.min.js",
+      "sha256": "314e193e101c6925895e6e257f141476cbf978b8ac089ae27494c541f9f0d299",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/workspace.css",
+      "sha256": "a7953042b9a9ac716eea2f7cf2d2ca86bb58b2314e57922392ae5c09258035d5",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/static/workspace.js",
+      "sha256": "c3deebe65f70953078fb31df5c107dc1d24e89e90d7e43ef14543dbce0140b07",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/studio_host.py",
+      "sha256": "807a69dd775da68dcf417682138b54fcc266102cac17ba0989f23421be99ea98",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/studio_service.py",
+      "sha256": "c5bc655d018e648067af030913e1c18beee0b134bd19824ca4d664f3a4005a2a",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/tiktok_connect.py",
+      "sha256": "85db9ed76a6082d1c05e7b8fccf27c755cfe05c519796c4d86f23156b0314e17",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/truth.py",
+      "sha256": "971aad6cb72fe6e6e3d78f9485d7c844a677c8010348e9f63819eb2648de43be",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/verticals.py",
+      "sha256": "65ad1551ba782956dde25d46e9e7f6b12e9e359a725798a0c79a908e8f89832d",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/workspace.py",
+      "sha256": "0c4f06e1e0a3e8cab88984d690c73609547e5636c29fc8cc84fe6f850b1ed601",
+      "role": "shared dependency, asset or verification",
+      "source_sha256": "98b8fb13cdbfbe320c2113628bac5d2a72a7e2ef7a762991bbe97414155cebb7",
+      "handoff_change": "Replace customer references with generic examples."
+    },
+    {
+      "path": "portal/write_land.py",
+      "sha256": "7e3df5c16cbfa54e4c7cc4e3d2cc53a7123732742becc3d3d35bb8651b6be740",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "portal/zip_radius/README.md",
+      "sha256": "42b5ed158e593c5f3de69277c9b88086ffd2ebcc7d461a20e793bedab4a1c751",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/zip_radius/__init__.py",
+      "sha256": "8aeb77fd83b875d66a4992f2d193aab39fad0e35b0da7c644ffe7628a8cad3c2",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/zip_radius/county.py",
+      "sha256": "99617486e7d1fa61afb2b1b86b9c14109672bf81fd6b3d18fdd8a2df518e981a",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/zip_radius/data/README.md",
+      "sha256": "02c361a1a641422ca080533e6386d503067f012c6e61f7e2c38faa78b933406f",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "portal/zip_radius/geocode.py",
+      "sha256": "03311a553858256c45fb94dbbe23505787b2b3c02ea5a23ede60725684874789",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "1fc190ade3c6ef318c4c43be1dcececbb1b10e60d54fb9d90b3132f481715ba6",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "src/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/accounts.py",
+      "sha256": "30d639aa9cefc98274e84a06dd9fd101c84c9b5fb25d38c524b80d2153a02390",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/auth.py",
+      "sha256": "e81c2b456ddb2393816e2edfa29dc2dbcd259c0b2525d6ded7891b4602b1ffcf",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/branding.py",
+      "sha256": "957ab863c5a2b220ab72c7781e1dc27262aa9d5e99b556ebce787d763dcd9767",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/callrail_api.py",
+      "sha256": "6e02bc2738d43061060ac408a5e5af06636ea3df8676083ad3364c9274c52e22",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/config.py",
+      "sha256": "105a94d6f220e055ef7fb65ff5982ce6dede44775c2ae8a954355bd03fd67822",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/crm_contract.py",
+      "sha256": "bca9a74b3f9412dc2b212bfe172133405cb7181d7c1d0fdabc2998f276f12a05",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/custom_connector.py",
+      "sha256": "ffb3396d152c19865cda3ceb652740a4dc73a5e6fcb3a88490cce0423da878c4",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/custom_connector_bq.py",
+      "sha256": "db145b9ee7918d3736715cb206b86f96d574d10130acca979752e746a0ce0839",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/custom_connector_source.py",
+      "sha256": "27dec1c0e268f0d902dfa4c46cca0346dbe9dd61df8290af6315a5c1fdb77c5a",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/custom_connector_suggest.py",
+      "sha256": "b453696d776d3c197681e44a3def47ca9cdb6e9fe9df8732c6c15f3d727786b0",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/demo_data.py",
+      "sha256": "7f363e189de512ed4d7bb7b29102f6ab7fcea0147c76129213331f65c84fbb34",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/expected.py",
+      "sha256": "af617bc6eb141a7eb01e52c3329494e763f3957bd236900673f3da6be22ff426",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/extract.py",
+      "sha256": "2541d2957e3e375f43dd6126cc3642297cfda23db192c1450a71eb3f8c0dc256",
+      "role": "requested feature or connector",
+      "source_sha256": "a90282da51f7ed6a0f287dac23d897f03fcd970f5c7761a928512e80ebe7293b",
+      "handoff_change": "Replace customer references with generic examples."
+    },
+    {
+      "path": "src/intraday.py",
+      "sha256": "974a69143828c8e425b4f4e12522a775dfc17347cd43106be05b6b47d26e7ef5",
+      "role": "requested feature or connector",
+      "source_sha256": "eb2ec776d925bdfd6034ebdefac5a31ee3204f476b58bff5aa4ae6334bd68c34",
+      "handoff_change": "Replace customer references with generic examples."
+    },
+    {
+      "path": "src/load_bq.py",
+      "sha256": "628caa64b3b4a17121fa0a0135456693a0b1974a52ac3d7f1ebb127019927ca1",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/longview.py",
+      "sha256": "40d523b3061cdbc5f83b921ba89c5db807ee8f8bb97a924821b602dbfab69641",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/measurement.py",
+      "sha256": "5d0f10cbf3fc48cf44edab195a6c687da3f89982e859762e114c56fa0d4e5041",
+      "role": "requested feature or connector",
+      "source_sha256": "24c4b0c68d22adfcf7e9d193c4f94f76b7c26605efd9914ac8a614951520e570",
+      "handoff_change": "Replace customer references with generic examples."
+    },
+    {
+      "path": "src/msads_api.py",
+      "sha256": "15bec089f363edf5f88837a4af6b2dcbda0db8bcfdedfee14cb0858e778e5d0f",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/notify.py",
+      "sha256": "33ddbff3cf06f3418e26d3bacc014fc4a64650f5d0c4596f7237737026cb0c47",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/registry.py",
+      "sha256": "c08d53e7abe7c96374cf47b4fa655c9e96f839a35ca94ed4776f1b1a503ce4cd",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/store.py",
+      "sha256": "a2beba79d8e87bd09eff05153a57d0277cc0bc647e140f0dff7f7098bf65e889",
+      "role": "requested feature or connector",
+      "source_sha256": "af1549471e7befdf956ed6a8a76a8d3243b6c20c88a5e45e662aad8329ab6cc6",
+      "handoff_change": "Replace customer references with generic examples."
+    },
+    {
+      "path": "src/tiktok_api.py",
+      "sha256": "d025b8059183c4fbc3ff0c6524146ab5d6900da88bf920a898811746de36f66c",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/transform.py",
+      "sha256": "7a86e9fd541f659bc021835a8c5612218f74b4401e3af6f49013f5c6ed411c9b",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/write/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/write/account_create.py",
+      "sha256": "5b7ff84ac12edaced69fa486ea6521c265eb64e2d4155f540b59aef2c90e11af",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/write/audit.py",
+      "sha256": "705f9ddffff695ddff3fd7d1faa68e52992a7095db7e4941d44cbaeca8eb433a",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/write/conversion_actions.py",
+      "sha256": "798d7e94453f042440c3be38336a41ab44d3f7f29a5851c77377260467fa754c",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/write/gads_assets.py",
+      "sha256": "46eb74564d412452c0b645066f961aba716b262092e896693123443019ffd086",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/write/guards.py",
+      "sha256": "3493647c38194b40396ecd7eed35acecfb81073bb9bb3fa54cba7bf287e8f4f5",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/write/manage.py",
+      "sha256": "5e5fc6d6da586414b61de9252e6dc1813e9b3b3f6b1000b65d4a95c0d62105bc",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/write/meta_assets.py",
+      "sha256": "6b27ed87df30a65ca13147addd2bea77ef5d0c4e77824a963366a463bf417930",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/write/msads_manage.py",
+      "sha256": "3d18507b885c16cb9cf68d1ac93d56c1a07f3397e510fdfce4bed5fa3c506d97",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/write/pmax.py",
+      "sha256": "27832c4248b264c38a0d8f82507e1e65fbe3d48ca4c831dcac208d8f6a27bda1",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/write/pmax_v2.py",
+      "sha256": "4af2a8c68f7c72cdfa9e33991bff2c1c62a17d1b7c912ca7e55ea3f4ce7c81d4",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/write/search.py",
+      "sha256": "15d8fc494c411d42ca44a50449ca6e7c170de6d732302f8f8e50ec51b845105e",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/write/standard.py",
+      "sha256": "7f5d70ded6827bdee2f61295e63263cd4ee36d69068ed828698ce9c6844bd8a9",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "src/write/video_channels.py",
+      "sha256": "f32bb8524e5474886c9a5035fd8f99cfb6362a16ce52cc3a26147871b91428d0",
+      "role": "requested feature or connector"
+    },
+    {
+      "path": "tests/test_cm_fence.py",
+      "sha256": "d5d0f2f8e7e759095a0638442ff737105979954377fb57f1c87b1b85165a1bc5",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "tests/test_manage_campaign.py",
+      "sha256": "f8ac5abb9bf4b740700c8a3f9d2a696b31bb241a9f1832f177636297797f2a99",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "tests/test_optimization_context.py",
+      "sha256": "5f4923dd3f8688d28f6f3fef5231fe97574ca650b024004e87a12eb06a4f19bb",
+      "role": "shared dependency, asset or verification"
+    },
+    {
+      "path": "tests/test_optimization_negatives.py",
+      "sha256": "68b85626e7322a69ba0c647ccbb56ac0e17654a5c1241d2a6ae768fefc4aa82b",
+      "role": "shared dependency, asset or verification",
+      "source_sha256": "8bbfc00b2cdadd662f9f1f8ec54127f7d2b1d69ef2dfa46aacbe8983b4ce264f",
+      "handoff_change": "Replace customer references with generic examples."
+    },
+    {
+      "path": "tests/test_round299.py",
+      "sha256": "edec50a94cd8971e2b982523567fae99041fe915441cf410cfdc06d36d63f2b1",
+      "role": "synthetic launch and connector verification"
+    }
+  ],
+  "excluded_host_boundaries": [
+    "portal/app.py",
+    "portal/main.py",
+    "src/main.py"
+  ],
+  "dependencies": {
+    "portal/standard_plans.py": [
+      "portal/__init__.py",
+      "portal/geo_targeting.py",
+      "portal/pmax_plan.py"
+    ],
+    "portal/__init__.py": [],
+    "portal/cm_host.py": [
+      "portal/__init__.py",
+      "portal/campaign_management/build/__init__.py",
+      "portal/campaign_management/build/readback.py",
+      "portal/cm_validate.py",
+      "portal/loop_hooks.py",
+      "portal/loops.py",
+      "portal/msads_change.py",
+      "portal/negative_review.py",
+      "portal/pmax_host.py",
+      "portal/studio_host.py",
+      "src/__init__.py",
+      "src/accounts.py",
+      "src/auth.py",
+      "src/config.py",
+      "src/load_bq.py",
+      "src/store.py",
+      "src/write/__init__.py",
+      "src/write/audit.py"
+    ],
+    "portal/loops.py": [
+      "portal/__init__.py",
+      "portal/findings.py",
+      "portal/loop_hooks.py",
+      "portal/loop_registry.py",
+      "portal/lost_answers.py"
+    ],
+    "portal/loop_registry.py": [],
+    "portal/findings.py": [],
+    "portal/loop_hooks.py": [
+      "portal/__init__.py",
+      "portal/loops.py",
+      "portal/lost_answers.py",
+      "portal/studio_host.py"
+    ],
+    "portal/negative_review.py": [
+      "portal/__init__.py",
+      "portal/loop_hooks.py",
+      "portal/loop_search.py",
+      "portal/loop_setup.py",
+      "portal/loops.py",
+      "portal/manage_actions.py",
+      "portal/optimization_context.py",
+      "portal/optimization_negatives.py",
+      "portal/studio_host.py",
+      "src/write/__init__.py",
+      "src/write/audit.py"
+    ],
+    "portal/loop_setup.py": [
+      "portal/__init__.py",
+      "portal/bid_modifiers.py",
+      "portal/loop_hooks.py",
+      "portal/loop_search.py",
+      "portal/loops.py",
+      "portal/reach_diagnosis.py"
+    ],
+    "portal/bid_modifiers.py": [],
+    "portal/reach_diagnosis.py": [],
+    "portal/loop_search.py": [
+      "portal/__init__.py",
+      "portal/ads_store.py",
+      "portal/business_dna.py",
+      "portal/findings.py",
+      "portal/keyword_analysis.py",
+      "portal/loop_registry.py",
+      "portal/loops.py",
+      "portal/optimization_context.py",
+      "portal/optimization_negatives.py",
+      "portal/search_policy.py",
+      "src/__init__.py",
+      "src/accounts.py"
+    ],
+    "portal/search_policy.py": [],
+    "portal/business_dna.py": [
+      "portal/__init__.py",
+      "portal/money.py",
+      "src/__init__.py",
+      "src/measurement.py"
+    ],
+    "portal/money.py": [],
+    "portal/keyword_analysis.py": [],
+    "portal/ads_store.py": [
+      "portal/__init__.py",
+      "portal/ads_audit.py",
+      "portal/ads_insights.py",
+      "portal/ads_reads.py",
+      "portal/atomic_store.py",
+      "portal/crm_join.py",
+      "portal/delay_learning.py",
+      "portal/ga4_approval.py",
+      "portal/loop_pass4.py",
+      "portal/meta_audit.py",
+      "portal/read_together.py",
+      "portal/search_policy.py"
+    ],
+    "portal/delay_learning.py": [
+      "portal/ads_reads.py"
+    ],
+    "portal/atomic_store.py": [],
+    "portal/ads_insights.py": [],
+    "portal/loop_pass4.py": [
+      "portal/__init__.py",
+      "portal/conversion_imports.py",
+      "portal/crm_join.py",
+      "portal/customer_match.py",
+      "portal/loop_budget.py",
+      "portal/loop_meta.py",
+      "portal/loops.py"
+    ],
+    "portal/conversion_imports.py": [
+      "portal/__init__.py",
+      "portal/customer_match.py",
+      "portal/meta_params.py",
+      "portal/msads_change.py"
+    ],
+    "portal/customer_match.py": [],
+    "portal/loop_meta.py": [
+      "portal/__init__.py",
+      "portal/loops.py",
+      "portal/meta_land_pass.py",
+      "portal/meta_manage.py",
+      "src/__init__.py",
+      "src/accounts.py"
+    ],
+    "portal/loop_budget.py": [
+      "portal/__init__.py",
+      "portal/budget_ui.py",
+      "portal/budgets.py",
+      "portal/business_overview.py",
+      "portal/findings.py",
+      "portal/loop_hooks.py",
+      "portal/loop_launch.py",
+      "portal/loop_page.py",
+      "portal/loops.py",
+      "portal/lost_answers.py",
+      "portal/meta_manage.py",
+      "portal/optimization_context.py",
+      "portal/pacing.py",
+      "portal/studio_host.py",
+      "src/__init__.py",
+      "src/accounts.py"
+    ],
+    "portal/pacing.py": [
+      "portal/__init__.py",
+      "portal/budget_reporting.py",
+      "portal/budgets.py",
+      "portal/client_reporting.py",
+      "portal/dashboard.py"
+    ],
+    "portal/dashboard.py": [
+      "portal/__init__.py",
+      "portal/angles.py",
+      "portal/budget_reporting.py",
+      "portal/channel_rules.py",
+      "portal/channelmap.py",
+      "portal/client_reporting.py",
+      "portal/date_control.py",
+      "portal/diagnose.py",
+      "portal/evidence_ui.py",
+      "portal/fatigue.py",
+      "portal/ga4_overview.py",
+      "portal/measurement_mode.py",
+      "portal/measurement_v2.py",
+      "portal/perf_view.py",
+      "portal/product_revenue.py",
+      "portal/read_together.py",
+      "portal/truth.py",
+      "portal/workspace.py",
+      "src/__init__.py",
+      "src/measurement.py",
+      "src/store.py"
+    ],
+    "portal/ga4_overview.py": [
+      "portal/__init__.py",
+      "portal/measurement_mode.py",
+      "portal/read_together.py",
+      "portal/workspace.py"
+    ],
+    "portal/evidence_ui.py": [],
+    "portal/date_control.py": [
+      "portal/__init__.py",
+      "portal/panels.py"
+    ],
+    "portal/panels.py": [],
+    "portal/angles.py": [],
+    "portal/product_revenue.py": [
+      "portal/__init__.py",
+      "portal/money.py"
+    ],
+    "portal/measurement_v2.py": [
+      "portal/__init__.py",
+      "portal/channelmap.py",
+      "portal/client_reporting.py",
+      "portal/read_together.py",
+      "src/__init__.py",
+      "src/store.py"
+    ],
+    "portal/measurement_mode.py": [],
+    "portal/channel_rules.py": [
+      "portal/__init__.py",
+      "portal/atomic_store.py",
+      "portal/channelmap.py",
+      "portal/read_together.py"
+    ],
+    "portal/fatigue.py": [],
+    "portal/diagnose.py": [],
+    "portal/workspace.py": [
+      "portal/__init__.py",
+      "portal/ads_platforms.py",
+      "portal/platform_registry.py"
+    ],
+    "portal/ads_platforms.py": [
+      "portal/__init__.py",
+      "portal/platform_registry.py"
+    ],
+    "portal/platform_registry.py": [],
+    "portal/perf_view.py": [],
+    "portal/channelmap.py": [],
+    "portal/truth.py": [],
+    "portal/client_reporting.py": [
+      "portal/budgets.py"
+    ],
+    "portal/budget_reporting.py": [
+      "portal/budgets.py"
+    ],
+    "portal/budgets.py": [
+      "portal/__init__.py",
+      "portal/google_account_budget.py",
+      "src/__init__.py",
+      "src/accounts.py",
+      "src/msads_api.py"
+    ],
+    "portal/budget_ui.py": [
+      "portal/__init__.py",
+      "portal/account_budget_change.py",
+      "portal/ads_pages.py",
+      "portal/budgets.py"
+    ],
+    "portal/ads_pages.py": [
+      "portal/__init__.py",
+      "portal/ads_audit.py",
+      "portal/ads_insights.py",
+      "portal/ads_platforms.py",
+      "portal/ads_reads.py",
+      "portal/ga4_admin.py",
+      "portal/meta_audit.py",
+      "portal/msads_manage.py",
+      "portal/search_policy.py",
+      "portal/workspace.py"
+    ],
+    "portal/ga4_admin.py": [
+      "src/__init__.py",
+      "src/auth.py"
+    ],
+    "portal/business_overview.py": [
+      "portal/__init__.py",
+      "portal/measurement_v2.py",
+      "portal/read_together.py",
+      "portal/truth.py",
+      "portal/workspace.py",
+      "src/__init__.py",
+      "src/callrail_api.py"
+    ],
+    "portal/loop_launch.py": [
+      "portal/__init__.py",
+      "portal/business_overview.py",
+      "portal/coverage.py",
+      "portal/diagnose.py",
+      "portal/findings.py",
+      "portal/geo_holdout.py",
+      "portal/loop_budget.py",
+      "portal/loop_meta.py",
+      "portal/loop_page.py",
+      "portal/loops.py",
+      "portal/optimization_context.py",
+      "portal/product_graph.py"
+    ],
+    "portal/product_graph.py": [
+      "portal/__init__.py",
+      "portal/money.py"
+    ],
+    "portal/geo_holdout.py": [
+      "portal/__init__.py",
+      "portal/findings.py"
+    ],
+    "portal/coverage.py": [
+      "src/__init__.py",
+      "src/accounts.py",
+      "src/store.py"
+    ],
+    "portal/loop_page.py": [
+      "portal/__init__.py",
+      "portal/loops.py"
+    ],
+    "portal/ads_audit.py": [
+      "portal/__init__.py",
+      "portal/ads_insights.py",
+      "portal/ads_reads.py",
+      "portal/msads_terms.py",
+      "portal/rules_bank.py",
+      "portal/search_policy.py",
+      "portal/setup_audit.py"
+    ],
+    "portal/rules_bank.py": [],
+    "portal/setup_audit.py": [],
+    "portal/read_together.py": [],
+    "portal/crm_join.py": [
+      "portal/manage_campaign.py",
+      "src/__init__.py",
+      "src/store.py"
+    ],
+    "portal/ads_reads.py": [
+      "portal/__init__.py",
+      "portal/msads_terms.py",
+      "portal/rules_bank.py",
+      "src/msads_api.py"
+    ],
+    "portal/ga4_approval.py": [
+      "portal/__init__.py",
+      "portal/atomic_store.py"
+    ],
+    "portal/lms_estimate/forecast.py": [],
+    "portal/meta_manage.py": [
+      "portal/__init__.py",
+      "portal/diagnose.py"
+    ],
+    "src/write/account_create.py": [
+      "src/__init__.py",
+      "src/auth.py",
+      "src/config.py",
+      "src/write/__init__.py",
+      "src/write/audit.py",
+      "src/write/guards.py",
+      "src/write/manage.py"
+    ],
+    "portal/lms_estimate/tests/check_ziparea.py": [],
+    "portal/campaign_management/__init__.py": [],
+    "portal/standard_host.py": [
+      "portal/__init__.py",
+      "portal/create_readback.py",
+      "portal/loop_launch.py",
+      "portal/pmax_host.py",
+      "portal/pmax_plan.py",
+      "portal/standard_plans.py",
+      "src/__init__.py",
+      "src/store.py",
+      "src/write/__init__.py",
+      "src/write/guards.py",
+      "src/write/standard.py"
+    ],
+    "portal/lms_estimate/push.py": [
+      "portal/lms_estimate/__init__.py",
+      "portal/lms_estimate/negatives.py",
+      "portal/lms_estimate/themes.py",
+      "portal/lms_estimate/variants.py"
+    ],
+    "portal/lms_estimate/match.py": [],
+    "portal/lms_estimate/tests/check_push.py": [],
+    "portal/optimization_contracts.py": [],
+    "portal/lms_host.py": [
+      "portal/__init__.py",
+      "portal/campaign_management/build/__init__.py",
+      "portal/campaign_management/build/accept.py",
+      "portal/campaign_management/build/build_sends.py",
+      "portal/campaign_management/build/build_sets.py",
+      "portal/campaign_management/build/compile.py",
+      "portal/campaign_management/build/readback.py",
+      "portal/lms_estimate/__init__.py",
+      "portal/lms_estimate/actuals.py",
+      "portal/lms_estimate/area.py",
+      "portal/lms_estimate/demographics.py",
+      "portal/lms_estimate/edits.py",
+      "portal/lms_estimate/estimates.py",
+      "portal/lms_estimate/forecast.py",
+      "portal/lms_estimate/geo.py",
+      "portal/lms_estimate/library.py",
+      "portal/lms_estimate/match.py",
+      "portal/lms_estimate/placemap.py",
+      "portal/lms_estimate/places.py",
+      "portal/lms_estimate/postal.py",
+      "portal/lms_estimate/push.py",
+      "portal/lms_estimate/render.py",
+      "portal/lms_estimate/themes.py",
+      "portal/lms_estimate/ziplocal.py",
+      "portal/lms_estimate/zipmap.py",
+      "portal/lms_estimate/zipradius.py",
+      "portal/lms_google.py",
+      "portal/lms_google_send.py",
+      "portal/lms_send.py",
+      "portal/zip_radius/__init__.py"
+    ],
+    "portal/zip_radius/__init__.py": [
+      "portal/zip_radius/__init__.py",
+      "portal/zip_radius/county.py",
+      "portal/zip_radius/geocode.py"
+    ],
+    "portal/zip_radius/county.py": [],
+    "portal/zip_radius/geocode.py": [
+      "portal/zip_radius/__init__.py"
+    ],
+    "src/intraday.py": [
+      "src/__init__.py",
+      "src/accounts.py",
+      "src/auth.py",
+      "src/config.py",
+      "src/extract.py",
+      "src/msads_api.py",
+      "src/transform.py"
+    ],
+    "portal/oauth_exchange.py": [],
+    "portal/lms_estimate/tests/check_placemap.py": [],
+    "portal/optimization_negatives.py": [],
+    "portal/optimization_jobs.py": [
+      "portal/__init__.py",
+      "portal/findings.py",
+      "portal/keyword_analysis.py",
+      "portal/loops.py",
+      "portal/manage_actions.py",
+      "portal/message_match.py",
+      "portal/optimization_context.py",
+      "portal/optimization_engine.py",
+      "portal/optimization_provider.py",
+      "portal/page_capture.py",
+      "portal/studio_host.py",
+      "src/write/__init__.py",
+      "src/write/manage.py"
+    ],
+    "portal/message_match.py": [
+      "portal/__init__.py",
+      "portal/findings.py",
+      "portal/message_assets.py",
+      "portal/optimization_context.py",
+      "portal/optimization_engine.py",
+      "portal/page_audit.py",
+      "portal/studio_host.py"
+    ],
+    "portal/page_audit.py": [],
+    "portal/message_assets.py": [
+      "portal/__init__.py",
+      "portal/optimization_engine.py"
+    ],
+    "portal/page_capture.py": [],
+    "portal/msads_devices.py": [],
+    "portal/meta_create.py": [],
+    "portal/lms_estimate/tracking.py": [
+      "portal/lms_estimate/__init__.py",
+      "portal/lms_estimate/push.py"
+    ],
+    "portal/optimize.py": [
+      "portal/__init__.py",
+      "portal/studio_host.py"
+    ],
+    "portal/msads_auction.py": [],
+    "portal/lms_estimate/build_defaults.py": [
+      "portal/lms_estimate/__init__.py",
+      "portal/lms_estimate/push.py",
+      "portal/lms_estimate/tracking.py"
+    ],
+    "src/write/search.py": [
+      "portal/__init__.py",
+      "portal/geo_targeting.py",
+      "src/__init__.py",
+      "src/auth.py",
+      "src/config.py",
+      "src/write/__init__.py",
+      "src/write/audit.py",
+      "src/write/guards.py",
+      "src/write/manage.py"
+    ],
+    "portal/msads_connect.py": [
+      "portal/__init__.py",
+      "portal/measurement_mode.py",
+      "portal/verticals.py"
+    ],
+    "portal/verticals.py": [],
+    "portal/lms_estimate/actuals.py": [
+      "portal/lms_estimate/__init__.py",
+      "portal/lms_estimate/forecast.py"
+    ],
+    "portal/lms_estimate/geo.py": [],
+    "portal/lms_estimate/tests/check_tracking.py": [],
+    "portal/lms_estimate/tests/check_postal.py": [],
+    "portal/lms_estimate/tests/check_demographics.py": [],
+    "portal/msads_terms.py": [
+      "src/msads_api.py"
+    ],
+    "portal/msads_history.py": [],
+    "src/write/pmax.py": [
+      "src/__init__.py",
+      "src/auth.py",
+      "src/config.py",
+      "src/write/__init__.py",
+      "src/write/audit.py",
+      "src/write/guards.py",
+      "src/write/manage.py"
+    ],
+    "portal/lms_estimate/render.py": [
+      "portal/lms_estimate/__init__.py",
+      "portal/lms_estimate/forecast.py",
+      "portal/lms_estimate/negatives.py",
+      "portal/lms_estimate/push.py",
+      "portal/lms_estimate/zipmap.py"
+    ],
+    "portal/geo_targeting.py": [],
+    "portal/optimization_provider.py": [],
+    "portal/meta_params.py": [
+      "portal/capi_param_builder/__init__.py"
+    ],
+    "portal/capi_param_builder/__init__.py": [
+      "portal/capi_param_builder/model/plain_data_object.py",
+      "portal/capi_param_builder/param_builder.py",
+      "portal/capi_param_builder/util/__init__.py"
+    ],
+    "portal/capi_param_builder/util/__init__.py": [
+      "portal/capi_param_builder/util/etld_plus_one_resolver.py",
+      "portal/capi_param_builder/util/request_context_adaptor.py"
+    ],
+    "portal/capi_param_builder/util/request_context_adaptor.py": [
+      "portal/capi_param_builder/model/plain_data_object.py"
+    ],
+    "portal/capi_param_builder/util/etld_plus_one_resolver.py": [],
+    "portal/capi_param_builder/param_builder.py": [
+      "portal/capi_param_builder/model/__init__.py",
+      "portal/capi_param_builder/release_config.py",
+      "portal/capi_param_builder/util/__init__.py"
+    ],
+    "portal/capi_param_builder/release_config.py": [],
+    "portal/capi_param_builder/model/__init__.py": [
+      "portal/capi_param_builder/model/cookie_settings.py",
+      "portal/capi_param_builder/model/fbc_param_configs.py",
+      "portal/capi_param_builder/model/plain_data_object.py"
+    ],
+    "portal/capi_param_builder/model/fbc_param_configs.py": [],
+    "portal/capi_param_builder/model/cookie_settings.py": [],
+    "portal/capi_param_builder/model/plain_data_object.py": [],
+    "portal/meta_create_api.py": [
+      "portal/__init__.py",
+      "portal/meta_create.py",
+      "portal/meta_create_reads.py",
+      "portal/meta_create_send.py",
+      "portal/meta_manage.py",
+      "portal/meta_manage_api.py",
+      "portal/studio_host.py",
+      "src/__init__.py",
+      "src/accounts.py"
+    ],
+    "portal/lms_estimate/tests/check_estimates.py": [],
+    "portal/lms_estimate/demographics.py": [
+      "portal/lms_estimate/placemap.py"
+    ],
+    "portal/lms_estimate/tests/check_zipradius.py": [],
+    "portal/pmax_plan.py": [
+      "portal/__init__.py",
+      "portal/geo_targeting.py"
+    ],
+    "portal/lms_estimate/tests/check_library.py": [],
+    "portal/lms_estimate/library.py": [],
+    "src/custom_connector_bq.py": [
+      "src/__init__.py",
+      "src/custom_connector.py"
+    ],
+    "src/custom_connector.py": [],
+    "portal/shopify_connect.py": [
+      "src/__init__.py",
+      "src/store.py"
+    ],
+    "portal/campaign_management/build/document.py": [],
+    "portal/manage_campaign.py": [
+      "portal/__init__.py",
+      "portal/date_control.py",
+      "portal/diagnose.py",
+      "portal/manage_workspace_reads.py"
+    ],
+    "src/write/conversion_actions.py": [
+      "src/__init__.py",
+      "src/auth.py",
+      "src/config.py",
+      "src/write/__init__.py",
+      "src/write/audit.py",
+      "src/write/guards.py",
+      "src/write/manage.py"
+    ],
+    "src/write/__init__.py": [],
+    "portal/lms_estimate/tests/check_match.py": [],
+    "src/callrail_api.py": [],
+    "src/demo_data.py": [
+      "src/__init__.py",
+      "src/config.py",
+      "src/load_bq.py",
+      "src/store.py"
+    ],
+    "portal/lms_estimate/tools/build_postal.py": [],
+    "portal/manage_workspace_reads.py": [],
+    "portal/meta_manage_api.py": [
+      "portal/__init__.py",
+      "portal/crm_join.py",
+      "portal/date_control.py",
+      "portal/loop_hooks.py",
+      "portal/loop_meta.py",
+      "portal/loops.py",
+      "portal/measurement_mode.py",
+      "portal/meta_land_pass.py",
+      "portal/meta_manage.py",
+      "portal/studio_host.py",
+      "portal/write_land.py",
+      "src/__init__.py",
+      "src/accounts.py",
+      "src/auth.py",
+      "src/config.py",
+      "src/write/__init__.py",
+      "src/write/audit.py"
+    ],
+    "portal/land_pass.py": [
+      "portal/__init__.py",
+      "portal/cm_host.py",
+      "portal/lost_answers.py",
+      "portal/manage_actions.py",
+      "portal/manage_land.py",
+      "src/write/__init__.py",
+      "src/write/manage.py"
+    ],
+    "portal/lms_estimate/tests/check_area.py": [],
+    "portal/campaign_management/build/build_sets.py": [
+      "portal/campaign_management/build/__init__.py",
+      "portal/campaign_management/build/document.py"
+    ],
+    "portal/google_account_budget.py": [
+      "portal/adflow_engine.py"
+    ],
+    "portal/adflow_engine.py": [
+      "portal/__init__.py",
+      "portal/budget_reporting.py",
+      "portal/budgets.py",
+      "portal/client_reporting.py",
+      "portal/dashboard.py",
+      "portal/google_account_budget.py"
+    ],
+    "portal/lms_estimate/tests/check_package.py": [],
+    "portal/msads_columns.py": [
+      "portal/__init__.py",
+      "portal/msads_manage.py"
+    ],
+    "src/branding.py": [
+      "src/__init__.py",
+      "src/store.py"
+    ],
+    "src/write/guards.py": [
+      "src/__init__.py",
+      "src/accounts.py",
+      "src/config.py",
+      "src/write/__init__.py",
+      "src/write/msads_manage.py"
+    ],
+    "portal/lms_estimate/tools/check_translation.py": [],
+    "portal/meta_create_flow.py": [
+      "portal/__init__.py",
+      "portal/meta_create.py"
+    ],
+    "portal/create_readback.py": [
+      "portal/__init__.py",
+      "portal/cm_host.py",
+      "portal/lost_answers.py"
+    ],
+    "portal/optimization_engine.py": [
+      "portal/__init__.py",
+      "portal/copy_doctrine.py",
+      "portal/optimization_context.py",
+      "portal/optimization_negatives.py",
+      "portal/page_audit.py"
+    ],
+    "portal/copy_doctrine.py": [],
+    "portal/cred_pin.py": [
+      "src/__init__.py",
+      "src/config.py"
+    ],
+    "src/load_bq.py": [
+      "src/__init__.py",
+      "src/config.py",
+      "src/extract.py",
+      "src/notify.py",
+      "src/store.py"
+    ],
+    "portal/lms_google_send.py": [
+      "portal/__init__.py",
+      "portal/lms_google.py"
+    ],
+    "portal/lms_estimate/tests/fake_documents.py": [],
+    "src/tiktok_api.py": [
+      "src/__init__.py",
+      "src/notify.py"
+    ],
+    "portal/optimization_page.py": [
+      "portal/__init__.py",
+      "portal/message_match.py",
+      "portal/optimization_context.py"
+    ],
+    "portal/custom_connectors.py": [
+      "portal/__init__.py",
+      "portal/atomic_store.py",
+      "src/__init__.py",
+      "src/custom_connector.py",
+      "src/custom_connector_suggest.py"
+    ],
+    "portal/agency_creds.py": [],
+    "portal/lms_estimate/tests/check_handoff.py": [],
+    "src/crm_contract.py": [],
+    "portal/lms_estimate/edits.py": [
+      "portal/lms_estimate/__init__.py",
+      "portal/lms_estimate/push.py"
+    ],
+    "src/store.py": [
+      "portal/atomic_store.py",
+      "src/__init__.py",
+      "src/accounts.py",
+      "src/config.py"
+    ],
+    "src/transform.py": [
+      "src/__init__.py",
+      "src/measurement.py"
+    ],
+    "portal/lms_estimate/placemap.py": [
+      "portal/lms_estimate/__init__.py",
+      "portal/lms_estimate/places.py",
+      "portal/lms_estimate/zipmap.py"
+    ],
+    "portal/lms_estimate/tests/check_themes.py": [],
+    "portal/lms_estimate/ziplocal.py": [
+      "portal/lms_estimate/__init__.py",
+      "portal/lms_estimate/zipradius.py"
+    ],
+    "portal/pmax_reporting.py": [],
+    "portal/msads_manage.py": [
+      "portal/__init__.py",
+      "portal/date_control.py",
+      "portal/diagnose.py",
+      "portal/manage_campaign.py",
+      "portal/msads_detail.py"
+    ],
+    "portal/lms_estimate/__init__.py": [],
+    "portal/campaign_journey_view.py": [],
+    "portal/studio_host.py": [
+      "portal/__init__.py",
+      "portal/budgets.py",
+      "portal/cm_host.py",
+      "portal/create_readback.py",
+      "portal/crm_join.py",
+      "portal/loop_launch.py",
+      "portal/lost_answers.py",
+      "portal/manage_campaign.py",
+      "portal/measurement_mode.py",
+      "portal/optimization_context.py",
+      "portal/reach_evidence.py",
+      "portal/studio_service.py",
+      "src/__init__.py",
+      "src/accounts.py",
+      "src/auth.py",
+      "src/branding.py",
+      "src/config.py",
+      "src/store.py",
+      "src/write/__init__.py",
+      "src/write/conversion_actions.py",
+      "src/write/gads_assets.py",
+      "src/write/manage.py",
+      "src/write/meta_assets.py",
+      "src/write/pmax.py",
+      "src/write/search.py",
+      "src/write/video_channels.py"
+    ],
+    "portal/reach_evidence.py": [
+      "portal/__init__.py",
+      "portal/reach_diagnosis.py"
+    ],
+    "portal/studio_service.py": [
+      "portal/__init__.py",
+      "portal/manage_actions.py",
+      "portal/negative_review.py",
+      "portal/optimization_jobs.py",
+      "portal/studio_host.py"
+    ],
+    "src/accounts.py": [],
+    "portal/msads_land.py": [
+      "portal/__init__.py",
+      "portal/write_land.py",
+      "src/write/__init__.py",
+      "src/write/guards.py",
+      "src/write/msads_manage.py"
+    ],
+    "portal/lms_send.py": [
+      "portal/__init__.py",
+      "portal/lms_host.py"
+    ],
+    "src/measurement.py": [],
+    "portal/manage_land.py": [
+      "portal/__init__.py",
+      "portal/lost_answers.py",
+      "portal/write_land.py"
+    ],
+    "portal/msads_detail.py": [],
+    "portal/lms_estimate/tests/check_fixture.py": [],
+    "portal/lms_estimate/tests/check_geo.py": [],
+    "portal/lost_answers.py": [
+      "portal/__init__.py",
+      "portal/cm_host.py",
+      "portal/manage_land.py"
+    ],
+    "portal/campaign_management/build/page.py": [],
+    "src/registry.py": [
+      "src/__init__.py",
+      "src/auth.py",
+      "src/config.py",
+      "src/store.py"
+    ],
+    "portal/cm_validate.py": [
+      "portal/campaign_management/build/__init__.py",
+      "portal/campaign_management/build/compile.py"
+    ],
+    "src/expected.py": [],
+    "portal/lms_estimate/tests/check_zipmap.py": [],
+    "portal/lms_estimate/places.py": [],
+    "src/msads_api.py": [
+      "src/__init__.py",
+      "src/auth.py",
+      "src/config.py",
+      "src/notify.py",
+      "src/store.py"
+    ],
+    "portal/lms_estimate/negatives.py": [],
+    "portal/lms_estimate/tools/ziplocal_parity.py": [],
+    "src/write/gads_assets.py": [
+      "src/__init__.py",
+      "src/auth.py",
+      "src/branding.py",
+      "src/config.py",
+      "src/store.py",
+      "src/write/__init__.py",
+      "src/write/audit.py",
+      "src/write/guards.py",
+      "src/write/manage.py"
+    ],
+    "portal/msads_land_pass.py": [
+      "portal/__init__.py",
+      "portal/msads_change.py",
+      "portal/msads_land.py"
+    ],
+    "src/extract.py": [
+      "src/__init__.py",
+      "src/accounts.py",
+      "src/auth.py",
+      "src/callrail_api.py",
+      "src/config.py",
+      "src/measurement.py",
+      "src/msads_api.py",
+      "src/tiktok_api.py"
+    ],
+    "portal/campaign_management/build/compile.py": [
+      "portal/campaign_management/build/__init__.py",
+      "portal/campaign_management/build/document.py"
+    ],
+    "portal/campaign_management/build/__init__.py": [],
+    "src/custom_connector_suggest.py": [
+      "src/__init__.py",
+      "src/custom_connector.py"
+    ],
+    "portal/optimization_ui.py": [],
+    "portal/meta_audit_read.py": [
+      "portal/__init__.py",
+      "portal/ads_audit.py",
+      "portal/ads_store.py",
+      "portal/loop_creative.py",
+      "portal/meta_audit.py"
+    ],
+    "portal/loop_creative.py": [
+      "portal/__init__.py",
+      "portal/briefs.py",
+      "portal/creative_lineage.py",
+      "portal/fatigue.py",
+      "portal/loop_hooks.py",
+      "portal/loops.py",
+      "portal/meta_manage_api.py",
+      "portal/studio_host.py"
+    ],
+    "portal/creative_lineage.py": [
+      "src/__init__.py",
+      "src/accounts.py"
+    ],
+    "portal/briefs.py": [],
+    "portal/lms_estimate/tests/check_variants.py": [],
+    "src/config.py": [],
+    "portal/lms_estimate/tests/check_actuals.py": [],
+    "src/custom_connector_source.py": [],
+    "src/write/video_channels.py": [
+      "src/__init__.py",
+      "src/auth.py",
+      "src/branding.py",
+      "src/config.py",
+      "src/store.py",
+      "src/write/__init__.py",
+      "src/write/audit.py",
+      "src/write/guards.py"
+    ],
+    "src/auth.py": [
+      "src/__init__.py",
+      "src/config.py"
+    ],
+    "portal/pmax_lifecycle.py": [],
+    "portal/lms_google.py": [],
+    "src/notify.py": [
+      "src/__init__.py",
+      "src/auth.py",
+      "src/config.py",
+      "src/store.py"
+    ],
+    "portal/lms_estimate/variants.py": [],
+    "portal/meta_land_pass.py": [
+      "portal/__init__.py",
+      "portal/loop_meta.py",
+      "portal/meta_manage_api.py",
+      "portal/write_land.py"
+    ],
+    "src/write/msads_manage.py": [],
+    "portal/lms_estimate/postal.py": [],
+    "portal/campaign_management/build/readback.py": [],
+    "src/write/manage.py": [
+      "src/__init__.py",
+      "src/auth.py",
+      "src/config.py",
+      "src/write/__init__.py",
+      "src/write/audit.py",
+      "src/write/guards.py"
+    ],
+    "src/write/pmax_v2.py": [
+      "src/__init__.py",
+      "src/auth.py",
+      "src/config.py",
+      "src/write/__init__.py",
+      "src/write/audit.py",
+      "src/write/guards.py",
+      "src/write/manage.py"
+    ],
+    "portal/meta_create_send.py": [
+      "portal/__init__.py",
+      "portal/loop_launch.py",
+      "portal/meta_create.py",
+      "portal/meta_create_flow.py",
+      "portal/meta_manage.py",
+      "portal/meta_manage_api.py",
+      "portal/studio_host.py",
+      "src/write/__init__.py",
+      "src/write/audit.py"
+    ],
+    "portal/connection_match.py": [
+      "portal/__init__.py",
+      "portal/connections_landing.py"
+    ],
+    "portal/optimization_context.py": [
+      "portal/__init__.py",
+      "portal/workspace.py"
+    ],
+    "portal/lms_estimate/tests/check_library_es.py": [],
+    "portal/write_land.py": [
+      "portal/__init__.py",
+      "portal/meta_manage.py"
+    ],
+    "portal/lms_estimate/estimates.py": [],
+    "portal/lms_estimate/tests/check_places.py": [],
+    "portal/optimization_api.py": [
+      "portal/__init__.py",
+      "portal/optimization_context.py",
+      "portal/optimization_engine.py",
+      "portal/optimization_provider.py",
+      "portal/optimization_ui.py",
+      "portal/studio_host.py"
+    ],
+    "portal/lms_estimate/zipradius.py": [],
+    "portal/manage_actions.py": [
+      "portal/__init__.py",
+      "portal/cm_host.py",
+      "portal/lost_answers.py",
+      "portal/manage_land.py",
+      "src/write/__init__.py",
+      "src/write/manage.py"
+    ],
+    "src/write/audit.py": [
+      "src/__init__.py",
+      "src/config.py",
+      "src/load_bq.py",
+      "src/store.py"
+    ],
+    "portal/msads_goals.py": [
+      "portal/__init__.py",
+      "portal/msads_land.py",
+      "portal/msads_manage.py"
+    ],
+    "portal/pmax_catalogs.py": [],
+    "portal/lms_estimate/tests/check_build_defaults.py": [],
+    "portal/account_budget_change.py": [
+      "portal/__init__.py",
+      "portal/account_budget_proposal.py"
+    ],
+    "portal/campaign_split.py": [
+      "portal/__init__.py",
+      "portal/assignments.py",
+      "portal/connection_match.py",
+      "portal/connections_landing.py",
+      "src/__init__.py",
+      "src/accounts.py"
+    ],
+    "portal/assignments.py": [
+      "portal/__init__.py",
+      "portal/campaign_split.py",
+      "portal/connection_match.py",
+      "portal/connections_landing.py",
+      "portal/measurement_mode.py",
+      "portal/verticals.py",
+      "src/accounts.py"
+    ],
+    "portal/account_budget_proposal.py": [
+      "portal/budgets.py",
+      "portal/google_account_budget.py"
+    ],
+    "portal/lms_estimate/zipmap.py": [
+      "portal/lms_estimate/__init__.py",
+      "portal/lms_estimate/ziplocal.py"
+    ],
+    "portal/lms_estimate/tests/check_edits.py": [],
+    "portal/lms_estimate/area.py": [
+      "portal/lms_estimate/__init__.py",
+      "portal/lms_estimate/places.py"
+    ],
+    "portal/msads_change.py": [
+      "portal/__init__.py",
+      "portal/lost_answers.py",
+      "portal/msads_land.py",
+      "src/__init__.py",
+      "src/config.py",
+      "src/msads_api.py",
+      "src/write/__init__.py",
+      "src/write/audit.py",
+      "src/write/guards.py",
+      "src/write/msads_manage.py"
+    ],
+    "portal/campaign_journey.py": [],
+    "portal/campaign_management/build/build_sends.py": [
+      "portal/campaign_management/build/__init__.py",
+      "portal/campaign_management/build/build_sets.py"
+    ],
+    "portal/lms_estimate/tools/build_places.py": [],
+    "portal/meta_audit.py": [
+      "portal/__init__.py",
+      "portal/ads_audit.py",
+      "portal/fatigue.py"
+    ],
+    "portal/lms_estimate/themes.py": [
+      "portal/lms_estimate/__init__.py",
+      "portal/lms_estimate/push.py"
+    ],
+    "portal/campaign_management/build/accept.py": [
+      "portal/campaign_management/build/__init__.py",
+      "portal/campaign_management/build/build_sets.py",
+      "portal/campaign_management/build/compile.py",
+      "portal/campaign_management/build/document.py"
+    ],
+    "portal/meta_create_reads.py": [
+      "portal/__init__.py",
+      "portal/meta_manage.py"
+    ],
+    "portal/lms_estimate/tests/check_render.py": [],
+    "portal/lms_estimate/tests/check_ziplocal.py": [],
+    "portal/lms_estimate/tests/run_all.py": [],
+    "portal/tiktok_connect.py": [],
+    "src/longview.py": [
+      "src/__init__.py",
+      "src/expected.py"
+    ],
+    "src/write/standard.py": [
+      "src/__init__.py",
+      "src/auth.py",
+      "src/config.py",
+      "src/write/__init__.py",
+      "src/write/audit.py",
+      "src/write/guards.py",
+      "src/write/manage.py",
+      "src/write/pmax_v2.py"
+    ],
+    "portal/connections_landing.py": [],
+    "portal/lms_estimate/tools/build_geo.py": [],
+    "portal/pmax_host.py": [
+      "portal/__init__.py",
+      "portal/create_readback.py",
+      "portal/geo_search.py",
+      "portal/loop_launch.py",
+      "portal/lost_answers.py",
+      "portal/pmax_catalogs.py",
+      "portal/pmax_lifecycle.py",
+      "portal/pmax_plan.py",
+      "portal/studio_host.py",
+      "src/__init__.py",
+      "src/auth.py",
+      "src/branding.py",
+      "src/config.py",
+      "src/store.py",
+      "src/write/__init__.py",
+      "src/write/audit.py",
+      "src/write/conversion_actions.py",
+      "src/write/guards.py",
+      "src/write/pmax_v2.py"
+    ],
+    "portal/geo_search.py": [],
+    "src/__init__.py": [],
+    "src/write/meta_assets.py": [
+      "src/__init__.py",
+      "src/auth.py",
+      "src/config.py",
+      "src/store.py",
+      "src/write/__init__.py",
+      "src/write/audit.py",
+      "src/write/guards.py"
+    ],
+    "portal/callrail_connect.py": []
+  }
+}

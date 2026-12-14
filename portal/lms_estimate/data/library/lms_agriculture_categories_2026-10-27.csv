@@ -1,0 +1,67 @@
+﻿category_id,xref_id,name,path,depth,is_leaf,selectable_by_merchant,assignable,positive_keywords,negative_keywords,rsa_headlines,rsa_descriptions
+2162310,1487,Agriculture,Agriculture,1,false,false,true,0,0,0,0
+2162311,1488,Animal Feed Dealers,Agriculture > Animal Feed Dealers,2,false,false,true,0,0,0,0
+2162312,1489,Co-Op Feed Dealers,Agriculture > Animal Feed Dealers > Co-Op Feed Dealers,3,true,true,true,18,123,12,4
+2162313,1490,Equine Food,Agriculture > Animal Feed Dealers > Equine Food,3,true,true,true,14,121,12,4
+2162314,1491,Wholesale Feed Dealers,Agriculture > Animal Feed Dealers > Wholesale Feed Dealers,3,true,true,true,14,105,12,4
+2284744,2720,Animal Feed Dealers - General,Agriculture > Animal Feed Dealers > Animal Feed Dealers - General,3,true,true,true,15,127,11,4
+2162315,1492,Farm Equipment Dealers,Agriculture > Farm Equipment Dealers,2,false,false,true,0,0,0,0
+2162316,1493,Farm Equipment Parts & Supplies,Agriculture > Farm Equipment Dealers > Farm Equipment Parts & Supplies,3,true,true,true,13,120,7,4
+2162318,1495,Farm Tractor Dealers,Agriculture > Farm Equipment Dealers > Farm Tractor Dealers,3,true,true,true,10,101,10,4
+2162320,1497,Used Farm Equipment,Agriculture > Farm Equipment Dealers > Used Farm Equipment,3,true,true,true,20,94,8,4
+2162321,1498,Farm Tools & Equipment Rentals,Agriculture > Farm Equipment Dealers > Farm Tools & Equipment Rentals,3,true,true,true,28,103,8,4
+2284745,2721,Farm Equipment,Agriculture > Farm Equipment Dealers > Farm Equipment,3,true,true,true,16,103,9,4
+2162317,1494,Farm Equipment Services & Repairs,Agriculture > Farm Equipment Services & Repairs,2,true,true,true,31,134,11,4
+2377322,2377322,Agricultural Lubricants,Agriculture > Agricultural Lubricants,2,true,true,true,24,121,11,4
+2608490,2608490,Farm Seed Dealers,Agriculture > Farm Seed Dealers,2,true,true,true,18,138,13,4
+3153744,3153744,Farm Services,Agriculture > Farm Services,2,true,true,true,5,95,12,4
+3153746,3153746,Livestock,Agriculture > Livestock,2,false,false,true,0,0,0,0
+3153752,3153752,Livestock Farms,Agriculture > Livestock > Livestock Farms,3,true,true,true,5,177,12,4
+8583567,8583567,Cattle Farming,Agriculture > Livestock > Cattle Farming,3,true,true,true,0,0,0,0
+8583568,8583568,Chicken Farming,Agriculture > Livestock > Chicken Farming,3,true,true,true,14,132,12,4
+8583593,8583593,Pig Farming,Agriculture > Livestock > Pig Farming,3,true,true,true,0,0,0,0
+8583594,8583594,Poultry Farming,Agriculture > Livestock > Poultry Farming,3,true,true,true,0,0,0,0
+4255354,4255354,"Agriculture, Custom Categories","Agriculture > Agriculture, Custom Categories",2,false,false,true,0,0,0,0
+4255477,4255477,"Agriculture, Merchant Brand Category 001","Agriculture > Agriculture, Custom Categories > Agriculture, Merchant Brand Category 001",3,true,true,true,0,0,0,0
+4255478,4255478,"Agriculture, Merchant Brand Category 002","Agriculture > Agriculture, Custom Categories > Agriculture, Merchant Brand Category 002",3,true,true,true,0,0,0,0
+4255479,4255479,"Agriculture, Merchant Brand Category 003","Agriculture > Agriculture, Custom Categories > Agriculture, Merchant Brand Category 003",3,true,true,true,0,0,0,0
+4255671,4255671,"Agriculture, Merchant Brand Category 004","Agriculture > Agriculture, Custom Categories > Agriculture, Merchant Brand Category 004",3,true,true,true,0,0,0,0
+4255672,4255672,"Agriculture, Merchant Brand Category 005","Agriculture > Agriculture, Custom Categories > Agriculture, Merchant Brand Category 005",3,true,true,true,0,0,0,0
+4255673,4255673,"Agriculture, Merchant Competitor Category 001","Agriculture > Agriculture, Custom Categories > Agriculture, Merchant Competitor Category 001",3,true,true,true,0,0,0,0
+4255674,4255674,"Agriculture, Merchant Competitor Category 002","Agriculture > Agriculture, Custom Categories > Agriculture, Merchant Competitor Category 002",3,true,true,true,0,0,0,0
+4255675,4255675,"Agriculture, Merchant Competitor Category 003","Agriculture > Agriculture, Custom Categories > Agriculture, Merchant Competitor Category 003",3,true,true,true,0,0,0,0
+4255676,4255676,"Agriculture, Merchant Competitor Category 004","Agriculture > Agriculture, Custom Categories > Agriculture, Merchant Competitor Category 004",3,true,true,true,0,0,0,0
+4255677,4255677,"Agriculture, Merchant Competitor Category 005","Agriculture > Agriculture, Custom Categories > Agriculture, Merchant Competitor Category 005",3,true,true,true,0,0,0,0
+4255678,4255678,"Agriculture, Merchant Specific Category 001","Agriculture > Agriculture, Custom Categories > Agriculture, Merchant Specific Category 001",3,true,true,true,0,0,0,0
+4255679,4255679,"Agriculture, Merchant Specific Category 002","Agriculture > Agriculture, Custom Categories > Agriculture, Merchant Specific Category 002",3,true,true,true,0,0,0,0
+4255680,4255680,"Agriculture, Merchant Specific Category 003","Agriculture > Agriculture, Custom Categories > Agriculture, Merchant Specific Category 003",3,true,true,true,0,0,0,0
+4255681,4255681,"Agriculture, Merchant Specific Category 004","Agriculture > Agriculture, Custom Categories > Agriculture, Merchant Specific Category 004",3,true,true,true,0,0,0,0
+4255682,4255682,"Agriculture, Merchant Specific Category 005","Agriculture > Agriculture, Custom Categories > Agriculture, Merchant Specific Category 005",3,true,true,true,0,0,0,0
+8583302,8583302,Agribusiness,Agriculture > Agribusiness,2,false,false,true,0,0,0,0
+8583379,8583379,Agribusiness - General,Agriculture > Agribusiness > Agribusiness - General,3,true,true,true,13,120,12,4
+8583380,8583380,Agricultural Technology,Agriculture > Agribusiness > Agricultural Technology,3,true,true,true,8,80,10,4
+8583381,8583381,Agriculture Sensors,Agriculture > Agribusiness > Agriculture Sensors,3,true,true,true,7,95,11,4
+8583306,8583306,Agrochemical,Agriculture > Agrochemical,2,false,false,true,0,0,0,0
+8583403,8583403,Agricultural Fungicides,Agriculture > Agrochemical > Agricultural Fungicides,3,true,true,true,5,103,12,4
+8583418,8583418,Herbicides,Agriculture > Agrochemical > Herbicides,3,true,true,true,6,91,12,4
+8583419,8583419,Pesticides & Insecticides,Agriculture > Agrochemical > Pesticides & Insecticides,3,true,true,true,17,118,12,4
+8583433,8583433,Agricultural Pesticides,Agriculture > Agrochemical > Agricultural Pesticides,3,true,true,true,14,130,12,4
+8583307,8583307,Aquaculture,Agriculture > Aquaculture,2,false,false,true,0,0,0,0
+8583312,8583312,Fish Farming,Agriculture > Fish Farming,2,false,false,true,0,0,0,0
+8583445,8583445,Carp Farming,Agriculture > Fish Farming > Carp Farming,3,true,true,true,8,141,13,4
+8583446,8583446,Catfish Farming,Agriculture > Fish Farming > Catfish Farming,3,true,true,true,6,152,13,4
+8583450,8583450,Fish Farming - General,Agriculture > Fish Farming > Fish Farming - General,3,true,true,true,7,138,13,4
+8583536,8583536,Agriculture Farming,Agriculture > Agriculture Farming,2,true,true,true,5,95,11,4
+10797081,,Tractors,Agriculture > Tractors,2,false,false,true,0,0,0,0
+2161850,105,Tractor Dealers,Agriculture > Tractors > Tractor Dealers,3,false,false,true,0,0,0,0
+2161851,1217,Backhoe Tractor Dealers,Agriculture > Tractors > Tractor Dealers > Backhoe Tractor Dealers,4,true,true,true,20,139,12,4
+2161853,1219,John Deere Tractor Dealers,Agriculture > Tractors > Tractor Dealers > John Deere Tractor Dealers,4,true,true,true,13,106,11,4
+2161854,1220,Tractor Loader Dealers,Agriculture > Tractors > Tractor Dealers > Tractor Loader Dealers,4,true,true,true,18,133,12,4
+2161855,1221,Residential Tractors,Agriculture > Tractors > Tractor Dealers > Residential Tractors,4,true,true,true,16,136,12,4
+2161856,1222,Tillers Dealers,Agriculture > Tractors > Tractor Dealers > Tillers Dealers,4,true,true,true,12,107,12,4
+2161857,1223,Used Tractor Dealers,Agriculture > Tractors > Tractor Dealers > Used Tractor Dealers,4,true,true,true,13,117,9,4
+2162109,1378,Tractor Dealers - General,Agriculture > Tractors > Tractor Dealers > Tractor Dealers - General,4,true,true,true,22,162,12,4
+2284690,2666,Commercial Tractor Dealers,Agriculture > Tractors > Tractor Dealers > Commercial Tractor Dealers,4,true,true,true,10,120,11,4
+11362327,,Kubota Tractors,Agriculture > Tractors > Tractor Dealers > Kubota Tractors,4,true,true,true,19,133,12,4
+2162110,183,Tractor Equipment & Parts,Agriculture > Tractors > Tractor Equipment & Parts,3,true,true,true,16,155,12,4
+2162111,106,Tractor Repairs & Services,Agriculture > Tractors > Tractor Repairs & Services,3,true,true,true,24,154,12,4

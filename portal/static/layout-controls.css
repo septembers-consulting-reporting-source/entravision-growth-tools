@@ -1,0 +1,61 @@
+/* Shared, theme-aware view controls. No effect on calculations or access. */
+.sl-hidden { display:none!important; }
+.sl-toolbar { display:flex;gap:12px;align-items:center;justify-content:flex-end;margin:8px 0 20px;flex-wrap:wrap; }
+.sl-button,.sl-drag,.sl-handle { font:inherit;font-weight:600;font-size:12px;line-height:1.3;color:var(--text,#17283B);background:var(--surface,#fff);border:1px solid var(--border2,#C6D2E1);border-radius:8px;padding:9px 12px;cursor:pointer;min-height:36px; }
+.sl-button.sl-primary { color:var(--accent,#3F83E8);border-color:var(--accent,#3F83E8); }
+.sl-button:disabled { opacity:.4;cursor:default; }
+.sl-status,.sl-help,.sl-dialog-status { color:var(--muted,#5D6E82);font-size:12px;line-height:1.6; }
+.sl-dialog { margin:auto;width:min(660px,calc(100vw - 24px));max-height:85vh;padding:0;color:var(--text,#17283B);background:var(--surface,#fff);border:1px solid var(--border,#DCE4ED);border-radius:18px;box-shadow:0 24px 90px #0004;overflow:auto; }
+.sl-dialog::backdrop { background:rgba(15,30,47,.4); }
+.sl-dialog-head { display:flex;justify-content:space-between;align-items:center;padding:22px 24px 12px;gap:18px; }
+.sl-dialog h2 { font-size:21px;margin:0; }
+.sl-dialog > .sl-help { margin:0;padding:0 24px 15px; }
+.sl-preset { margin:0 24px 14px;padding:14px;background:var(--inset,#EDF3FB);border-radius:10px;display:flex;gap:8px;flex-wrap:wrap;align-items:center; }
+.sl-preset strong { width:100%;font-size:12px; }
+.sl-list { padding:0 24px; }
+.sl-area { margin-bottom:18px; }
+.sl-area h3 { font-size:12px;color:var(--muted,#5D6E82);font-weight:500;margin:10px 0; }
+.sl-row { display:flex;align-items:center;gap:8px;padding:10px 0;border-bottom:1px solid var(--border,#DCE4ED); }
+.sl-label { flex:1;display:flex;align-items:center;gap:10px;font-size:13px;min-width:0; }
+.sl-label input { accent-color:var(--accent,#3F83E8);width:16px;height:16px;flex-shrink:0; }
+.sl-label span { overflow-wrap:anywhere; }
+.sl-drag { cursor:grab;border:0;padding:8px;font-size:22px; }
+.sl-footer { display:flex;gap:8px;flex-wrap:wrap;padding:16px 24px 8px; }
+.sl-dialog-status { padding:0 24px 20px;min-height:35px; }
+.sl-handle { display:none;cursor:grab; }
+.sl-editing .sl-handle { display:block;margin-bottom:10px;max-width:100%; }
+.sl-button:focus-visible,.sl-drag:focus-visible,.sl-handle:focus-visible,.sl-label input:focus-visible { outline:2px solid var(--accent,#3F83E8);outline-offset:3px; }
+.sl-group { --sl-visible:2; }
+.ov-row3.sl-group,.ov-row2.sl-group { grid-template-columns:repeat(var(--sl-visible),minmax(0,1fr)); }
+@media(max-width:640px){.sl-status{width:100%;text-align:right}.sl-list{padding:0 14px}.sl-row{gap:4px}.sl-dialog-head{padding:18px 14px 12px}.sl-dialog h2{font-size:18px}.ov-row3.sl-group,.ov-row2.sl-group{grid-template-columns:1fr}.sl-button{min-height:42px}.sl-handle{font-size:11px}}
+.sl-tabs{display:flex;gap:8px;padding:0 24px 14px}.sl-tabs button[aria-pressed=true]{background:var(--accent,#3F83E8);color:white;border-color:var(--accent,#3F83E8)}
+.sl-search{display:block;box-sizing:border-box;width:calc(100% - 48px);margin:0 24px 16px;padding:12px 14px;border:1px solid var(--border2,#C6D2E1);border-radius:10px;font:inherit;font-size:13px;background:var(--surface,#fff);color:var(--text,#17283B)}
+.sl-search[hidden]{display:none}.sl-category{border:1px solid var(--border,#DCE4ED);border-radius:12px;margin:0 0 12px;overflow:hidden}.sl-category>summary{padding:14px 16px;cursor:pointer;font-size:13px;font-weight:700;background:var(--inset,#EDF3FB)}
+.sl-field{padding:14px 16px;border-top:1px solid var(--border,#DCE4ED)}.sl-field .sl-label{align-items:flex-start;font-weight:600;cursor:pointer}.sl-definition,.sl-parent-note{margin:7px 0 0 26px;font-size:12px;line-height:1.6;color:var(--muted,#5D6E82)}.sl-kind{font-size:10px;font-weight:500;border:1px solid var(--border,#DCE4ED);border-radius:4px;margin-left:8px;padding:2px 5px;color:var(--muted,#5D6E82)}.sl-parent-note{color:var(--accent,#3F83E8)}
+.ov-kgrid.sl-group{grid-template-columns:repeat(var(--sl-visible),minmax(0,1fr))}.bn-vitals.sl-group{grid-template-columns:repeat(auto-fit,minmax(155px,1fr))}
+@media(max-width:640px){.sl-tabs{padding:0 14px 12px}.sl-search{width:calc(100% - 28px);margin:0 14px 14px}.ov-kgrid.sl-group{grid-template-columns:repeat(2,minmax(0,1fr))}.sl-field{padding:12px}.sl-definition{font-size:13px}}
+
+.crm-cols.sl-group:has(> .sl-hidden){grid-template-columns:minmax(0,1fr)}
+
+/* Round 943: a layout shift scan found the "Customize view" toolbar moved every client page down 64 px
+   after the first paint (36 px plus its margins at 1280; 73 px, two rows, on a phone): the script adds it
+   once the page has loaded. The page now says ahead of time when the script will show it
+   (data-layout-expect, layout_preferences.expects_toolbar), and until it is in an empty block of the same
+   size holds its place. The toolbar also stayed on screen on pages with nothing to customize: the script
+   sets hidden there, but display:flex above beat the hidden attribute. */
+.sl-toolbar[hidden]{display:none}
+@media screen{
+[data-layout-expect]:not(:has(> .sl-toolbar))::before{content:"";display:block;height:36px;margin:8px 0 20px}
+}
+@media screen and (max-width:640px){
+[data-layout-expect]:not(:has(> .sl-toolbar))::before{height:73.2px}
+}
+/* Round 951: the Meta creative gallery's lazy frame brings the toolbar when it lands (layout_preferences
+   .expects_lazy_toolbar). Its place is held from the first paint (before the frame is even parsed) until
+   the toolbar shows; a gallery that could not be read (its warning card) lets the place go. */
+@media screen{
+[data-layout-expect-lazy]:not(:has(> .sl-toolbar:not([hidden]))):not(:has(#ms-gallery > .card.warn))::before{content:"";display:block;height:36px;margin:8px 0 20px}
+}
+@media screen and (max-width:640px){
+[data-layout-expect-lazy]:not(:has(> .sl-toolbar:not([hidden]))):not(:has(#ms-gallery > .card.warn))::before{height:73.2px}
+}

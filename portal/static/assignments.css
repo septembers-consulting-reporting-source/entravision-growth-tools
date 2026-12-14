@@ -1,0 +1,184 @@
+/* Assignments (round 129): a platform's Overview, Assignments and Manage
+   connections, laid out the way TapClicks lays out a data source. Colours
+   come from the theme (base.css), so the page follows light and dark. */
+.as-top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:4px 0 6px}
+.as-back{font-size:1.4rem;line-height:1;text-decoration:none;color:var(--accent);padding:4px 6px;border-radius:8px}
+.as-back:hover{background:var(--inset)}
+.as-titlebox{display:flex;align-items:center;gap:10px}
+.as-titlebox h1{margin:0;font-size:1.55rem}
+.as-titlebox .ob-conn-tile{width:38px;height:38px;border-radius:10px;display:inline-grid;place-items:center;color:#fff;
+  font-weight:700;font-size:.85rem;flex:none}
+.as-titlebox .ob-conn-tile img{width:24px;height:24px;object-fit:contain}
+.as-upd{margin-left:auto;display:flex;align-items:center;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:.9rem}
+.as-upd b{color:var(--text)}
+.as-fetch-form{margin:0}
+.as-fetch{border:0;border-radius:999px;padding:9px 18px;font:inherit;font-weight:600;cursor:pointer;
+  background:var(--t-alt);color:var(--accent);border:1px solid var(--t-alt-bd)}
+.as-fetch:hover{filter:brightness(.97)}
+.as-platforms{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 0}
+.as-platforms a{font-size:.82rem;padding:3px 10px;border-radius:999px;border:1px solid var(--border);color:var(--muted);
+  text-decoration:none}
+.as-platforms a.on{border-color:var(--accent);color:var(--accent);background:var(--inset)}
+.as-tabs{display:flex;gap:26px;border-bottom:1px solid var(--border);margin:14px 0 18px;overflow-x:auto}
+.as-tabs a{padding:10px 2px;color:var(--muted);text-decoration:none;font-weight:600;white-space:nowrap;
+  border-bottom:3px solid transparent;margin-bottom:-1px}
+.as-tabs a.on{color:var(--accent);border-bottom-color:var(--accent)}
+.as-lead h2{font-size:1.2rem;margin:0 0 4px}
+.as-lead p{margin:0 0 14px;color:var(--muted);max-width:70ch}
+.as-note{background:var(--t-info);border:1px solid var(--t-info-bd);border-radius:10px;padding:10px 14px;margin:0 0 14px;
+  overflow-wrap:anywhere}
+.as-note-bad{background:var(--t-err);border-color:var(--t-err-bd);color:var(--t-err-ink)}
+.as-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 10px}
+.as-find{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:0}
+.as-search input{min-width:min(320px,100%);padding:9px 12px 9px 34px;border-radius:10px;border:1px solid var(--border2);
+  background:var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath fill='%235D6E82' d='M8.5 3a5.5 5.5 0 0 1 4.4 8.8l3.7 3.7-1.1 1.1-3.7-3.7A5.5 5.5 0 1 1 8.5 3zm0 1.6a3.9 3.9 0 1 0 0 7.8 3.9 3.9 0 0 0 0-7.8z'/%3E%3C/svg%3E") no-repeat 10px center/16px;
+  color:var(--text);font:inherit;box-sizing:border-box}
+.as-per select{padding:8px 10px;border-radius:10px;border:1px solid var(--border2);background:var(--surface);color:var(--text);
+  font:inherit}
+.as-chips{display:flex;gap:8px;flex-wrap:wrap}
+.as-chip{border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:999px;padding:6px 14px;
+  font:inherit;font-size:.9rem;text-decoration:none;cursor:pointer}
+.as-chip.on{background:var(--t-alt);border-color:var(--t-alt-bd);color:var(--accent);font-weight:600}
+.as-hide{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.as-js .as-hide-js{display:none}
+.as-bulk{display:none;align-items:center;gap:10px;flex-wrap:wrap;background:var(--inset);border:1px solid var(--border2);
+  border-radius:12px;padding:10px 14px;margin:0 0 10px;position:sticky;top:8px;z-index:3}
+.as-bulk.on{display:flex}
+.as-bulk small{color:var(--muted);flex-basis:100%}
+.as-btn{border:1px solid var(--border2);background:var(--surface);color:var(--text);border-radius:10px;padding:8px 14px;
+  font:inherit;font-weight:600;cursor:pointer}
+.as-btn-go{background:var(--accent);border-color:var(--accent);color:#fff}
+.as-btn-quiet{font-weight:500}
+.as-btn[disabled]{opacity:.5;cursor:not-allowed}
+.as-scroll{overflow-x:auto;border:1px solid var(--border);border-radius:14px;background:var(--surface)}
+.as-table{border-collapse:collapse;width:100%;min-width:760px}
+.as-table th{text-align:left;font-size:.86rem;color:var(--text);background:var(--node);padding:12px 12px;
+  border-bottom:1px solid var(--border);white-space:nowrap}
+.as-table td{padding:12px;border-bottom:1px solid var(--rule);vertical-align:middle;font-size:.93rem}
+.as-table tbody tr:last-child td{border-bottom:0}
+.as-table tbody tr:hover{background:var(--node)}
+.as-table .as-c{width:36px;text-align:center}
+.as-table input[type=checkbox]{width:17px;height:17px;accent-color:var(--accent)}
+.as-name{display:block;color:var(--text)}
+.as-table small,.as-small{display:block;color:var(--muted);font-size:.8rem;margin-top:2px}
+.as-stale{color:var(--warn)!important}
+.as-when{white-space:nowrap;color:var(--muted)}
+.as-conn{display:inline-flex;align-items:center;gap:6px;color:var(--muted);max-width:220px}
+.as-conn-l{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.as-okicon{color:#2F9E5B;display:inline-flex}
+.as-conn-off{display:block;color:var(--warn)}
+.as-st{display:inline-block;padding:5px 10px;border-radius:8px;font-size:.82rem;background:var(--node2);color:var(--text);
+  border:1px solid var(--border);white-space:nowrap}
+.as-st-on{background:var(--t-ok);border-color:var(--t-ok-bd);color:var(--t-ok-ink)}
+.as-st-warn{background:var(--t-warn);border-color:var(--t-warn-bd);color:var(--t-warn-ink)}
+.as-who{min-width:250px}
+.as-pill{display:inline-flex;align-items:center;gap:8px;background:var(--node2);border:1px solid var(--border);
+  border-radius:8px;padding:6px 8px 6px 12px;max-width:260px;vertical-align:middle}
+.as-pill>span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.as-logo{width:18px;height:18px;object-fit:contain;border-radius:4px}
+.as-edit{color:var(--accent);display:inline-flex;padding:2px;border-radius:6px}
+.as-edit:hover{background:var(--inset)}
+.as-assigned{display:inline-flex;align-items:center;gap:2px;white-space:nowrap;max-width:100%}
+.as-assigned .as-pill{max-width:230px;min-width:0}
+.as-un{display:inline;margin:0 0 0 4px}
+.as-unbtn{border:0;background:none;color:var(--neg);cursor:pointer;padding:4px;border-radius:6px;vertical-align:middle}
+.as-unbtn:hover{background:var(--t-err)}
+.as-assign{display:inline-flex;align-items:center;justify-content:space-between;gap:12px;min-width:220px;
+  border:1px solid var(--border2);border-radius:8px;padding:8px 12px;color:var(--muted);text-decoration:none;
+  background:var(--surface)}
+.as-assign:hover{border-color:var(--accent);color:var(--text)}
+.as-assign svg{color:var(--accent)}
+.as-hint,.as-why{color:var(--muted)}
+/* Round 130: Connect campaigns beside Assign to, and a split account's line. */
+.as-camps{display:inline-block;margin:6px 0 0 10px;font-size:.85rem;color:var(--accent);white-space:nowrap}
+.as-split{display:block;font-size:.9rem;overflow-wrap:anywhere}
+.as-split + .as-camps{margin-left:0}
+.as-muted{color:var(--muted)}
+.as-empty{border:1px dashed var(--border2);border-radius:14px;padding:22px;color:var(--muted);text-align:center}
+.as-empty p{margin:4px 0}
+.as-pages{display:flex;gap:6px;justify-content:flex-end;margin:14px 0;flex-wrap:wrap}
+.as-pages a,.as-pages span{min-width:34px;height:34px;display:inline-grid;place-items:center;border-radius:999px;
+  text-decoration:none;color:var(--muted)}
+.as-pages a.on{background:var(--t-alt);color:var(--accent);font-weight:700}
+/* the Assign to list */
+.as-pop{position:absolute;z-index:60;background:var(--surface);border:1px solid var(--border2);border-radius:12px;
+  box-shadow:var(--shadow);padding:6px;box-sizing:border-box}
+.as-pop input{width:100%;box-sizing:border-box;padding:9px 12px;border-radius:8px;border:1px solid var(--border2);
+  background:var(--surface);color:var(--text);font:inherit;margin:0 0 6px}
+.as-pop ul{list-style:none;margin:0;padding:0;max-height:300px;overflow:auto}
+.as-opt{padding:9px 10px;border-radius:8px;cursor:pointer;color:var(--text);overflow-wrap:anywhere}
+.as-opt.on{background:var(--inset)}
+.as-opt small{color:var(--muted)}
+.as-opt-off{color:var(--muted);cursor:not-allowed}
+.as-opt-new{display:flex;align-items:center;gap:10px;font-weight:600}
+.as-plus{display:inline-grid;place-items:center;width:30px;height:30px;border:2px dashed var(--accent);border-radius:8px;
+  color:var(--accent);font-size:1.1rem}
+.as-pop-head{font-size:.75rem;color:var(--muted);padding:8px 10px 2px;text-transform:none;letter-spacing:.02em}
+.as-pop-empty{padding:9px 10px;color:var(--muted);font-size:.88rem}
+.as-pop-sheet{position:fixed;left:8px!important;right:8px;bottom:8px;top:auto!important;width:auto!important}
+/* New client */
+.as-modal{border:0;border-radius:16px;padding:0;width:min(640px,calc(100vw - 24px));background:var(--surface);
+  color:var(--text);box-shadow:var(--shadow);margin:auto;max-height:calc(100vh - 24px);overflow:auto}
+.as-modal::backdrop{background:rgba(15,23,35,.45)}
+.as-newform{padding:22px 24px;position:relative}
+.as-newform h2{margin:0 0 16px;font-size:1.3rem}
+.as-newform label{display:grid;gap:6px;margin:0 0 14px;font-size:.88rem;color:var(--muted)}
+.as-newform input[type=text],.as-newform input[type=email],.as-newform select{padding:10px 12px;border-radius:10px;
+  border:1px solid var(--border2);background:var(--surface);color:var(--text);font:inherit;width:100%;box-sizing:border-box}
+.as-newgrid{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:18px;align-items:start}
+.as-drop{border:2px dashed var(--accent);border-radius:12px;min-height:130px;display:grid!important;place-items:center;
+  align-content:center;text-align:center;color:var(--accent)!important;cursor:pointer;padding:10px}
+.as-drop{position:relative;cursor:pointer}
+.as-drop input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.as-drop:focus-within{outline:2px solid var(--accent);outline-offset:2px}
+.as-drop small[data-logo-name]{max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.as-drop span{font-weight:600}
+.as-x{position:absolute;top:12px;right:14px;border:0;background:none;font-size:1.6rem;line-height:1;color:var(--muted);
+  cursor:pointer}
+.as-user{border-top:1px solid var(--rule);padding-top:12px;margin-top:4px}
+.as-toggle{display:flex!important;align-items:center;gap:10px;color:var(--text)!important;font-weight:600}
+.as-user-fields{display:none;grid-template-columns:1fr 160px;gap:12px}
+.as-user-fields.on{display:grid}
+html:not(.as-js) .as-user-fields{display:grid}
+.as-acts{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;margin-top:8px}
+.as-acts-cell{white-space:nowrap}
+.as-acts-cell form{display:inline;margin:0 4px 0 0}
+.as-add{margin:0 0 12px}
+.as-card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px 18px;margin:0 0 14px}
+.as-card h2{font-size:1.1rem;margin:0 0 8px}
+.as-card p{color:var(--muted);max-width:75ch}
+.as-card label{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;margin:0 0 12px;color:var(--muted);font-size:.9rem}
+.as-card select{padding:9px 12px;border-radius:10px;border:1px solid var(--border2);background:var(--surface);color:var(--text);
+  font:inherit;width:100%;max-width:100%;box-sizing:border-box}
+.as-card .as-newform{padding:0}
+.as-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:0 0 14px}
+.as-tile-n{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px;text-decoration:none;
+  color:var(--muted);display:grid;gap:4px}
+.as-tile-n b{font-size:1.7rem;color:var(--text)}
+@media (max-width:560px){
+  .as-upd{margin-left:0;width:100%;justify-content:space-between}
+  .as-tabs{gap:18px}
+  .as-newgrid{grid-template-columns:1fr}
+  .as-user-fields{grid-template-columns:1fr}
+  .as-search input{min-width:0;width:100%}
+  .as-find,.as-search{width:100%}
+  /* A phone reads each account as a card: its name, its connection, and
+     the client it goes to, with Assign to in reach without scrolling the
+     table sideways. The status is the pill or the Assign to itself. */
+  .as-scroll{overflow-x:visible}
+  .as-table{min-width:0;display:block}
+  .as-table thead{display:none}
+  .as-table tbody{display:block}
+  .as-table tr{display:grid;grid-template-columns:32px minmax(0,1fr);gap:6px 8px;padding:12px;
+    border-bottom:1px solid var(--rule)}
+  .as-table tbody tr:last-child{border-bottom:0}
+  .as-table td{display:block;border:0;padding:0;min-width:0}
+  .as-table td.as-c{grid-row:span 3;width:auto;text-align:left;padding-top:2px}
+  .as-table td.as-when,.as-table td.as-tdst{display:none}
+  .as-tdconn{font-size:.85rem}
+  .as-conn{max-width:100%}
+  .as-who{min-width:0}
+  .as-assign{min-width:0;width:100%;box-sizing:border-box}
+  .as-assigned{display:flex;width:100%}
+  .as-assigned .as-pill{max-width:none;flex:0 1 auto}
+}

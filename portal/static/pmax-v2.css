@@ -1,0 +1,313 @@
+/* September Reporting · Performance Max builder (schema version 2).
+
+   Everything is scoped under .pmaxv2 so this stylesheet cannot reach the
+   rest of the portal, and every colour is a base.css token so the builder
+   follows [data-theme="dark"] without a second palette to keep in sync. The
+   only literal in here is the tint math on top of those tokens.
+
+   Tints use color-mix over --surface, the same idiom base.css already uses,
+   rather than fixed pale greys and pinks: a hardcoded #FFF2F0 error panel is
+   invisible-to-unreadable on the dark surface, and the tokens already carry
+   a dark variant. */
+
+.pmaxv2 { color:var(--text); min-width:0; }
+.pmaxv2 *, .pmaxv2 *::before, .pmaxv2 *::after { box-sizing:border-box; }
+.pmaxv2 h2, .pmaxv2 h3, .pmaxv2 h4, .pmaxv2 h5, .pmaxv2 p, .pmaxv2 ul { margin:0; }
+.pmaxv2 h2 { font-size:22px; letter-spacing:-.6px; }
+.pmaxv2 h3 { font-size:16px; margin-bottom:4px; }
+.pmaxv2 h4 { font-size:13px; text-transform:uppercase; letter-spacing:.08em;
+  color:var(--muted); margin:26px 0 10px; padding-top:16px; border-top:1px solid var(--rule); }
+.pmaxv2 h5 { font-size:13px; }
+.pmaxv2 button, .pmaxv2 input, .pmaxv2 select, .pmaxv2 textarea { font:inherit; color:inherit; }
+.pmaxv2 button { cursor:pointer; }
+.pmaxv2 button:disabled { cursor:default; opacity:.5; }
+.pmaxv2 code { background:var(--inset); }
+
+/* One visible focus ring for every interactive thing in the builder. The
+   asset picker and the copy rows are dense, so a keyboard operator needs the
+   ring to be unmistakable rather than tasteful. */
+.pmaxv2 :is(button,input,select,textarea,a,summary):focus-visible {
+  outline:3px solid var(--accent); outline-offset:2px; border-radius:6px; }
+
+.pmaxv2-muted { color:var(--muted); font-size:12px; }
+.pmaxv2-warn { display:block; color:var(--warn); font-size:12px; margin-top:4px; }
+.pmaxv2-mono { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:12px;
+  overflow-wrap:anywhere; color:var(--muted); }
+/* Visible to a screen reader only: the copy and search-theme rows are
+   numbered fields whose visible caption would be pure repetition. */
+.pmaxv2-sr { position:absolute; width:1px; height:1px; padding:0; overflow:hidden;
+  clip-path:inset(50%); white-space:nowrap; }
+
+/* ---- frame -------------------------------------------------------- */
+
+.pmaxv2-head { display:flex; gap:16px; align-items:flex-start; flex-wrap:wrap;
+  background:var(--surface); border:1px solid var(--border); border-radius:12px;
+  padding:18px 22px; }
+.pmaxv2-head > div:first-child { flex:1; min-width:0; }
+.pmaxv2-head small { display:block; color:var(--muted); font-size:11px;
+  letter-spacing:.08em; overflow-wrap:anywhere; }
+.pmaxv2-head small.pmaxv2-muted { letter-spacing:0; margin-top:4px; }
+.pmaxv2-headtools { display:flex; gap:8px; flex-wrap:wrap; }
+
+.pmaxv2-rail { display:flex; gap:8px; margin:14px 0; flex-wrap:wrap; }
+.pmaxv2-step { flex:1 1 170px; min-width:0; display:flex; gap:10px; align-items:center;
+  text-align:left; padding:12px 14px; min-height:56px;
+  background:var(--surface); border:1px solid var(--border); border-radius:10px;
+  color:var(--muted); transition:border-color .15s ease, background .15s ease; }
+.pmaxv2-step.is-current { border-color:var(--accent); color:var(--text);
+  background:color-mix(in srgb, var(--accent) 8%, var(--surface)); }
+.pmaxv2-step.is-done .pmaxv2-stepno { background:var(--pos); border-color:var(--pos); color:#fff; }
+.pmaxv2-stepno { flex:none; width:26px; height:26px; border-radius:50%;
+  display:grid; place-items:center; font-size:12px; font-weight:700;
+  background:var(--inset); border:1px solid var(--border2); }
+.pmaxv2-steptext { min-width:0; display:grid; gap:1px; }
+.pmaxv2-steplabel { font-size:13px; font-weight:600; color:var(--text); }
+.pmaxv2-stepnote { font-size:11px; color:var(--muted); }
+
+.pmaxv2-body { min-width:0; }
+.pmaxv2-panel { background:var(--surface); border:1px solid var(--border);
+  border-radius:12px; padding:22px; min-width:0; }
+
+.pmaxv2-foot { display:flex; justify-content:space-between; align-items:center; gap:12px;
+  flex-wrap:wrap; margin-top:16px; padding:14px 0 0; border-top:1px solid var(--border); }
+.pmaxv2-footbtns { display:flex; gap:10px; flex-wrap:wrap; }
+.pmaxv2 [data-save].is-error { color:var(--neg); }
+.pmaxv2-status { min-height:20px; margin-top:10px; font-size:12px; color:var(--pos); }
+.pmaxv2-status.is-error { color:var(--neg); }
+.pmaxv2-lostlink { color:inherit; text-decoration:underline; text-underline-offset:2px; white-space:nowrap; } /* round 563 */
+
+/* ---- controls ------------------------------------------------------ */
+
+.pmaxv2-btn { display:inline-flex; align-items:center; justify-content:center;
+  min-height:44px; padding:10px 16px; border-radius:8px; font-size:12px; font-weight:600;
+  background:var(--surface); border:1px solid var(--border2); color:var(--text); }
+.pmaxv2-btn:hover:not(:disabled) { border-color:var(--accent); }
+.pmaxv2-primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+.pmaxv2-danger { color:var(--neg); border-color:var(--neg-bd); }
+.pmaxv2-mini { min-height:32px; padding:5px 10px; font-size:11px; font-weight:500; }
+.pmaxv2-btn[aria-pressed="true"] { border-color:var(--accent);
+  background:color-mix(in srgb, var(--accent) 12%, var(--surface)); }
+
+.pmaxv2-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:16px; margin:14px 0; }
+.pmaxv2-wide { grid-column:1/-1; }
+.pmaxv2-field { display:grid; align-content:start; gap:6px; min-width:0; }
+.pmaxv2-field > label { font-size:12px; font-weight:600; color:var(--muted); }
+.pmaxv2-field input, .pmaxv2-field select, .pmaxv2-field textarea {
+  width:100%; min-width:0; padding:10px 12px; min-height:44px;
+  background:var(--inset); border:1px solid var(--border2); border-radius:8px; color:var(--text); }
+.pmaxv2-field textarea { min-height:120px; resize:vertical; font-family:inherit; }
+.pmaxv2-live { font-size:12px; color:var(--muted); }
+.pmaxv2-live.is-ok { color:var(--pos); }
+.pmaxv2-live.is-error { color:var(--neg); }
+
+.pmaxv2-choices { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:12px; margin:12px 0; }
+.pmaxv2-choice { display:grid; gap:4px; text-align:left; padding:16px;
+  background:var(--surface); border:1px solid var(--border2); border-radius:10px;
+  color:var(--text); transition:border-color .15s ease, background .15s ease; }
+.pmaxv2-choice strong { font-size:14px; font-weight:600; }
+.pmaxv2-choice span { font-size:12px; color:var(--muted); }
+.pmaxv2-choice[aria-pressed="true"] { border-color:var(--accent);
+  background:color-mix(in srgb, var(--accent) 10%, var(--surface));
+  box-shadow:inset 0 0 0 1px var(--accent); }
+.pmaxv2-choice:disabled { opacity:1; cursor:not-allowed;
+  border-style:dashed; background:var(--inset); }
+.pmaxv2-choice:disabled strong { color:var(--muted); }
+
+.pmaxv2-chip { display:inline-block; margin-left:6px; padding:2px 8px; border-radius:5px;
+  font-size:11px; font-weight:600; background:var(--inset); color:var(--muted);
+  border:1px solid var(--border); vertical-align:middle; }
+.pmaxv2-chip.is-ok { color:var(--pos); border-color:var(--pos-bd);
+  background:color-mix(in srgb, var(--pos) 12%, var(--surface)); }
+.pmaxv2-chip.is-warn { color:var(--warn); border-color:color-mix(in srgb, var(--warn) 40%, var(--border));
+  background:color-mix(in srgb, var(--warn) 12%, var(--surface)); }
+.pmaxv2-chip.is-error { color:var(--neg); border-color:var(--neg-bd);
+  background:color-mix(in srgb, var(--neg) 12%, var(--surface)); }
+.pmaxv2-chip.is-accent { color:var(--accent); border-color:color-mix(in srgb, var(--accent) 40%, var(--border));
+  background:color-mix(in srgb, var(--accent) 12%, var(--surface)); }
+
+/* A note is prose the operator must read; the left rule carries the tone so
+   the text itself stays at full contrast in both themes. */
+.pmaxv2-note { margin:14px 0; padding:13px 16px; font-size:13px; border-radius:0 8px 8px 0;
+  background:var(--inset); border-left:3px solid var(--accent); }
+.pmaxv2-note.is-ok { border-left-color:var(--pos); background:color-mix(in srgb, var(--pos) 8%, var(--surface)); }
+.pmaxv2-note.is-warn { border-left-color:var(--warn); background:color-mix(in srgb, var(--warn) 8%, var(--surface)); }
+.pmaxv2-note.is-error { border-left-color:var(--neg); background:color-mix(in srgb, var(--neg) 8%, var(--surface)); }
+.pmaxv2-note p { font-size:12px; color:var(--muted); margin-top:6px; }
+.pmaxv2-note ul { margin:8px 0 0; padding-left:18px; }
+.pmaxv2-note li { margin:6px 0; font-size:12px; }
+
+/* An unavailable catalog is deliberately loud and deliberately NOT an empty
+   list: it owns the space a picker would have taken. */
+.pmaxv2-unavail { margin:12px 0; padding:16px; border-radius:10px;
+  border:1px dashed var(--neg-bd); background:color-mix(in srgb, var(--neg) 6%, var(--surface)); }
+.pmaxv2-unavail strong { display:block; font-size:13px; color:var(--neg); margin-bottom:6px; }
+.pmaxv2-unavail p { font-size:12px; color:var(--muted); margin-bottom:8px; overflow-wrap:anywhere; }
+
+.pmaxv2-list { list-style:none; padding:0; margin:10px 0; }
+.pmaxv2-list li { padding:8px 0; border-bottom:1px solid var(--rule); font-size:13px;
+  overflow-wrap:anywhere; }
+.pmaxv2-list li:last-child { border-bottom:0; }
+
+.pmaxv2-pick { display:flex; gap:10px; align-items:flex-start; padding:12px 14px; margin:8px 0;
+  border-radius:10px; background:var(--inset); border:1px solid var(--border2); cursor:pointer; }
+.pmaxv2-pick:hover { border-color:var(--accent); }
+.pmaxv2-pick.is-disabled { cursor:not-allowed; opacity:.75; border-style:dashed; }
+.pmaxv2-pick input[type=checkbox] { margin-top:3px; width:18px; height:18px; accent-color:var(--accent); flex:none; }
+.pmaxv2-pick > span { min-width:0; font-size:13px; }
+.pmaxv2-pick strong { font-weight:600; }
+.pmaxv2-pick .pmaxv2-muted { display:inline-block; margin-left:8px; }
+.pmaxv2-actions-list { max-height:420px; overflow-y:auto; padding-right:4px; }
+
+.pmaxv2-toggles { display:grid; gap:10px; }
+.pmaxv2-toggle { display:flex; gap:10px; align-items:flex-start; padding:13px 15px;
+  border-radius:10px; background:var(--surface); border:1px solid var(--border2); cursor:pointer; }
+.pmaxv2-toggle input[type=checkbox] { margin-top:3px; width:18px; height:18px; accent-color:var(--accent); flex:none; }
+.pmaxv2-toggle > span { min-width:0; font-size:13px; }
+.pmaxv2-toggle .pmaxv2-muted { display:block; margin-top:4px; }
+/* Final URL expansion switched ON is a destination-control decision, so it
+   keeps a standing warning border rather than a one-time message. */
+.pmaxv2-toggle.is-warned { border-color:var(--warn);
+  background:color-mix(in srgb, var(--warn) 8%, var(--surface)); }
+
+/* ---- copy rows ------------------------------------------------------ */
+
+.pmaxv2-copy { margin:14px 0; padding:14px; border:1px solid var(--border); border-radius:10px; }
+.pmaxv2-copy header { display:flex; gap:10px; align-items:baseline; flex-wrap:wrap; margin-bottom:10px; }
+.pmaxv2-copy header h5 { margin-right:auto; }
+.pmaxv2-line { display:flex; gap:8px; align-items:center; margin:6px 0; }
+.pmaxv2-line input { flex:1; min-width:0; padding:9px 12px; min-height:42px;
+  background:var(--inset); border:1px solid var(--border2); border-radius:8px; color:var(--text); }
+.pmaxv2-count { flex:none; width:62px; text-align:right; font-size:11px;
+  font-variant-numeric:tabular-nums; color:var(--muted); }
+.pmaxv2-count.is-over { color:var(--neg); font-weight:700; }
+
+/* ---- asset picker --------------------------------------------------- */
+
+.pmaxv2-rolecounts { display:flex; gap:8px; flex-wrap:wrap; margin:10px 0; }
+.pmaxv2-rolecounts .pmaxv2-chip { margin-left:0; }
+.pmaxv2-pickerbar { display:flex; gap:14px; align-items:flex-end; flex-wrap:wrap; margin:12px 0; }
+.pmaxv2-pickerbar .pmaxv2-field { flex:1 1 240px; }
+.pmaxv2-kinds { display:flex; gap:6px; flex-wrap:wrap; }
+.pmaxv2-picker { display:grid; grid-template-columns:repeat(auto-fill,minmax(190px,1fr));
+  gap:12px; max-height:560px; overflow-y:auto; padding:4px; }
+.pmaxv2-asset { display:flex; flex-direction:column; gap:4px; min-width:0;
+  padding:10px; border:1px solid var(--border); border-radius:10px; background:var(--surface); }
+.pmaxv2-thumb { height:110px; display:grid; place-items:center; border-radius:8px;
+  background:var(--inset); overflow:hidden; }
+.pmaxv2-thumb img { width:100%; height:110px; object-fit:contain; }
+.pmaxv2-video { font-size:11px; color:var(--muted); text-align:center; padding:8px; overflow-wrap:anywhere; }
+.pmaxv2-assetname { font-size:12px; font-weight:600; overflow-wrap:anywhere; }
+.pmaxv2-roles { display:grid; gap:4px; margin-top:auto; padding-top:6px; }
+.pmaxv2-rolepick { display:flex; gap:7px; align-items:flex-start; font-size:11px; cursor:pointer; }
+.pmaxv2-rolepick input { width:16px; height:16px; accent-color:var(--accent); flex:none; margin-top:1px; }
+.pmaxv2-rolepick.is-disabled { color:var(--muted); cursor:not-allowed; }
+.pmaxv2-rolepick .pmaxv2-warn { font-size:11px; }
+
+/* ---- group tabs ----------------------------------------------------- */
+
+.pmaxv2-tabs { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px; }
+.pmaxv2-tab { display:flex; gap:8px; align-items:center; max-width:100%;
+  padding:9px 14px; min-height:44px; border-radius:999px; font-size:12px;
+  background:var(--surface); border:1px solid var(--border2); color:var(--text); }
+.pmaxv2-tab.is-current { border-color:var(--accent);
+  background:color-mix(in srgb, var(--accent) 12%, var(--surface)); }
+.pmaxv2-tabname { font-weight:600; max-width:180px; overflow:hidden;
+  text-overflow:ellipsis; white-space:nowrap; }
+.pmaxv2-dot { flex:none; width:8px; height:8px; border-radius:50%; background:var(--muted); }
+.pmaxv2-dot.is-ok { background:var(--pos); }
+.pmaxv2-dot.is-warn { background:var(--warn); }
+.pmaxv2-grouptools { display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin-bottom:14px; }
+.pmaxv2-grouptools .pmaxv2-muted { flex:1 1 240px; }
+.pmaxv2-grouphead { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+.pmaxv2-grouphead h3 { margin:0; overflow-wrap:anywhere; }
+
+/* ---- review --------------------------------------------------------- */
+
+.pmaxv2-row { display:grid; grid-template-columns:200px minmax(0,1fr); gap:16px;
+  padding:11px 0; border-bottom:1px solid var(--rule); font-size:13px; overflow-wrap:anywhere; }
+.pmaxv2-row > span { color:var(--muted); }
+.pmaxv2-reviewgroup { padding:14px; margin:10px 0; border:1px solid var(--border); border-radius:10px; }
+.pmaxv2-reviewgroup header { display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-bottom:6px; }
+.pmaxv2-reviewgroup header strong { margin-right:auto; overflow-wrap:anywhere; }
+.pmaxv2-reviewgroup p { margin-top:4px; }
+.pmaxv2-actionbar { display:flex; gap:10px; flex-wrap:wrap; margin:18px 0; }
+
+/* The compiler's verdict and Google's verdict are two facts, so they are two
+   panels. Merging them into one badge is exactly the thing the review step
+   exists to prevent. */
+.pmaxv2-verdict { margin:12px 0; padding:14px 16px; border-radius:10px;
+  border:1px solid var(--border2); background:var(--inset); }
+.pmaxv2-verdict p { font-size:12px; color:var(--muted); margin-top:6px; }
+.pmaxv2-verdict .pmaxv2-chip { margin-left:0; }
+.pmaxv2-verdict.is-ok { border-color:var(--pos-bd); background:color-mix(in srgb, var(--pos) 8%, var(--surface)); }
+.pmaxv2-verdict.is-warn { border-color:color-mix(in srgb, var(--warn) 40%, var(--border2));
+  background:color-mix(in srgb, var(--warn) 8%, var(--surface)); }
+.pmaxv2-verdict.is-error { border-color:var(--neg-bd); background:color-mix(in srgb, var(--neg) 8%, var(--surface)); }
+.pmaxv2-details { margin:12px 0; padding:12px 14px; border:1px solid var(--border); border-radius:10px; }
+.pmaxv2-details summary { cursor:pointer; font-size:12px; font-weight:600; color:var(--muted); }
+.pmaxv2-details .pmaxv2-mono { margin-top:8px; }
+
+/* ---- narrow screens (down to 390px) --------------------------------- */
+
+@media (max-width:720px) {
+  .pmaxv2-panel { padding:16px; }
+  .pmaxv2-step { flex:1 1 100%; min-height:48px; padding:9px 12px; }
+  .pmaxv2-grid { grid-template-columns:1fr; }
+  .pmaxv2-choices { grid-template-columns:1fr; }
+  /* One column, so a thumbnail and its role choices are legible instead of
+     squeezed into a 150px card. */
+  .pmaxv2-picker { grid-template-columns:1fr; max-height:none; }
+  .pmaxv2-thumb, .pmaxv2-thumb img { height:150px; }
+  .pmaxv2-row { grid-template-columns:1fr; gap:2px; }
+  .pmaxv2-tabname { max-width:150px; }
+  .pmaxv2-foot { position:sticky; bottom:0; background:var(--bg);
+    padding-bottom:calc(14px + env(safe-area-inset-bottom)); }
+  /* 16px keeps iOS from zooming the viewport when a field takes focus. */
+  .pmaxv2-field input, .pmaxv2-field select, .pmaxv2-field textarea,
+  .pmaxv2-line input { font-size:16px; }
+}
+@media (max-width:420px) {
+  .pmaxv2-head { padding:14px 16px; }
+  .pmaxv2-line { flex-wrap:wrap; }
+  .pmaxv2-line input { flex:1 1 100%; }
+  .pmaxv2-count { width:auto; text-align:left; }
+  .pmaxv2-footbtns { width:100%; }
+  .pmaxv2-footbtns .pmaxv2-btn { flex:1; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .pmaxv2 * { transition:none !important; }
+}
+/* Round 36: the documented fix for each named Google error, beside the
+   message Google sent. The message is never rewritten. */
+.pmaxv2-fixes { margin:8px 0 0; padding-left:18px; font-size:13px; }
+.pmaxv2-fixes li { margin:4px 0; }
+.pmaxv2-field textarea { min-height:96px; resize:vertical; font:inherit; }
+/* Round 37: the customer and remarketing list table beside the audience
+   picker. Audience and user list are different resources in Google Ads
+   and the panel exists to say so rather than show an empty picker. */
+.pmaxv2-tablewrap { overflow-x:auto; margin:10px 0 0; }
+.pmaxv2-table { width:100%; border-collapse:collapse; font-size:13px; }
+.pmaxv2-table th { text-align:left; font-size:11px; text-transform:uppercase; letter-spacing:.4px; color:var(--muted); padding:7px 8px; border-bottom:1px solid var(--rule); white-space:nowrap; }
+.pmaxv2-table td { padding:10px 8px; border-bottom:1px solid var(--rule); vertical-align:top; }
+.pmaxv2-table tr:last-child td { border-bottom:0; }
+/* Round 38: the location panel, with chips for targeted and excluded places,
+   a proximity radius row. */
+.pmaxv2-chips { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
+.pmaxv2-chip { display:inline-flex; align-items:center; gap:6px; background:var(--inset,#eef2f8); border-radius:14px; padding:4px 10px; font-size:12px; }
+.pmaxv2-chipx { border:0; background:transparent; cursor:pointer; font-size:15px; line-height:1; color:var(--muted); padding:0; }
+.pmaxv2-geotype { margin:10px 0; }
+.pmaxv2-prox { display:grid; grid-template-columns:80px 90px 1fr 1fr auto; gap:8px; align-items:center; margin:8px 0; }
+.pmaxv2-prox input, .pmaxv2-prox select { padding:8px; border:1px solid var(--rule); border-radius:7px; background:var(--surface); color:var(--text); min-width:0; }
+@media (max-width:700px){ .pmaxv2-prox { grid-template-columns:1fr 1fr; } }
+
+/* Round 46: reuse a saved account text asset from a copy block header. */
+.pmaxv2-saved { margin-left: auto; max-width: 230px; font-size: 12px; padding: 6px 8px;
+  background: var(--inset); border: 1px solid var(--border2); border-radius: 7px; color: var(--text); }
+@media (max-width:700px) { .pmaxv2-saved { margin-left: 0; max-width: 100%; width: 100%; } }
+
+/* Round 104: generated copy panel under each text role. */
+.pmaxv2-gen { margin: 8px 0 4px; padding: 10px 12px; border: 1px solid var(--rule); border-radius: 10px; background: var(--surface); display: grid; gap: 6px; }
+.pmaxv2-gen .pmaxv2-check { margin: 0; align-items: center; flex-wrap: wrap; }
+.pmaxv2-gen .pmaxv2-count { margin-left: auto; }

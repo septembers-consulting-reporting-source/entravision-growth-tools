@@ -1,0 +1,30 @@
+{
+  "name": "@hotwired/turbo",
+  "version": "8.0.23",
+  "tarball": "https://registry.npmjs.org/@hotwired/turbo/-/turbo-8.0.23.tgz",
+  "integrity": "sha512-GZ7cijxEZ6Ig71u7rD6LHaRv/wcE/hNsc+nEfiWOkLNqUgLOwo5MNGWOy5ZV9ZUDSiQx1no7YxjTNnT4O6//cQ==",
+  "license_url": "https://raw.githubusercontent.com/hotwired/turbo/v8.0.23/MIT-LICENSE",
+  "license": "MIT",
+  "upstream_sha256": "f9e09e3a3093874fe56d5341ca3594ac959f8b097c9b6171a5b37838da3aec81",
+  "september_modifications": [
+    {
+      "round": "4n",
+      "date": "2026-09-07",
+      "where": "class FetchResponse (constructor, #ownCancelledRead, responseText, responseHTML) and FetchRequest.receive",
+      "what": "FetchResponse receives the request's AbortSignal; a body read that rejects with an AbortError while that signal is aborted is marked error.septemberCancelledRead = true and rethrown unchanged. No other behaviour changes; the upstream file is otherwise byte identical.",
+      "why": "The workspace shell may only quiet a cancelled read it owns (round 4m review, finding 1). A clock is not ownership; the mark is set at the operation that owns the read.",
+      "test": "tests/cancellation_ownership.cjs (run by tests/test_portal_render.py when node is present) and the two browser suites"
+    }
+  ],
+  "vendored_sha256": "9ad47ed85fe8a0338862b4bbc379810865cccb78dcdd1fa9fb0b2757798cbe1b",
+  "minified": {
+    "round": "530",
+    "date": "2026-10-24",
+    "file": "portal/static/turbo.min.js",
+    "tool": "terser 5.31.6",
+    "command": "terser portal/static/turbo.js --compress --mangle --comments some -o portal/static/turbo.min.js",
+    "source_sha256": "9ad47ed85fe8a0338862b4bbc379810865cccb78dcdd1fa9fb0b2757798cbe1b",
+    "sha256": "314e193e101c6925895e6e257f141476cbf978b8ac089ae27494c541f9f0d299",
+    "why": "Speed (circles audit Oct 24 rank 17): every signed in page loads Turbo; the minified build is 94 KB raw, 25 KB compressed, against 218 KB and 46 KB. turbo.js stays the readable source of record; rebuild the minified file with the command whenever turbo.js changes (tests/test_round530.py fails until it is rebuilt)."
+  }
+}

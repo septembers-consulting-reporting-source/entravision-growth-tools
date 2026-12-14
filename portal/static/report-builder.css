@@ -1,0 +1,1442 @@
+/* Dashboards (round 145): the builder inside the portal. Every color is the
+   portal's own token (base.css, light and dark). The primary actions are the
+   portal's .btn, so a white label agency's brand reaches them the way it
+   reaches every other button (brand.py rebinds --accent on .btn); the canvas
+   and the charts keep the data colors. */
+#report-builder {
+  --rb-bg: var(--bg, #f5f7fa);
+  --rb-surface: var(--surface, #fff);
+  --rb-ink: var(--text, #17283b);
+  --rb-muted: var(--muted, #5d6e82);
+  --rb-line: var(--border, #dce4ed);
+  --rb-line2: var(--border2, #c6d2e1);
+  --rb-inset: var(--inset, #edf3fb);
+  --rb-accent: var(--accent, #3f83e8);
+  --rb-pos: var(--pos, #177056);
+  --rb-neg: var(--neg, #b33d4e);
+  --rb-warn: var(--warn, #965b13);
+  background: var(--rb-bg);
+  color: var(--rb-ink);
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.5;
+  border: 1px solid var(--rb-line);
+  border-radius: 18px;
+  min-height: 60vh;
+  overflow: clip;
+  margin-top: 14px;
+  /* The editor's columns follow the room the builder has inside the
+     portal's shell (its rail included), not the window. */
+  container: rb / inline-size;
+}
+/* Round 159: the builder hosted in Report Studio (its widget editor and its
+   card drawing) carries the same tokens, without the dashboard's frame. */
+.rb-hosted {
+  --rb-bg: var(--bg, #f5f7fa);
+  --rb-surface: var(--surface, #fff);
+  --rb-ink: var(--text, #17283b);
+  --rb-muted: var(--muted, #5d6e82);
+  --rb-line: var(--border, #dce4ed);
+  --rb-line2: var(--border2, #c6d2e1);
+  --rb-inset: var(--inset, #edf3fb);
+  --rb-accent: var(--accent, #3f83e8);
+  --rb-pos: var(--pos, #177056);
+  --rb-neg: var(--neg, #b33d4e);
+  --rb-warn: var(--warn, #965b13);
+  color: var(--rb-ink);
+}
+/* Round 159 corrections: a widget drawn on a report page sits on the page's
+   own light paper in every theme, so its tokens are the light values; the
+   hosted editor drawer (.rse-wed) keeps the theme. */
+.rs-w-body.rb-hosted,
+.rse-w-body.rb-hosted {
+  --rb-bg: #f5f7fa;
+  --rb-surface: #fff;
+  --rb-ink: #17283b;
+  --rb-muted: #5d6e82;
+  --rb-line: #dce4ed;
+  --rb-line2: #c6d2e1;
+  --rb-inset: #edf3fb;
+  --rb-accent: #3f83e8;
+  --rb-pos: #177056;
+  --rb-neg: #b33d4e;
+  --rb-warn: #965b13;
+  color: #17283b;
+}
+:is(#report-builder, .rb-hosted) * {
+  box-sizing: border-box;
+}
+:is(#report-builder, .rb-hosted) button:not(.btn),
+:is(#report-builder, .rb-hosted) input,
+:is(#report-builder, .rb-hosted) select,
+:is(#report-builder, .rb-hosted) textarea {
+  font: inherit;
+  color: inherit;
+}
+:is(#report-builder, .rb-hosted) button.btn {
+  font-family: inherit;
+  margin-top: 0;
+  min-height: 0;
+  padding: 7px 14px;
+}
+:is(#report-builder, .rb-hosted) button,
+:is(#report-builder, .rb-hosted) select {
+  cursor: pointer;
+}
+:is(#report-builder, .rb-hosted) button:not(.btn) {
+  background: var(--rb-surface);
+  border: 1px solid var(--rb-line);
+  border-radius: 8px;
+  padding: 7px 11px;
+  line-height: 1.4;
+}
+:is(#report-builder, .rb-hosted) button:not(.btn):hover {
+  border-color: var(--rb-accent);
+  background: var(--rb-inset);
+}
+:is(#report-builder, .rb-hosted) button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+:is(#report-builder, .rb-hosted) input,
+:is(#report-builder, .rb-hosted) select,
+:is(#report-builder, .rb-hosted) textarea {
+  background: var(--rb-surface);
+  border: 1px solid var(--rb-line2);
+  border-radius: 7px;
+  padding: 8px;
+  min-width: 0;
+  max-width: 100%;
+}
+:is(#report-builder, .rb-hosted) input[type='checkbox'] {
+  accent-color: var(--rb-accent);
+}
+:is(#report-builder, .rb-hosted) :focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--rb-accent) 55%, transparent);
+  outline-offset: 3px;
+}
+:is(#report-builder, .rb-hosted) a {
+  color: var(--rb-accent);
+}
+:is(#report-builder, .rb-hosted) h1,
+:is(#report-builder, .rb-hosted) h2,
+:is(#report-builder, .rb-hosted) h3,
+:is(#report-builder, .rb-hosted) p {
+  margin: 0;
+}
+:is(#report-builder, .rb-hosted) h2 {
+  font-size: 15px;
+  font-weight: 650;
+}
+:is(#report-builder, .rb-hosted) h3 {
+  font-size: 14px;
+}
+:is(#report-builder, .rb-hosted) small,
+:is(#report-builder, .rb-hosted) .muted {
+  color: var(--rb-muted);
+}
+.rb-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+  padding: 16px 24px 14px;
+  background: var(--rb-surface);
+  flex-wrap: wrap;
+}
+.rb-heading {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  min-width: 0;
+}
+.rb-heading small {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.rb-actions,
+.rb-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.rb-toolbar {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 12px 24px;
+  align-items: center;
+  background: var(--rb-surface);
+  border-block: 1px solid var(--rb-line);
+}
+/* Round 308 (P4): chart rules a viewer may change, under the toolbar. */
+.rb-viewrules {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  padding: 10px 24px;
+  background: var(--rb-surface);
+  border-bottom: 1px solid var(--rb-line);
+}
+.rb-viewrules label {
+  display: grid;
+  gap: 4px;
+  font-size: 0.82rem;
+  color: var(--rb-muted);
+  min-width: 0;
+}
+.rb-viewrules input {
+  width: min(260px, 100%);
+}
+.rb-viewrules input.rb-changed {
+  border-color: var(--rb-accent);
+  box-shadow: inset 3px 0 0 var(--rb-accent);
+}
+.rb-viewrules input[aria-invalid='true'] {
+  border-color: var(--rb-neg);
+}
+.rb-viewrules small {
+  flex-basis: 100%;
+  color: var(--rb-neg);
+}
+.rb-viewrules small:empty {
+  display: none;
+}
+@media (max-width: 640px) {
+  .rb-viewrules {
+    padding: 10px 16px;
+  }
+  .rb-viewrules label,
+  .rb-viewrules input {
+    width: 100%;
+  }
+}
+.rb-tabs {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 10px 24px;
+  background: var(--rb-surface);
+  border-bottom: 1px solid var(--rb-line);
+}
+:is(#report-builder, .rb-hosted) .rb-tab {
+  border: 0;
+  border-radius: 7px;
+  font-weight: 550;
+  color: var(--rb-muted);
+}
+:is(#report-builder, .rb-hosted) .rb-tab.active {
+  background: var(--rb-inset);
+  color: var(--rb-accent);
+}
+.rb-chip {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  border: 1px solid var(--rb-line);
+  border-radius: 20px;
+  padding: 3px 9px;
+  background: var(--rb-inset);
+  font-size: 11px;
+  color: var(--rb-muted);
+}
+.rb-status {
+  padding: 8px 24px;
+  font-size: 12px;
+  min-height: 35px;
+  color: var(--rb-muted);
+}
+.rb-status.error {
+  color: var(--rb-neg);
+  background: color-mix(in srgb, var(--rb-neg) 10%, transparent);
+}
+.rb-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+.rb-layout.editing {
+  grid-template-columns: 224px minmax(0, 1fr) 272px;
+}
+
+.rb-page-editor input {
+  font-weight: 400;
+}
+
+.rb-canvas {
+  min-width: 0;
+  padding: 22px 24px 36px;
+}
+.rb-section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 14px;
+  flex-wrap: wrap;
+}
+.rb-section {
+  margin-bottom: 25px;
+}
+.rb-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 16px;
+}
+.rb-card {
+  grid-column: span var(--span, 4);
+  background: var(--rb-surface);
+  border: 1px solid var(--rb-line);
+  border-radius: 13px;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.rb-card.selected {
+  border-color: var(--rb-accent);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--rb-accent) 22%, transparent);
+}
+.rb-card-head {
+  padding: 16px 18px 8px;
+  display: flex;
+  gap: 8px;
+  justify-content: space-between;
+  align-items: start;
+}
+.rb-card-head h3 {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.rb-card-head small {
+  font-size: 10px;
+  display: block;
+  margin-top: 3px;
+}
+.rb-card-body {
+  padding: 10px 18px 12px;
+  flex: 1;
+  min-height: 100px;
+}
+.rb-card-foot {
+  font-size: 10px;
+  color: var(--rb-muted);
+  padding: 8px 18px;
+  border-top: 1px solid var(--rb-line);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.rb-card-foot button {
+  padding: 2px 6px !important;
+  font-size: 10px !important;
+}
+
+.rb-card-menu,
+.rb-confirm,
+.rb-move {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: end;
+  padding: 8px 12px;
+  background: var(--rb-surface);
+  border-bottom: 1px solid var(--rb-line);
+}
+.rb-card-menu {
+  flex-direction: column;
+  align-items: stretch;
+}
+.rb-card-menu button {
+  text-align: left;
+}
+.rb-confirm p {
+  margin: 0 0 4px;
+  flex-basis: 100%;
+}
+.rb-move label {
+  display: grid;
+  gap: 2px;
+  font-size: 12px;
+}
+.rb-source-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 14px;
+  height: 14px;
+  margin-right: 5px;
+  border-radius: 4px;
+  background: var(--rb-inset);
+  border: 1px solid var(--rb-line);
+  font-size: 9px;
+  font-weight: 650;
+  vertical-align: -2px;
+}
+
+.rb-value {
+  font-size: 34px;
+  letter-spacing: -1px;
+  font-weight: 650;
+  line-height: 1.2;
+  margin: 4px 0 8px;
+  overflow-wrap: anywhere;
+}
+.rb-comparison {
+  font-size: 11px;
+  color: var(--rb-muted);
+  margin-bottom: 7px;
+}
+.rb-legend {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 11px;
+  margin-bottom: 6px;
+}
+.rb-legend i {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  margin-right: 4px;
+}
+.rb-chart {
+  width: 100%;
+  height: 190px;
+  display: block;
+  overflow: visible;
+}
+.rb-chart text {
+  font-family: inherit;
+  font-size: 10px;
+  fill: var(--rb-muted);
+}
+.rb-chart line.grid {
+  stroke: var(--rb-line);
+  stroke-width: 1;
+}
+.rb-table-wrap {
+  overflow: auto;
+  max-height: 420px;
+}
+.rb-table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 12px;
+}
+.rb-table th {
+  font-size: 10px;
+  text-align: right;
+  white-space: nowrap;
+  color: var(--rb-muted);
+  border-bottom: 1px solid var(--rb-line);
+  padding: 9px 8px;
+}
+.rb-table th:first-child,
+.rb-table td:first-child {
+  text-align: left;
+}
+.rb-table td {
+  border-bottom: 1px solid var(--rb-line);
+  padding: 10px 8px;
+  text-align: right;
+  max-width: 260px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.rb-table td.rb-held {
+  background: var(--rb-inset);
+}
+.rb-table td button {
+  max-width: 240px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  border: 0 !important;
+  padding: 0 !important;
+  color: var(--rb-accent) !important;
+  background: none !important;
+  text-align: left;
+}
+.rb-empty {
+  min-height: 150px;
+  display: grid;
+  align-content: center;
+  gap: 10px;
+  color: var(--rb-muted);
+  font-size: 12px;
+}
+.rb-empty.rb-muted {
+  min-height: 90px;
+  font-style: italic;
+}
+.rb-empty strong {
+  font-size: 14px;
+  color: var(--rb-ink);
+}
+.rb-empty a {
+  justify-self: start;
+}
+.rb-empty button {
+  justify-self: start;
+}
+
+.rb-chip button {
+  border: 0 !important;
+  background: transparent !important;
+  padding: 0 3px !important;
+  font-size: 11px !important;
+}
+.rb-note {
+  background: var(--rb-inset);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 12px;
+  color: var(--rb-muted);
+  margin-top: 10px;
+}
+.rb-canvas > .rb-note {
+  margin: 0 0 16px;
+}
+.rb-donut {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.rb-donut svg {
+  width: 125px;
+  height: 125px;
+  flex-shrink: 0;
+}
+.rb-donut .rb-donut-total {
+  fill: var(--rb-ink);
+}
+.rb-donut .rb-donut-label {
+  fill: var(--rb-muted);
+}
+.rb-donut ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex: 1;
+  font-size: 11px;
+  min-width: 0;
+}
+.rb-donut li {
+  display: flex;
+  gap: 7px;
+  margin: 8px 0;
+  justify-content: space-between;
+}
+.rb-donut li button {
+  border: 0 !important;
+  padding: 0 !important;
+  font-size: 11px !important;
+  text-align: left;
+  background: none !important;
+}
+.rb-bars {
+  display: grid;
+  gap: 13px;
+}
+.rb-bar-name {
+  font-size: 11px;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+.rb-bar-name button {
+  border: 0 !important;
+  padding: 0 !important;
+  background: none !important;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.rb-bar-track {
+  background: var(--rb-inset);
+  height: 10px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.rb-bar-track span {
+  display: block;
+  height: 100%;
+  border-radius: 4px;
+  min-width: 0;
+}
+.rb-page-editor {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.rb-page-editor input {
+  width: 180px;
+}
+.rb-hidden {
+  padding: 10px 0;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.rb-pagination {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  justify-content: end;
+  font-size: 11px;
+  margin-top: 10px;
+}
+.rb-budget-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.rb-verdict {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 650;
+  border: 1px solid currentColor;
+}
+.rb-tone-pos {
+  color: var(--rb-pos);
+}
+.rb-tone-warn {
+  color: var(--rb-warn);
+}
+.rb-tone-neg {
+  color: var(--rb-neg);
+}
+.rb-tone-muted {
+  color: var(--rb-muted);
+}
+.rb-budget {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 14px;
+}
+.rb-budget b {
+  display: block;
+  font-size: 20px;
+  overflow-wrap: anywhere;
+}
+.rb-pacing-empty p {
+  max-width: 46ch;
+}
+
+:is(#report-builder, .rb-hosted) .rb-creatives {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 16px;
+}
+:is(#report-builder, .rb-hosted) .rb-creative {
+  border: 1px solid var(--rb-line);
+  border-radius: 12px;
+  padding: 12px;
+  min-width: 0;
+}
+:is(#report-builder, .rb-hosted) .rb-creative img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  background: var(--rb-inset);
+  border-radius: 8px;
+}
+:is(#report-builder, .rb-hosted) .rb-creative h4 {
+  margin: 12px 0 6px;
+  overflow-wrap: anywhere;
+}
+:is(#report-builder, .rb-hosted) .rb-creative p {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+:is(#report-builder, .rb-hosted) .rb-creative a {
+  display: block;
+  margin-top: 12px;
+}
+
+/* The dialog sits on the page body, outside the builder's root: the
+   portal's own variables, directly. */
+.rb-modal {
+  position: fixed;
+  inset: 0;
+  background: color-mix(in srgb, #0d1623 45%, transparent);
+  z-index: 9999;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+.rb-dialog {
+  background: var(--surface, #fff);
+  color: var(--text, #17283b);
+  border: 1px solid var(--border, #dce4ed);
+  border-radius: 16px;
+  width: min(700px, 100%);
+  max-height: 85vh;
+  overflow: auto;
+  padding: 24px;
+  box-shadow: 0 20px 80px rgba(13, 22, 35, 0.3);
+}
+.rb-dialog-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.rb-dialog h2 {
+  margin: 0;
+  font-size: 17px;
+}
+.rb-dialog button:not(.btn),
+.rb-dialog input,
+.rb-dialog select {
+  font: inherit;
+  color: inherit;
+  padding: 8px 12px;
+  border: 1px solid var(--border2, #c6d2e1);
+  border-radius: 8px;
+  background: var(--surface, #fff);
+}
+.rb-dialog button.btn {
+  font-family: inherit;
+  min-height: 0;
+  margin-top: 12px;
+}
+.rb-dialog .rb-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.rb-dialog label {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+.rb-dialog table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.rb-dialog th,
+.rb-dialog td {
+  padding: 8px;
+  text-align: left;
+  border-bottom: 1px solid var(--border, #dce4ed);
+}
+.rb-dialog .rb-table-wrap {
+  overflow: auto;
+  max-height: 60vh;
+}
+.rb-dialog .rb-note {
+  background: var(--inset, #edf3fb);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--muted, #5d6e82);
+  margin: 10px 0;
+}
+
+@container rb (min-width: 1400px) {
+  .rb-layout.editing {
+    grid-template-columns: 240px minmax(0, 1fr) 290px;
+  }
+}
+/* Less room: the field library becomes a band above the canvas, and the
+   chart properties stay beside it, where a change is seen as it is made. */
+@container rb (max-width: 1240px) {
+  .rb-layout.editing {
+    grid-template-columns: minmax(0, 1fr) 260px;
+  }
+  
+  
+  .rb-layout.editing #rb-field-list {
+    columns: 230px;
+    column-gap: 18px;
+  }
+  
+  
+}
+@container rb (max-width: 900px) {
+  .rb-card {
+    grid-column: span 6;
+  }
+  .rb-card[style*='--span:12'],
+  .rb-card[style*='--span:8'] {
+    grid-column: span 12;
+  }
+  .rb-canvas {
+    padding: 18px;
+  }
+}
+@container rb (max-width: 760px) {
+  .rb-layout.editing {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  
+}
+@container rb (max-width: 560px) {
+  .rb-card {
+    grid-column: span 12 !important;
+  }
+  /* Round 153a: one column on a phone, so no resize handles; Shift with the
+     arrow keys and the drawer's Width and Chart height still set the size. */
+  
+  .rb-table td,
+  .rb-table td button {
+    max-width: 150px;
+  }
+}
+@media (max-width: 680px) {
+  #report-builder {
+    border-radius: 14px;
+  }
+  .rb-top,
+  .rb-toolbar,
+  .rb-tabs,
+  .rb-status {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+  .rb-canvas {
+    padding: 14px;
+  }
+  .rb-toolbar {
+    gap: 8px;
+  }
+  
+  
+  .rb-page-editor input {
+    width: 100%;
+  }
+  .rb-chart {
+    height: 165px;
+  }
+  .rb-value {
+    font-size: 30px;
+  }
+}
+@media print {
+  #report-builder {
+    border: 0;
+    overflow: visible;
+    background: #fff;
+    color: #17283b;
+  }
+  .rb-actions,
+  .rb-page-editor,
+  .rb-hidden,
+  .rb-tabs,
+  .rb-status,
+  .rb-card-foot button,
+  .rb-pagination,
+  .rb-toolbar {
+    display: none !important;
+  }
+  .rb-layout.editing {
+    display: block;
+  }
+  .rb-card {
+    break-inside: avoid;
+    box-shadow: none;
+    background: #fff;
+  }
+  .rb-table-wrap {
+    max-height: none;
+    overflow: visible;
+  }
+  .rb-top,
+  .rb-canvas {
+    padding: 10px;
+  }
+  .rb-grid {
+    gap: 8px;
+  }
+  .rb-card-body {
+    min-height: 0;
+  }
+  .rb-section {
+    break-inside: avoid;
+  }
+  .rb-chart {
+    height: 150px;
+  }
+  :is(#report-builder, .rb-hosted) a {
+    color: inherit;
+  }
+  .rb-card-foot {
+    font-size: 8px;
+  }
+}
+
+/* Round 148: a card waiting for a connector, data or a chart type. Drawn in
+   the card's own size and place, so the layout does not move when it goes
+   live. */
+.rb-waiting {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: 6px;
+  padding: 14px 16px;
+  border: 1px dashed var(--rb-line2);
+  border-radius: 10px;
+  background: repeating-linear-gradient(
+    135deg,
+    var(--rb-inset),
+    var(--rb-inset) 10px,
+    color-mix(in srgb, var(--rb-inset) 60%, var(--rb-surface)) 10px,
+    color-mix(in srgb, var(--rb-inset) 60%, var(--rb-surface)) 20px
+  );
+  color: var(--rb-muted);
+  font-size: 12px;
+}
+.rb-waiting strong {
+  font-size: 14px;
+  color: var(--rb-ink);
+}
+.rb-waiting p {
+  margin: 0;
+  max-width: 72ch;
+}
+.rb-waiting-kind {
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--rb-line2);
+  background: var(--rb-surface);
+  font-size: 10px;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+  color: var(--rb-warn);
+}
+.rb-waiting-widget .rb-waiting-kind {
+  color: var(--rb-accent);
+}
+
+.rb-not-connected strong {
+  color: var(--rb-warn);
+}
+.rb-abs,
+.rb-prior {
+  font-variant-numeric: tabular-nums;
+  color: var(--rb-ink);
+}
+.rb-fresh p {
+  margin: 4px 0;
+}
+.rb-fresh ul {
+  margin: 6px 0 0;
+  padding-left: 18px;
+  font-size: 11px;
+  color: var(--rb-muted);
+}
+.rb-definitions {
+  display: grid;
+  gap: 4px;
+  margin: 10px 0 6px;
+  font-size: 11px;
+  color: var(--rb-muted);
+}
+.rb-definitions div {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.rb-definitions dt {
+  font-weight: 650;
+  color: var(--rb-ink);
+}
+.rb-definitions dd {
+  margin: 0;
+}
+/* Round 152c: sections (the tabs) and "Create a new section". */
+.rb-tabs.editing {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+}
+:is(#report-builder, .rb-hosted) .rb-tab[data-tab-drag] {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+  cursor: grab;
+}
+:is(#report-builder, .rb-hosted) .rb-tab.dragging {
+  opacity: 0.55;
+  cursor: grabbing;
+}
+
+.rb-tab-grip {
+  color: var(--rb-muted);
+  font-size: 12px;
+  padding: 4px 2px;
+  touch-action: none;
+}
+:is(#report-builder, .rb-hosted) .rb-add-section {
+  white-space: nowrap;
+}
+
+.rb-src-meta { background: #1877f2; }
+.rb-src-gads { background: #1a73e8; }
+.rb-src-msads { background: #00a4ef; color: #06223a; }
+.rb-src-ga4 { background: #e37400; }
+.rb-src-search_console { background: #188038; }
+.rb-src-linkedin_ads { background: #0a66c2; }
+.rb-src-facebook_organic { background: #1877f2; }
+.rb-src-instagram { background: #c13584; }
+.rb-src-youtube { background: #cc0000; }
+.rb-src-crm,
+.rb-src-hubspot { background: #8661d1; }
+/* Round 185: Shopify's mark, dark enough for white text. */
+.rb-src-shopify { background: #3f6b25; }
+
+/* QA-151A-7: with no client chosen, Filters opens on its own at the top
+   right. The builder's actions then sit on the left, under the line that
+   says to choose a client, so the open sheet never covers Customize. */
+.rb-top.rb-top-noclient {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+/* On a narrow screen Add section stays at the end of the row in sight. */
+:is(#report-builder, .rb-hosted) .rb-tabs.editing .rb-add-section {
+  position: sticky;
+  right: 0;
+  background: var(--rb-surface);
+  box-shadow: -10px 0 10px var(--rb-surface);
+}
+
+/* Round 191: the globe card. Round 204 (Jefe, Oct 9): a bigger, colored
+   planet with land, spin by drag, a pop up on hover, and a country breakdown. */
+.rb-globe {
+  --g-sea1: #1d4f8f;
+  --g-sea2: #0b1d3d;
+  --g-land: #2f8f7a;
+  --g-land-line: #5fd1b5;
+  --g-grid: rgba(150, 200, 255, 0.16);
+  --g-air: rgba(80, 160, 255, 0.18);
+  display: flex;
+  gap: 22px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+:is(#report-builder, .rb-hosted) .rb-globe {
+  --g-sea1: #6fb4f5;
+  --g-sea2: #2557a8;
+  --g-land: #3fae8c;
+  --g-land-line: #d4f7ea;
+  --g-grid: rgba(255, 255, 255, 0.22);
+  --g-air: rgba(63, 131, 232, 0.16);
+}
+[data-theme='dark'] :is(#report-builder, .rb-hosted) .rb-globe {
+  --g-sea1: #1d4f8f;
+  --g-sea2: #0b1d3d;
+  --g-land: #2f8f7a;
+  --g-land-line: #5fd1b5;
+  --g-grid: rgba(150, 200, 255, 0.16);
+  --g-air: rgba(80, 160, 255, 0.2);
+}
+.rb-globe figure {
+  margin: 0;
+  display: grid;
+  gap: 8px;
+  justify-items: center;
+  flex: 1 1 380px;
+  max-width: 480px;
+  min-width: 0;
+}
+.rb-globe-stage {
+  position: relative;
+  width: 100%;
+}
+.rb-globe svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  cursor: grab;
+  touch-action: none;
+  border-radius: 50%;
+  outline-offset: 4px;
+}
+.rb-globe svg:focus {
+  outline: none;
+}
+.rb-globe svg:focus-visible {
+  outline: 2px solid var(--rb-accent);
+}
+.rb-globe svg.is-dragging {
+  cursor: grabbing;
+}
+.rb-globe .rb-globe-sea1 {
+  stop-color: var(--g-sea1);
+}
+.rb-globe .rb-globe-sea2 {
+  stop-color: var(--g-sea2);
+}
+.rb-globe .rb-globe-air {
+  fill: none;
+  stroke: var(--g-air);
+  stroke-width: 10;
+}
+.rb-globe .rb-globe-sea {
+  stroke: rgba(140, 200, 255, 0.45);
+  stroke-width: 1.2;
+}
+.rb-globe .rb-globe-grid {
+  fill: none;
+  stroke: var(--g-grid);
+  stroke-width: 0.7;
+}
+.rb-globe .rb-globe-land {
+  fill: var(--g-land);
+  fill-opacity: 0.78;
+  stroke: var(--g-land-line);
+  stroke-opacity: 0.55;
+  stroke-width: 0.6;
+  stroke-linejoin: round;
+}
+.rb-globe-dot {
+  cursor: pointer;
+}
+.rb-globe-dot circle {
+  fill-opacity: 0.82;
+  stroke-width: 1.5;
+  stroke-opacity: 1;
+  transition: fill-opacity 0.12s;
+}
+.rb-globe-dot:hover circle {
+  fill-opacity: 1;
+}
+.rb-globe-dot .rb-globe-halo {
+  fill: none;
+  stroke-width: 2.5;
+  stroke-dasharray: 4 3;
+  fill-opacity: 0;
+}
+.rb-globe-tip {
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  display: grid;
+  gap: 1px;
+  padding: 7px 10px;
+  border-radius: 9px;
+  background: #0d1526;
+  color: #f4f7fb;
+  font-size: 12px;
+  line-height: 1.35;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(140, 190, 255, 0.35);
+  white-space: nowrap;
+  z-index: 2;
+}
+.rb-globe-tip[hidden] {
+  display: none;
+}
+.rb-globe-tip b {
+  font-size: 13px;
+}
+.rb-globe-tip small {
+  color: #9fb4cf;
+}
+.rb-globe figcaption {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  font-size: 12px;
+  color: var(--rb-muted);
+}
+.rb-globe-side {
+  flex: 1 1 300px;
+  min-width: 0;
+  display: grid;
+  gap: 14px;
+}
+.rb-globe-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 4px;
+  font-size: 13px;
+}
+:is(#report-builder, .rb-hosted) .rb-globe-list button {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 22px minmax(70px, 1fr) minmax(40px, 1.2fr) auto 40px;
+  gap: 10px;
+  align-items: center;
+  text-align: left;
+  padding: 6px 8px;
+  border-radius: 9px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+}
+:is(#report-builder, .rb-hosted) .rb-globe-list button:hover,
+:is(#report-builder, .rb-hosted) .rb-globe-list li.is-on button {
+  background: color-mix(in srgb, var(--rb-accent) 12%, transparent);
+  border-color: color-mix(in srgb, var(--rb-accent) 35%, transparent);
+}
+.rb-globe-rank {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-style: normal;
+  font-size: 11px;
+  font-weight: 700;
+  color: #0b1020;
+}
+.rb-globe-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.rb-globe-bar,
+.rb-globe-share {
+  display: block;
+  height: 8px;
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--rb-ink) 8%, transparent);
+  overflow: hidden;
+}
+.rb-globe-bar s,
+.rb-globe-share s {
+  display: block;
+  height: 100%;
+  border-radius: 4px;
+}
+.rb-globe-list b {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.rb-globe-list small {
+  text-align: right;
+  color: var(--rb-muted);
+  font-variant-numeric: tabular-nums;
+}
+.rb-globe-detail {
+  border: 1px solid var(--rb-line);
+  border-radius: 12px;
+  padding: 12px 14px;
+  background: color-mix(in srgb, var(--rb-accent) 5%, transparent);
+  font-size: 13px;
+  display: grid;
+  gap: 10px;
+}
+.rb-globe-detail p {
+  margin: 0;
+}
+.rb-globe-hint {
+  color: var(--rb-muted);
+}
+.rb-globe-detail header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.rb-globe-detail header i {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+.rb-globe-detail h4 {
+  margin: 0;
+  font-size: 15px;
+}
+.rb-globe-detail header small {
+  color: var(--rb-muted);
+  margin-right: auto;
+}
+:is(#report-builder, .rb-hosted) .rb-globe-detail header button {
+  border: 0;
+  background: transparent;
+  color: var(--rb-muted);
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 2px 6px;
+}
+.rb-globe-kpis {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.rb-globe-kpis p {
+  display: grid;
+}
+.rb-globe-kpis b {
+  font-size: 20px;
+  font-variant-numeric: tabular-nums;
+}
+.rb-globe-kpis small {
+  color: var(--rb-muted);
+}
+.rb-globe-tabs {
+  display: flex;
+  gap: 6px;
+}
+:is(#report-builder, .rb-hosted) .rb-globe-tabs button {
+  border: 1px solid var(--rb-line2);
+  background: transparent;
+  color: inherit;
+  border-radius: 999px;
+  padding: 3px 11px;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+:is(#report-builder, .rb-hosted) .rb-globe-tabs button[aria-pressed='true'] {
+  background: var(--rb-accent);
+  border-color: var(--rb-accent);
+  color: #fff;
+}
+.rb-globe-split {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+.rb-globe-split th {
+  text-align: right;
+  color: var(--rb-muted);
+  font-weight: 600;
+  padding: 3px 4px;
+}
+.rb-globe-split th:first-child,
+.rb-globe-split td:first-child {
+  text-align: left;
+}
+.rb-globe-split td {
+  text-align: right;
+  padding: 4px;
+  font-variant-numeric: tabular-nums;
+  border-top: 1px solid var(--rb-line);
+}
+.rb-globe-split td:first-child .rb-globe-bar {
+  height: 4px;
+  margin-bottom: 3px;
+  width: 100%;
+}
+:is(#report-builder, .rb-hosted) .rb-globe-actions button {
+  font-size: 12px;
+}
+:is(#report-builder, .rb-hosted) .rb-globe-detail header button:hover {
+  border: 0;
+  background: transparent;
+  color: var(--rb-ink);
+}
+@media print {
+  .rb-globe-how,
+  .rb-globe figcaption button,
+  .rb-globe-tip {
+    display: none;
+  }
+}
+.rb-globe-find {
+  display: flex;
+  gap: 6px;
+  width: 100%;
+  max-width: 420px;
+}
+:is(#report-builder, .rb-hosted) .rb-globe-find input {
+  flex: 1;
+  min-width: 0;
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--rb-line2);
+  background: var(--rb-surface);
+  color: var(--rb-ink);
+  font: inherit;
+  font-size: 13px;
+}
+:is(#report-builder, .rb-hosted) .rb-globe-find input:focus-visible {
+  outline: 2px solid var(--rb-accent);
+  outline-offset: 1px;
+}
+:is(#report-builder, .rb-hosted) .rb-globe-find button {
+  border-radius: 999px;
+  padding: 6px 14px;
+  background: var(--rb-accent);
+  border-color: var(--rb-accent);
+  color: #fff;
+  font-size: 13px;
+}
+:is(#report-builder, .rb-hosted) .rb-globe-find button:hover {
+  background: var(--rb-accent);
+  border-color: var(--rb-accent);
+  color: #fff;
+  filter: brightness(1.08);
+}
+.rb-globe-found {
+  margin: 0;
+  min-height: 18px;
+  font-size: 12px;
+  color: var(--rb-muted);
+  text-align: center;
+}
+.rb-globe-found:empty {
+  min-height: 0;
+}
+.rb-globe-sub {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+:is(#report-builder, .rb-hosted) .rb-globe-sub button,
+:is(#report-builder, .rb-hosted) .rb-globe-split td button {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  color: var(--rb-accent);
+  font: inherit;
+  cursor: pointer;
+  text-align: left;
+}
+:is(#report-builder, .rb-hosted) .rb-globe-split td button:hover,
+:is(#report-builder, .rb-hosted) .rb-globe-sub button:hover {
+  text-decoration: underline;
+  background: transparent;
+}
+.rb-globe-split tr.is-on td {
+  background: color-mix(in srgb, var(--rb-accent) 16%, transparent);
+  font-weight: 700;
+}
+@media print {
+  .rb-globe-find,
+  .rb-globe-found {
+    display: none;
+  }
+}
+.rb-globe > .rb-note {
+  flex-basis: 100%;
+}
+@media (max-width: 600px) {
+  .rb-globe figure {
+    flex-basis: 100%;
+    max-width: none;
+  }
+  :is(#report-builder, .rb-hosted) .rb-globe-list button {
+    grid-template-columns: 22px minmax(60px, 1fr) minmax(30px, 0.8fr) auto 36px;
+    gap: 7px;
+  }
+}

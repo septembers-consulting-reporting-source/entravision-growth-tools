@@ -1,0 +1,61 @@
+/* 2026-09-14 (Jefe): these referenced design tokens that are defined
+   nowhere in the product, so the hardcoded fallback always won and the
+   colour could never follow the theme. Some fallbacks were light and some
+   were dark, so each was wrong in one mode and right in the other by
+   accident. Mapped to the real tokens in base.css. */
+/* September, the shared asset picker (round 40). One look for Demand Gen
+   and Performance Max, because it is one stylesheet. */
+.ap-slot { border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; margin: 10px 0; display: grid; gap: 10px; }
+.ap-slot-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.ap-slot-label { font-weight: 600; font-size: 13px; }
+.ap-muted { color: var(--muted, #9a9aa5); font-size: 12px; }
+.ap-none { font-style: italic; }
+.ap-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.ap-chip { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--border); border-radius: 8px; padding: 4px 6px 4px 4px; max-width: 260px; }
+.ap-chip-body { display: grid; min-width: 0; }
+.ap-chip-name { font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 150px; }
+.ap-chip-dim { font-size: 11px; color: var(--muted, #9a9aa5); }
+.ap-chip-x { border: 0; background: none; color: inherit; cursor: pointer; font-size: 16px; line-height: 1; padding: 0 2px; }
+.ap-add { justify-self: start; border: 1px dashed var(--border); background: transparent; color: var(--accent, #7c5cff); border-radius: 8px; padding: 8px 14px; font: inherit; font-size: 13px; cursor: pointer; }
+.ap-add[disabled] { opacity: .5; cursor: not-allowed; color: var(--muted, #9a9aa5); }
+
+.ap-thumb { width: 40px; height: 40px; border-radius: 6px; object-fit: cover; flex: none; background: var(--surface); display: inline-flex; align-items: center; justify-content: center; }
+.ap-thumb-ph, .ap-thumb-video { color: var(--muted, #9a9aa5); font-size: 16px; }
+.ap-thumb-video { background: #111; color: #fff; }
+.ap-play { font-size: 14px; }
+
+/* The popup sits above the Create campaign dialog, covering the builder. */
+.ap-overlay { position: fixed; inset: 0; z-index: 40; background: rgba(10, 10, 14, 0.55); display: flex; align-items: center; justify-content: center; padding: 24px; }
+.ap-panel { background: var(--surface, #fff); color: inherit; border-radius: 14px; width: min(760px, 100%); max-height: min(80vh, 720px); display: flex; flex-direction: column; box-shadow: 0 24px 60px rgba(0,0,0,.4); overflow: hidden; }
+.ap-panel-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: 16px 18px; border-bottom: 1px solid var(--border); }
+.ap-panel-title strong { font-size: 15px; display: inline-block; margin-right: 8px; }
+.ap-panel-hint { margin-top: 4px; }
+.ap-close { border: 0; background: none; color: inherit; font-size: 22px; line-height: 1; cursor: pointer; }
+.ap-search { padding: 12px 18px; border-bottom: 1px solid var(--border); }
+.ap-search input { width: 100%; padding: 9px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: inherit; font: inherit; }
+.ap-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; padding: 16px 18px; overflow-y: auto; }
+.ap-card { position: relative; text-align: left; border: 1px solid var(--border); border-radius: 10px; padding: 10px; background: transparent; color: inherit; font: inherit; cursor: pointer; display: grid; gap: 4px; }
+.ap-card:hover { border-color: var(--accent, #7c5cff); }
+.ap-card.is-on { border-color: var(--accent, #7c5cff); box-shadow: inset 0 0 0 1px var(--accent, #7c5cff); }
+.ap-card.is-blocked { opacity: .5; cursor: not-allowed; }
+.ap-card-thumb { position: relative; aspect-ratio: 1.6; border-radius: 6px; overflow: hidden; background: var(--surface); display: flex; align-items: center; justify-content: center; }
+.ap-card-thumb .ap-thumb { width: 100%; height: 100%; border-radius: 0; }
+.ap-card-check { position: absolute; top: 6px; right: 6px; width: 22px; height: 22px; border-radius: 50%; background: var(--accent, #7c5cff); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 13px; }
+.ap-card-name { font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ap-card-dim { font-size: 11px; color: var(--muted, #9a9aa5); }
+.ap-card-why { font-size: 11px; color: var(--warn, #e0b76f); }
+.ap-empty, .ap-more { grid-column: 1 / -1; color: var(--muted, #9a9aa5); font-size: 13px; }
+.ap-panel-foot { padding: 12px 18px; border-top: 1px solid var(--border); display: flex; justify-content: flex-end; }
+.ap-done { border: 1px solid var(--accent, #7c5cff); background: var(--accent, #7c5cff); color: #fff; border-radius: 8px; padding: 9px 20px; font: inherit; font-size: 13px; cursor: pointer; }
+@media (max-width: 560px) { .ap-grid { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); } .ap-overlay { padding: 0; } .ap-panel { max-height: 100vh; border-radius: 0; width: 100%; } }
+
+/* Round 64: upload from inside the picker. Sits under the search box, above
+   the grid, so the two ways of getting an asset into a slot read as one
+   choice rather than two separate features. */
+.ap-upload { padding: 12px 18px; border-bottom: 1px solid var(--border); display: grid; gap: 6px; }
+.ap-upload-btn { position: relative; display: inline-flex; align-items: center; gap: 8px; justify-self: start; border: 1px dashed var(--border); border-radius: 8px; padding: 8px 14px; font-size: 13px; cursor: pointer; }
+.ap-upload-btn:hover { border-color: var(--accent, #7c5cff); }
+.ap-upload-btn.is-busy { opacity: .6; cursor: progress; }
+.ap-upload-btn input[type="file"] { position: absolute; width: 1px; height: 1px; opacity: 0; overflow: hidden; }
+.ap-upload-msg { margin: 0; font-size: 12px; color: var(--muted, #9a9aa5); }
+.ap-upload-msg.is-bad { color: var(--neg); }

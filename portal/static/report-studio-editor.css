@@ -1,0 +1,158 @@
+/* Round 157 (docket 6b, slice 1): the Report Studio editor. The page list on
+   the left, the page on a canvas in the middle, the settings on the right; on
+   a phone the two sides open as shared panels from the toolbar. The page
+   itself is a slide and draws the same in light and dark. */
+.rs-editor-page { max-width:none; }
+.rse { display:grid; gap:10px; min-width:0; }
+.rse-top { display:flex; flex-wrap:wrap; align-items:center; gap:10px; }
+.rse-back { display:inline-flex; align-items:center; justify-content:center; width:40px; height:40px; border-radius:10px;
+  border:1px solid var(--border2); color:var(--text); background:var(--surface); }
+.rse-title { flex:1 1 220px; min-width:0; }
+.rse-title input { width:100%; box-sizing:border-box; min-height:40px; padding:6px 10px; font:inherit; font-size:1.2rem;
+  font-weight:700; color:var(--text); background:transparent; border:1px solid transparent; border-radius:10px; }
+.rse-title input:hover, .rse-title input:focus { border-color:var(--border2); background:var(--surface); }
+.rse-data { display:inline-flex; border:1px solid var(--border2); border-radius:10px; overflow:hidden; }
+.rse-seg { min-height:38px; padding:6px 12px; border:0; background:var(--surface); color:var(--text); font:inherit; font-size:.88rem; cursor:pointer; }
+.rse-seg[aria-pressed="true"] { background:var(--accent); color:#fff; }
+.rse-status { font-size:.86rem; color:var(--muted); min-width:64px; }
+.rse-status[data-state="unsaved"], .rse-status[data-state="unconfirmed"] { color:#B45309; }
+/* Round 934: the dark theme reads both states in a lighter amber (#B45309 read 3.5:1 on the dark toolbar). */
+[data-theme=dark] .rse-status[data-state="unsaved"], [data-theme=dark] .rse-status[data-state="unconfirmed"] { color:#F5A524; }
+.rse-datanote { margin:0; }
+.rse-tools { display:flex; flex-wrap:wrap; align-items:center; gap:6px; padding:6px; border:1px solid var(--border2);
+  border-radius:12px; background:var(--surface); }
+.rse-tools .btn { min-height:36px; padding:6px 10px; }
+.rse-tools [aria-disabled="true"] { opacity:.55; }
+.rse-sep { width:1px; height:24px; background:var(--border2); margin:0 2px; }
+.rse-pageof { font-size:.86rem; color:var(--muted); white-space:nowrap; }
+.rse-phone { display:none; }
+.rse-pop { position:relative; }
+.rse-pop > summary { list-style:none; cursor:pointer; }
+.rse-pop > summary::-webkit-details-marker { display:none; }
+.rse-pop-body { position:absolute; top:calc(100% + 6px); left:0; z-index:40; display:grid; gap:8px; width:260px;
+  max-width:calc(100vw - 32px); padding:12px; background:var(--surface); color:var(--text); border:1px solid var(--border2);
+  border-radius:12px; box-shadow:0 8px 24px rgba(0,0,0,.16); }
+.rse-pop-body label { display:grid; gap:4px; font-size:.85rem; }
+.rse-pop-body input:not([type=checkbox]):not([type=color]) { min-height:36px; padding:6px 8px; border:1px solid var(--border2);
+  border-radius:8px; background:var(--surface); color:var(--text); font:inherit; }
+.rse-pop-head { margin:0; font-weight:700; }
+.rse-pop-foot { display:flex; justify-content:flex-end; }
+.rse-pop-view .rse-pop-body { left:auto; right:0; }
+.rse-row { display:flex; flex-wrap:wrap; gap:6px; }
+/* Round 937: min-height makes each checkbox row a 24 px tap target (WCAG 2.5.8); the rows measured 20 px. */
+.rse-check { display:flex !important; align-items:center; gap:8px; grid-template-columns:none; min-height:24px; }
+.rse-err { margin:0; color:#B91C1C; font-size:.84rem; }
+.rse-body { display:grid; grid-template-columns:184px minmax(0, 1fr) 240px; gap:12px; align-items:start; min-width:0; }
+.rse-pages, .rse-side { display:grid; gap:10px; align-content:start; padding:10px; border:1px solid var(--border2);
+  border-radius:12px; background:var(--surface); min-width:0; }
+.rse-pages[hidden], .rse-side[hidden] { display:grid; }
+.rse-pages, .rse-side { position:sticky; top:12px; max-height:calc(100vh - 24px); overflow:auto; }
+.rse-panel-head { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+.rse-plist { list-style:none; margin:0; padding:0; display:grid; gap:6px; }
+.rse-pitem { display:flex; align-items:flex-start; gap:4px; border:1px solid var(--border2); border-radius:10px; padding:4px; }
+.rse-pitem.is-on { border-color:var(--accent); box-shadow:0 0 0 1px var(--accent) inset; }
+.rse-pgo { flex:1 1 auto; min-width:0; text-align:left; background:none; border:0; padding:4px; color:var(--text); font:inherit;
+  cursor:pointer; display:grid; gap:4px; }
+.rse-pgo b { font-size:.86rem; overflow-wrap:anywhere; }
+.rse-chips { display:flex; flex-wrap:wrap; gap:4px; }
+.rse-chip { font-size:.72rem; padding:1px 7px; border-radius:99px; background:var(--inset, #EEF2F7); color:var(--muted); }
+.rse-pmenu > summary { padding:4px 8px; min-height:32px; }
+.rse-pmenu .rse-pop-body { left:auto; right:0; width:230px; }
+.rse-pmenu form { display:grid; gap:6px; }
+.rse-confirm { display:grid; gap:6px; padding:8px; border-radius:8px; background:var(--inset, #FEF2F2); }
+/* Round 937 (QA): display:grid overrode hidden, so a page menu always showed "Delete the page" without Delete being pressed. */
+.rse-confirm[hidden] { display:none; }
+.rse-confirm p { margin:0; font-size:.85rem; }
+.rse-stage { min-width:0; overflow:auto; padding:1px; }
+.rse-fit { position:relative; overflow:hidden; border-radius:6px; box-shadow:0 1px 4px rgba(0,0,0,.14); }
+.rse-canvas { position:absolute; left:0; top:0; transform-origin:0 0; color:#17283B; font-family:Inter, system-ui, sans-serif;
+  outline:none; }
+.rse-canvas.show-grid { background-image:linear-gradient(rgba(37,99,235,.10) 1px, transparent 1px),
+  linear-gradient(90deg, rgba(37,99,235,.10) 1px, transparent 1px); background-size:40px 40px; }
+.rse-el { position:absolute; box-sizing:border-box; overflow:hidden; line-height:1.2; overflow-wrap:anywhere; white-space:pre-wrap;
+  cursor:move; touch-action:none; user-select:none; }
+.rse-canvas.show-outlines .rse-el { box-shadow:0 0 0 1px rgba(93,110,130,.45); }
+.rse-el:focus { outline:none; }
+.rse-el.is-sel { box-shadow:0 0 0 3px #2563EB !important; overflow:visible; }
+.rse-handle { position:absolute; right:-9px; bottom:-9px; width:18px; height:18px; background:#fff; border:3px solid #2563EB;
+  border-radius:4px; cursor:nwse-resize; }
+.rse-empty { color:#9CA3AF; font-style:italic; }
+.rse-image img { width:100%; height:100%; display:block; pointer-events:none; }
+.rse-img-empty { display:flex; align-items:center; justify-content:center; width:100%; height:100%; border:1px dashed #C5CFDC;
+  color:#5D6E82; font-size:16px; }
+.rse-widget { display:flex; flex-direction:column; gap:8px; padding:14px; background:#F7F9FC; border:1px solid #D9E0EA;
+  border-radius:10px; white-space:normal; }
+.rse-w-head { display:flex; align-items:center; gap:8px; }
+.rse-w-src { display:inline-flex; align-items:center; justify-content:center; width:1.4em; height:1.4em; border-radius:50%;
+  background:#E2E8F0; color:#334155; font-size:.8em; font-weight:700; }
+.rse-w-title { color:#334155; font-weight:600; }
+.rse-w-kind { color:#5D6E82; font-size:.9em; }
+.rse-sample { position:absolute; top:10px; right:10px; font-size:11px; font-weight:700; color:#5D6E82; border:1px solid #C5CFDC;
+  border-radius:99px; padding:2px 8px; background:#fff; }
+.rse-side h3 { margin:6px 0 0; font-size:.9rem; }
+.rse-field { display:grid; gap:4px; }
+.rse-side label { display:grid; gap:4px; font-size:.85rem; }
+.rse-side input:not([type=checkbox]):not([type=color]), .rse-side select, .rse-side textarea { min-height:36px; padding:6px 8px;
+  border:1px solid var(--border2); border-radius:8px; background:var(--surface); color:var(--text); font:inherit; width:100%; box-sizing:border-box; }
+.rse-side input[type=color] { width:48px; height:32px; padding:0; border:1px solid var(--border2); border-radius:6px; }
+.rse-lbl { font-size:.85rem; }
+.rse-swatches { display:flex; flex-wrap:wrap; gap:6px; }
+.rse-swatch { width:24px; height:24px; border-radius:6px; border:1px solid rgba(0,0,0,.2); cursor:pointer; padding:0; }
+.rse-swatch[aria-pressed="false"] { opacity:.35; }
+.rse-swatch[aria-pressed="true"] { box-shadow:0 0 0 2px var(--surface), 0 0 0 4px var(--accent); }
+.rse-pos { margin:0; font-size:.8rem; color:var(--muted); }
+@media (max-width:1100px) {
+  .rse-body { grid-template-columns:184px minmax(0, 1fr); }
+  .rse-side { grid-column:1 / -1; position:static; max-height:none; }
+}
+/* A phone: the page list and the settings open as panels from the toolbar. */
+@media (max-width:900px) {
+  .rse-phone { display:inline-flex; }
+  .rse-body { grid-template-columns:minmax(0, 1fr); }
+  .rse-pages, .rse-side { position:fixed; z-index:60; top:0; bottom:0; width:min(320px, 88vw); overflow:auto; max-height:none;
+    border-radius:0; box-shadow:0 0 32px rgba(0,0,0,.25); }
+  .rse-pages { left:0; }
+  .rse-side { right:0; grid-column:auto; }
+  .rse-pages[hidden], .rse-side[hidden] { display:none; }
+  .rse-title input { font-size:1.05rem; }
+  .rse-status { min-width:0; }
+  /* Round 937: on a phone or tablet the toolbar wraps, so a panel hung from its button ran off the
+     screen (View opened 155 px past the left edge, Report filter and Shape past the right). Each panel
+     opens as a sheet along the bottom of the screen instead. */
+  .rse details.rse-pop > .rse-pop-body {
+    position:fixed; z-index:65; top:auto; bottom:max(12px, env(safe-area-inset-bottom, 0px));
+    left:max(12px, env(safe-area-inset-left, 0px)); right:max(12px, env(safe-area-inset-right, 0px));
+    width:auto; max-width:none; max-height:70vh; overflow:auto; }
+}
+/* Round 159: Add widget (a shared panel with three tabs), the report's dates
+   and filter, and widgets drawn by the dashboards' engine. */
+.rse-datatools { flex-wrap:wrap; gap:8px 12px; align-items:center; }
+.rse-pop-filter .rse-pop-body { width:min(320px, calc(100vw - 32px)); }
+.rse-pop-filter select { min-height:36px; border:1px solid var(--border2); border-radius:8px; background:var(--surface); color:var(--text); font:inherit; }
+.rse-rules { margin:0; padding-left:18px; display:grid; gap:6px; font-size:.85rem; }
+.rse-rule-new { display:grid; gap:8px; }
+.rse-addw { position:fixed; z-index:70; top:0; right:0; bottom:0; width:min(440px, 100vw); overflow:auto; display:grid;
+  align-content:start; gap:12px; padding:14px; background:var(--surface); color:var(--text); border-left:1px solid var(--border2);
+  box-shadow:-12px 0 32px rgba(0,0,0,.18); box-sizing:border-box; }
+.rse-addw[hidden] { display:none; }
+.rse-tabs { display:flex; gap:4px; border-bottom:1px solid var(--border2); }
+.rse-tabs [role=tab] { border:0; background:none; color:var(--muted); font:inherit; padding:8px 10px; cursor:pointer;
+  border-bottom:2px solid transparent; }
+.rse-tabs [role=tab][aria-selected="true"] { color:var(--text); border-bottom-color:var(--accent); font-weight:600; }
+.rse-kinds { display:grid; grid-template-columns:repeat(auto-fill, minmax(120px, 1fr)); gap:8px; }
+.rse-kind { display:grid; gap:2px; text-align:left; min-height:52px; padding:8px 10px; border:1px solid var(--border2);
+  border-radius:10px; background:var(--surface); color:var(--text); font:inherit; cursor:pointer; }
+.rse-kind:hover, .rse-libcard:hover { border-color:var(--accent); }
+.rse-kind small, .rse-libcard small { color:var(--muted); font-size:.75rem; }
+.rse-libtools { display:grid; grid-template-columns:repeat(auto-fit, minmax(120px, 1fr)); gap:8px; }
+.rse-libtools label { display:grid; gap:4px; font-size:.85rem; }
+.rse-libtools input, .rse-libtools select { min-height:36px; padding:4px 8px; border:1px solid var(--border2); border-radius:8px;
+  background:var(--surface); color:var(--text); font:inherit; min-width:0; }
+.rse-lib { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fill, minmax(170px, 1fr)); gap:8px; }
+.rse-libcard { display:grid; gap:4px; width:100%; text-align:left; padding:8px; border:1px solid var(--border2); border-radius:10px;
+  background:var(--surface); color:var(--text); font:inherit; cursor:pointer; }
+.rse-libpic svg { width:100%; height:auto; display:block; }
+.rse-w-body { flex:1; min-height:0; overflow:auto; font-size:13px; }
+.rse-w-body .rb-value { font-size:2em; font-weight:700; }
+.rse-w-wait, .rse-w-note { color:#5D6E82; }
+.rse-wed:empty { display:none; }

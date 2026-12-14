@@ -1,0 +1,148 @@
+﻿category_id,xref_id,name,path,depth,is_leaf,selectable_by_merchant,assignable,positive_keywords,negative_keywords,rsa_headlines,rsa_descriptions
+2161337,9,Arts & Entertainment,Arts & Entertainment,1,false,false,true,0,0,0,0
+2161448,1124,Attractions,Arts & Entertainment > Attractions,2,false,false,true,0,0,0,0
+2161449,1125,Amusement Parks,Arts & Entertainment > Attractions > Amusement Parks,3,true,true,true,14,120,11,4
+2161450,2271,Aquariums,Arts & Entertainment > Attractions > Aquariums,3,true,true,true,10,126,11,4
+2161451,1126,Art Galleries,Arts & Entertainment > Attractions > Art Galleries,3,true,true,true,15,109,12,4
+2161452,1127,Botanical Gardens,Arts & Entertainment > Attractions > Botanical Gardens,3,true,true,true,13,124,10,4
+2161453,1128,Family Attractions,Arts & Entertainment > Attractions > Family Attractions,3,true,true,true,11,131,8,4
+2161454,1129,Free Attractions,Arts & Entertainment > Attractions > Free Attractions,3,true,true,true,11,125,11,4
+2161455,1130,Go Kart Parks,Arts & Entertainment > Attractions > Go Kart Parks,3,true,true,true,11,121,12,4
+2161456,1131,Monuments & Historical Landmarks,Arts & Entertainment > Attractions > Monuments & Historical Landmarks,3,true,true,true,12,117,10,4
+2161458,2272,National Parks,Arts & Entertainment > Attractions > National Parks,3,true,true,true,10,120,8,4
+2161459,1133,Sightseeing Attractions,Arts & Entertainment > Attractions > Sightseeing Attractions,3,true,true,true,15,114,12,4
+2161460,1134,Water Parks,Arts & Entertainment > Attractions > Water Parks,3,true,true,true,10,117,11,4
+2161461,1135,Zoos,Arts & Entertainment > Attractions > Zoos,3,true,true,true,14,121,11,4
+2162280,257,Arcades,Arts & Entertainment > Attractions > Arcades,3,true,true,true,18,113,12,4
+2284641,2617,Attractions - General,Arts & Entertainment > Attractions > Attractions - General,3,true,true,true,16,126,7,4
+6491931,6491931,Hollywood Tours,Arts & Entertainment > Attractions > Hollywood Tours,3,true,true,true,17,119,12,4
+2161756,77,Newspapers & Magazines,Arts & Entertainment > Newspapers & Magazines,2,false,false,true,0,0,0,0
+2161757,1169,Daily Newspapers,Arts & Entertainment > Newspapers & Magazines > Daily Newspapers,3,true,true,true,11,97,10,4
+2161758,1170,Local Newspapers,Arts & Entertainment > Newspapers & Magazines > Local Newspapers,3,true,true,true,12,96,9,4
+2161759,1171,Weekly Newspapers,Arts & Entertainment > Newspapers & Magazines > Weekly Newspapers,3,true,true,true,12,95,11,4
+2284677,2653,Newspapers & Magazines - General,Arts & Entertainment > Newspapers & Magazines > Newspapers & Magazines - General,3,true,true,true,11,97,9,4
+2909265,2909265,Local Entertainment Listings,Arts & Entertainment > Newspapers & Magazines > Local Entertainment Listings,3,true,true,true,15,107,10,4
+2909266,2909266,Local High School Sports,Arts & Entertainment > Newspapers & Magazines > Local High School Sports,3,true,true,true,24,104,11,4
+2909273,2909273,Local Sports Listings,Arts & Entertainment > Newspapers & Magazines > Local Sports Listings,3,true,true,true,17,108,9,4
+2909283,2909283,Local Politics Listings,Arts & Entertainment > Newspapers & Magazines > Local Politics Listings,3,true,true,true,12,111,11,4
+2909284,2909284,Local News Listings,Arts & Entertainment > Newspapers & Magazines > Local News Listings,3,true,true,true,11,108,9,4
+2161762,1173,Music Radio Stations,Arts & Entertainment > Music Radio Stations,2,true,true,true,10,104,11,4
+2162278,256,Entertainment,Arts & Entertainment > Entertainment,2,false,false,true,0,0,0,0
+2162279,263,Adult Entertainment,Arts & Entertainment > Entertainment > Adult Entertainment,3,true,true,true,11,114,10,4
+2162972,2256,Children's Entertainment,Arts & Entertainment > Entertainment > Children's Entertainment,3,true,true,true,15,131,9,4
+2162973,541,DJs,Arts & Entertainment > Entertainment > DJs,3,true,true,true,18,115,11,4
+2162974,1867,Emcees,Arts & Entertainment > Entertainment > Emcees,3,true,true,true,11,105,12,4
+2162979,1868,Music Bands,Arts & Entertainment > Entertainment > Music Bands,3,true,true,true,13,102,10,4
+2162986,542,Party Entertainers,Arts & Entertainment > Entertainment > Party Entertainers,3,true,true,true,14,112,10,4
+2284820,2796,Musical Entertainers,Arts & Entertainment > Entertainment > Musical Entertainers,3,true,true,true,11,101,12,4
+3332676,3332676,Bachelor Parties,Arts & Entertainment > Entertainment > Bachelor Parties,3,true,true,true,30,108,9,4
+10870020,,Face Painters,Arts & Entertainment > Entertainment > Face Painters,3,true,true,true,19,118,12,4
+10908012,,Balloon Artists,Arts & Entertainment > Entertainment > Balloon Artists,3,true,true,true,0,0,0,0
+2162291,1470,Theaters,Arts & Entertainment > Theaters,2,false,false,true,0,0,0,0
+2162292,2245,Children's Theater,Arts & Entertainment > Theaters > Children's Theater,3,true,true,true,12,111,12,4
+2162293,1472,Dinner Theaters,Arts & Entertainment > Theaters > Dinner Theaters,3,true,true,true,21,110,12,4
+2162294,1473,Movie Theaters,Arts & Entertainment > Theaters > Movie Theaters,3,true,true,true,16,104,11,4
+2162295,1474,Musical Theater,Arts & Entertainment > Theaters > Musical Theater,3,true,true,true,16,111,12,4
+2162297,1476,Performance Theaters,Arts & Entertainment > Theaters > Performance Theaters,3,true,true,true,12,112,12,4
+2162298,1477,Silent Movie Theaters,Arts & Entertainment > Theaters > Silent Movie Theaters,3,true,true,true,11,106,11,4
+2284742,2718,Theaters - General,Arts & Entertainment > Theaters > Theaters - General,3,true,true,true,14,117,11,4
+9902529,,Drive-In Theaters,Arts & Entertainment > Theaters > Drive-In Theaters,3,true,true,true,0,0,0,0
+2162299,1478,Events,Arts & Entertainment > Events,2,false,false,true,0,0,0,0
+2162301,1480,Concerts,Arts & Entertainment > Events > Concerts,3,true,true,true,12,114,5,4
+2162303,1481,Cultural Events,Arts & Entertainment > Events > Cultural Events,3,true,true,true,19,99,5,4
+2162304,1482,Festivals & Fairs,Arts & Entertainment > Events > Festivals & Fairs,3,true,true,true,19,107,5,4
+2162305,1483,Free Events,Arts & Entertainment > Events > Free Events,3,true,true,true,15,101,7,4
+2162306,1484,Music Events,Arts & Entertainment > Events > Music Events,3,true,true,true,13,110,7,4
+2162307,1485,Performing Arts Events,Arts & Entertainment > Events > Performing Arts Events,3,true,true,true,12,113,6,4
+2163001,2538,Wedding Expo,Arts & Entertainment > Events > Wedding Expo,3,true,true,true,22,98,7,4
+2284743,2719,Events - General,Arts & Entertainment > Events > Events - General,3,true,true,true,29,122,6,4
+2162393,293,Wineries,Arts & Entertainment > Wineries,2,false,false,true,0,0,0,0
+2284757,2733,Wineries - General,Arts & Entertainment > Wineries > Wineries - General,3,true,true,true,10,101,10,4
+8507509,8507509,Wine Tasting,Arts & Entertainment > Wineries > Wine Tasting,3,true,true,true,12,118,12,4
+8507510,8507510,Wine Tasting Events,Arts & Entertainment > Wineries > Wine Tasting Events,3,true,true,true,12,106,12,4
+2162929,514,Nightlife,Arts & Entertainment > Nightlife,2,false,false,true,0,0,0,0
+2162930,1852,18 & Over Bars,Arts & Entertainment > Nightlife > 18 & Over Bars,3,true,true,true,12,121,8,4
+2162931,515,After Hours Bars,Arts & Entertainment > Nightlife > After Hours Bars,3,true,true,true,11,119,11,4
+2162934,517,Billiards Bars,Arts & Entertainment > Nightlife > Billiards Bars,3,true,true,true,10,130,12,4
+2162935,518,Blues Bars,Arts & Entertainment > Nightlife > Blues Bars,3,true,true,true,19,134,11,4
+2162936,539,Breweries,Arts & Entertainment > Nightlife > Breweries,3,true,true,true,16,127,11,4
+2162937,519,College Bars,Arts & Entertainment > Nightlife > College Bars,3,true,true,true,10,124,9,4
+2162938,520,Comedy Clubs,Arts & Entertainment > Nightlife > Comedy Clubs,3,true,true,true,9,133,11,4
+2162939,521,Country Bars,Arts & Entertainment > Nightlife > Country Bars,3,true,true,true,12,141,11,4
+2162940,522,Dance Clubs,Arts & Entertainment > Nightlife > Dance Clubs,3,true,true,true,10,164,12,4
+2162941,1854,Disco Clubs,Arts & Entertainment > Nightlife > Disco Clubs,3,true,true,true,10,143,10,4
+2162942,523,Dive Bars,Arts & Entertainment > Nightlife > Dive Bars,3,true,true,true,14,137,8,4
+2162943,524,LGBTQ Bars,Arts & Entertainment > Nightlife > LGBTQ Bars,3,true,true,true,20,145,8,4
+2162944,525,Happy Hour Bars,Arts & Entertainment > Nightlife > Happy Hour Bars,3,true,true,true,17,155,9,4
+2162946,536,Hotel Bars,Arts & Entertainment > Nightlife > Hotel Bars,3,true,true,true,11,161,12,4
+2162947,537,Irish Pubs,Arts & Entertainment > Nightlife > Irish Pubs,3,true,true,true,13,164,12,4
+2162948,538,Jazz Clubs,Arts & Entertainment > Nightlife > Jazz Clubs,3,true,true,true,15,164,11,4
+2162949,526,Karaoke Bars,Arts & Entertainment > Nightlife > Karaoke Bars,3,true,true,true,16,164,13,4
+2162950,1856,Latin Clubs,Arts & Entertainment > Nightlife > Latin Clubs,3,true,true,true,10,159,11,4
+2162952,1857,Lounges,Arts & Entertainment > Nightlife > Lounges,3,true,true,true,15,172,12,4
+2162955,530,Outdoor Bars,Arts & Entertainment > Nightlife > Outdoor Bars,3,true,true,true,13,177,11,4
+2162958,1859,Salsa Clubs,Arts & Entertainment > Nightlife > Salsa Clubs,3,true,true,true,11,130,12,4
+2162961,533,Sports Bars,Arts & Entertainment > Nightlife > Sports Bars,3,true,true,true,14,126,10,4
+2162962,534,Taverns,Arts & Entertainment > Nightlife > Taverns,3,true,true,true,10,142,12,4
+2162963,1861,Tiki Bars,Arts & Entertainment > Nightlife > Tiki Bars,3,true,true,true,14,117,11,4
+2284818,2794,Nightlife - General,Arts & Entertainment > Nightlife > Nightlife - General,3,true,true,true,11,165,9,4
+10511483,,Live Music Bars,Arts & Entertainment > Nightlife > Live Music Bars,3,true,true,true,14,181,12,4
+10560986,,Wine Bars,Arts & Entertainment > Nightlife > Wine Bars,3,true,true,true,13,141,12,4
+10560987,,Beach Bars,Arts & Entertainment > Nightlife > Beach Bars,3,true,true,true,14,130,12,4
+10561038,,Nightclubs,Arts & Entertainment > Nightlife > Nightclubs,3,true,true,true,10,172,12,4
+2264384,2264384,Etiquette Training,Arts & Entertainment > Etiquette Training,2,false,false,true,0,0,0,0
+2264396,2264396,Etiquette Classes,Arts & Entertainment > Etiquette Training > Etiquette Classes,3,true,true,true,20,101,11,4
+2264423,2264423,Wedding Etiquette,Arts & Entertainment > Etiquette Training > Wedding Etiquette,3,true,true,true,10,102,8,4
+2887749,2887749,Art,Arts & Entertainment > Art,2,false,false,true,0,0,0,0
+2161344,16,Art Restoration,Arts & Entertainment > Art > Art Restoration,3,true,true,true,27,123,10,4
+2161345,17,Art Shops,Arts & Entertainment > Art > Art Shops,3,true,true,true,20,123,12,4
+2161346,18,Artwork & Posters,Arts & Entertainment > Art > Artwork & Posters,3,true,true,true,22,104,13,4
+2161775,1180,Arts Organizations,Arts & Entertainment > Art > Arts Organizations,3,true,true,true,14,97,11,4
+2163028,1888,Art Appraisers,Arts & Entertainment > Art > Art Appraisers,3,true,true,true,25,134,12,4
+3054396,3054396,Television Stations,Arts & Entertainment > Television Stations,2,false,false,true,0,0,0,0
+2161771,1178,Television Broadcasting Companies,Arts & Entertainment > Television Stations > Television Broadcasting Companies,3,true,true,true,14,104,11,4
+2161772,1179,Television Stations - General,Arts & Entertainment > Television Stations > Television Stations - General,3,true,true,true,17,103,10,4
+4215468,4215468,Magic Shows,Arts & Entertainment > Magic Shows,2,true,true,true,11,110,11,4
+4255355,4255355,"Arts & Entertainment, Custom Categories","Arts & Entertainment > Arts & Entertainment, Custom Categories",2,false,false,true,0,0,0,0
+4255683,4255683,"Arts & Entertainment, Merchant Brand Category 001","Arts & Entertainment > Arts & Entertainment, Custom Categories > Arts & Entertainment, Merchant Brand Category 001",3,true,true,true,0,0,0,0
+4255684,4255684,"Arts & Entertainment, Merchant Brand Category 002","Arts & Entertainment > Arts & Entertainment, Custom Categories > Arts & Entertainment, Merchant Brand Category 002",3,true,true,true,0,0,0,0
+4255685,4255685,"Arts & Entertainment, Merchant Brand Category 003","Arts & Entertainment > Arts & Entertainment, Custom Categories > Arts & Entertainment, Merchant Brand Category 003",3,true,true,true,0,0,0,0
+4255686,4255686,"Arts & Entertainment, Merchant Brand Category 004","Arts & Entertainment > Arts & Entertainment, Custom Categories > Arts & Entertainment, Merchant Brand Category 004",3,true,true,true,0,0,0,0
+4255687,4255687,"Arts & Entertainment, Merchant Brand Category 005","Arts & Entertainment > Arts & Entertainment, Custom Categories > Arts & Entertainment, Merchant Brand Category 005",3,true,true,true,0,0,0,0
+4255688,4255688,"Arts & Entertainment, Merchant Competitor Category 001","Arts & Entertainment > Arts & Entertainment, Custom Categories > Arts & Entertainment, Merchant Competitor Category 001",3,true,true,true,0,0,0,0
+4255689,4255689,"Arts & Entertainment, Merchant Competitor Category 002","Arts & Entertainment > Arts & Entertainment, Custom Categories > Arts & Entertainment, Merchant Competitor Category 002",3,true,true,true,0,0,0,0
+4255690,4255690,"Arts & Entertainment, Merchant Competitor Category 003","Arts & Entertainment > Arts & Entertainment, Custom Categories > Arts & Entertainment, Merchant Competitor Category 003",3,true,true,true,0,0,0,0
+4255691,4255691,"Arts & Entertainment, Merchant Competitor Category 004","Arts & Entertainment > Arts & Entertainment, Custom Categories > Arts & Entertainment, Merchant Competitor Category 004",3,true,true,true,0,0,0,0
+4255692,4255692,"Arts & Entertainment, Merchant Competitor Category 005","Arts & Entertainment > Arts & Entertainment, Custom Categories > Arts & Entertainment, Merchant Competitor Category 005",3,true,true,true,0,0,0,0
+4255693,4255693,"Arts & Entertainment, Merchant Specific Category 001","Arts & Entertainment > Arts & Entertainment, Custom Categories > Arts & Entertainment, Merchant Specific Category 001",3,true,true,true,0,0,0,0
+4255694,4255694,"Arts & Entertainment, Merchant Specific Category 002","Arts & Entertainment > Arts & Entertainment, Custom Categories > Arts & Entertainment, Merchant Specific Category 002",3,true,true,true,0,0,0,0
+4255695,4255695,"Arts & Entertainment, Merchant Specific Category 003","Arts & Entertainment > Arts & Entertainment, Custom Categories > Arts & Entertainment, Merchant Specific Category 003",3,true,true,true,0,0,0,0
+4255743,4255743,"Arts & Entertainment, Merchant Specific Category 004","Arts & Entertainment > Arts & Entertainment, Custom Categories > Arts & Entertainment, Merchant Specific Category 004",3,true,true,true,0,0,0,0
+4255744,4255744,"Arts & Entertainment, Merchant Specific Category 005","Arts & Entertainment > Arts & Entertainment, Custom Categories > Arts & Entertainment, Merchant Specific Category 005",3,true,true,true,0,0,0,0
+4493929,4493929,Ticket Sales,Arts & Entertainment > Ticket Sales,2,true,true,true,20,169,7,4
+4966934,4966934,Art & Crafts Classes,Arts & Entertainment > Art & Crafts Classes,2,false,false,true,0,0,0,0
+5004560,5004560,Paint & Sip Classes,Arts & Entertainment > Art & Crafts Classes > Paint & Sip Classes,3,true,true,true,21,121,12,4
+10908010,,Art Classes,Arts & Entertainment > Art & Crafts Classes > Art Classes,3,true,true,true,0,0,0,0
+6865793,6865793,Luau,Arts & Entertainment > Luau,2,false,false,true,0,0,0,0
+6831464,6831464,Authentic Luau,Arts & Entertainment > Luau > Authentic Luau,3,true,true,true,9,102,12,4
+6831466,6831466,Hawaiian Luau,Arts & Entertainment > Luau > Hawaiian Luau,3,true,true,true,10,99,11,3
+6831469,6831469,Honolulu Luau,Arts & Entertainment > Luau > Honolulu Luau,3,true,true,true,5,100,11,4
+6831470,6831470,Luau - General,Arts & Entertainment > Luau > Luau - General,3,true,true,true,9,103,11,4
+6831471,6831471,Oahu Luau,Arts & Entertainment > Luau > Oahu Luau,3,true,true,true,5,102,11,4
+6831472,6831472,Polynesian Luau,Arts & Entertainment > Luau > Polynesian Luau,3,true,true,true,5,101,12,4
+9735175,,Virtual Events,Arts & Entertainment > Virtual Events,2,false,false,true,0,0,0,0
+9873333,,Virtual Events,Arts & Entertainment > Virtual Events,2,true,true,true,11,124,13,4
+9930352,,Escape Rooms,Arts & Entertainment > Escape Rooms,2,false,false,true,0,0,0,0
+9930353,,Escape Rooms - General,Arts & Entertainment > Escape Rooms > Escape Rooms - General,3,true,true,true,19,115,12,4
+9930354,,Family-Friendly Escape Rooms,Arts & Entertainment > Escape Rooms > Family-Friendly Escape Rooms,3,true,true,true,13,116,13,4
+10652230,,Museums,Arts & Entertainment > Museums,2,false,false,true,0,0,0,0
+2161457,1132,Museums - General,Arts & Entertainment > Museums > Museums - General,3,true,true,true,6,119,12,4
+8749070,8749070,Art Museums,Arts & Entertainment > Museums > Art Museums,3,true,true,true,9,118,12,4
+8749071,8749071,Children's Museums,Arts & Entertainment > Museums > Children's Museums,3,true,true,true,13,96,12,4
+8749072,8749072,Civil Rights Museums,Arts & Entertainment > Museums > Civil Rights Museums,3,true,true,true,10,103,11,4
+8749073,8749073,History Museums,Arts & Entertainment > Museums > History Museums,3,true,true,true,11,114,12,4
+8749074,8749074,Natural History Museums,Arts & Entertainment > Museums > Natural History Museums,3,true,true,true,10,98,12,4
+8749075,8749075,Science Museums,Arts & Entertainment > Museums > Science Museums,3,true,true,true,11,113,12,4
+10882152,,Artistic Drawing Services,Arts & Entertainment > Artistic Drawing Services,2,false,false,true,0,0,0,0
+10870019,,Caricaturists,Arts & Entertainment > Artistic Drawing Services > Caricaturists,3,true,true,true,27,119,12,4
+10882153,,Artistic Drawing Services - General,Arts & Entertainment > Artistic Drawing Services > Artistic Drawing Services - General,3,true,true,true,19,171,12,4

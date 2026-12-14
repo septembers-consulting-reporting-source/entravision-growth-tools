@@ -1,0 +1,56 @@
+﻿category_id,xref_id,name,path,depth,is_leaf,selectable_by_merchant,assignable,positive_keywords,negative_keywords,rsa_headlines,rsa_descriptions
+2161773,83,Government & Community,Government & Community,1,false,false,true,0,0,0,0
+2161778,1183,Community Centers,Government & Community > Community Centers,2,true,true,true,8,99,12,4
+2161780,84,Crisis Management & Hotlines,Government & Community > Crisis Management & Hotlines,2,true,true,true,10,96,12,4
+2161781,86,Disabled Services,Government & Community > Disabled Services,2,true,true,true,14,105,12,4
+2161786,1189,Homeless Shelters & Services,Government & Community > Homeless Shelters & Services,2,true,true,true,12,100,12,4
+2161787,1190,Libraries,Government & Community > Libraries,2,false,false,true,0,0,0,0
+2161788,1191,Private Libraries,Government & Community > Libraries > Private Libraries,3,true,true,true,11,106,11,4
+2161789,1192,Public Libraries,Government & Community > Libraries > Public Libraries,3,true,true,true,21,105,10,4
+2284680,2656,Libraries - General,Government & Community > Libraries > Libraries - General,3,true,true,true,14,107,12,4
+2161792,88,Senior Citizen Services,Government & Community > Senior Citizen Services,2,true,true,true,19,110,7,4
+2162395,297,Government,Government & Community > Government,2,false,false,true,0,0,0,0
+2162396,298,City Halls,Government & Community > Government > City Halls,3,true,true,true,11,108,12,4
+2162400,1541,Education Departments,Government & Community > Government > Education Departments,3,true,true,true,20,110,12,4
+2162401,1542,Employment Development Departments,Government & Community > Government > Employment Development Departments,3,true,true,true,16,99,10,4
+2162403,1544,Government Correctional Facilities,Government & Community > Government > Government Correctional Facilities,3,true,true,true,20,106,12,4
+2162405,1546,Government Environment & Planning Offices,Government & Community > Government > Government Environment & Planning Offices,3,true,true,true,11,107,11,4
+2162407,1548,Government Transportation Agencies,Government & Community > Government > Government Transportation Agencies,3,true,true,true,10,117,11,4
+2162409,1550,Immigration Offices,Government & Community > Government > Immigration Offices,3,true,true,true,14,116,11,4
+2162411,1551,Military & National Security Offices,Government & Community > Government > Military & National Security Offices,3,true,true,true,16,112,12,4
+2162412,1552,Native American Affairs Departments,Government & Community > Government > Native American Affairs Departments,3,true,true,true,10,111,10,4
+2162413,1553,Personal & Public Safety Departments,Government & Community > Government > Personal & Public Safety Departments,3,true,true,true,10,114,10,4
+2162416,1556,Public Health Departments,Government & Community > Government > Public Health Departments,3,true,true,true,15,114,9,4
+2162418,1558,State Government Offices,Government & Community > Government > State Government Offices,3,true,true,true,9,113,11,4
+2162399,1540,Department of Motor Vehicles,Government & Community > Department of Motor Vehicles,2,true,true,true,17,105,12,4
+2162402,1543,Fire Departments,Government & Community > Fire Departments,2,true,true,true,29,118,10,4
+2162414,1554,Police Departments,Government & Community > Police Departments,2,true,true,true,13,122,11,4
+2162415,1555,Post Offices,Government & Community > Post Offices,2,true,true,true,11,109,10,4
+2162417,1557,Social Services,Government & Community > Social Services,2,true,true,true,11,112,11,4
+2163088,1913,Animal Shelters,Government & Community > Animal Shelters,2,true,true,true,14,107,11,4
+2956128,2956128,Food Banks,Government & Community > Food Banks,2,true,true,true,18,108,11,4
+3057853,3057853,Organizations,Government & Community > Organizations,2,false,false,true,0,0,0,0
+2161776,1181,Business & Labor Organizations,Government & Community > Organizations > Business & Labor Organizations,3,true,true,true,14,102,11,4
+2161777,1182,Chambers of Commerce,Government & Community > Organizations > Chambers of Commerce,3,true,true,true,10,104,11,4
+2161779,1184,Community Clubs & Organizations,Government & Community > Organizations > Community Clubs & Organizations,3,true,true,true,13,101,12,4
+2161784,1187,Fundraising Organizations,Government & Community > Organizations > Fundraising Organizations,3,true,true,true,14,108,10,4
+2161785,1188,Historical Societies,Government & Community > Organizations > Historical Societies,3,true,true,true,11,105,11,4
+2161790,1193,Political Organizations,Government & Community > Organizations > Political Organizations,3,true,true,true,5,97,11,4
+2161795,1196,Youth Organizations & Centers,Government & Community > Organizations > Youth Organizations & Centers,3,true,true,true,12,108,12,4
+3153778,3153778,Railroad Services,Government & Community > Railroad Services,2,true,true,true,5,102,10,4
+4255363,4255363,"Government & Community, Custom Categories","Government & Community > Government & Community, Custom Categories",2,false,false,true,0,0,0,0
+4255808,4255808,"Government & Community, Merchant Brand Category 001","Government & Community > Government & Community, Custom Categories > Government & Community, Merchant Brand Category 001",3,true,true,true,0,0,0,0
+4255809,4255809,"Government & Community, Merchant Brand Category 002","Government & Community > Government & Community, Custom Categories > Government & Community, Merchant Brand Category 002",3,true,true,true,0,0,0,0
+4255811,4255811,"Government & Community, Merchant Brand Category 003","Government & Community > Government & Community, Custom Categories > Government & Community, Merchant Brand Category 003",3,true,true,true,0,0,0,0
+4255812,4255812,"Government & Community, Merchant Brand Category 004","Government & Community > Government & Community, Custom Categories > Government & Community, Merchant Brand Category 004",3,true,true,true,0,0,0,0
+4255813,4255813,"Government & Community, Merchant Brand Category 005","Government & Community > Government & Community, Custom Categories > Government & Community, Merchant Brand Category 005",3,true,true,true,0,0,0,0
+4255814,4255814,"Government & Community, Merchant Competitor Category 001","Government & Community > Government & Community, Custom Categories > Government & Community, Merchant Competitor Category 001",3,true,true,true,0,0,0,0
+4255815,4255815,"Government & Community, Merchant Competitor Category 003","Government & Community > Government & Community, Custom Categories > Government & Community, Merchant Competitor Category 003",3,true,true,true,0,0,0,0
+4255816,4255816,"Government & Community, Merchant Competitor Category 002","Government & Community > Government & Community, Custom Categories > Government & Community, Merchant Competitor Category 002",3,true,true,true,0,0,0,0
+4255817,4255817,"Government & Community, Merchant Competitor Category 004","Government & Community > Government & Community, Custom Categories > Government & Community, Merchant Competitor Category 004",3,true,true,true,0,0,0,0
+4255818,4255818,"Government & Community, Merchant Specific Category 001","Government & Community > Government & Community, Custom Categories > Government & Community, Merchant Specific Category 001",3,true,true,true,0,0,0,0
+4255819,4255819,"Government & Community, Merchant Competitor Category 005","Government & Community > Government & Community, Custom Categories > Government & Community, Merchant Competitor Category 005",3,true,true,true,0,0,0,0
+4255820,4255820,"Government & Community, Merchant Specific Category 002","Government & Community > Government & Community, Custom Categories > Government & Community, Merchant Specific Category 002",3,true,true,true,0,0,0,0
+4255821,4255821,"Government & Community, Merchant Specific Category 003","Government & Community > Government & Community, Custom Categories > Government & Community, Merchant Specific Category 003",3,true,true,true,0,0,0,0
+4255823,4255823,"Government & Community, Merchant Specific Category 005","Government & Community > Government & Community, Custom Categories > Government & Community, Merchant Specific Category 005",3,true,true,true,0,0,0,0
+4255825,4255825,"Government & Community, Merchant Specific Category 0041","Government & Community > Government & Community, Custom Categories > Government & Community, Merchant Specific Category 0041",3,true,true,true,0,0,0,0

@@ -1,0 +1,804 @@
+/* Round 1061 (T148R round B): the dashboard editor's rules, loaded with
+   report-builder-edit.js on the first editor action. A dashboard view loads
+   only report-builder.css. Every rule here names a class only the editor
+   makes, so the view never needed it. */
+.rb-library,
+.rb-inspector {
+  background: var(--rb-surface);
+  padding: 20px 16px;
+  min-width: 0;
+  border-right: 1px solid var(--rb-line);
+}
+
+.rb-inspector {
+  border-right: 0;
+  border-left: 1px solid var(--rb-line);
+}
+
+.rb-library input,
+.rb-library select {
+  width: 100%;
+}
+
+.rb-library input {
+  margin: 12px 0;
+}
+
+.rb-library details {
+  margin: 12px 0;
+  border-top: 1px solid var(--rb-line);
+  padding-top: 10px;
+}
+
+.rb-versions label {
+  display: grid;
+  gap: 5px;
+  margin: 10px 0;
+  font-size: 11px;
+  font-weight: 550;
+}
+
+.rb-versions button {
+  display: block;
+  width: 100%;
+  margin: 6px 0;
+  text-align: left;
+}
+
+.rb-library summary {
+  font-weight: 650;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.rb-field {
+  display: flex;
+  gap: 8px;
+  align-items: start;
+  padding: 8px 3px;
+  border-radius: 6px;
+  font-size: 12px;
+  cursor: grab;
+}
+
+.rb-field:hover {
+  background: var(--rb-inset);
+}
+
+.rb-field .type {
+  font: 10px/20px monospace;
+  color: var(--rb-pos);
+  background: color-mix(in srgb, var(--rb-pos) 12%, transparent);
+  border-radius: 4px;
+  min-width: 24px;
+  text-align: center;
+}
+
+.rb-field .type.dimension {
+  color: #8661d1;
+  background: color-mix(in srgb, #8661d1 14%, transparent);
+}
+
+.rb-field > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.rb-field button {
+  flex: 0 0 auto;
+  width: 28px;
+  height: 26px;
+  font-size: 13px !important;
+  padding: 0 !important;
+  margin-left: auto;
+}
+
+.rb-inspector input,
+.rb-inspector select,
+.rb-inspector textarea,
+.rb-library input,
+.rb-library select {
+  font-weight: 400;
+}
+
+.rb-field small {
+  display: block;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+/* Round 153a: resize handles on a card in Customize (right edge, corner). */
+.rb-resize {
+  position: absolute;
+  z-index: 3;
+  touch-action: none;
+}
+
+.rb-resize-e {
+  top: 12px;
+  right: 0;
+  bottom: 24px;
+  width: 12px;
+  cursor: ew-resize;
+}
+
+.rb-resize-e::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: 3px;
+  width: 4px;
+  height: 36px;
+  max-height: 60%;
+  transform: translateY(-50%);
+  border-radius: 4px;
+  background: var(--rb-line);
+}
+
+.rb-resize-se {
+  right: 0;
+  bottom: 0;
+  width: 24px;
+  height: 24px;
+  cursor: nwse-resize;
+}
+
+.rb-resize-se::after {
+  content: '';
+  position: absolute;
+  right: 5px;
+  bottom: 5px;
+  width: 10px;
+  height: 10px;
+  border-right: 2px solid var(--rb-muted);
+  border-bottom: 2px solid var(--rb-muted);
+  border-bottom-right-radius: 3px;
+}
+
+.rb-card:hover > .rb-resize-e::after,
+.rb-card:focus-within > .rb-resize-e::after,
+.rb-card.resizing > .rb-resize-e::after {
+  background: var(--rb-accent);
+}
+
+.rb-card.resizing {
+  outline: 2px dashed var(--rb-accent);
+  outline-offset: 2px;
+  overflow: visible;
+}
+
+.rb-resize-size:empty {
+  display: none;
+}
+
+.rb-resize-size {
+  position: absolute;
+  right: 30px;
+  bottom: 6px;
+  z-index: 4;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  background: var(--rb-accent);
+  color: #fff;
+  pointer-events: none;
+}
+
+.rb-card-tools {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  padding: 7px 12px;
+  background: var(--rb-inset);
+  border-bottom: 1px solid var(--rb-line);
+}
+
+/* Round 151a: the card's toolbar shows on hover or when focus is inside the
+   card; it stays reachable by keyboard (opacity, never display or
+   visibility). A touch screen has no hover, so there it always shows. */
+.rb-card > .rb-card-tools {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.12s;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+}
+
+.rb-card:hover > .rb-card-tools,
+.rb-card:focus-within > .rb-card-tools,
+.rb-card.tools-open > .rb-card-tools {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.rb-card.tools-open > .rb-card-tools {
+  position: static;
+}
+
+@media (hover: none) {
+.rb-card > .rb-card-tools {
+    position: static;
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
+
+/* QA-151A-5: in Customize the head keeps a strip for the toolbar, so the
+   toolbar never covers the title. */
+.rb-layout.editing .rb-card:not(.tools-open) > .rb-card-tools + .rb-card-head,
+.rb-layout.editing .rb-card:not(.tools-open) > .rb-card-tools + .rb-card-body {
+  margin-top: 38px;
+}
+
+@media (hover: none) {
+.rb-layout.editing .rb-card:not(.tools-open) > .rb-card-tools + .rb-card-head,
+  .rb-layout.editing .rb-card:not(.tools-open) > .rb-card-tools + .rb-card-body {
+    margin-top: 0;
+  }
+}
+
+/* QA-151A-6: room between a box or a dot and its words. */
+.rb-drawer label.check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rb-drawer label.check input {
+  margin: 0;
+}
+
+.rb-grip {
+  cursor: grab;
+  align-self: center;
+  color: var(--rb-muted);
+}
+
+.rb-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(420px, 100vw);
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  background: var(--rb-surface);
+  color: var(--rb-ink);
+  border-left: 1px solid var(--rb-line);
+  box-shadow: -12px 0 32px rgb(0 0 0 / 0.14);
+}
+
+.rb-drawer-head {
+  padding: 16px 18px 6px;
+}
+
+.rb-drawer-head h2 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.rb-drawer-tabs {
+  display: flex;
+  gap: 4px;
+  padding: 0 18px;
+  border-bottom: 1px solid var(--rb-line);
+}
+
+.rb-drawer-tabs [role='tab'] {
+  border: 0;
+  background: none;
+  padding: 8px 10px;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+}
+
+.rb-drawer-tabs [role='tab'][aria-selected='true'] {
+  border-bottom-color: var(--rb-accent);
+  font-weight: 600;
+}
+
+.rb-drawer-panel {
+  flex: 1;
+  overflow: auto;
+  padding: 14px 18px;
+  display: grid;
+  gap: 12px;
+  align-content: start;
+}
+
+.rb-drawer-panel label:not(.check):not(.rb-swatch) {
+  display: grid;
+  gap: 3px;
+  font-size: 12px;
+}
+
+.rb-drawer-panel fieldset {
+  border: 1px solid var(--rb-line);
+  border-radius: 10px;
+  padding: 8px 12px 12px;
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+
+.rb-metric-list {
+  max-height: 220px;
+  overflow: auto;
+  display: grid;
+  gap: 2px;
+}
+
+.rb-rule {
+  display: grid;
+  gap: 6px;
+  grid-template-columns: 1fr 1fr;
+  align-items: end;
+}
+
+.rb-rule label:last-of-type {
+  grid-column: 1 / -1;
+}
+
+.rb-join {
+  margin: 0;
+  font-size: 11px;
+  text-transform: lowercase;
+  color: var(--rb-muted);
+}
+
+.rb-swatches {
+  grid-template-columns: repeat(auto-fill, 34px);
+}
+
+.rb-swatch {
+  position: relative;
+  display: block;
+  width: 30px;
+  height: 30px;
+}
+
+.rb-swatch input {
+  position: absolute;
+  opacity: 0;
+  inset: 0;
+  margin: 0;
+}
+
+.rb-swatch span[aria-hidden] {
+  display: block;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  border: 2px solid transparent;
+}
+
+.rb-swatch input:checked + span {
+  border-color: var(--rb-ink);
+}
+
+.rb-swatch input:focus-visible + span {
+  outline: 2px solid var(--rb-accent);
+  outline-offset: 2px;
+}
+
+.rb-drawer-error {
+  margin: 0 18px;
+  color: var(--rb-neg);
+}
+
+.rb-drawer-foot {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 12px 18px;
+  border-top: 1px solid var(--rb-line);
+}
+
+.rb-card-tools button {
+  font-size: 11px !important;
+  padding: 3px 7px !important;
+}
+
+.rb-inspector label {
+  display: grid;
+  gap: 5px;
+  margin: 12px 0;
+  font-size: 11px;
+  font-weight: 550;
+}
+
+.rb-inspector label.check {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin: 8px 0;
+}
+
+.rb-inspector label.check input {
+  width: auto;
+}
+
+.rb-inspector select,
+.rb-inspector textarea,
+.rb-inspector input:not([type='checkbox']) {
+  width: 100%;
+}
+
+.rb-inspector textarea {
+  min-height: 70px;
+  resize: vertical;
+}
+
+.rb-inspector details {
+  margin: 15px 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--rb-line);
+}
+
+.rb-inspector summary {
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.rb-filter {
+  display: grid;
+  gap: 5px;
+  margin: 10px 0;
+  border: 1px solid var(--rb-line);
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.rb-filter button {
+  font-size: 11px !important;
+}
+
+.rb-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+.rb-library,
+.rb-inspector {
+  position: sticky;
+  top: 12px;
+  align-self: start;
+  max-height: calc(100vh - 24px);
+  overflow: auto;
+}
+
+@container rb (max-width: 1240px) {
+.rb-layout.editing .rb-library {
+    grid-column: 1 / -1;
+    position: static;
+    max-height: 320px;
+    border-right: 0;
+    border-bottom: 1px solid var(--rb-line);
+  }
+
+:is(#report-builder, .rb-hosted) .rb-layout.editing .rb-library > select,
+  :is(#report-builder, .rb-hosted) .rb-layout.editing .rb-library > input {
+    max-width: 380px;
+  }
+
+.rb-layout.editing #rb-field-list .rb-field {
+    break-inside: avoid;
+  }
+
+.rb-layout.editing .rb-versions {
+    max-width: 380px;
+  }
+}
+
+@container rb (max-width: 760px) {
+.rb-layout.editing .rb-inspector {
+    position: static;
+    max-height: none;
+    border-left: 0;
+    border-top: 1px solid var(--rb-line);
+  }
+}
+
+@container rb (max-width: 560px) {
+.rb-resize,
+  .rb-resize-size {
+    display: none !important;
+  }
+}
+
+@media (max-width: 680px) {
+.rb-card-tools {
+    gap: 6px;
+  }
+
+.rb-card-tools button {
+    padding: 6px 9px !important;
+  }
+}
+
+@media print {
+.rb-library,
+.rb-inspector,
+.rb-card-tools,
+.rb-drawer {
+    display: none !important;
+  }
+}
+
+.rb-field-waits {
+  align-self: center;
+  color: var(--rb-warn);
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+:is(#report-builder, .rb-hosted) .rb-tab.drop-before {
+  box-shadow: inset 3px 0 0 var(--rb-accent);
+}
+
+.rb-page-confirm,
+.rb-naming {
+  margin-bottom: 12px;
+  border: 1px solid var(--rb-line);
+  border-radius: 10px;
+}
+
+.rb-naming label input {
+  width: min(280px, 100%);
+}
+
+.rb-naming small {
+  flex-basis: 100%;
+  color: var(--rb-muted);
+}
+
+.rb-picker-scrim {
+  position: fixed;
+  inset: 0;
+  z-index: 44;
+  background: rgb(10 20 35 / 0.38);
+}
+
+.rb-picker {
+  position: fixed;
+  z-index: 45;
+  inset: 4vh 50% auto auto;
+  transform: translateX(50%);
+  width: min(1080px, calc(100vw - 32px));
+  max-height: 92vh;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 18px 20px;
+  background: var(--rb-surface);
+  color: var(--rb-ink);
+  border: 1px solid var(--rb-line);
+  border-radius: 14px;
+  box-shadow: 0 18px 48px rgb(0 0 0 / 0.22);
+}
+
+.rb-picker-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  /* QA-152C-1: the title and Close stay in sight however far the panel
+     scrolls (it scrolls inside itself on a phone). */
+  position: sticky;
+  top: -18px;
+  z-index: 2;
+  margin: -18px -20px 0;
+  padding: 18px 20px 10px;
+  background: var(--rb-surface);
+  border-bottom: 1px solid var(--rb-line);
+}
+
+.rb-picker-head h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.rb-picker-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.rb-picker-tools input[type='search'] {
+  flex: 1 1 220px;
+  min-width: 0;
+}
+
+.rb-picker-tools select {
+  flex: 0 1 160px;
+  min-width: 0;
+}
+
+.rb-picker-count {
+  margin: 0;
+  color: var(--rb-muted);
+  font-size: 13px;
+}
+
+.rb-picker-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.rb-picker-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--rb-line);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--rb-surface);
+  min-width: 0;
+}
+
+.rb-picker-thumb {
+  aspect-ratio: 240 / 150;
+  overflow: hidden;
+  border-bottom: 1px solid var(--rb-line);
+  background: var(--rb-bg);
+}
+
+.rb-picker-body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 12px 12px;
+  flex: 1;
+}
+
+.rb-picker-body h3 {
+  margin: 0;
+  font-size: 14px;
+}
+
+.rb-picker-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-size: 12px;
+  color: var(--rb-muted);
+}
+
+.rb-picker-from {
+  margin: 0 0 6px;
+  font-size: 12px;
+  color: var(--rb-muted);
+}
+
+.rb-picker-body [data-action='picker-add'] {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+.rb-srcs {
+  display: inline-flex;
+  gap: 3px;
+  flex-wrap: wrap;
+}
+
+.rb-src {
+  display: inline-grid;
+  place-items: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 4px;
+  border-radius: 10px;
+  font-size: 10px;
+  font-weight: 700;
+  color: #fff;
+  background: #5d6e82;
+}
+
+.rb-picker-pages {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+@media (max-width: 680px) {
+.rb-picker {
+    inset: 0;
+    transform: none;
+    width: 100vw;
+    max-height: none;
+    height: 100%;
+    border-radius: 0;
+    padding: 14px 16px;
+  }
+
+.rb-picker-tools select {
+    flex: 1 1 40%;
+  }
+
+.rb-picker-head {
+    top: -14px;
+    margin: -14px -16px 0;
+    padding: 14px 16px 10px;
+  }
+
+.rb-picker-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+.rb-picker,
+  .rb-picker-scrim {
+    display: none;
+  }
+}
+
+/* Round 153b: custom metrics and dimensions in the Data tab, and the widget library. */
+.rb-custom {
+  display: grid;
+  gap: 8px;
+}
+
+.rb-custom-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.rb-custom-form {
+  display: grid;
+  gap: 8px;
+  padding: 10px;
+  border: 1px solid var(--line, #d9dde3);
+  border-radius: 8px;
+}
+
+.rb-custom-form .rb-rule {
+  grid-template-columns: 1fr;
+}
+
+.rb-custom-fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 6px 0 0;
+}
+
+.rb-custom-fields code {
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.rb-lib-open {
+  width: 100%;
+  margin: 8px 0;
+}
+
+/* QA-153B-2: a widget template's sample picture fills its thumb, centred. */
+.rb-wlib .rb-picker-thumb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+}
+
+.rb-wlib .rb-picker-thumb .dash-thumb-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}

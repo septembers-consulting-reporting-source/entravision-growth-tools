@@ -1,0 +1,141 @@
+﻿category_id,xref_id,name,path,depth,is_leaf,selectable_by_merchant,assignable,positive_keywords,negative_keywords,rsa_headlines,rsa_descriptions
+2161367,841,Law,Law,1,false,false,true,0,0,0,0
+2161368,842,Admiralty & Maritime Attorneys,Law > Admiralty & Maritime Attorneys,2,true,true,true,41,160,12,4
+2161369,843,Agriculture Attorneys,Law > Agriculture Attorneys,2,true,true,true,18,160,12,4
+2161370,844,Appeals Attorneys,Law > Appeals Attorneys,2,true,true,true,31,160,12,4
+2161371,845,Arbitration & Mediation Attorneys,Law > Arbitration & Mediation Attorneys,2,true,true,true,14,163,12,4
+2161372,846,Attorney Referral Services,Law > Attorney Referral Services,2,true,true,true,14,211,12,4
+2161373,847,Aviation Attorneys,Law > Aviation Attorneys,2,true,true,true,40,169,12,4
+2161374,848,Banking & Finance Attorneys,Law > Banking & Finance Attorneys,2,true,true,true,27,170,15,4
+2161375,849,Bankruptcy Attorneys,Law > Bankruptcy Attorneys,2,false,false,true,0,0,0,0
+2161376,850,Corporate Bankruptcy Attorneys,Law > Bankruptcy Attorneys > Corporate Bankruptcy Attorneys,3,true,true,true,7,171,12,4
+2161377,851,Individual Bankruptcy Attorneys,Law > Bankruptcy Attorneys > Individual Bankruptcy Attorneys,3,true,true,true,15,168,12,4
+2284627,2602,Bankruptcy Attorneys - General,Law > Bankruptcy Attorneys > Bankruptcy Attorneys - General,3,true,true,true,9,164,12,4
+2161378,852,Business Attorneys,Law > Business Attorneys,2,false,false,true,0,0,0,0
+2161379,853,Antitrust Attorneys,Law > Business Attorneys > Antitrust Attorneys,3,true,true,true,14,214,15,4
+2161380,856,Mergers & Acquisitions Attorneys,Law > Business Attorneys > Mergers & Acquisitions Attorneys,3,true,true,true,8,215,15,4
+2284628,2603,Business Attorneys - General,Law > Business Attorneys > Business Attorneys - General,3,true,true,true,15,171,15,4
+2161381,857,Civil Rights Attorneys,Law > Civil Rights Attorneys,2,true,true,true,32,165,15,4
+2161382,858,Consumer Protection Attorneys,Law > Consumer Protection Attorneys,2,true,true,true,20,164,12,4
+2161383,859,Corporate Attorneys,Law > Corporate Attorneys,2,true,true,true,33,163,12,4
+2161384,860,Criminal Defense Attorneys,Law > Criminal Defense Attorneys,2,false,false,true,0,0,0,0
+2161385,861,Assault & Battery Attorneys,Law > Criminal Defense Attorneys > Assault & Battery Attorneys,3,true,true,true,22,210,15,4
+2161386,862,Drug Possession Attorneys,Law > Criminal Defense Attorneys > Drug Possession Attorneys,3,true,true,true,18,210,15,4
+2161387,863,"DWI, DUI & OUI Attorneys","Law > Criminal Defense Attorneys > DWI, DUI & OUI Attorneys",3,true,true,true,24,208,15,4
+2161388,864,Juvenile Crime Attorneys,Law > Criminal Defense Attorneys > Juvenile Crime Attorneys,3,true,true,true,17,203,15,4
+2284629,2604,Criminal Defense Attorneys - General,Law > Criminal Defense Attorneys > Criminal Defense Attorneys - General,3,true,true,true,16,170,15,4
+2161389,865,Defamation Attorneys,Law > Defamation Attorneys,2,true,true,true,21,164,12,4
+2161390,866,Education Attorneys,Law > Education Attorneys,2,true,true,true,24,168,12,4
+2161391,867,Elder Attorneys,Law > Elder Attorneys,2,false,false,true,0,0,0,0
+2161392,868,Nursing Home Abuse Attorneys,Law > Elder Attorneys > Nursing Home Abuse Attorneys,3,true,true,true,13,163,15,4
+2284630,2605,Elder Attorneys - General,Law > Elder Attorneys > Elder Attorneys - General,3,true,true,true,19,187,15,4
+6275284,6275284,Elder Care Attorneys,Law > Elder Attorneys > Elder Care Attorneys,3,true,true,true,11,108,12,4
+2161395,872,Environmental Attorneys,Law > Environmental Attorneys,2,true,true,true,10,176,12,4
+2161396,873,Family Law Attorneys,Law > Family Law Attorneys,2,false,false,true,0,0,0,0
+2161397,874,Child Adoption Attorneys,Law > Family Law Attorneys > Child Adoption Attorneys,3,true,true,true,12,217,15,4
+2161398,875,Child Custody Attorneys,Law > Family Law Attorneys > Child Custody Attorneys,3,true,true,true,14,212,15,4
+2161399,876,Child Support Attorneys,Law > Family Law Attorneys > Child Support Attorneys,3,true,true,true,8,220,15,4
+2161400,877,Divorce Attorneys,Law > Family Law Attorneys > Divorce Attorneys,3,true,true,true,21,197,15,4
+2161401,2413,Divorce Mediation Services,Law > Family Law Attorneys > Divorce Mediation Services,3,true,true,true,12,127,15,4
+2284631,2606,Family Law Attorneys - General,Law > Family Law Attorneys > Family Law Attorneys - General,3,true,true,true,17,185,15,4
+2824192,2824192,Parental Alienation Attorneys,Law > Family Law Attorneys > Parental Alienation Attorneys,3,true,true,true,7,213,15,4
+2824210,2824210,Prenuptial Agreements,Law > Family Law Attorneys > Prenuptial Agreements,3,true,true,true,26,123,15,4
+2824272,2824272,Civil Union Attorneys,Law > Family Law Attorneys > Civil Union Attorneys,3,true,true,true,8,209,15,4
+2824273,2824273,Same-Sex Divorce Attorneys,Law > Family Law Attorneys > Same-Sex Divorce Attorneys,3,true,true,true,13,212,15,4
+2824274,2824274,Grandparents' Rights Attorneys,Law > Family Law Attorneys > Grandparents' Rights Attorneys,3,true,true,true,7,215,15,4
+6345887,6345887,Alimony Attorneys,Law > Family Law Attorneys > Alimony Attorneys,3,true,true,true,12,229,12,4
+9860947,,Parental Rights Attorneys,Law > Family Law Attorneys > Parental Rights Attorneys,3,true,true,true,17,118,12,4
+2161403,879,Immigration Attorneys,Law > Immigration Attorneys,2,false,false,true,0,0,0,0
+2161404,880,Asylum Attorneys,Law > Immigration Attorneys > Asylum Attorneys,3,true,true,true,9,214,15,4
+2161405,881,Business Immigration Attorneys,Law > Immigration Attorneys > Business Immigration Attorneys,3,true,true,true,9,163,15,4
+2161406,882,Deportation Attorneys,Law > Immigration Attorneys > Deportation Attorneys,3,true,true,true,5,215,15,4
+2284632,2607,Immigration Attorneys - General,Law > Immigration Attorneys > Immigration Attorneys - General,3,true,true,true,19,166,15,4
+2161407,883,Insurance Attorneys,Law > Insurance Attorneys,2,true,true,true,37,166,12,4
+2161408,884,Intellectual Property Attorneys,Law > Intellectual Property Attorneys,2,false,false,true,0,0,0,0
+2161409,885,Copyright Attorneys,Law > Intellectual Property Attorneys > Copyright Attorneys,3,true,true,true,10,153,15,4
+2161410,886,Patent Attorneys,Law > Intellectual Property Attorneys > Patent Attorneys,3,true,true,true,18,203,15,4
+2161411,887,Trademark Attorneys,Law > Intellectual Property Attorneys > Trademark Attorneys,3,true,true,true,16,199,15,4
+2284633,2608,Intellectual Property Attorneys - General,Law > Intellectual Property Attorneys > Intellectual Property Attorneys - General,3,true,true,true,12,165,15,4
+2161413,889,Labor & Employment Attorneys,Law > Labor & Employment Attorneys,2,false,false,true,0,0,0,0
+2161414,890,Age Discrimination Attorneys,Law > Labor & Employment Attorneys > Age Discrimination Attorneys,3,true,true,true,12,204,15,4
+2161415,891,Racial Discrimination Attorneys,Law > Labor & Employment Attorneys > Racial Discrimination Attorneys,3,true,true,true,14,208,15,4
+2161416,892,Gender Discrimination Attorneys,Law > Labor & Employment Attorneys > Gender Discrimination Attorneys,3,true,true,true,17,204,15,4
+2161417,2244,Workers' Compensation Attorneys,Law > Labor & Employment Attorneys > Workers' Compensation Attorneys,3,true,true,true,26,217,15,4
+2161418,894,Wrongful Termination Attorneys,Law > Labor & Employment Attorneys > Wrongful Termination Attorneys,3,true,true,true,13,207,15,4
+2284634,2609,Labor & Employment Attorneys - General,Law > Labor & Employment Attorneys > Labor & Employment Attorneys - General,3,true,true,true,28,166,15,4
+6763582,6763582,Sexual Harassment Attorneys,Law > Labor & Employment Attorneys > Sexual Harassment Attorneys,3,true,true,true,9,206,15,4
+2161419,895,Legal Document Writing,Law > Legal Document Writing,2,true,true,true,23,119,12,4
+2161420,896,Litigation & Trial Attorneys,Law > Litigation & Trial Attorneys,2,true,true,true,34,167,15,4
+2161421,897,Malpractice Attorneys,Law > Malpractice Attorneys,2,false,false,true,0,0,0,0
+2161423,899,Medical Malpractice Attorneys,Law > Malpractice Attorneys > Medical Malpractice Attorneys,3,true,true,true,11,165,15,4
+2161424,900,Negligence Attorneys,Law > Malpractice Attorneys > Negligence Attorneys,3,true,true,true,10,208,15,4
+2161426,2595,Medicare & Medicaid Attorneys,Law > Medicare & Medicaid Attorneys,2,true,true,true,19,185,12,4
+2161430,901,Personal Injury Attorneys,Law > Personal Injury Attorneys,2,false,false,true,0,0,0,0
+2161432,902,Wrongful Death Attorneys,Law > Personal Injury Attorneys > Wrongful Death Attorneys,3,true,true,true,8,227,15,4
+2284637,2612,Personal Injury Attorneys - General,Law > Personal Injury Attorneys > Personal Injury Attorneys - General,3,true,true,true,16,166,15,4
+2733863,2733863,Motorcycle Accident Attorneys,Law > Personal Injury Attorneys > Motorcycle Accident Attorneys,3,true,true,true,7,196,15,4
+3886429,3886429,Construction Accident Attorneys,Law > Personal Injury Attorneys > Construction Accident Attorneys,3,true,true,true,14,224,15,4
+5172348,5172348,Railroad Accident Attorneys,Law > Personal Injury Attorneys > Railroad Accident Attorneys,3,true,true,true,8,211,15,4
+5172349,5172349,Boat Accident Attorneys,Law > Personal Injury Attorneys > Boat Accident Attorneys,3,true,true,true,6,213,15,4
+5173079,5173079,Premises Liability Attorneys,Law > Personal Injury Attorneys > Premises Liability Attorneys,3,true,true,true,9,242,15,4
+5173081,5173081,Logging Accident Attorneys,Law > Personal Injury Attorneys > Logging Accident Attorneys,3,true,true,true,17,243,15,4
+5173082,5173082,Pedestrian Accidents Attorneys,Law > Personal Injury Attorneys > Pedestrian Accidents Attorneys,3,true,true,true,12,237,15,4
+7920342,7920342,Accident Claims,Law > Personal Injury Attorneys > Accident Claims,3,true,true,true,11,122,12,4
+8784100,8784100,Slip & Fall Attorneys,Law > Personal Injury Attorneys > Slip & Fall Attorneys,3,true,true,true,11,168,12,4
+8784101,8784101,Dog Bite Injury Attorneys,Law > Personal Injury Attorneys > Dog Bite Injury Attorneys,3,true,true,true,10,195,12,4
+2161433,908,Product Liability Attorneys,Law > Product Liability Attorneys,2,false,false,true,0,0,0,0
+2161434,909,Drug Defect Attorneys,Law > Product Liability Attorneys > Drug Defect Attorneys,3,true,true,true,13,223,15,4
+2284638,2613,Product Liability Attorneys - General,Law > Product Liability Attorneys > Product Liability Attorneys - General,3,true,true,true,13,183,15,4
+2161435,910,Real Estate Attorneys,Law > Real Estate Attorneys,2,false,false,true,0,0,0,0
+2161436,911,Commercial Real Estate Attorneys,Law > Real Estate Attorneys > Commercial Real Estate Attorneys,3,true,true,true,7,173,15,4
+2161437,912,Construction Attorneys,Law > Real Estate Attorneys > Construction Attorneys,3,true,true,true,14,212,15,4
+2161438,913,Landlord/Tenant Attorneys,Law > Real Estate Attorneys > Landlord/Tenant Attorneys,3,true,true,true,30,207,15,4
+2161439,914,Zoning Attorneys,Law > Real Estate Attorneys > Zoning Attorneys,3,true,true,true,12,210,12,4
+2284639,2614,Real Estate Attorneys - General,Law > Real Estate Attorneys > Real Estate Attorneys - General,3,true,true,true,18,174,12,4
+2161440,915,Securities & SEC Attorneys,Law > Securities & SEC Attorneys,2,true,true,true,18,160,12,4
+2161441,916,Social Security Attorneys,Law > Social Security Attorneys,2,true,true,true,30,161,12,4
+2161442,854,Tax Attorneys,Law > Tax Attorneys,2,false,false,true,0,0,0,0
+2161443,855,Corporate Tax Attorneys,Law > Tax Attorneys > Corporate Tax Attorneys,3,true,true,true,11,161,12,4
+2161444,917,Individual Tax Attorneys,Law > Tax Attorneys > Individual Tax Attorneys,3,true,true,true,11,162,12,4
+11816704,,Tax Attorneys - General,Law > Tax Attorneys > Tax Attorneys - General,3,true,true,true,30,152,12,4
+2161445,2576,Traffic Law Attorney,Law > Traffic Law Attorney,2,true,true,true,42,183,12,4
+2161446,2513,Whistleblower Lawyers,Law > Whistleblower Lawyers,2,true,true,true,23,164,12,4
+2161447,869,"Wills, Trusts & Estate Attorneys","Law > Wills, Trusts & Estate Attorneys",2,true,true,true,30,154,12,4
+2163011,1103,Bail Bond Services,Law > Bail Bond Services,2,true,true,true,16,138,12,4
+2163066,587,Notary Services,Law > Notary Services,2,true,true,true,27,132,12,4
+2284626,2616,Attorneys - General,Law > Attorneys - General,2,true,true,true,27,241,15,4
+2284636,2611,Military Attorneys,Law > Military Attorneys,2,true,true,true,10,159,15,4
+2850147,2850147,Burn & Smoke Injury Attorneys,Law > Burn & Smoke Injury Attorneys,2,true,true,true,11,172,12,4
+2971049,2971049,Disability Attorneys,Law > Disability Attorneys,2,true,true,true,17,177,12,4
+3230673,3230673,Domestic Abuse Attorneys,Law > Domestic Abuse Attorneys,2,true,true,true,12,163,12,4
+4255367,4255367,"Law, Custom Categories","Law > Law, Custom Categories",2,false,false,true,0,0,0,0
+4255590,4255590,"Law, Merchant Specific Category 005","Law > Law, Custom Categories > Law, Merchant Specific Category 005",3,true,true,true,0,0,0,0
+4255657,4255657,"Law, Merchant Brand Category 001","Law > Law, Custom Categories > Law, Merchant Brand Category 001",3,true,true,true,0,0,0,0
+4255658,4255658,"Law, Merchant Brand Category 002","Law > Law, Custom Categories > Law, Merchant Brand Category 002",3,true,true,true,0,0,0,0
+4255659,4255659,"Law, Merchant Brand Category 003","Law > Law, Custom Categories > Law, Merchant Brand Category 003",3,true,true,true,0,0,0,0
+4255660,4255660,"Law, Merchant Brand Category 004","Law > Law, Custom Categories > Law, Merchant Brand Category 004",3,true,true,true,0,0,0,0
+4255661,4255661,"Law, Merchant Brand Category 005","Law > Law, Custom Categories > Law, Merchant Brand Category 005",3,true,true,true,0,0,0,0
+4255662,4255662,"Law, Merchant Competitor Category 001","Law > Law, Custom Categories > Law, Merchant Competitor Category 001",3,true,true,true,0,0,0,0
+4255663,4255663,"Law, Merchant Competitor Category 002","Law > Law, Custom Categories > Law, Merchant Competitor Category 002",3,true,true,true,0,0,0,0
+4255664,4255664,"Law, Merchant Competitor Category 003","Law > Law, Custom Categories > Law, Merchant Competitor Category 003",3,true,true,true,0,0,0,0
+4255665,4255665,"Law, Merchant Competitor Category 004","Law > Law, Custom Categories > Law, Merchant Competitor Category 004",3,true,true,true,0,0,0,0
+4255666,4255666,"Law, Merchant Competitor Category 005","Law > Law, Custom Categories > Law, Merchant Competitor Category 005",3,true,true,true,0,0,0,0
+4255667,4255667,"Law, Merchant Specific Category 001","Law > Law, Custom Categories > Law, Merchant Specific Category 001",3,true,true,true,0,0,0,0
+4255668,4255668,"Law, Merchant Specific Category 002","Law > Law, Custom Categories > Law, Merchant Specific Category 002",3,true,true,true,0,0,0,0
+4255669,4255669,"Law, Merchant Specific Category 003","Law > Law, Custom Categories > Law, Merchant Specific Category 003",3,true,true,true,0,0,0,0
+4255670,4255670,"Law, Merchant Specific Category 004","Law > Law, Custom Categories > Law, Merchant Specific Category 004",3,true,true,true,0,0,0,0
+4457744,4457744,Public Intoxication Attorneys,Law > Public Intoxication Attorneys,2,true,true,true,15,176,12,4
+5172368,5172368,Natural Disaster Attorneys,Law > Natural Disaster Attorneys,2,true,true,true,20,197,15,4
+8218900,8218900,Human Rights Attorneys,Law > Human Rights Attorneys,2,true,true,true,8,215,12,4
+8784053,8784053,Automobile Accident Attorneys,Law > Automobile Accident Attorneys,2,false,false,true,0,0,0,0
+2161431,907,Automobile Accident Attorneys - General,Law > Automobile Accident Attorneys > Automobile Accident Attorneys - General,3,true,true,true,7,215,12,4
+2733862,2733862,Truck & Tractor Trailer Accident Attorneys,Law > Automobile Accident Attorneys > Truck & Tractor Trailer Accident Attorneys,3,true,true,true,14,193,12,4
+8784054,8784054,Car Crash Attorneys,Law > Automobile Accident Attorneys > Car Crash Attorneys,3,true,true,true,5,231,12,4
+8784055,8784055,Car Wreck Attorneys,Law > Automobile Accident Attorneys > Car Wreck Attorneys,3,true,true,true,5,230,12,4
+8784056,8784056,Vehicle Accident Attorneys,Law > Automobile Accident Attorneys > Vehicle Accident Attorneys,3,true,true,true,11,215,12,4
+8784084,8784084,Automobile Injury Lawyers,Law > Automobile Accident Attorneys > Automobile Injury Lawyers,3,true,true,true,9,221,12,4
+8784085,8784085,Car Accident Lawyers,Law > Automobile Accident Attorneys > Car Accident Lawyers,3,true,true,true,10,219,12,4
+8784086,8784086,Car Accident Attorneys,Law > Automobile Accident Attorneys > Car Accident Attorneys,3,true,true,true,6,218,12,4
+8784087,8784087,Truck Accident Attorneys,Law > Automobile Accident Attorneys > Truck Accident Attorneys,3,true,true,true,17,217,12,4
+8977464,8977464,Car Crash Lawyers,Law > Automobile Accident Attorneys > Car Crash Lawyers,3,true,true,true,10,231,12,4
+8977465,8977465,Car Wreck Lawyers,Law > Automobile Accident Attorneys > Car Wreck Lawyers,3,true,true,true,8,230,12,4

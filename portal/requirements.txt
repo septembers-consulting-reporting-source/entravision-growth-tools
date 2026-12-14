@@ -1,0 +1,26 @@
+flask>=3.0
+gunicorn>=21.2
+requests>=2.31
+google-auth>=2.28
+google-cloud-secret-manager>=2.19
+google-cloud-firestore>=2.16
+# 2026-09-13 (Jefe): three dependencies the portal genuinely imports were
+# missing from this file, and none of them failed at boot, which is why they
+# survived. Every one is imported lazily or inside a staged module, so the
+# container starts clean and the feature dies the moment someone uses it.
+# The tests never caught it because they run at the repo root, where the root
+# requirements.txt installs all three.
+#
+#   bigquery  src/write/audit.py imports it at module level to record write
+#             receipts. deploy.sh stages that file into this image, so every
+#             import of manage_actions raised "cannot import name 'bigquery'
+#             from 'google.cloud'". That took the Manage write path, the
+#             negative keyword editor and the review queue with it.
+#   storage   studio_host.py uploads creative to a bucket.
+#   pillow    studio_host.py decodes uploaded creative for real before it is
+#             stored or sent anywhere.
+google-cloud-bigquery>=3.19
+google-cloud-storage>=2.16
+pillow>=10.4
+# GATE 1: CRM exports arrive as .xlsx far more often than .csv.
+openpyxl>=3.1

@@ -1,0 +1,126 @@
+/* Round 153c: Report Studio. The list wears the Dashboards list's cards
+   (dashboards.css); a report's pages are fixed 16:9 slides, drawn the same
+   in light and dark (they are what prints). */
+.rs-cards .dash-thumb { aspect-ratio:16 / 9; }
+.rs-cover-bg { stroke:none; }
+.rs-cover .th-card { fill:#F7F9FC; stroke:#D9E0EA; }
+.rs-cover .th-title { fill:#5D6E82; }
+.rs-cover .th-num { fill:#17283B; }
+.rs-th-text { font-family:Inter, system-ui, sans-serif; }
+.rs-tools { flex-wrap:wrap; gap:10px; align-items:flex-end; }
+.rs-filters { display:flex; flex-wrap:wrap; gap:10px; align-items:flex-end; }
+.rs-filters label { display:grid; gap:4px; font-size:.82rem; color:var(--muted); }
+.rs-filters select { min-width:0; max-width:100%; min-height:40px; padding:8px 12px; border:1px solid var(--border2);
+  border-radius:12px; background:var(--surface); color:var(--text); font:inherit; font-size:.92rem; }
+.rs-count { margin:6px 0 10px; }
+.rs-actions { display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:flex-end; }
+.rs-home .dash-table-wrap { max-width:100%; overflow-x:auto; }
+.rs-home .dash-table td a { overflow-wrap:normal; word-break:normal; }
+.rs-restore { margin:0; }
+.rs-home .dash-menu { position:relative; }
+.rs-home .dash-menu-pop { right:0; left:auto; max-width:calc(100vw - 32px); }
+.rs-view .rs-index ol { display:flex; flex-wrap:wrap; gap:6px 14px; list-style:none; padding:0; margin:8px 0 16px; }
+.rs-view .rs-index a { color:var(--accent); text-decoration:none; font-size:.9rem; }
+.rs-pages { display:grid; gap:22px; max-width:1100px; }
+.rs-page-name { margin:0 0 6px; color:var(--muted); font-size:.85rem; }
+.rs-page { position:relative; width:100%; aspect-ratio:16 / 9; overflow:hidden; border:1px solid var(--border2);
+  border-radius:8px; container-type:inline-size; --rs-unit:calc(100cqw / 1280); color:#17283B;
+  font-family:Inter, system-ui, sans-serif; box-shadow:0 1px 3px rgba(0,0,0,.08); }
+.rs-el { position:absolute; box-sizing:border-box; overflow:hidden; line-height:1.2; overflow-wrap:anywhere; }
+.rs-widget { display:flex; flex-direction:column; gap:calc(var(--rs-unit) * 6); padding:calc(var(--rs-unit) * 14);
+  background:#F7F9FC; border:1px solid #D9E0EA; border-radius:calc(var(--rs-unit) * 10); }
+.rs-w-title { font-size:calc(var(--rs-unit) * 16); color:#5D6E82; font-weight:600; }
+.rs-w-num { font-size:calc(var(--rs-unit) * 34); font-weight:700; color:#17283B; }
+.rs-w-kind { font-size:calc(var(--rs-unit) * 12); color:#5D6E82; }
+.rs-w-note { font-size:calc(var(--rs-unit) * 15); color:#374151; line-height:1.35; }
+.rs-sample { position:absolute; top:calc(var(--rs-unit) * 10); right:calc(var(--rs-unit) * 10);
+  font-size:calc(var(--rs-unit) * 11); font-weight:700; color:#5D6E82; border:1px solid #C5CFDC;
+  border-radius:99px; padding:calc(var(--rs-unit) * 2) calc(var(--rs-unit) * 8); background:#FFFFFF; }
+.rs-image img { width:100%; height:100%; display:block; }
+.rs-img-empty { display:flex; align-items:center; justify-content:center; width:100%; height:100%;
+  border:1px dashed #C5CFDC; color:#5D6E82; font-size:calc(var(--rs-unit) * 14); }
+@media print {
+  @page { size:landscape; margin:8mm; }
+  body:has(.rs-view) header, body:has(.rs-view) nav, body:has(.rs-view) footer, body:has(.rs-view) .navup,
+  body:has(.rs-view) .ws-rail, body:has(.rs-view) .ws-skip, body:has(.rs-view) #ws-status { display:none !important; }
+  body:has(.rs-view) { padding:0 !important; background:#fff !important; }
+  .rs-view .rs-index, .rs-view .cd-note, .rs-view .cd-kick, .rs-view .dash-home-head, .rs-view details,
+  .rs-view button, .rs-page-name, .rs-present { display:none !important; }
+  .rs-view .rs-pages { display:block; max-width:none; }
+  .rs-page-wrap { break-after:page; break-inside:avoid; page-break-after:always; margin:0; }
+  .rs-page-wrap:last-child { break-after:auto; page-break-after:auto; }
+  .rs-page { border:0; border-radius:0; box-shadow:none; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+}
+@media (max-width:640px) {
+  .rs-filters { width:100%; }
+  .rs-filters label { flex:1 1 140px; }
+  .rs-head { flex-wrap:wrap; }
+  .rs-home .rs-opt { display:none; }
+}
+@media (max-width:640px) { .rs-view .rs-index { display:none; } }
+/* Round 159: a widget drawn with real data by the dashboards' engine. */
+.rs-w-body { flex:1; min-height:0; overflow:hidden; position:relative; font-size:calc(var(--rs-unit) * 14); }
+.rs-w-body .rb-value { font-size:calc(var(--rs-unit) * 34); font-weight:700; }
+.rs-w-body svg { max-width:100%; height:auto; }
+/* Round 161: Present, Export and Share and access on the read only report. */
+.rs-view-tools { display:flex; flex-wrap:wrap; gap:8px; align-items:center; justify-content:flex-end; }
+.rs-view-tools details { position:relative; }
+.rs-view-tools .dash-share-box { right:0; left:auto; max-width:calc(100vw - 32px); width:min(420px, calc(100vw - 32px)); }
+.rs-share fieldset { border:0; padding:0; margin:0 0 10px; display:grid; gap:6px; }
+.rs-share legend { font-weight:600; margin-bottom:4px; }
+.rs-choice { display:flex; gap:8px; align-items:flex-start; font-size:.92rem; }
+.rs-share-h { font-size:.95rem; margin:14px 0 6px; }
+.rs-share input[readonly] { width:100%; box-sizing:border-box; }
+.rs-share form { margin:0; }
+.rs-present { position:fixed; inset:0; z-index:1000; display:flex; flex-direction:column; background:#0B1220;
+  color:#F3F6FA; }
+.rs-present[hidden] { display:none; }
+.rs-present-bar { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px;
+  padding:8px 16px; min-height:48px; box-sizing:border-box; }
+.rs-present-bar .rs-present-moves { display:flex; gap:8px; align-items:center; }
+.rs-present-bar button { min-height:40px; min-width:44px; padding:8px 14px; border-radius:10px; border:1px solid #3B4A61;
+  background:#17233A; color:#F3F6FA; font:inherit; cursor:pointer; }
+.rs-present-bar button:disabled { opacity:.45; cursor:default; }
+.rs-present-bar button:focus-visible { outline:3px solid #7FB0FF; outline-offset:2px; }
+.rs-present-count { font-size:.95rem; font-variant-numeric:tabular-nums; }
+.rs-present-stage { flex:1; min-height:0; display:flex; align-items:center; justify-content:center; padding:0 16px 16px; }
+.rs-present-stage .rs-page { width:min(calc(100vw - 32px), calc((100vh - 72px) * 16 / 9));
+  width:min(calc(100vw - 32px), calc((100dvh - 72px) * 16 / 9)); flex:none; border:0; }
+html.rs-presenting, html.rs-presenting body { overflow:hidden; }
+@media (max-width:640px) {
+  .rs-view-tools { justify-content:flex-start; width:100%; }
+  .rs-present-bar { padding:6px 12px; }
+  .rs-present-bar button { padding:8px 10px; }
+  .rs-present-stage { padding:0 8px 8px; }
+  .rs-present-stage .rs-page { width:min(calc(100vw - 16px), calc((100vh - 120px) * 16 / 9));
+    width:min(calc(100vw - 16px), calc((100dvh - 120px) * 16 / 9)); }
+}
+/* Round 162 (Jefe: "where is the create report button?"): New report is the
+   primary button at the top right beside the title, on one line with the
+   search; on a narrow screen it comes first, full width, under the title. */
+.rs-head { flex-wrap:nowrap; align-items:center; }
+.rs-actions { flex-wrap:nowrap; flex:0 1 auto; min-width:0; }
+.rs-actions .dash-search-top { margin-left:0; flex:0 1 320px; }
+.rs-new { position:relative; flex:none; }
+.rs-new > summary.btn { white-space:nowrap; }
+@media (max-width:900px) {
+  .rs-head { flex-wrap:wrap; }
+  .rs-actions { flex-wrap:wrap; width:100%; }
+  .rs-actions .rs-new { order:-1; flex:1 1 100%; }
+  .rs-actions .rs-new > summary.btn { width:100%; box-sizing:border-box; justify-content:center; }
+  .rs-actions .dash-search-top { flex:1 1 100%; width:100%; }
+}
+
+/* Round 309 (P4): chart rules a reader may change, above the report. It
+   prints, so a printed report names the values it was read with. */
+.rs-viewrules { display:flex; flex-wrap:wrap; gap:8px 14px; margin:0 0 14px; box-sizing:border-box; max-width:1280px;
+  padding:10px 14px; background:var(--surface, #fff); border:1px solid var(--border, #D9E0EA); border-radius:8px; }
+.rs-viewrules label { display:grid; gap:4px; font-size:.82rem; color:var(--muted, #5D6E82); min-width:0; }
+.rs-viewrules input { width:min(260px, 100%); font:inherit; font-size:.9rem; color:var(--text, #17283B);
+  background:var(--surface, #fff); padding:7px 9px; border:1px solid var(--border2, #C6D2E1); border-radius:6px; }
+.rs-viewrules input:focus-visible { outline:2px solid var(--accent, #3F83E8); outline-offset:1px; }
+.rs-viewrules input.rs-changed { border-color:var(--accent, #3F83E8); box-shadow:inset 3px 0 0 var(--accent, #3F83E8); }
+.rs-viewrules input[aria-invalid='true'] { border-color:var(--neg, #B33D4E); }
+.rs-viewrules small { flex-basis:100%; color:var(--neg, #B33D4E); }
+.rs-viewrules small:empty { display:none; }
+@media (max-width:640px) { .rs-viewrules label, .rs-viewrules input { width:100%; } }

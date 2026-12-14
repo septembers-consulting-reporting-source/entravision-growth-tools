@@ -1,0 +1,188 @@
+﻿category_id,xref_id,name,path,depth,is_leaf,selectable_by_merchant,assignable,positive_keywords,negative_keywords,rsa_headlines,rsa_descriptions
+2163118,1031,Real Estate,Real Estate,1,false,false,true,0,0,0,0
+2161621,994,Parking Lots,Real Estate > Parking Lots,2,true,true,true,21,107,12,4
+2163119,1055,Apartments,Real Estate > Apartments,2,false,false,true,0,0,0,0
+2163120,1067,Apartment Buying,Real Estate > Apartments > Apartment Buying,3,true,true,true,34,146,12,4
+2163122,1059,Apartment Renting,Real Estate > Apartments > Apartment Renting,3,true,true,true,9,128,9,4
+2163123,1060,Apartment Selling,Real Estate > Apartments > Apartment Selling,3,true,true,true,5,116,12,4
+2163124,1073,Furnished Apartments,Real Estate > Apartments > Furnished Apartments,3,true,true,true,9,103,9,4
+2163125,1074,Low Income Apartment Renting,Real Estate > Apartments > Low Income Apartment Renting,3,true,true,true,7,128,8,4
+2163126,1075,Luxury Apartment Renting,Real Estate > Apartments > Luxury Apartment Renting,3,true,true,true,12,143,12,4
+2284843,2819,Apartments - General,Real Estate > Apartments > Apartments - General,3,true,true,true,13,135,11,4
+6961101,6961101,Cat-Friendly Apartments,Real Estate > Apartments > Cat-Friendly Apartments,3,true,true,true,6,102,9,4
+6961102,6961102,Luxury Penthouses,Real Estate > Apartments > Luxury Penthouses,3,true,true,true,5,102,11,4
+6961103,6961103,Dog-Friendly Apartments,Real Estate > Apartments > Dog-Friendly Apartments,3,true,true,true,9,102,9,4
+6961104,6961104,High-End Apartments,Real Estate > Apartments > High-End Apartments,3,true,true,true,9,104,11,4
+6961105,6961105,Pet-Friendly Apartments,Real Estate > Apartments > Pet-Friendly Apartments,3,true,true,true,10,102,9,4
+6961106,6961106,Studio Apartments,Real Estate > Apartments > Studio Apartments,3,true,true,true,5,102,10,4
+6961110,6961110,Beach Apartments,Real Estate > Apartments > Beach Apartments,3,true,true,true,6,102,11,4
+6961112,6961112,Unfurnished Apartments,Real Estate > Apartments > Unfurnished Apartments,3,true,true,true,5,102,11,4
+6961115,6961115,Upscale Apartments,Real Estate > Apartments > Upscale Apartments,3,true,true,true,4,102,11,4
+7392533,7392533,Long Term Rentals,Real Estate > Apartments > Long Term Rentals,3,true,true,true,4,102,10,4
+7392534,7392534,Short Term Rentals,Real Estate > Apartments > Short Term Rentals,3,true,true,true,6,102,10,4
+7392535,7392535,Affordable Apartments,Real Estate > Apartments > Affordable Apartments,3,true,true,true,9,102,10,4
+7392536,7392536,Income Based Apartments,Real Estate > Apartments > Income Based Apartments,3,true,true,true,7,102,12,4
+7392537,7392537,Cheap Apartments,Real Estate > Apartments > Cheap Apartments,3,true,true,true,10,102,9,4
+2163127,1054,Commercial Real Estate,Real Estate > Commercial Real Estate,2,false,false,true,0,0,0,0
+2163129,1076,Office Buildings,Real Estate > Commercial Real Estate > Office Buildings,3,true,true,true,24,137,9,4
+2284844,2820,Commercial Real Estate - General,Real Estate > Commercial Real Estate > Commercial Real Estate - General,3,true,true,true,19,124,12,4
+4294996,4294996,Commercial Tenant Representation,Real Estate > Commercial Real Estate > Commercial Tenant Representation,3,true,true,true,7,119,10,4
+4328216,4328216,Commercial Real Estate - Renting,Real Estate > Commercial Real Estate > Commercial Real Estate - Renting,3,true,true,true,14,102,10,4
+6983686,6983686,Office Space Rentals,Real Estate > Commercial Real Estate > Office Space Rentals,3,true,true,true,11,139,9,4
+6983687,6983687,Office Space Sales,Real Estate > Commercial Real Estate > Office Space Sales,3,true,true,true,5,140,9,4
+7025764,7025764,Malls - Space For Rent,Real Estate > Commercial Real Estate > Malls - Space For Rent,3,true,true,true,5,137,9,4
+7025765,7025765,Retail Space For Lease,Real Estate > Commercial Real Estate > Retail Space For Lease,3,true,true,true,6,138,9,4
+7025766,7025766,Retail Space For Rent,Real Estate > Commercial Real Estate > Retail Space For Rent,3,true,true,true,5,135,9,4
+7025767,7025767,Stores For Rent,Real Estate > Commercial Real Estate > Stores For Rent,3,true,true,true,6,137,9,4
+7025788,7025788,Restaurant Space For Lease,Real Estate > Commercial Real Estate > Restaurant Space For Lease,3,true,true,true,6,137,9,4
+7025789,7025789,Food Court For Lease,Real Estate > Commercial Real Estate > Food Court For Lease,3,true,true,true,4,135,10,4
+7392573,7392573,Restaurant Space For Sale,Real Estate > Commercial Real Estate > Restaurant Space For Sale,3,true,true,true,7,102,9,4
+7392575,7392575,Shared Workspaces,Real Estate > Commercial Real Estate > Shared Workspaces,3,true,true,true,5,103,9,4
+7392576,7392576,Restaurant Space For Rent,Real Estate > Commercial Real Estate > Restaurant Space For Rent,3,true,true,true,6,103,9,4
+7392577,7392577,Coworking Spaces,Real Estate > Commercial Real Estate > Coworking Spaces,3,true,true,true,4,103,9,4
+8507127,8507127,Virtual Offices,Real Estate > Commercial Real Estate > Virtual Offices,3,true,true,true,0,0,0,0
+2163130,1035,Condominiums,Real Estate > Condominiums,2,false,false,true,0,0,0,0
+2163131,1037,Condo Buying,Real Estate > Condominiums > Condo Buying,3,true,true,true,7,142,11,4
+2163132,1036,Condo Renting,Real Estate > Condominiums > Condo Renting,3,true,true,true,10,142,9,4
+2163133,1066,Condo Selling,Real Estate > Condominiums > Condo Selling,3,true,true,true,6,144,12,4
+2284845,2821,Condominiums - General,Real Estate > Condominiums > Condominiums - General,3,true,true,true,13,142,12,4
+6974546,6974546,Condo Listings,Real Estate > Condominiums > Condo Listings,3,true,true,true,4,142,12,4
+6974599,6974599,Condo Houses,Real Estate > Condominiums > Condo Houses,3,true,true,true,8,133,12,4
+6974600,6974600,Pet-Friendly Condos,Real Estate > Condominiums > Pet-Friendly Condos,3,true,true,true,4,133,9,4
+7392592,7392592,Affordable Condos,Real Estate > Condominiums > Affordable Condos,3,true,true,true,13,112,12,4
+2163134,1038,Escrow & Title Companies,Real Estate > Escrow & Title Companies,2,false,false,true,0,0,0,0
+2163136,1068,Real Estate Escrow Agencies,Real Estate > Escrow & Title Companies > Real Estate Escrow Agencies,3,true,true,true,16,104,10,4
+2163137,1040,Residential Title Companies,Real Estate > Escrow & Title Companies > Residential Title Companies,3,true,true,true,11,103,9,4
+2284846,2822,Escrow & Title Companies - General,Real Estate > Escrow & Title Companies > Escrow & Title Companies - General,3,true,true,true,28,136,10,4
+2163139,1032,Homes,Real Estate > Homes,2,false,false,true,0,0,0,0
+2163140,1051,Home Buying,Real Estate > Homes > Home Buying,3,true,true,true,23,131,11,4
+2163142,1061,Home Renting,Real Estate > Homes > Home Renting,3,true,true,true,47,133,10,4
+2163143,1052,Home Selling,Real Estate > Homes > Home Selling,3,true,true,true,15,130,11,4
+2163144,1041,Luxury Home Selling,Real Estate > Homes > Luxury Home Selling,3,true,true,true,13,141,10,4
+2163147,1033,Waterfront Properties,Real Estate > Homes > Waterfront Properties,3,true,true,true,29,117,9,4
+2744567,2744567,Energy Efficient Homes,Real Estate > Homes > Energy Efficient Homes,3,true,true,true,11,118,12,4
+3188800,3188800,Homes For Sale,Real Estate > Homes > Homes For Sale,3,true,true,true,25,113,10,4
+3822273,3822273,Gated Community Homes,Real Estate > Homes > Gated Community Homes,3,true,true,true,13,118,11,4
+3822274,3822274,Luxury Home Buying,Real Estate > Homes > Luxury Home Buying,3,true,true,true,28,118,11,4
+6995918,6995918,Multifamily Residential Houses,Real Estate > Homes > Multifamily Residential Houses,3,true,true,true,6,110,12,4
+7012048,7012048,Find Houses,Real Estate > Homes > Find Houses,3,true,true,true,4,102,8,4
+7012049,7012049,Houses For Sale,Real Estate > Homes > Houses For Sale,3,true,true,true,9,102,9,4
+7186130,7186130,New Build Sales,Real Estate > Homes > New Build Sales,3,true,true,true,8,94,12,4
+7186134,7186134,New Construction Homes,Real Estate > Homes > New Construction Homes,3,true,true,true,9,96,9,4
+7186135,7186135,Single Family Homes,Real Estate > Homes > Single Family Homes,3,true,true,true,8,96,9,4
+7415008,7415008,Affordable Homes,Real Estate > Homes > Affordable Homes,3,true,true,true,7,97,9,4
+7415009,7415009,Inexpensive Homes,Real Estate > Homes > Inexpensive Homes,3,true,true,true,5,97,11,4
+7415010,7415010,Cheap Homes,Real Estate > Homes > Cheap Homes,3,true,true,true,6,96,9,4
+9118527,9118527,Sell My Home Fast,Real Estate > Homes > Sell My Home Fast,3,true,true,true,6,125,13,4
+9118528,9118528,Sell My House Fast,Real Estate > Homes > Sell My House Fast,3,true,true,true,11,125,12,4
+2163151,1082,Mobile Home Parks & Communities,Real Estate > Mobile Home Parks & Communities,2,true,true,true,11,116,12,4
+2163156,1070,Real Estate Agencies,Real Estate > Real Estate Agencies,2,false,false,true,0,0,0,0
+2163157,1071,Realtors,Real Estate > Real Estate Agencies > Realtors,3,true,true,true,10,115,12,4
+6845536,6845536,Real Estate Agencies - General,Real Estate > Real Estate Agencies > Real Estate Agencies - General,3,true,true,true,10,112,9,4
+7007731,7007731,Properties For Sale,Real Estate > Real Estate Agencies > Properties For Sale,3,true,true,true,7,113,12,4
+7007732,7007732,Real Estate For Sale,Real Estate > Real Estate Agencies > Real Estate For Sale,3,true,true,true,5,111,9,4
+9773035,,3D House Tours,Real Estate > Real Estate Agencies > 3D House Tours,3,true,true,true,12,128,11,4
+9773036,,Virtual Real Estate Tours,Real Estate > Real Estate Agencies > Virtual Real Estate Tours,3,true,true,true,12,128,11,4
+2163158,1045,Real Estate Appraisers,Real Estate > Real Estate Appraisers,2,true,true,true,51,102,9,4
+2163159,1046,Real Estate Auctions,Real Estate > Real Estate Auctions,2,true,true,true,29,103,10,4
+2163160,1043,Real Estate Brokers,Real Estate > Real Estate Brokers,2,true,true,true,23,131,12,4
+2163161,1044,Real Estate Consultants,Real Estate > Real Estate Consultants,2,true,true,true,35,136,12,4
+2163166,1081,Real Estate Investments,Real Estate > Real Estate Investments,2,true,true,true,42,136,8,4
+2163168,1085,Real Estate Online,Real Estate > Real Estate Online,2,true,true,true,19,116,7,4
+2163169,1078,Real Estate Property Management Services,Real Estate > Real Estate Property Management Services,2,true,true,true,32,135,9,4
+2163171,1057,Vacation Home Properties,Real Estate > Vacation Home Properties,2,false,false,true,0,0,0,0
+2163172,1058,Timeshare Properties,Real Estate > Vacation Home Properties > Timeshare Properties,3,true,true,true,18,102,9,4
+2284851,2826,Vacation Home Properties - General,Real Estate > Vacation Home Properties > Vacation Home Properties - General,3,true,true,true,31,120,12,4
+7418511,7418511,Vacation Villas,Real Estate > Vacation Home Properties > Vacation Villas,3,true,true,true,4,97,10,4
+7418512,7418512,Vacation Bungalows,Real Estate > Vacation Home Properties > Vacation Bungalows,3,true,true,true,6,97,9,4
+2251465,2251465,Wireless Building Control,Real Estate > Wireless Building Control,2,true,true,true,12,97,11,4
+2284848,2827,Real Estate & Facilities Management,Real Estate > Real Estate & Facilities Management,2,true,true,true,12,126,10,4
+2284850,2825,Real Estate Development,Real Estate > Real Estate Development,2,true,true,true,15,139,12,4
+2991920,2991920,Student Housing/Apartments,Real Estate > Student Housing/Apartments,2,true,true,true,28,105,11,4
+3142263,3142263,Low Income Housing Rentals,Real Estate > Low Income Housing Rentals,2,true,true,true,26,103,12,4
+4255370,4255370,"Real Estate, Custom Categories","Real Estate > Real Estate, Custom Categories",2,false,false,true,0,0,0,0
+4255550,4255550,"Real Estate, Merchant Specific Category 003","Real Estate > Real Estate, Custom Categories > Real Estate, Merchant Specific Category 003",3,true,true,true,0,0,0,0
+4255551,4255551,"Real Estate, Merchant Specific Category 004","Real Estate > Real Estate, Custom Categories > Real Estate, Merchant Specific Category 004",3,true,true,true,0,0,0,0
+4255552,4255552,"Real Estate, Merchant Specific Category 005","Real Estate > Real Estate, Custom Categories > Real Estate, Merchant Specific Category 005",3,true,true,true,0,0,0,0
+4255577,4255577,"Real Estate, Merchant Competitor Category 002","Real Estate > Real Estate, Custom Categories > Real Estate, Merchant Competitor Category 002",3,true,true,true,0,0,0,0
+4255578,4255578,"Real Estate, Merchant Competitor Category 005","Real Estate > Real Estate, Custom Categories > Real Estate, Merchant Competitor Category 005",3,true,true,true,0,0,0,0
+4255579,4255579,"Real Estate, Merchant Competitor Category 004","Real Estate > Real Estate, Custom Categories > Real Estate, Merchant Competitor Category 004",3,true,true,true,0,0,0,0
+4255580,4255580,"Real Estate, Merchant Competitor Category 003","Real Estate > Real Estate, Custom Categories > Real Estate, Merchant Competitor Category 003",3,true,true,true,0,0,0,0
+4255581,4255581,"Real Estate, Merchant Specific Category 001","Real Estate > Real Estate, Custom Categories > Real Estate, Merchant Specific Category 001",3,true,true,true,0,0,0,0
+4255582,4255582,"Real Estate, Merchant Specific Category 002","Real Estate > Real Estate, Custom Categories > Real Estate, Merchant Specific Category 002",3,true,true,true,0,0,0,0
+4255584,4255584,"Real Estate, Merchant Brand Category 001","Real Estate > Real Estate, Custom Categories > Real Estate, Merchant Brand Category 001",3,true,true,true,0,0,0,0
+4255585,4255585,"Real Estate, Merchant Brand Category 0021","Real Estate > Real Estate, Custom Categories > Real Estate, Merchant Brand Category 0021",3,true,true,true,0,0,0,0
+4255586,4255586,"Real Estate, Merchant Brand Category 003","Real Estate > Real Estate, Custom Categories > Real Estate, Merchant Brand Category 003",3,true,true,true,0,0,0,0
+4255587,4255587,"Real Estate, Merchant Brand Category 004","Real Estate > Real Estate, Custom Categories > Real Estate, Merchant Brand Category 004",3,true,true,true,0,0,0,0
+4255588,4255588,"Real Estate, Merchant Brand Category 005","Real Estate > Real Estate, Custom Categories > Real Estate, Merchant Brand Category 005",3,true,true,true,0,0,0,0
+4255589,4255589,"Real Estate, Merchant Competitor Category 001","Real Estate > Real Estate, Custom Categories > Real Estate, Merchant Competitor Category 001",3,true,true,true,0,0,0,0
+6951099,6951099,Land Sales,Real Estate > Land Sales,2,false,false,true,0,0,0,0
+2163138,1050,Farm Lands,Real Estate > Land Sales > Farm Lands,3,true,true,true,14,124,11,4
+2163148,1049,Land Sales - General,Real Estate > Land Sales > Land Sales - General,3,true,true,true,7,149,10,4
+7007728,7007728,Land Purchase,Real Estate > Land Sales > Land Purchase,3,true,true,true,4,149,11,4
+7007729,7007729,Buy Land,Real Estate > Land Sales > Buy Land,3,true,true,true,4,149,12,4
+8583976,8583976,Agricultural Land,Real Estate > Land Sales > Agricultural Land,3,true,true,true,0,0,0,0
+6951100,6951100,Real Estate Foreclosures,Real Estate > Real Estate Foreclosures,2,false,false,true,0,0,0,0
+2163164,1065,Real Estate Foreclosures - General,Real Estate > Real Estate Foreclosures > Real Estate Foreclosures - General,3,true,true,true,6,136,10,4
+7007736,7007736,Bank Foreclosures,Real Estate > Real Estate Foreclosures > Bank Foreclosures,3,true,true,true,4,101,9,4
+7007737,7007737,Buy Foreclosures,Real Estate > Real Estate Foreclosures > Buy Foreclosures,3,true,true,true,6,100,9,4
+7007738,7007738,Find Foreclosures,Real Estate > Real Estate Foreclosures > Find Foreclosures,3,true,true,true,4,101,9,4
+7007739,7007739,Foreclosed Homes,Real Estate > Real Estate Foreclosures > Foreclosed Homes,3,true,true,true,4,101,9,4
+7007740,7007740,Foreclosure Listings,Real Estate > Real Estate Foreclosures > Foreclosure Listings,3,true,true,true,6,101,9,4
+7007741,7007741,Foreclosed Properties,Real Estate > Real Estate Foreclosures > Foreclosed Properties,3,true,true,true,5,136,9,4
+7007742,7007742,Foreclosure Sale,Real Estate > Real Estate Foreclosures > Foreclosure Sale,3,true,true,true,5,136,9,4
+7007744,7007744,Mortgage Foreclosure,Real Estate > Real Estate Foreclosures > Mortgage Foreclosure,3,true,true,true,5,136,9,4
+6961382,6961382,Lofts,Real Estate > Lofts,2,false,false,true,0,0,0,0
+6974614,6974614,Loft Apartments,Real Estate > Lofts > Loft Apartments,3,true,true,true,13,110,12,4
+6995948,6995948,Lofts - General,Real Estate > Lofts > Lofts - General,3,true,true,true,11,107,12,4
+6995949,6995949,Lofts For Rent,Real Estate > Lofts > Lofts For Rent,3,true,true,true,10,109,12,4
+6995950,6995950,Lofts For Sale,Real Estate > Lofts > Lofts For Sale,3,true,true,true,10,113,11,4
+6995951,6995951,Luxury Lofts,Real Estate > Lofts > Luxury Lofts,3,true,true,true,4,117,11,4
+6961383,6961383,Cottages,Real Estate > Cottages,2,false,false,true,0,0,0,0
+6974601,6974601,Cottage Rentals,Real Estate > Cottages > Cottage Rentals,3,true,true,true,6,121,12,4
+6974602,6974602,Cottages - General,Real Estate > Cottages > Cottages - General,3,true,true,true,14,114,11,4
+6974603,6974603,Dog-Friendly Cottages,Real Estate > Cottages > Dog-Friendly Cottages,3,true,true,true,5,119,10,4
+6974604,6974604,Luxury Cottages,Real Estate > Cottages > Luxury Cottages,3,true,true,true,4,117,11,4
+6974605,6974605,Pet-Friendly Cottages,Real Estate > Cottages > Pet-Friendly Cottages,3,true,true,true,6,117,9,4
+6974606,6974606,Weekend Cottages,Real Estate > Cottages > Weekend Cottages,3,true,true,true,4,117,9,4
+6980963,6980963,Tiny Houses,Real Estate > Tiny Houses,2,false,false,true,0,0,0,0
+6995929,6995929,Small Tiny Homes,Real Estate > Tiny Houses > Small Tiny Homes,3,true,true,true,5,94,12,4
+6995935,6995935,Tiny Houses - General,Real Estate > Tiny Houses > Tiny Houses - General,3,true,true,true,26,96,11,4
+6995938,6995938,Tiny House Builders,Real Estate > Tiny Houses > Tiny House Builders,3,true,true,true,13,94,12,4
+6995944,6995944,Tiny Mobile Homes,Real Estate > Tiny Houses > Tiny Mobile Homes,3,true,true,true,5,96,12,4
+7025736,7025736,Tiny Cabins,Real Estate > Tiny Houses > Tiny Cabins,3,true,true,true,9,87,12,4
+7007866,7007866,Real Estate Listings,Real Estate > Real Estate Listings,2,false,false,true,0,0,0,0
+2163150,1072,MLS Real Estate Listings,Real Estate > Real Estate Listings > MLS Real Estate Listings,3,true,true,true,18,155,9,4
+3188802,3188802,Real Estate Listings - General,Real Estate > Real Estate Listings > Real Estate Listings - General,3,true,true,true,7,110,9,4
+7007867,7007867,Bungalows,Real Estate > Bungalows,2,false,false,true,0,0,0,0
+6995917,6995917,Bungalows - General,Real Estate > Bungalows > Bungalows - General,3,true,true,true,5,113,10,4
+7025819,7025819,Beach Bungalows,Real Estate > Bungalows > Beach Bungalows,3,true,true,true,7,113,9,4
+7025820,7025820,Bungalow Houses,Real Estate > Bungalows > Bungalow Houses,3,true,true,true,4,113,9,4
+7025821,7025821,Bungalow Homes,Real Estate > Bungalows > Bungalow Homes,3,true,true,true,4,113,8,4
+7025822,7025822,Bungalows For Rent,Real Estate > Bungalows > Bungalows For Rent,3,true,true,true,6,113,8,4
+7025823,7025823,Bungalows For Sale,Real Estate > Bungalows > Bungalows For Sale,3,true,true,true,5,112,9,4
+7007880,7007880,Townhomes,Real Estate > Townhomes,2,false,false,true,0,0,0,0
+6974547,6974547,Condo Townhouses,Real Estate > Townhomes > Condo Townhouses,3,true,true,true,4,135,10,4
+7028604,7028604,Luxury Townhomes,Real Estate > Townhomes > Luxury Townhomes,3,true,true,true,4,97,9,4
+7028605,7028605,Luxury Townhouses,Real Estate > Townhomes > Luxury Townhouses,3,true,true,true,5,97,10,4
+7028606,7028606,Townhomes For Rent,Real Estate > Townhomes > Townhomes For Rent,3,true,true,true,6,97,10,4
+7028607,7028607,Townhomes For Sale,Real Estate > Townhomes > Townhomes For Sale,3,true,true,true,11,97,9,4
+7028619,7028619,Townhomes With Garage,Real Estate > Townhomes > Townhomes With Garage,3,true,true,true,6,96,10,4
+7418513,7418513,Cheap Townhomes,Real Estate > Townhomes > Cheap Townhomes,3,true,true,true,5,97,9,4
+8934849,8934849,Townhome Sales,Real Estate > Townhomes > Townhome Sales,3,true,true,true,5,125,12,4
+7007881,7007881,Prefabricated Houses,Real Estate > Prefabricated Houses,2,false,false,true,0,0,0,0
+7186136,7186136,Affordable Prefab Homes,Real Estate > Prefabricated Houses > Affordable Prefab Homes,3,true,true,true,6,97,9,4
+7186137,7186137,Manufactured Homes,Real Estate > Prefabricated Houses > Manufactured Homes,3,true,true,true,9,97,9,4
+7186138,7186138,Prefab Homes,Real Estate > Prefabricated Houses > Prefab Homes,3,true,true,true,8,97,9,4
+7186139,7186139,Prefab Houses,Real Estate > Prefabricated Houses > Prefab Houses,3,true,true,true,5,97,9,4
+7186140,7186140,Prefab Modular Homes,Real Estate > Prefabricated Houses > Prefab Modular Homes,3,true,true,true,4,97,9,4
+7186141,7186141,Prefabricated Homes,Real Estate > Prefabricated Houses > Prefabricated Homes,3,true,true,true,6,97,9,4
+7186142,7186142,Prefabricated Houses - General,Real Estate > Prefabricated Houses > Prefabricated Houses - General,3,true,true,true,4,97,9,4
+7186143,7186143,Small Prefab Homes,Real Estate > Prefabricated Houses > Small Prefab Homes,3,true,true,true,6,97,9,4
+7418514,7418514,Cheap Prefab Homes,Real Estate > Prefabricated Houses > Cheap Prefab Homes,3,true,true,true,4,96,9,4
+7012046,7012046,HUD Sales,Real Estate > HUD Sales,2,true,true,true,7,104,11,4
+7025564,7025564,Short Sale Properties,Real Estate > Short Sale Properties,2,false,false,true,0,0,0,0
+7025565,7025565,Find Short Sales,Real Estate > Short Sale Properties > Find Short Sales,3,true,true,true,7,100,8,4
+7025566,7025566,Short Sale Homes,Real Estate > Short Sale Properties > Short Sale Homes,3,true,true,true,5,104,9,4
+7025567,7025567,Short Sale Houses,Real Estate > Short Sale Properties > Short Sale Houses,3,true,true,true,4,104,9,4
+8047346,8047346,Rooms For Rent,Real Estate > Rooms For Rent,2,true,true,true,7,88,11,4

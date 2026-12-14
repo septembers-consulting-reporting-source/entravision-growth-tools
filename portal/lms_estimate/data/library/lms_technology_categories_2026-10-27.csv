@@ -1,0 +1,112 @@
+﻿category_id,xref_id,name,path,depth,is_leaf,selectable_by_merchant,assignable,positive_keywords,negative_keywords,rsa_headlines,rsa_descriptions
+2161796,89,Technology,Technology,1,false,false,true,0,0,0,0
+2161694,47,Data Warehousing,Technology > Data Warehousing,2,true,true,true,13,103,7,4
+2161748,73,Cable & Satellite TV Services,Technology > Cable & Satellite TV Services,2,false,false,true,0,0,0,0
+2161749,74,Cable Television Services,Technology > Cable & Satellite TV Services > Cable Television Services,3,true,true,true,26,118,7,4
+2161750,75,Satellite Television Services,Technology > Cable & Satellite TV Services > Satellite Television Services,3,true,true,true,24,118,7,4
+2161751,81,Cell Phone Equipment & Services,Technology > Cell Phone Equipment & Services,2,false,false,true,0,0,0,0
+2161752,1167,Cellular Calling Plans,Technology > Cell Phone Equipment & Services > Cellular Calling Plans,3,true,true,true,10,104,7,4
+2161753,82,Cellular Telephone Equipment & Supplies,Technology > Cell Phone Equipment & Services > Cellular Telephone Equipment & Supplies,3,true,true,true,23,103,8,4
+2161754,1168,Prepaid Cellular Phones,Technology > Cell Phone Equipment & Services > Prepaid Cellular Phones,3,true,true,true,15,102,6,4
+8196207,8196207,Broken Phone Screen,Technology > Cell Phone Equipment & Services > Broken Phone Screen,3,true,true,true,5,102,5,4
+8196213,8196213,Cell Phone Battery Replacement,Technology > Cell Phone Equipment & Services > Cell Phone Battery Replacement,3,true,true,true,6,102,6,4
+8196214,8196214,Cracked Phone Screen,Technology > Cell Phone Equipment & Services > Cracked Phone Screen,3,true,true,true,6,102,5,4
+8196215,8196215,Smartphone Repairs,Technology > Cell Phone Equipment & Services > Smartphone Repairs,3,true,true,true,5,102,7,4
+8572456,8572456,iPhone Repairs,Technology > Cell Phone Equipment & Services > iPhone Repairs,3,true,true,true,8,107,8,4
+2161760,1172,Pager Services,Technology > Pager Services,2,true,true,true,16,103,7,4
+2161764,79,Telecommunications Consultants,Technology > Telecommunications Consultants,2,true,true,true,31,110,6,4
+2161765,80,Telecommunications Repairs,Technology > Telecommunications Repairs,2,true,true,true,14,106,7,4
+2161766,1175,Telephone Companies,Technology > Telephone Companies,2,false,false,true,0,0,0,0
+2161767,1176,Bundle Telephone Programs,Technology > Telephone Companies > Bundle Telephone Programs,3,true,true,true,30,124,6,4
+2161768,1177,Internet Telephone Services,Technology > Telephone Companies > Internet Telephone Services,3,true,true,true,34,125,5,4
+2161769,2518,Telephone Installation,Technology > Telephone Companies > Telephone Installation,3,true,true,true,22,132,7,4
+2161770,2519,Telephone Repair,Technology > Telephone Companies > Telephone Repair,3,true,true,true,24,133,8,4
+2284679,2655,Telephone Companies - General,Technology > Telephone Companies > Telephone Companies - General,3,true,true,true,36,139,7,4
+2161801,90,Computers,Technology > Computers,2,false,false,true,0,0,0,0
+2161802,1198,Computer Parts & Supplies,Technology > Computers > Computer Parts & Supplies,3,true,true,true,34,132,5,4
+2161803,92,Computer Renting & Leasing,Technology > Computers > Computer Renting & Leasing,3,true,true,true,30,166,13,4
+2161805,1199,Laptop Computers,Technology > Computers > Laptop Computers,3,true,true,true,28,139,7,4
+2161806,1200,Used Computers & Parts,Technology > Computers > Used Computers & Parts,3,true,true,true,53,160,12,4
+2284681,2657,Computers - General,Technology > Computers > Computers - General,3,true,true,true,17,147,7,4
+2161812,97,Website Development,Technology > Website Development,2,false,false,true,0,0,0,0
+8262589,8262589,E-Commerce Websites,Technology > Website Development > E-Commerce Websites,3,true,true,true,9,144,12,4
+8262594,8262594,E-Commerce Builder,Technology > Website Development > E-Commerce Builder,3,true,true,true,9,142,12,4
+8262595,8262595,E-Commerce Design,Technology > Website Development > E-Commerce Design,3,true,true,true,10,144,13,4
+8262596,8262596,E-Commerce Development,Technology > Website Development > E-Commerce Development,3,true,true,true,11,144,12,4
+8262597,8262597,E-Commerce Solutions,Technology > Website Development > E-Commerce Solutions,3,true,true,true,9,119,12,4
+8262598,8262598,Open Source E-Commerce,Technology > Website Development > Open Source E-Commerce,3,true,true,true,7,121,10,4
+9379233,,E-Commerce Site Productions,Technology > Website Development > E-Commerce Site Productions,3,true,true,true,13,148,12,4
+9379235,,E-Commerce Page Design,Technology > Website Development > E-Commerce Page Design,3,true,true,true,8,144,12,4
+9379237,,E-Commerce Website Development,Technology > Website Development > E-Commerce Website Development,3,true,true,true,8,121,12,4
+9901626,,Web Designers,Technology > Website Development > Web Designers,3,true,true,true,14,130,12,4
+9901627,,Website Development - General,Technology > Website Development > Website Development - General,3,true,true,true,15,130,13,4
+2163483,733,Security Systems,Technology > Security Systems,2,false,false,true,0,0,0,0
+2163046,597,Electronic System Installation & Repairs,Technology > Security Systems > Electronic System Installation & Repairs,3,true,true,true,20,109,9,4
+2163484,2081,Burglar Alarms,Technology > Security Systems > Burglar Alarms,3,true,true,true,19,115,7,4
+2163485,2082,Fire Alarms,Technology > Security Systems > Fire Alarms,3,true,true,true,42,144,12,4
+2163486,2083,Keyless Entry Systems,Technology > Security Systems > Keyless Entry Systems,3,true,true,true,29,106,6,4
+2163487,734,Residential Security Systems,Technology > Security Systems > Residential Security Systems,3,true,true,true,35,130,5,4
+2163488,2084,Video Surveillance Cameras,Technology > Security Systems > Video Surveillance Cameras,3,true,true,true,31,94,5,4
+2284875,2851,Real Estate Security Systems,Technology > Security Systems > Real Estate Security Systems,3,true,true,true,34,128,8,4
+6988972,6988972,Security Cameras,Technology > Security Systems > Security Cameras,3,true,true,true,5,75,8,4
+6988973,6988973,Security Systems - General,Technology > Security Systems > Security Systems - General,3,true,true,true,10,100,8,4
+2764548,2764548,IT Solutions/Services,Technology > IT Solutions/Services,2,true,true,true,48,113,4,4
+2887753,2887753,Computer Services,Technology > Computer Services,2,false,false,true,0,0,0,0
+2161797,1197,Computer Cabling & Wire Installations,Technology > Computer Services > Computer Cabling & Wire Installations,3,true,true,true,12,132,8,4
+2161798,100,Computer Networking,Technology > Computer Services > Computer Networking,3,true,true,true,19,128,5,4
+8196212,8196212,Computer Repairs,Technology > Computer Services > Computer Repairs,3,true,true,true,8,102,7,4
+2887848,2887848,Internet Services,Technology > Internet Services,2,false,false,true,0,0,0,0
+2161807,1201,Internet Consultants,Technology > Internet Services > Internet Consultants,3,true,true,true,12,105,7,4
+2161808,95,Internet Service Providers,Technology > Internet Services > Internet Service Providers,3,true,true,true,45,127,12,4
+2161810,96,Internet Video Productions,Technology > Internet Services > Internet Video Productions,3,true,true,true,27,102,5,4
+2161811,94,Website Hosting Services,Technology > Internet Services > Website Hosting Services,3,true,true,true,26,103,6,4
+2789726,2789726,Cloud Services,Technology > Internet Services > Cloud Services,3,true,true,true,54,110,7,4
+2953124,2953124,Database Management Services,Technology > Database Management Services,2,true,true,true,21,110,8,4
+4255374,4255374,"Technology, Custom Categories","Technology > Technology, Custom Categories",2,false,false,true,0,0,0,0
+4255514,4255514,"Technology, Merchant Specific Category 001","Technology > Technology, Custom Categories > Technology, Merchant Specific Category 001",3,true,true,true,0,0,0,0
+4255515,4255515,"Technology, Merchant Specific Category 002","Technology > Technology, Custom Categories > Technology, Merchant Specific Category 002",3,true,true,true,0,0,0,0
+4255516,4255516,"Technology, Merchant Specific Category 003","Technology > Technology, Custom Categories > Technology, Merchant Specific Category 003",3,true,true,true,0,0,0,0
+4255517,4255517,"Technology, Merchant Specific Category 005","Technology > Technology, Custom Categories > Technology, Merchant Specific Category 005",3,true,true,true,0,0,0,0
+4255518,4255518,"Technology, Merchant Specific Category 004","Technology > Technology, Custom Categories > Technology, Merchant Specific Category 004",3,true,true,true,0,0,0,0
+4255519,4255519,"Technology, Merchant Competitor Category 005","Technology > Technology, Custom Categories > Technology, Merchant Competitor Category 005",3,true,true,true,0,0,0,0
+4255520,4255520,"Technology, Merchant Brand Category 005","Technology > Technology, Custom Categories > Technology, Merchant Brand Category 005",3,true,true,true,0,0,0,0
+4255521,4255521,"Technology, Merchant Brand Category 004","Technology > Technology, Custom Categories > Technology, Merchant Brand Category 004",3,true,true,true,0,0,0,0
+4255522,4255522,"Technology, Merchant Competitor Category 001","Technology > Technology, Custom Categories > Technology, Merchant Competitor Category 001",3,true,true,true,0,0,0,0
+4255523,4255523,"Technology, Merchant Competitor Category 002","Technology > Technology, Custom Categories > Technology, Merchant Competitor Category 002",3,true,true,true,0,0,0,0
+4255524,4255524,"Technology, Merchant Competitor Category 003","Technology > Technology, Custom Categories > Technology, Merchant Competitor Category 003",3,true,true,true,0,0,0,0
+4255525,4255525,"Technology, Merchant Competitor Category 004","Technology > Technology, Custom Categories > Technology, Merchant Competitor Category 004",3,true,true,true,0,0,0,0
+4255527,4255527,"Technology, Merchant Brand Category 001","Technology > Technology, Custom Categories > Technology, Merchant Brand Category 001",3,true,true,true,0,0,0,0
+4255528,4255528,"Technology, Merchant Brand Category 002","Technology > Technology, Custom Categories > Technology, Merchant Brand Category 002",3,true,true,true,0,0,0,0
+4255529,4255529,"Technology, Merchant Brand Category 003","Technology > Technology, Custom Categories > Technology, Merchant Brand Category 003",3,true,true,true,0,0,0,0
+5354710,5354710,Computer Security,Technology > Computer Security,2,false,false,true,0,0,0,0
+5360015,5360015,IT Security Services,Technology > Computer Security > IT Security Services,3,true,true,true,17,152,8,4
+5360016,5360016,Incident Response Services,Technology > Computer Security > Incident Response Services,3,true,true,true,29,152,8,4
+5360017,5360017,Cyber Security Services,Technology > Computer Security > Cyber Security Services,3,true,true,true,18,152,8,4
+5360018,5360018,Computer Security Services,Technology > Computer Security > Computer Security Services,3,true,true,true,19,153,8,4
+5360087,5360087,Vulnerability & Security Assessment Services,Technology > Computer Security > Vulnerability & Security Assessment Services,3,true,true,true,19,152,8,4
+5370452,5370452,Firewall Products,Technology > Computer Security > Firewall Products,3,true,true,true,19,140,8,4
+5370454,5370454,Penetration Testing,Technology > Computer Security > Penetration Testing,3,true,true,true,31,161,8,4
+8507129,8507129,USB Data Blockers,Technology > Computer Security > USB Data Blockers,3,true,true,true,4,146,9,4
+6709822,6709822,Tablets,Technology > Tablets,2,false,false,true,0,0,0,0
+8195975,8195975,Tablet Repairs,Technology > Tablets > Tablet Repairs,3,false,false,true,0,0,0,0
+8196208,8196208,Broken Tablet Screen,Technology > Tablets > Tablet Repairs > Broken Tablet Screen,4,true,true,true,5,106,5,4
+8196216,8196216,Tablet Repairs - General,Technology > Tablets > Tablet Repairs > Tablet Repairs - General,4,true,true,true,4,106,7,4
+6988725,6988725,Audiovisual Equipment & Supplies,Technology > Audiovisual Equipment & Supplies,2,false,false,true,0,0,0,0
+2162734,1775,Speakers,Technology > Audiovisual Equipment & Supplies > Speakers,3,true,true,true,28,101,12,4
+6988963,6988963,Audio Systems,Technology > Audiovisual Equipment & Supplies > Audio Systems,3,true,true,true,15,83,14,4
+8195976,8195976,Gaming Devices & Equipment,Technology > Gaming Devices & Equipment,2,false,false,true,0,0,0,0
+8196209,8196209,PlayStation Repairs,Technology > Gaming Devices & Equipment > PlayStation Repairs,3,true,true,true,6,102,8,4
+8196211,8196211,Xbox Repairs,Technology > Gaming Devices & Equipment > Xbox Repairs,3,true,true,true,6,101,8,4
+8196310,8196310,PlayStation Repairs - Models,Technology > Gaming Devices & Equipment > PlayStation Repairs - Models,3,true,true,true,8,104,5,4
+8722088,8722088,Game Consoles,Technology > Gaming Devices & Equipment > Game Consoles,3,true,true,true,12,127,13,4
+9688008,,Retro Game Consoles,Technology > Gaming Devices & Equipment > Retro Game Consoles,3,true,true,true,13,127,10,4
+9359791,,Software,Technology > Software,2,false,false,true,0,0,0,0
+2161799,101,Computer Software,Technology > Software > Computer Software,3,true,true,true,14,135,7,4
+3576341,3576341,Sports Management Software,Technology > Software > Sports Management Software,3,true,true,true,11,97,7,4
+9864995,,Online Learning Solutions,Technology > Online Learning Solutions,2,false,false,true,0,0,0,0
+2162189,221,Educational Software,Technology > Online Learning Solutions > Educational Software,3,true,true,true,28,101,8,4
+2162194,226,Language Learning Software,Technology > Online Learning Solutions > Language Learning Software,3,true,true,true,33,99,12,4
+9865021,,Online Learning Platforms,Technology > Online Learning Solutions > Online Learning Platforms,3,true,true,true,13,85,11,4
+9899270,,App Development,Technology > App Development,2,false,false,true,0,0,0,0
+9899919,,Mobile App Development,Technology > App Development > Mobile App Development,3,true,true,true,15,128,12,4
+9899920,,Web App Development,Technology > App Development > Web App Development,3,true,true,true,11,127,13,4

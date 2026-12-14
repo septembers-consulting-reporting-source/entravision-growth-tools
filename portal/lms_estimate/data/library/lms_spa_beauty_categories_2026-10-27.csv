@@ -1,0 +1,187 @@
+﻿category_id,xref_id,name,path,depth,is_leaf,selectable_by_merchant,assignable,positive_keywords,negative_keywords,rsa_headlines,rsa_descriptions
+2163550,784,Spa & Beauty,Spa & Beauty,1,false,false,true,0,0,0,0
+2162880,2448,Hair Loss & Hair Growth,Spa & Beauty > Hair Loss & Hair Growth,2,false,false,true,0,0,0,0
+2162881,2450,Hair Growth Treatment,Spa & Beauty > Hair Loss & Hair Growth > Hair Growth Treatment,3,true,true,true,22,103,6,4
+2162882,2449,Hair Loss Treatment,Spa & Beauty > Hair Loss & Hair Growth > Hair Loss Treatment,3,true,true,true,38,103,12,4
+2162883,2452,Hair Rejuvenation,Spa & Beauty > Hair Loss & Hair Growth > Hair Rejuvenation,3,true,true,true,21,103,7,4
+2162884,2451,Hair Transplant,Spa & Beauty > Hair Loss & Hair Growth > Hair Transplant,3,true,true,true,42,103,7,4
+10529752,,Hair Loss & Growth Products,Spa & Beauty > Hair Loss & Hair Growth > Hair Loss & Growth Products,3,true,true,true,16,111,12,4
+2163553,786,Beauty Salons,Spa & Beauty > Beauty Salons,2,false,false,true,0,0,0,0
+2163554,787,Hair Salons,Spa & Beauty > Beauty Salons > Hair Salons,3,true,true,true,31,101,4,4
+2163555,788,Nail Salons,Spa & Beauty > Beauty Salons > Nail Salons,3,true,true,true,29,106,6,4
+2284881,2857,Beauty Salons - General,Spa & Beauty > Beauty Salons > Beauty Salons - General,3,true,true,true,22,105,6,4
+6983689,6983689,Makeup Artists,Spa & Beauty > Beauty Salons > Makeup Artists,3,true,true,true,7,98,8,4
+6983690,6983690,Men's Hair Salons,Spa & Beauty > Beauty Salons > Men's Hair Salons,3,true,true,true,10,98,10,4
+6983691,6983691,Women's Hair Salons,Spa & Beauty > Beauty Salons > Women's Hair Salons,3,true,true,true,8,100,8,4
+7388867,7388867,Guys' Hair Salons,Spa & Beauty > Beauty Salons > Guys' Hair Salons,3,true,true,true,4,99,8,4
+9737324,,Mobile Hairdressers,Spa & Beauty > Beauty Salons > Mobile Hairdressers,3,true,true,true,16,149,14,4
+2163556,2130,Beauty Supply & Equipment,Spa & Beauty > Beauty Supply & Equipment,2,false,false,true,0,0,0,0
+2163561,2536,Skincare Products,Spa & Beauty > Skincare Products,2,false,false,true,0,0,0,0
+2163560,2133,Cosmetics,Spa & Beauty > Skincare Products > Cosmetics,3,true,true,true,42,124,10,4
+2163562,2537,Facial Products,Spa & Beauty > Skincare Products > Facial Products,3,true,true,true,54,102,7,4
+8509041,8509041,Natural Skincare Products,Spa & Beauty > Skincare Products > Natural Skincare Products,3,true,true,true,0,0,0,0
+8509053,8509053,Organic Skincare Products,Spa & Beauty > Skincare Products > Organic Skincare Products,3,true,true,true,0,0,0,0
+2163563,790,Hair Removal Salons,Spa & Beauty > Hair Removal Salons,2,false,false,true,0,0,0,0
+2163564,791,Waxing Hair Removal,Spa & Beauty > Hair Removal Salons > Waxing Hair Removal,3,true,true,true,26,136,6,4
+2284884,2860,Hair Removal Salons - General,Spa & Beauty > Hair Removal Salons > Hair Removal Salons - General,3,true,true,true,22,106,5,4
+3949933,3949933,Manscaping Services,Spa & Beauty > Hair Removal Salons > Manscaping Services,3,true,true,true,39,139,8,3
+3950121,3950121,Bikini Waxing Services,Spa & Beauty > Hair Removal Salons > Bikini Waxing Services,3,true,true,true,11,141,7,4
+6628274,6628274,Laser Hair Removal,Spa & Beauty > Hair Removal Salons > Laser Hair Removal,3,true,true,true,9,112,6,4
+6852296,6852296,Hair Removal Clinics,Spa & Beauty > Hair Removal Salons > Hair Removal Clinics,3,true,true,true,6,111,7,4
+6983705,6983705,Electrolysis Hair Removal,Spa & Beauty > Hair Removal Salons > Electrolysis Hair Removal,3,true,true,true,20,132,14,4
+9368866,,Electrolysis For Men,Spa & Beauty > Hair Removal Salons > Electrolysis For Men,3,true,true,true,7,130,13,4
+9369102,,Facial Hair Electrolysis,Spa & Beauty > Hair Removal Salons > Facial Hair Electrolysis,3,true,true,true,19,142,14,4
+2163565,792,Massage,Spa & Beauty > Massage,2,false,false,true,0,0,0,0
+2163566,2134,Aromatherapy Massage,Spa & Beauty > Massage > Aromatherapy Massage,3,true,true,true,14,100,7,4
+2163567,2135,Foot Massage,Spa & Beauty > Massage > Foot Massage,3,true,true,true,10,125,7,4
+2163568,2136,Hot Stone Massage,Spa & Beauty > Massage > Hot Stone Massage,3,true,true,true,14,135,5,4
+2163569,2137,Massage Products,Spa & Beauty > Massage > Massage Products,3,true,true,true,34,119,8,4
+2163570,2139,Sports Massage,Spa & Beauty > Massage > Sports Massage,3,true,true,true,12,134,5,4
+2163571,793,Swedish Massage,Spa & Beauty > Massage > Swedish Massage,3,true,true,true,17,135,6,4
+2163572,794,Thai Massage,Spa & Beauty > Massage > Thai Massage,3,true,true,true,23,103,6,4
+2284885,2861,Massage - General,Spa & Beauty > Massage > Massage - General,3,true,true,true,17,108,8,4
+8910251,8910251,Shiatsu Massage,Spa & Beauty > Massage > Shiatsu Massage,3,true,true,true,8,134,8,4
+2163573,795,Spas,Spa & Beauty > Spas,2,false,false,true,0,0,0,0
+2163574,796,Hotel Spas,Spa & Beauty > Spas > Hotel Spas,3,true,true,true,10,106,5,4
+2163575,797,Luxury Spas,Spa & Beauty > Spas > Luxury Spas,3,true,true,true,23,103,5,4
+2284886,2862,Spas - General,Spa & Beauty > Spas > Spas - General,3,true,true,true,33,135,6,4
+9978432,,Spa Treatments,Spa & Beauty > Spas > Spa Treatments,3,true,true,true,0,0,0,0
+2163577,799,Tanning Salons,Spa & Beauty > Tanning Salons,2,false,false,true,0,0,0,0
+2163578,2140,Airbrush Tanning Salons,Spa & Beauty > Tanning Salons > Airbrush Tanning Salons,3,true,true,true,17,127,8,4
+2163579,2141,Safe Tanning Salons,Spa & Beauty > Tanning Salons > Safe Tanning Salons,3,true,true,true,16,109,7,4
+2163580,2142,Spray Tanning Salons,Spa & Beauty > Tanning Salons > Spray Tanning Salons,3,true,true,true,14,125,7,4
+2284887,2863,Tanning Salons - General,Spa & Beauty > Tanning Salons > Tanning Salons - General,3,true,true,true,21,122,8,4
+6983706,6983706,Self Tanning Products,Spa & Beauty > Tanning Salons > Self Tanning Products,3,true,true,true,0,0,0,0
+2647506,2647506,Professional Makeup Application Services,Spa & Beauty > Professional Makeup Application Services,2,true,true,true,51,117,7,4
+6628245,6628245,Medi-Spas,Spa & Beauty > Medi-Spas,2,false,false,true,0,0,0,0
+2163576,798,Medi-Spas - General,Spa & Beauty > Medi-Spas > Medi-Spas - General,3,true,true,true,12,128,8,4
+6628247,6628247,Cellulite Treatments,Spa & Beauty > Medi-Spas > Cellulite Treatments,3,true,true,true,10,120,8,4
+6628268,6628268,CoolSculpting,Spa & Beauty > Medi-Spas > CoolSculpting,3,true,true,true,11,114,8,4
+6628269,6628269,Cryotherapy,Spa & Beauty > Medi-Spas > Cryotherapy,3,true,true,true,9,114,8,4
+6628270,6628270,Medi-Spa Treatments,Spa & Beauty > Medi-Spas > Medi-Spa Treatments,3,true,true,true,7,124,8,4
+6628271,6628271,Mole Removal,Spa & Beauty > Medi-Spas > Mole Removal,3,true,true,true,9,117,7,4
+6628272,6628272,Skin Tag Removal,Spa & Beauty > Medi-Spas > Skin Tag Removal,3,true,true,true,8,117,6,4
+6659907,6659907,Fat Freezing Treatments,Spa & Beauty > Medi-Spas > Fat Freezing Treatments,3,true,true,true,10,110,8,4
+6698897,6698897,Body Contouring Treatments,Spa & Beauty > Medi-Spas > Body Contouring Treatments,3,true,true,true,6,114,8,4
+6698988,6698988,Body Sculpting Treatments,Spa & Beauty > Medi-Spas > Body Sculpting Treatments,3,true,true,true,7,114,8,4
+6698989,6698989,Laser Body Sculpting,Spa & Beauty > Medi-Spas > Laser Body Sculpting,3,true,true,true,7,114,8,4
+6722878,6722878,IPL Treatments,Spa & Beauty > Medi-Spas > IPL Treatments,3,true,true,true,17,114,8,4
+6722879,6722879,Smart Lipo,Spa & Beauty > Medi-Spas > Smart Lipo,3,true,true,true,13,105,8,4
+6722881,6722881,Vitamin Injections,Spa & Beauty > Medi-Spas > Vitamin Injections,3,true,true,true,12,119,7,4
+6722882,6722882,Zerona,Spa & Beauty > Medi-Spas > Zerona,3,true,true,true,13,104,8,4
+6628275,6628275,Permanent Makeup,Spa & Beauty > Permanent Makeup,2,false,false,true,0,0,0,0
+6628276,6628276,Microblading,Spa & Beauty > Permanent Makeup > Microblading,3,true,true,true,6,109,8,4
+6628277,6628277,Permanent Eyebrow Makeup,Spa & Beauty > Permanent Makeup > Permanent Eyebrow Makeup,3,true,true,true,9,109,8,4
+6628278,6628278,Permanent Eye Makeup,Spa & Beauty > Permanent Makeup > Permanent Eye Makeup,3,true,true,true,10,113,8,4
+6628279,6628279,Permanent Face Makeup,Spa & Beauty > Permanent Makeup > Permanent Face Makeup,3,true,true,true,5,111,8,4
+6628280,6628280,Permanent Lip Makeup,Spa & Beauty > Permanent Makeup > Permanent Lip Makeup,3,true,true,true,5,110,8,4
+6628331,6628331,Laser Treatments,Spa & Beauty > Laser Treatments,2,false,false,true,0,0,0,0
+2162871,2464,Laser Skin Treatments,Spa & Beauty > Laser Treatments > Laser Skin Treatments,3,true,true,true,9,124,7,4
+6628368,6628368,Anti-Aging Laser Treatments,Spa & Beauty > Laser Treatments > Anti-Aging Laser Treatments,3,true,true,true,4,124,6,4
+6628369,6628369,Laser Facial Treatments,Spa & Beauty > Laser Treatments > Laser Facial Treatments,3,true,true,true,7,122,8,4
+6628371,6628371,Laser Treatment For Cellulite,Spa & Beauty > Laser Treatments > Laser Treatment For Cellulite,3,true,true,true,7,121,7,4
+6628372,6628372,Laser Treatment For Scars,Spa & Beauty > Laser Treatments > Laser Treatment For Scars,3,true,true,true,6,122,6,4
+6636400,6636400,Laser Treatment For Acne,Spa & Beauty > Laser Treatments > Laser Treatment For Acne,3,true,true,true,6,102,8,4
+6636401,6636401,Laser Treatment For Acne Scars,Spa & Beauty > Laser Treatments > Laser Treatment For Acne Scars,3,true,true,true,5,103,8,4
+6636926,6636926,Laser Treatment For Eye Wrinkles,Spa & Beauty > Laser Treatments > Laser Treatment For Eye Wrinkles,3,true,true,true,8,105,8,4
+6636927,6636927,Laser Treatment For Face Wrinkles,Spa & Beauty > Laser Treatments > Laser Treatment For Face Wrinkles,3,true,true,true,4,107,8,4
+6636928,6636928,Laser Treatment For Forehead Wrinkles,Spa & Beauty > Laser Treatments > Laser Treatment For Forehead Wrinkles,3,true,true,true,7,120,6,4
+6636929,6636929,Laser Treatment For Wrinkles,Spa & Beauty > Laser Treatments > Laser Treatment For Wrinkles,3,true,true,true,7,105,8,4
+6655316,6655316,Dark Spots Laser Treatments,Spa & Beauty > Laser Treatments > Dark Spots Laser Treatments,3,true,true,true,6,119,8,4
+6655317,6655317,Laser Facelift,Spa & Beauty > Laser Treatments > Laser Facelift,3,true,true,true,5,122,8,4
+6655358,6655358,Laser Fat Removal,Spa & Beauty > Laser Treatments > Laser Fat Removal,3,true,true,true,7,117,8,4
+6628355,6628355,Eyelash Extension Salons,Spa & Beauty > Eyelash Extension Salons,2,false,false,true,0,0,0,0
+6628365,6628365,Eyelash Curling,Spa & Beauty > Eyelash Extension Salons > Eyelash Curling,3,true,true,true,6,112,8,4
+6628366,6628366,Eyelash Extensions,Spa & Beauty > Eyelash Extension Salons > Eyelash Extensions,3,true,true,true,12,109,9,4
+6628367,6628367,Eyelash Tinting,Spa & Beauty > Eyelash Extension Salons > Eyelash Tinting,3,true,true,true,6,100,8,4
+9214283,9214283,Eyelash Extension Salons - General,Spa & Beauty > Eyelash Extension Salons > Eyelash Extension Salons - General,3,true,true,true,5,125,9,4
+6634614,6634614,Cosmetic Fillers & Injectables,Spa & Beauty > Cosmetic Fillers & Injectables,2,false,false,true,0,0,0,0
+6643203,6643203,Scar Fillers,Spa & Beauty > Cosmetic Fillers & Injectables > Scar Fillers,3,true,true,true,6,109,8,4
+6643204,6643204,Restylane,Spa & Beauty > Cosmetic Fillers & Injectables > Restylane,3,true,true,true,8,110,8,4
+6643205,6643205,Sculptra,Spa & Beauty > Cosmetic Fillers & Injectables > Sculptra,3,true,true,true,7,111,8,4
+6643206,6643206,Radiesse,Spa & Beauty > Cosmetic Fillers & Injectables > Radiesse,3,true,true,true,7,109,8,4
+6643207,6643207,Botox,Spa & Beauty > Cosmetic Fillers & Injectables > Botox,3,true,true,true,24,122,12,4
+6643208,6643208,Kybella,Spa & Beauty > Cosmetic Fillers & Injectables > Kybella,3,true,true,true,6,110,8,4
+6643209,6643209,Juvéderm,Spa & Beauty > Cosmetic Fillers & Injectables > Juvéderm,3,true,true,true,11,110,8,4
+6643210,6643210,Dermal Fillers,Spa & Beauty > Cosmetic Fillers & Injectables > Dermal Fillers,3,true,true,true,6,106,8,4
+6643211,6643211,Lip Augmentation,Spa & Beauty > Cosmetic Fillers & Injectables > Lip Augmentation,3,true,true,true,5,116,8,4
+6643212,6643212,Wrinkle Fillers,Spa & Beauty > Cosmetic Fillers & Injectables > Wrinkle Fillers,3,true,true,true,10,110,7,4
+6643213,6643213,Collagen Fillers,Spa & Beauty > Cosmetic Fillers & Injectables > Collagen Fillers,3,true,true,true,6,107,8,4
+6643214,6643214,Hyaluronic Fillers,Spa & Beauty > Cosmetic Fillers & Injectables > Hyaluronic Fillers,3,true,true,true,4,111,8,4
+6643215,6643215,Lip Injections,Spa & Beauty > Cosmetic Fillers & Injectables > Lip Injections,3,true,true,true,6,112,8,4
+6643217,6643217,Lip Fillers,Spa & Beauty > Cosmetic Fillers & Injectables > Lip Fillers,3,true,true,true,6,116,8,4
+6835543,6835543,Botox Clinics,Spa & Beauty > Cosmetic Fillers & Injectables > Botox Clinics,3,true,true,true,7,126,12,4
+9405178,,Dysport,Spa & Beauty > Cosmetic Fillers & Injectables > Dysport,3,true,true,true,11,108,12,4
+6658638,6658638,Non-Surgical Facelift,Spa & Beauty > Non-Surgical Facelift,2,false,false,true,0,0,0,0
+6658645,6658645,Non-Invasive Facelift - General,Spa & Beauty > Non-Surgical Facelift > Non-Invasive Facelift - General,3,true,true,true,8,117,8,4
+6658646,6658646,Thread Facelift,Spa & Beauty > Non-Surgical Facelift > Thread Facelift,3,true,true,true,7,151,8,4
+6824461,6824461,Hair Extensions,Spa & Beauty > Hair Extensions,2,false,false,true,0,0,0,0
+2163586,2146,Hair Extensions - General,Spa & Beauty > Hair Extensions > Hair Extensions - General,3,true,true,true,29,116,7,4
+6831856,6831856,Fusion Hair Extensions,Spa & Beauty > Hair Extensions > Fusion Hair Extensions,3,true,true,true,12,115,5,4
+6831881,6831881,Keratin Hair Extensions,Spa & Beauty > Hair Extensions > Keratin Hair Extensions,3,true,true,true,5,109,5,4
+6871052,6871052,Synthetic Hair Extensions,Spa & Beauty > Hair Extensions > Synthetic Hair Extensions,3,true,true,true,6,113,5,4
+6871055,6871055,Tape-In Hair Extensions,Spa & Beauty > Hair Extensions > Tape-In Hair Extensions,3,true,true,true,6,114,5,4
+6871056,6871056,Hair Weaves,Spa & Beauty > Hair Extensions > Hair Weaves,3,true,true,true,9,113,8,4
+6984330,6984330,Barber Shops,Spa & Beauty > Barber Shops,2,false,false,true,0,0,0,0
+2163551,2129,Barber Supplies,Spa & Beauty > Barber Shops > Barber Supplies,3,true,true,true,25,114,7,4
+6984331,6984331,Barber Shops - General,Spa & Beauty > Barber Shops > Barber Shops - General,3,true,true,true,12,132,12,4
+9345914,,Beard Grooming & Trimming,Spa & Beauty > Barber Shops > Beard Grooming & Trimming,3,true,true,true,11,151,11,4
+9345918,,Men's Haircut & Shave,Spa & Beauty > Barber Shops > Men's Haircut & Shave,3,true,true,true,10,91,9,4
+9803372,,Barbers,Spa & Beauty > Barber Shops > Barbers,3,true,true,true,11,140,10,4
+8435738,8435738,Eyebrow Services,Spa & Beauty > Eyebrow Services,2,false,false,true,0,0,0,0
+8507346,8507346,Eyebrow Filling,Spa & Beauty > Eyebrow Services > Eyebrow Filling,3,true,true,true,6,125,10,4
+8507347,8507347,Eyebrow Microblading,Spa & Beauty > Eyebrow Services > Eyebrow Microblading,3,true,true,true,8,115,8,4
+8507348,8507348,Eyebrow Threading,Spa & Beauty > Eyebrow Services > Eyebrow Threading,3,true,true,true,7,110,8,4
+8507349,8507349,Eyebrow Tinting,Spa & Beauty > Eyebrow Services > Eyebrow Tinting,3,true,true,true,20,102,8,4
+8507350,8507350,Eyebrow Waxing,Spa & Beauty > Eyebrow Services > Eyebrow Waxing,3,true,true,true,9,111,8,4
+8948089,8948089,Eyebrow Shaping,Spa & Beauty > Eyebrow Services > Eyebrow Shaping,3,true,true,true,7,110,8,4
+8948090,8948090,Brow Tinting,Spa & Beauty > Eyebrow Services > Brow Tinting,3,true,true,true,7,109,8,4
+8720520,8720520,Body Wraps,Spa & Beauty > Body Wraps,2,false,false,true,0,0,0,0
+2321700,2321700,Body Wraps - General,Spa & Beauty > Body Wraps > Body Wraps - General,3,true,true,true,39,107,12,4
+8722084,8722084,Stomach Wraps,Spa & Beauty > Body Wraps > Stomach Wraps,3,true,true,true,15,103,12,4
+8722086,8722086,Weight Loss Wraps,Spa & Beauty > Body Wraps > Weight Loss Wraps,3,true,true,true,10,117,12,4
+9611504,,Personal Care,Spa & Beauty > Personal Care,2,false,false,true,0,0,0,0
+9662009,,Toilet Paper,Spa & Beauty > Personal Care > Toilet Paper,3,false,false,true,0,0,0,0
+9617058,,Toilet Paper - General,Spa & Beauty > Personal Care > Toilet Paper > Toilet Paper - General,4,true,true,true,8,130,12,4
+9663216,,Toilet Paper Wholesale,Spa & Beauty > Personal Care > Toilet Paper > Toilet Paper Wholesale,4,true,true,true,15,93,12,4
+9667003,,Soap,Spa & Beauty > Personal Care > Soap,3,false,false,true,0,0,0,0
+9667004,,Antibacterial Body Soap,Spa & Beauty > Personal Care > Soap > Antibacterial Body Soap,4,true,true,true,11,137,10,4
+9667006,,Antibacterial Body Wash,Spa & Beauty > Personal Care > Soap > Antibacterial Body Wash,4,true,true,true,15,137,8,4
+9667028,,Soap - General,Spa & Beauty > Personal Care > Soap > Soap - General,4,true,true,true,16,134,12,4
+9662071,,Hand Hygiene,Spa & Beauty > Hand Hygiene,2,false,false,true,0,0,0,0
+9616632,,Disinfecting Hand Wipes,Spa & Beauty > Hand Hygiene > Disinfecting Hand Wipes,3,true,true,true,6,90,14,4
+9662072,,Hand Sanitizers,Spa & Beauty > Hand Hygiene > Hand Sanitizers,3,false,false,true,0,0,0,0
+9611524,,Hand Sanitizers - General,Spa & Beauty > Hand Hygiene > Hand Sanitizers > Hand Sanitizers - General,4,true,true,true,10,123,12,4
+9618340,,Organic Hand Sanitizers,Spa & Beauty > Hand Hygiene > Hand Sanitizers > Organic Hand Sanitizers,4,true,true,true,9,123,13,4
+9662074,,Hand Sanitizer Dispensers,Spa & Beauty > Hand Hygiene > Hand Sanitizers > Hand Sanitizer Dispensers,4,true,true,true,21,122,9,4
+9662075,,Automatic Hand Sanitizer Dispensers,Spa & Beauty > Hand Hygiene > Hand Sanitizers > Automatic Hand Sanitizer Dispensers,4,true,true,true,14,124,11,4
+9662073,,Hand Hygiene Stations,Spa & Beauty > Hand Hygiene > Hand Hygiene Stations,3,true,true,true,10,120,11,4
+9663227,,Hand Soap,Spa & Beauty > Hand Hygiene > Hand Soap,3,false,false,true,0,0,0,0
+9663231,,Liquid Hand Soap,Spa & Beauty > Hand Hygiene > Hand Soap > Liquid Hand Soap,4,true,true,true,11,114,11,4
+9663236,,Antibacterial Hand Soap,Spa & Beauty > Hand Hygiene > Hand Soap > Antibacterial Hand Soap,4,true,true,true,9,109,12,4
+10098770,,Skin Treatments,Spa & Beauty > Skin Treatments,2,false,false,true,0,0,0,0
+2162872,2548,Skin Treatments - General,Spa & Beauty > Skin Treatments > Skin Treatments - General,3,true,true,true,37,122,8,4
+6634616,6634616,Facials,Spa & Beauty > Skin Treatments > Facials,3,false,false,true,0,0,0,0
+2284883,2859,Facials - General,Spa & Beauty > Skin Treatments > Facials > Facials - General,4,true,true,true,10,104,8,4
+6647287,6647287,Radiofrequency Facials,Spa & Beauty > Skin Treatments > Facials > Radiofrequency Facials,4,true,true,true,5,106,7,4
+6647319,6647319,Microneedling,Spa & Beauty > Skin Treatments > Facials > Microneedling,4,true,true,true,8,97,8,4
+6647320,6647320,Dermabrasion,Spa & Beauty > Skin Treatments > Facials > Dermabrasion,4,true,true,true,6,106,8,4
+6647321,6647321,Microdermabrasion,Spa & Beauty > Skin Treatments > Facials > Microdermabrasion,4,true,true,true,5,102,8,4
+6647323,6647323,Photofacials,Spa & Beauty > Skin Treatments > Facials > Photofacials,4,true,true,true,5,102,8,4
+6650888,6650888,Acne Reduction Facials,Spa & Beauty > Skin Treatments > Facials > Acne Reduction Facials,4,true,true,true,7,111,8,4
+6650889,6650889,Anti-Aging Facials,Spa & Beauty > Skin Treatments > Facials > Anti-Aging Facials,4,true,true,true,5,112,8,4
+6650890,6650890,Cleansing Facials,Spa & Beauty > Skin Treatments > Facials > Cleansing Facials,4,true,true,true,6,121,8,4
+6650891,6650891,Collagen Facials,Spa & Beauty > Skin Treatments > Facials > Collagen Facials,4,true,true,true,4,118,8,4
+6650893,6650893,Hydrating & Brightening Facials,Spa & Beauty > Skin Treatments > Facials > Hydrating & Brightening Facials,4,true,true,true,6,122,7,4
+6650894,6650894,LED Facials,Spa & Beauty > Skin Treatments > Facials > LED Facials,4,true,true,true,6,121,8,4
+6658639,6658639,Blood Facials,Spa & Beauty > Skin Treatments > Facials > Blood Facials,4,true,true,true,5,177,8,4
+6658640,6658640,Dermaplaning,Spa & Beauty > Skin Treatments > Facials > Dermaplaning,4,true,true,true,8,133,8,4
+6658643,6658643,PRP Facials,Spa & Beauty > Skin Treatments > Facials > PRP Facials,4,true,true,true,7,154,8,4
+6983703,6983703,Men's Facials,Spa & Beauty > Skin Treatments > Facials > Men's Facials,4,true,true,true,14,113,8,4
+6641397,6641397,Facial Peels,Spa & Beauty > Skin Treatments > Facial Peels,3,false,false,true,0,0,0,0
+6634615,6634615,Facial Peels - General,Spa & Beauty > Skin Treatments > Facial Peels > Facial Peels - General,4,true,true,true,7,97,8,4
+6641398,6641398,Chemical Peels,Spa & Beauty > Skin Treatments > Facial Peels > Chemical Peels,4,true,true,true,6,98,8,4
+6641400,6641400,Deep Peels,Spa & Beauty > Skin Treatments > Facial Peels > Deep Peels,4,true,true,true,6,98,8,4
+6641402,6641402,Medium-Depth Peels,Spa & Beauty > Skin Treatments > Facial Peels > Medium-Depth Peels,4,true,true,true,5,97,8,4
+6641403,6641403,Superficial Peels,Spa & Beauty > Skin Treatments > Facial Peels > Superficial Peels,4,true,true,true,4,97,8,4
+6983688,6983688,Facial Rejuvenation Treatments,Spa & Beauty > Skin Treatments > Facial Rejuvenation Treatments,3,true,true,true,8,97,8,4

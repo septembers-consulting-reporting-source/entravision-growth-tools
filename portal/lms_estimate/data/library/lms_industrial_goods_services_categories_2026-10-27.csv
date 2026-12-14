@@ -1,0 +1,98 @@
+﻿category_id,xref_id,name,path,depth,is_leaf,selectable_by_merchant,assignable,positive_keywords,negative_keywords,rsa_headlines,rsa_descriptions
+3053585,3053585,Industrial Goods & Services,Industrial Goods & Services,1,false,false,true,0,0,0,0
+2161975,125,Machine Shops,Industrial Goods & Services > Machine Shops,2,false,false,true,0,0,0,0
+2161976,1294,CNC Milling Services,Industrial Goods & Services > Machine Shops > CNC Milling Services,3,true,true,true,53,116,9,4
+2161977,1295,Drilling Services,Industrial Goods & Services > Machine Shops > Drilling Services,3,true,true,true,21,106,12,4
+2161979,1297,Grinding Services,Industrial Goods & Services > Machine Shops > Grinding Services,3,true,true,true,20,106,10,4
+2161980,1298,Key Cutting Services,Industrial Goods & Services > Machine Shops > Key Cutting Services,3,true,true,true,27,108,11,4
+2161981,1299,Laser Cutting Services,Industrial Goods & Services > Machine Shops > Laser Cutting Services,3,true,true,true,17,112,9,4
+2161982,1300,Metal Machinery Services,Industrial Goods & Services > Machine Shops > Metal Machinery Services,3,true,true,true,16,134,8,4
+2161983,1301,Milling Services,Industrial Goods & Services > Machine Shops > Milling Services,3,true,true,true,11,105,11,4
+2161984,1302,Parts Machining Services,Industrial Goods & Services > Machine Shops > Parts Machining Services,3,true,true,true,10,104,9,4
+2161985,1303,Plasma Cutting Services,Industrial Goods & Services > Machine Shops > Plasma Cutting Services,3,true,true,true,15,110,9,4
+2161987,1305,Precision Cutting Services,Industrial Goods & Services > Machine Shops > Precision Cutting Services,3,true,true,true,13,109,9,4
+2284707,2682,Machine Shops - General,Industrial Goods & Services > Machine Shops > Machine Shops - General,3,true,true,true,39,123,11,4
+11359286,,Metal Fabrication,Industrial Goods & Services > Machine Shops > Metal Fabrication,3,true,true,true,27,120,12,4
+2162031,2543,Powder Coating Service,Industrial Goods & Services > Powder Coating Service,2,true,true,true,15,107,11,4
+2162078,155,Steel Materials & Supplies,Industrial Goods & Services > Steel Materials & Supplies,2,false,false,true,0,0,0,0
+2162079,1353,Galvanized Steel,Industrial Goods & Services > Steel Materials & Supplies > Galvanized Steel,3,true,true,true,18,100,9,4
+2162080,1354,Iron Steel,Industrial Goods & Services > Steel Materials & Supplies > Iron Steel,3,true,true,true,12,120,11,4
+2162081,1355,Stainless Steel Pipes,Industrial Goods & Services > Steel Materials & Supplies > Stainless Steel Pipes,3,true,true,true,12,113,12,4
+2162082,1356,Steel Pipes,Industrial Goods & Services > Steel Materials & Supplies > Steel Pipes,3,true,true,true,27,103,10,4
+2162083,1357,Steel Wires,Industrial Goods & Services > Steel Materials & Supplies > Steel Wires,3,true,true,true,19,119,9,4
+2284719,2694,Steel Materials & Supplies - General,Industrial Goods & Services > Steel Materials & Supplies > Steel Materials & Supplies - General,3,true,true,true,27,97,9,4
+5943146,5943146,Stainless Steel Manufacturers & Wholesale,Industrial Goods & Services > Steel Materials & Supplies > Stainless Steel Manufacturers & Wholesale,3,true,true,true,18,100,11,4
+2162100,1371,Industrial Tools,Industrial Goods & Services > Industrial Tools,2,true,true,true,21,135,9,4
+2163455,69,"Plastics, Resins & Supplies","Industrial Goods & Services > Plastics, Resins & Supplies",2,false,false,true,0,0,0,0
+2163456,1150,Commercial Plastics,"Industrial Goods & Services > Plastics, Resins & Supplies > Commercial Plastics",3,true,true,true,12,120,11,4
+2163457,1151,Industrial Plastics,"Industrial Goods & Services > Plastics, Resins & Supplies > Industrial Plastics",3,true,true,true,11,117,11,4
+2284873,2849,Plastics & Resins,"Industrial Goods & Services > Plastics, Resins & Supplies > Plastics & Resins",3,true,true,true,23,117,12,4
+2377320,2377320,Lubricants,Industrial Goods & Services > Lubricants,2,false,false,true,0,0,0,0
+2377321,2377321,Fleet Lubricants,Industrial Goods & Services > Lubricants > Fleet Lubricants,3,true,true,true,31,113,11,4
+2377323,2377323,Industrial Lubricants,Industrial Goods & Services > Lubricants > Industrial Lubricants,3,true,true,true,22,149,12,4
+6112346,6112346,Engine Oil,Industrial Goods & Services > Lubricants > Engine Oil,3,true,true,true,0,0,0,0
+6112348,6112348,Lubricants - General,Industrial Goods & Services > Lubricants > Lubricants - General,3,true,true,true,0,0,0,0
+2924412,2924412,Industrial Cart Manufacturing,Industrial Goods & Services > Industrial Cart Manufacturing,2,true,true,true,58,101,12,4
+4255366,4255366,"Industrial Goods & Services, Custom Categories","Industrial Goods & Services > Industrial Goods & Services, Custom Categories",2,false,false,true,0,0,0,0
+4255642,4255642,"Industrial Goods & Services, Merchant Brand Category 001","Industrial Goods & Services > Industrial Goods & Services, Custom Categories > Industrial Goods & Services, Merchant Brand Category 001",3,true,true,true,0,0,0,0
+4255643,4255643,"Industrial Goods & Services, Merchant Brand Category 002","Industrial Goods & Services > Industrial Goods & Services, Custom Categories > Industrial Goods & Services, Merchant Brand Category 002",3,true,true,true,0,0,0,0
+4255644,4255644,"Industrial Goods & Services, Merchant Brand Category 003","Industrial Goods & Services > Industrial Goods & Services, Custom Categories > Industrial Goods & Services, Merchant Brand Category 003",3,true,true,true,0,0,0,0
+4255645,4255645,"Industrial Goods & Services, Merchant Brand Category 005","Industrial Goods & Services > Industrial Goods & Services, Custom Categories > Industrial Goods & Services, Merchant Brand Category 005",3,true,true,true,0,0,0,0
+4255646,4255646,"Industrial Goods & Services, Merchant Competitor Category 001","Industrial Goods & Services > Industrial Goods & Services, Custom Categories > Industrial Goods & Services, Merchant Competitor Category 001",3,true,true,true,0,0,0,0
+4255647,4255647,"Industrial Goods & Services, Merchant Brand Category 004","Industrial Goods & Services > Industrial Goods & Services, Custom Categories > Industrial Goods & Services, Merchant Brand Category 004",3,true,true,true,0,0,0,0
+4255648,4255648,"Industrial Goods & Services, Merchant Competitor Category 003","Industrial Goods & Services > Industrial Goods & Services, Custom Categories > Industrial Goods & Services, Merchant Competitor Category 003",3,true,true,true,0,0,0,0
+4255649,4255649,"Industrial Goods & Services, Merchant Competitor Category 002","Industrial Goods & Services > Industrial Goods & Services, Custom Categories > Industrial Goods & Services, Merchant Competitor Category 002",3,true,true,true,0,0,0,0
+4255650,4255650,"Industrial Goods & Services, Merchant Competitor Category 004","Industrial Goods & Services > Industrial Goods & Services, Custom Categories > Industrial Goods & Services, Merchant Competitor Category 004",3,true,true,true,0,0,0,0
+4255651,4255651,"Industrial Goods & Services, Merchant Competitor Category 005","Industrial Goods & Services > Industrial Goods & Services, Custom Categories > Industrial Goods & Services, Merchant Competitor Category 005",3,true,true,true,0,0,0,0
+4255652,4255652,"Industrial Goods & Services, Merchant Specific Category 002","Industrial Goods & Services > Industrial Goods & Services, Custom Categories > Industrial Goods & Services, Merchant Specific Category 002",3,true,true,true,0,0,0,0
+4255653,4255653,"Industrial Goods & Services, Merchant Specific Category 001","Industrial Goods & Services > Industrial Goods & Services, Custom Categories > Industrial Goods & Services, Merchant Specific Category 001",3,true,true,true,0,0,0,0
+4255654,4255654,"Industrial Goods & Services, Merchant Specific Category 003","Industrial Goods & Services > Industrial Goods & Services, Custom Categories > Industrial Goods & Services, Merchant Specific Category 003",3,true,true,true,0,0,0,0
+4255655,4255655,"Industrial Goods & Services, Merchant Specific Category 004","Industrial Goods & Services > Industrial Goods & Services, Custom Categories > Industrial Goods & Services, Merchant Specific Category 004",3,true,true,true,0,0,0,0
+4255656,4255656,"Industrial Goods & Services, Merchant Specific Category 005","Industrial Goods & Services > Industrial Goods & Services, Custom Categories > Industrial Goods & Services, Merchant Specific Category 005",3,true,true,true,0,0,0,0
+5942512,5942512,Furniture Manufacturers & Wholesale,Industrial Goods & Services > Furniture Manufacturers & Wholesale,2,false,false,true,0,0,0,0
+5942763,5942763,Custom Sofa Manufacturers,Industrial Goods & Services > Furniture Manufacturers & Wholesale > Custom Sofa Manufacturers,3,true,true,true,5,92,12,4
+5942764,5942764,Furniture Manufacturers & Wholesale - General,Industrial Goods & Services > Furniture Manufacturers & Wholesale > Furniture Manufacturers & Wholesale - General,3,true,true,true,0,0,0,0
+5942777,5942777,Lighting Fixtures Manufacturers & Wholesale,Industrial Goods & Services > Furniture Manufacturers & Wholesale > Lighting Fixtures Manufacturers & Wholesale,3,true,true,true,13,130,12,4
+5942786,5942786,Sofa Manufacturers & Wholesale,Industrial Goods & Services > Furniture Manufacturers & Wholesale > Sofa Manufacturers & Wholesale,3,true,true,true,11,90,12,4
+5942790,5942790,Wicker & Rattan Furniture Manufacturers & Wholesale,Industrial Goods & Services > Furniture Manufacturers & Wholesale > Wicker & Rattan Furniture Manufacturers & Wholesale,3,true,true,true,20,100,12,4
+6600003,6600003,Leather Sofa Manufacturers & Wholesale,Industrial Goods & Services > Furniture Manufacturers & Wholesale > Leather Sofa Manufacturers & Wholesale,3,true,true,true,6,95,11,4
+5942514,5942514,Industrial Bearings,Industrial Goods & Services > Industrial Bearings,2,false,false,true,0,0,0,0
+5942792,5942792,Ball Bearings,Industrial Goods & Services > Industrial Bearings > Ball Bearings,3,true,true,true,12,105,12,4
+5942793,5942793,Industrial Bearings - General,Industrial Goods & Services > Industrial Bearings > Industrial Bearings - General,3,true,true,true,11,106,12,4
+5942520,5942520,Industrial Equipment & Supplies,Industrial Goods & Services > Industrial Equipment & Supplies,2,false,false,true,0,0,0,0
+3054388,3054388,Industrial Supplies,Industrial Goods & Services > Industrial Equipment & Supplies > Industrial Supplies,3,true,true,true,10,101,12,4
+5942878,5942878,Precision Metal Components,Industrial Goods & Services > Industrial Equipment & Supplies > Precision Metal Components,3,true,true,true,15,127,12,4
+5942879,5942879,Metal Surface Treatment & Finishing - Equipment,Industrial Goods & Services > Industrial Equipment & Supplies > Metal Surface Treatment & Finishing - Equipment,3,true,true,true,20,82,12,4
+5942893,5942893,Pneumatic & Hydraulic Equipment,Industrial Goods & Services > Industrial Equipment & Supplies > Pneumatic & Hydraulic Equipment,3,true,true,true,25,124,12,4
+5942531,5942531,Industrial Pumps,Industrial Goods & Services > Industrial Pumps,2,false,false,true,0,0,0,0
+5942977,5942977,Dynamic Hydraulic Pumps,Industrial Goods & Services > Industrial Pumps > Dynamic Hydraulic Pumps,3,true,true,true,6,102,12,4
+5942979,5942979,Electric Submersible Pumps,Industrial Goods & Services > Industrial Pumps > Electric Submersible Pumps,3,true,true,true,9,115,11,4
+5942982,5942982,Hydraulic Pumps,Industrial Goods & Services > Industrial Pumps > Hydraulic Pumps,3,true,true,true,6,96,12,4
+6871046,6871046,Industrial Pumps - General,Industrial Goods & Services > Industrial Pumps > Industrial Pumps - General,3,true,true,true,9,119,12,4
+6871047,6871047,Water Pumps,Industrial Goods & Services > Industrial Pumps > Water Pumps,3,true,true,true,10,193,11,4
+6871048,6871048,Water Pump Repairs & Services,Industrial Goods & Services > Industrial Pumps > Water Pump Repairs & Services,3,true,true,true,16,215,12,4
+9780584,,Centrifugal Water Pumps,Industrial Goods & Services > Industrial Pumps > Centrifugal Water Pumps,3,true,true,true,15,105,11,4
+5942539,5942539,Industrial Valves,Industrial Goods & Services > Industrial Valves,2,false,false,true,0,0,0,0
+5943031,5943031,Gate Valves,Industrial Goods & Services > Industrial Valves > Gate Valves,3,true,true,true,20,105,11,4
+5943032,5943032,Industrial Valves - General,Industrial Goods & Services > Industrial Valves > Industrial Valves - General,3,true,true,true,0,0,0,0
+5943050,5943050,Water Heater Valves,Industrial Goods & Services > Industrial Valves > Water Heater Valves,3,true,true,true,8,84,12,4
+5942543,5942543,Industrial Wires,Industrial Goods & Services > Industrial Wires,2,false,false,true,0,0,0,0
+5943090,5943090,Metal Wire Processing Equipment,Industrial Goods & Services > Industrial Wires > Metal Wire Processing Equipment,3,true,true,true,13,77,12,4
+5943091,5943091,Metal Wires,Industrial Goods & Services > Industrial Wires > Metal Wires,3,true,true,true,0,0,0,0
+5942731,5942731,Industrial Compressors,Industrial Goods & Services > Industrial Compressors,2,true,true,true,0,0,0,0
+6011956,6011956,Coating Services,Industrial Goods & Services > Coating Services,2,false,false,true,0,0,0,0
+6012942,6012942,Acid Resistant & Anti Corrosion Coatings,Industrial Goods & Services > Coating Services > Acid Resistant & Anti Corrosion Coatings,3,true,true,true,8,93,12,4
+6012943,6012943,Coatings,Industrial Goods & Services > Coating Services > Coatings,3,true,true,true,8,96,7,4
+6012944,6012944,Protective & Insulating Coatings,Industrial Goods & Services > Coating Services > Protective & Insulating Coatings,3,true,true,true,8,100,11,4
+6012945,6012945,Wood Coatings,Industrial Goods & Services > Coating Services > Wood Coatings,3,true,true,true,12,91,12,4
+6011961,6011961,Fuels,Industrial Goods & Services > Fuels,2,false,false,true,0,0,0,0
+6012977,6012977,Fuel Oil,Industrial Goods & Services > Fuels > Fuel Oil,3,true,true,true,15,171,12,4
+6012978,6012978,Fuels - General,Industrial Goods & Services > Fuels > Fuels - General,3,true,true,true,20,186,12,4
+6571768,6571768,Hydrogen,Industrial Goods & Services > Fuels > Hydrogen,3,true,true,true,8,164,12,4
+6571770,6571770,Natural Gas,Industrial Goods & Services > Fuels > Natural Gas,3,true,true,true,7,166,12,4
+6571771,6571771,Petroleum,Industrial Goods & Services > Fuels > Petroleum,3,true,true,true,7,125,12,4
+6571772,6571772,Synthetic Diesel Oil,Industrial Goods & Services > Fuels > Synthetic Diesel Oil,3,true,true,true,13,148,12,4
+6011976,6011976,Paper,Industrial Goods & Services > Paper,2,false,false,true,0,0,0,0
+6013069,6013069,Food Paper,Industrial Goods & Services > Paper > Food Paper,3,true,true,true,11,93,13,4
+6013076,6013076,Printing Paper,Industrial Goods & Services > Paper > Printing Paper,3,true,true,true,0,0,0,0
+6110640,6110640,Metal Bellows,Industrial Goods & Services > Metal Bellows,2,true,true,true,14,89,12,4

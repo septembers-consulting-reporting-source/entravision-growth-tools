@@ -1,0 +1,535 @@
+﻿category_id,xref_id,name,path,depth,is_leaf,selectable_by_merchant,assignable,positive_keywords,negative_keywords,rsa_headlines,rsa_descriptions
+2162524,320,Home & Garden,Home & Garden,1,false,false,true,0,0,0,0
+2162526,369,Appliances,Home & Garden > Appliances,2,false,false,true,0,0,0,0
+2162528,1636,Appliance Sales & Installations,Home & Garden > Appliances > Appliance Sales & Installations,3,true,true,true,25,145,6,4
+2162530,1638,Appliance Parts & Supplies,Home & Garden > Appliances > Appliance Parts & Supplies,3,true,true,true,28,133,8,4
+2162534,1642,Wholesale Appliances,Home & Garden > Appliances > Wholesale Appliances,3,true,true,true,12,111,7,4
+2284769,2745,Appliances - General,Home & Garden > Appliances > Appliances - General,3,true,true,true,19,142,11,4
+3986866,3986866,Dishwashers,Home & Garden > Appliances > Dishwashers,3,false,false,true,0,0,0,0
+6201215,6201215,18 Inch Dishwashers,Home & Garden > Appliances > Dishwashers > 18 Inch Dishwashers,4,true,true,true,8,112,7,4
+6201216,6201216,Apartment Size Dishwashers,Home & Garden > Appliances > Dishwashers > Apartment Size Dishwashers,4,true,true,true,11,96,7,4
+6201218,6201218,Dishwashers - General,Home & Garden > Appliances > Dishwashers > Dishwashers - General,4,true,true,true,14,99,10,4
+6201219,6201219,Dishwashers Clearance,Home & Garden > Appliances > Dishwashers > Dishwashers Clearance,4,true,true,true,7,97,8,4
+6201222,6201222,Dishwashers On Sale,Home & Garden > Appliances > Dishwashers > Dishwashers On Sale,4,true,true,true,16,103,8,4
+6201224,6201224,Dishwashing Machines,Home & Garden > Appliances > Dishwashers > Dishwashing Machines,4,true,true,true,6,108,8,4
+6201225,6201225,Drawer Dishwashers,Home & Garden > Appliances > Dishwashers > Drawer Dishwashers,4,true,true,true,12,102,8,4
+6201226,6201226,Inexpensive Dishwashers,Home & Garden > Appliances > Dishwashers > Inexpensive Dishwashers,4,true,true,true,13,98,10,4
+6201227,6201227,Integrated Dishwashers,Home & Garden > Appliances > Dishwashers > Integrated Dishwashers,4,true,true,true,9,101,8,4
+6201229,6201229,Small Dishwashers,Home & Garden > Appliances > Dishwashers > Small Dishwashers,4,true,true,true,7,101,8,4
+6201230,6201230,Top Rated Dishwashers,Home & Garden > Appliances > Dishwashers > Top Rated Dishwashers,4,true,true,true,10,96,7,4
+6201231,6201231,White Dishwashers,Home & Garden > Appliances > Dishwashers > White Dishwashers,4,true,true,true,9,96,8,4
+6476351,6476351,Black Dishwashers,Home & Garden > Appliances > Dishwashers > Black Dishwashers,4,true,true,true,6,125,8,4
+6576826,6576826,Stainless Steel Dishwashers,Home & Garden > Appliances > Dishwashers > Stainless Steel Dishwashers,4,true,true,true,10,85,8,4
+3986872,3986872,Laundry Dryers,Home & Garden > Appliances > Laundry Dryers,3,true,true,true,24,136,7,4
+6201552,6201552,Cooktops,Home & Garden > Appliances > Cooktops,3,false,false,true,0,0,0,0
+3986179,3986179,Cooktops - General,Home & Garden > Appliances > Cooktops > Cooktops - General,4,true,true,true,11,180,9,4
+3986180,3986180,Electric Cooktops,Home & Garden > Appliances > Cooktops > Electric Cooktops,4,true,true,true,12,179,11,4
+3986181,3986181,Gas Cooktops,Home & Garden > Appliances > Cooktops > Gas Cooktops,4,true,true,true,11,179,11,4
+3986182,3986182,Induction Cooktops,Home & Garden > Appliances > Cooktops > Induction Cooktops,4,true,true,true,11,179,11,4
+6201553,6201553,Freezers,Home & Garden > Appliances > Freezers,3,false,false,true,0,0,0,0
+3986184,3986184,Freezers - General,Home & Garden > Appliances > Freezers > Freezers - General,4,true,true,true,8,194,6,4
+6201604,6201604,Big Freezers,Home & Garden > Appliances > Freezers > Big Freezers,4,true,true,true,4,98,8,4
+6201605,6201605,Black Freezers,Home & Garden > Appliances > Freezers > Black Freezers,4,true,true,true,9,91,8,4
+6201610,6201610,Compact Freezers,Home & Garden > Appliances > Freezers > Compact Freezers,4,true,true,true,10,93,8,4
+6201612,6201612,Drawer Freezers,Home & Garden > Appliances > Freezers > Drawer Freezers,4,true,true,true,5,97,8,4
+6201613,6201613,Freezer Deals,Home & Garden > Appliances > Freezers > Freezer Deals,4,true,true,true,4,91,8,4
+6201618,6201618,Inexpensive Freezers,Home & Garden > Appliances > Freezers > Inexpensive Freezers,4,true,true,true,5,91,8,4
+6201623,6201623,Small Freezers,Home & Garden > Appliances > Freezers > Small Freezers,4,true,true,true,6,94,8,4
+6201624,6201624,Stainless Steel Freezers,Home & Garden > Appliances > Freezers > Stainless Steel Freezers,4,true,true,true,6,145,8,4
+6201625,6201625,Standing Freezers,Home & Garden > Appliances > Freezers > Standing Freezers,4,true,true,true,6,98,8,4
+6201626,6201626,Tall Freezers,Home & Garden > Appliances > Freezers > Tall Freezers,4,true,true,true,9,94,8,4
+6201628,6201628,Upright Freezers,Home & Garden > Appliances > Freezers > Upright Freezers,4,true,true,true,5,98,8,4
+6476350,6476350,Black Stainless Freezers,Home & Garden > Appliances > Freezers > Black Stainless Freezers,4,true,true,true,7,133,8,4
+6786848,6786848,Small Black Freezers,Home & Garden > Appliances > Freezers > Small Black Freezers,4,true,true,true,6,93,7,4
+6789177,6789177,Black Upright Freezers,Home & Garden > Appliances > Freezers > Black Upright Freezers,4,true,true,true,4,93,7,4
+6789248,6789248,Small Chest Freezers,Home & Garden > Appliances > Freezers > Small Chest Freezers,4,true,true,true,16,100,8,4
+6789249,6789249,Tall Freezers By Color,Home & Garden > Appliances > Freezers > Tall Freezers By Color,4,true,true,true,4,94,8,4
+6794548,6794548,Stand Alone Freezers,Home & Garden > Appliances > Freezers > Stand Alone Freezers,4,true,true,true,5,95,8,4
+6794552,6794552,Small Deep Freezers,Home & Garden > Appliances > Freezers > Small Deep Freezers,4,true,true,true,8,100,7,4
+6805630,6805630,Frost-Free Upright Freezers,Home & Garden > Appliances > Freezers > Frost-Free Upright Freezers,4,true,true,true,8,96,5,4
+6201557,6201557,Refrigerators,Home & Garden > Appliances > Refrigerators,3,false,false,true,0,0,0,0
+2163492,2089,Refrigerators - General,Home & Garden > Appliances > Refrigerators > Refrigerators - General,4,true,true,true,39,127,6,4
+2163494,2091,Wholesale Refrigerators,Home & Garden > Appliances > Refrigerators > Wholesale Refrigerators,4,true,true,true,16,110,5,4
+3983787,3983787,Wine Fridges,Home & Garden > Appliances > Refrigerators > Wine Fridges,4,true,true,true,29,116,7,4
+3986183,3986183,Convertible Refrigerators,Home & Garden > Appliances > Refrigerators > Convertible Refrigerators,4,true,true,true,13,131,3,4
+3986185,3986185,Refrigerators With Water & Ice Dispensers,Home & Garden > Appliances > Refrigerators > Refrigerators With Water & Ice Dispensers,4,true,true,true,11,195,12,4
+3986187,3986187,Top Mount Refrigerators,Home & Garden > Appliances > Refrigerators > Top Mount Refrigerators,4,true,true,true,8,195,3,4
+6201653,6201653,Mini Fridges,Home & Garden > Appliances > Refrigerators > Mini Fridges,4,true,true,true,6,159,8,4
+6201660,6201660,Small Fridges,Home & Garden > Appliances > Refrigerators > Small Fridges,4,true,true,true,0,0,0,0
+6201662,6201662,Stainless Steel Refrigerators,Home & Garden > Appliances > Refrigerators > Stainless Steel Refrigerators,4,true,true,true,7,131,8,4
+6475237,6475237,Black Stainless Refrigerators,Home & Garden > Appliances > Refrigerators > Black Stainless Refrigerators,4,true,true,true,7,113,8,4
+6798818,6798818,American Fridge Freezers With Ice Dispenser,Home & Garden > Appliances > Refrigerators > American Fridge Freezers With Ice Dispenser,4,true,true,true,6,95,4,4
+6857951,6857951,Fridges,Home & Garden > Appliances > Refrigerators > Fridges,4,true,true,true,6,132,8,4
+6235376,6235376,Ranges,Home & Garden > Appliances > Ranges,3,false,false,true,0,0,0,0
+3985484,3985484,Freestanding Electric Ranges,Home & Garden > Appliances > Ranges > Freestanding Electric Ranges,4,true,true,true,12,177,6,4
+3985489,3985489,Freestanding Gas Ranges,Home & Garden > Appliances > Ranges > Freestanding Gas Ranges,4,true,true,true,12,178,3,4
+3985496,3985496,Freestanding Induction Ranges,Home & Garden > Appliances > Ranges > Freestanding Induction Ranges,4,true,true,true,7,177,5,4
+3985498,3985498,Freestanding Ranges - General,Home & Garden > Appliances > Ranges > Freestanding Ranges - General,4,true,true,true,8,98,4,4
+3985499,3985499,Slide-In Electric Ranges,Home & Garden > Appliances > Ranges > Slide-In Electric Ranges,4,true,true,true,12,178,3,4
+3985500,3985500,Slide-In Gas Ranges,Home & Garden > Appliances > Ranges > Slide-In Gas Ranges,4,true,true,true,12,177,3,4
+3985502,3985502,Slide-In Induction Ranges,Home & Garden > Appliances > Ranges > Slide-In Induction Ranges,4,true,true,true,12,178,4,4
+3985504,3985504,Slide-In Ranges - General,Home & Garden > Appliances > Ranges > Slide-In Ranges - General,4,true,true,true,13,178,5,4
+6481442,6481442,Black Stainless Ranges,Home & Garden > Appliances > Ranges > Black Stainless Ranges,4,true,true,true,8,126,8,4
+6481451,6481451,Black Stainless Electric Ranges,Home & Garden > Appliances > Ranges > Black Stainless Electric Ranges,4,true,true,true,7,89,6,4
+6481453,6481453,Black Stainless Gas Ranges,Home & Garden > Appliances > Ranges > Black Stainless Gas Ranges,4,true,true,true,5,126,7,4
+6258581,6258581,Ovens,Home & Garden > Appliances > Ovens,3,false,false,true,0,0,0,0
+6258600,6258600,27 Inch Ovens,Home & Garden > Appliances > Ovens > 27 Inch Ovens,4,true,true,true,16,101,8,4
+6258605,6258605,Cooktop & Ovens,Home & Garden > Appliances > Ovens > Cooktop & Ovens,4,true,true,true,9,97,8,4
+6258606,6258606,Double Ovens,Home & Garden > Appliances > Ovens > Double Ovens,4,true,true,true,13,106,6,4
+6258607,6258607,Electric Ovens,Home & Garden > Appliances > Ovens > Electric Ovens,4,true,true,true,11,109,8,4
+6258652,6258652,Used Appliances,Home & Garden > Appliances > Used Appliances,3,false,false,true,0,0,0,0
+2162533,1641,Used Appliances - General,Home & Garden > Appliances > Used Appliances > Used Appliances - General,4,true,true,true,10,103,8,4
+2163493,2090,Used Refrigerators,Home & Garden > Appliances > Used Appliances > Used Refrigerators,4,true,true,true,12,106,5,4
+6258654,6258654,Refurbished Refrigerators,Home & Garden > Appliances > Used Appliances > Refurbished Refrigerators,4,true,true,true,5,97,8,4
+6258655,6258655,Refurbished Washer & Dryer,Home & Garden > Appliances > Used Appliances > Refurbished Washer & Dryer,4,true,true,true,5,97,7,4
+6258656,6258656,Secondhand Appliances,Home & Garden > Appliances > Used Appliances > Secondhand Appliances,4,true,true,true,4,94,5,4
+6258658,6258658,Used Fridges,Home & Garden > Appliances > Used Appliances > Used Fridges,4,true,true,true,7,107,8,4
+6258659,6258659,Used Gas Ranges,Home & Garden > Appliances > Used Appliances > Used Gas Ranges,4,true,true,true,5,106,8,4
+6258661,6258661,Used Stackable Washer Dryer,Home & Garden > Appliances > Used Appliances > Used Stackable Washer Dryer,4,true,true,true,6,103,8,4
+6258662,6258662,Used Stoves,Home & Garden > Appliances > Used Appliances > Used Stoves,4,true,true,true,8,106,8,4
+6258663,6258663,Used Washer & Dryer,Home & Garden > Appliances > Used Appliances > Used Washer & Dryer,4,true,true,true,13,101,8,4
+6258664,6258664,Used Washers,Home & Garden > Appliances > Used Appliances > Used Washers,4,true,true,true,6,105,8,4
+6258665,6258665,Used Washing Machines,Home & Garden > Appliances > Used Appliances > Used Washing Machines,4,true,true,true,7,107,6,4
+6818814,6818814,Secondhand Fridges,Home & Garden > Appliances > Used Appliances > Secondhand Fridges,4,true,true,true,8,106,7,4
+6818815,6818815,Used Electric Ranges,Home & Garden > Appliances > Used Appliances > Used Electric Ranges,4,true,true,true,5,106,7,4
+6818816,6818816,Secondhand Refrigerators,Home & Garden > Appliances > Used Appliances > Secondhand Refrigerators,4,true,true,true,5,106,5,4
+6818817,6818817,Secondhand Stoves,Home & Garden > Appliances > Used Appliances > Secondhand Stoves,4,true,true,true,13,106,7,4
+6809407,6809407,Microwave Ovens,Home & Garden > Appliances > Microwave Ovens,3,false,false,true,0,0,0,0
+6258616,6258616,Microwave Ovens - General,Home & Garden > Appliances > Microwave Ovens > Microwave Ovens - General,4,true,true,true,14,95,10,4
+6817523,6817523,Cheap Microwave Ovens,Home & Garden > Appliances > Microwave Ovens > Cheap Microwave Ovens,4,true,true,true,7,98,8,4
+6817524,6817524,Cheap Microwave Ovens By Color,Home & Garden > Appliances > Microwave Ovens > Cheap Microwave Ovens By Color,4,true,true,true,5,96,5,4
+6817527,6817527,Microwave Ovens With Grill,Home & Garden > Appliances > Microwave Ovens > Microwave Ovens With Grill,4,true,true,true,5,93,7,4
+6817598,6817598,Where To Get Cheap Microwave Ovens,Home & Garden > Appliances > Microwave Ovens > Where To Get Cheap Microwave Ovens,4,true,true,true,5,96,7,4
+6817599,6817599,Stainless Steel Microwave Ovens,Home & Garden > Appliances > Microwave Ovens > Stainless Steel Microwave Ovens,4,true,true,true,8,102,5,4
+6818789,6818789,Convection Microwave Ovens,Home & Garden > Appliances > Microwave Ovens > Convection Microwave Ovens,4,true,true,true,7,95,6,4
+6818790,6818790,Microwave Ovens Online,Home & Garden > Appliances > Microwave Ovens > Microwave Ovens Online,4,true,true,true,14,97,8,4
+6818791,6818791,Microwave Ovens Deals,Home & Garden > Appliances > Microwave Ovens > Microwave Ovens Deals,4,true,true,true,5,98,8,4
+6818792,6818792,Microwave Ovens Offers,Home & Garden > Appliances > Microwave Ovens > Microwave Ovens Offers,4,true,true,true,4,96,8,4
+6818793,6818793,Microwave Ovens Combo,Home & Garden > Appliances > Microwave Ovens > Microwave Ovens Combo,4,true,true,true,5,96,6,4
+6818794,6818794,Silver Microwave Ovens,Home & Garden > Appliances > Microwave Ovens > Silver Microwave Ovens,4,true,true,true,6,94,8,4
+6818795,6818795,White Microwave Ovens,Home & Garden > Appliances > Microwave Ovens > White Microwave Ovens,4,true,true,true,4,93,8,4
+6818796,6818796,Black Microwave Ovens,Home & Garden > Appliances > Microwave Ovens > Black Microwave Ovens,4,true,true,true,7,96,8,4
+9115565,9115565,Washer & Dryer Combos,Home & Garden > Appliances > Washer & Dryer Combos,3,false,false,true,0,0,0,0
+3986868,3986868,Laundry Centers,Home & Garden > Appliances > Washer & Dryer Combos > Laundry Centers,4,true,true,true,14,134,7,4
+6201578,6201578,Washer & Dryer Combos - General,Home & Garden > Appliances > Washer & Dryer Combos > Washer & Dryer Combos - General,4,true,true,true,10,93,15,4
+6201667,6201667,Stackable Washer & Dryer,Home & Garden > Appliances > Washer & Dryer Combos > Stackable Washer & Dryer,4,true,true,true,13,101,15,4
+9115566,9115566,Washers,Home & Garden > Appliances > Washers,3,false,false,true,0,0,0,0
+6201579,6201579,Washers - General,Home & Garden > Appliances > Washers > Washers - General,4,true,true,true,9,93,13,4
+9118965,9118965,Washing Machines,Home & Garden > Appliances > Washers > Washing Machines,4,true,true,true,8,98,12,4
+2162535,371,Window Treatments,Home & Garden > Window Treatments,2,false,false,true,0,0,0,0
+2162536,1643,Woven Wood Shades,Home & Garden > Window Treatments > Woven Wood Shades,3,true,true,true,28,99,12,4
+2162537,1644,Mini Blinds,Home & Garden > Window Treatments > Mini Blinds,3,true,true,true,52,97,7,4
+2162538,1645,Roman Blinds,Home & Garden > Window Treatments > Roman Blinds,3,true,true,true,51,122,6,4
+2162539,1646,Vertical Blinds,Home & Garden > Window Treatments > Vertical Blinds,3,true,true,true,37,101,6,4
+2162540,1647,Wholesale Window Blinds,Home & Garden > Window Treatments > Wholesale Window Blinds,3,true,true,true,26,120,5,4
+2162541,1648,Vinyl Blinds,Home & Garden > Window Treatments > Vinyl Blinds,3,true,true,true,31,125,4,4
+2162542,1649,Wooden Blinds,Home & Garden > Window Treatments > Wooden Blinds,3,true,true,true,29,104,5,4
+2162561,329,Draperies & Curtains,Home & Garden > Window Treatments > Draperies & Curtains,3,true,true,true,31,121,12,4
+2162562,1663,Custom Made Draperies & Curtains,Home & Garden > Window Treatments > Custom Made Draperies & Curtains,3,true,true,true,29,142,12,4
+2162564,331,Drapery & Curtain Sales & Installations,Home & Garden > Window Treatments > Drapery & Curtain Sales & Installations,3,true,true,true,54,149,12,4
+2284770,2746,Window Blinds,Home & Garden > Window Treatments > Window Blinds,3,true,true,true,52,75,6,4
+2954097,2954097,Decorative Window Hardware,Home & Garden > Window Treatments > Decorative Window Hardware,3,true,true,true,18,95,6,4
+2954098,2954098,Faux Wood Blinds,Home & Garden > Window Treatments > Faux Wood Blinds,3,true,true,true,14,116,6,4
+2954119,2954119,Roller Shades,Home & Garden > Window Treatments > Roller Shades,3,true,true,true,14,118,7,4
+2954121,2954121,Faux Wood Shutters,Home & Garden > Window Treatments > Faux Wood Shutters,3,true,true,true,14,115,4,4
+2954645,2954645,Honeycomb Shades,Home & Garden > Window Treatments > Honeycomb Shades,3,true,true,true,14,118,7,4
+2956048,2956048,Pleated Shades,Home & Garden > Window Treatments > Pleated Shades,3,true,true,true,14,118,6,4
+2956050,2956050,Valances,Home & Garden > Window Treatments > Valances,3,true,true,true,23,111,8,4
+2956051,2956051,Wood Shutters,Home & Garden > Window Treatments > Wood Shutters,3,true,true,true,15,115,6,3
+3581852,3581852,Custom Made Blinds & Shades,Home & Garden > Window Treatments > Custom Made Blinds & Shades,3,true,true,true,23,113,7,4
+6916399,6916399,Roller Blinds,Home & Garden > Window Treatments > Roller Blinds,3,true,true,true,16,97,8,4
+6916400,6916400,Venetian Blinds,Home & Garden > Window Treatments > Venetian Blinds,3,true,true,true,9,121,8,4
+10404555,,Commercial Window Treatments,Home & Garden > Window Treatments > Commercial Window Treatments,3,true,true,true,20,114,12,4
+11351646,,Window Treatments - General,Home & Garden > Window Treatments > Window Treatments - General,3,true,true,true,25,149,12,4
+2162545,321,Carpet & Rug Dealers,Home & Garden > Carpet & Rug Dealers,2,false,false,true,0,0,0,0
+2162546,322,Carpet Installation,Home & Garden > Carpet & Rug Dealers > Carpet Installation,3,true,true,true,30,127,7,4
+2162547,1653,Commercial Carpet & Rug Dealers,Home & Garden > Carpet & Rug Dealers > Commercial Carpet & Rug Dealers,3,true,true,true,26,134,11,4
+2162548,1654,Oriental Rugs & Carpets,Home & Garden > Carpet & Rug Dealers > Oriental Rugs & Carpets,3,true,true,true,31,138,11,4
+2162549,1655,Persian Rugs & Carpets,Home & Garden > Carpet & Rug Dealers > Persian Rugs & Carpets,3,true,true,true,43,137,10,4
+2162550,1656,Rugs,Home & Garden > Carpet & Rug Dealers > Rugs,3,true,true,true,44,106,10,4
+2284771,2747,Carpets & Rugs,Home & Garden > Carpet & Rug Dealers > Carpets & Rugs,3,true,true,true,35,125,11,4
+6916297,6916297,Colored Carpets,Home & Garden > Carpet & Rug Dealers > Colored Carpets,3,true,true,true,10,124,14,4
+9168504,9168504,Area Rugs,Home & Garden > Carpet & Rug Dealers > Area Rugs,3,true,true,true,17,151,15,4
+9168507,9168507,Carpet Tiles,Home & Garden > Carpet & Rug Dealers > Carpet Tiles,3,true,true,true,9,140,15,4
+9168531,9168531,Colored Area Rugs,Home & Garden > Carpet & Rug Dealers > Colored Area Rugs,3,true,true,true,8,124,14,4
+2162552,323,Carpet & Upholstery Cleaning Services,Home & Garden > Carpet & Upholstery Cleaning Services,2,false,false,true,0,0,0,0
+2162543,1650,Carpet & Rug Cleaning Equipment & Supplies,Home & Garden > Carpet & Upholstery Cleaning Services > Carpet & Rug Cleaning Equipment & Supplies,3,true,true,true,17,121,6,4
+2162544,1651,Carpet & Rug Cleaning Equipment Rentals,Home & Garden > Carpet & Upholstery Cleaning Services > Carpet & Rug Cleaning Equipment Rentals,3,true,true,true,12,100,7,4
+2162553,1658,Commercial Carpet Cleaning,Home & Garden > Carpet & Upholstery Cleaning Services > Commercial Carpet Cleaning,3,true,true,true,14,144,3,4
+2162554,1659,Drapery Cleaning,Home & Garden > Carpet & Upholstery Cleaning Services > Drapery Cleaning,3,true,true,true,14,140,8,4
+2284772,2748,Carpet Cleaning Services,Home & Garden > Carpet & Upholstery Cleaning Services > Carpet Cleaning Services,3,true,true,true,21,143,9,4
+2340771,2340771,Rug Cleaners,Home & Garden > Carpet & Upholstery Cleaning Services > Rug Cleaners,3,true,true,true,163,147,6,4
+3674471,3674471,Pet Odor & Urine Removal,Home & Garden > Carpet & Upholstery Cleaning Services > Pet Odor & Urine Removal,3,true,true,true,32,108,8,4
+3691258,3691258,Upholstery Cleaning Services,Home & Garden > Carpet & Upholstery Cleaning Services > Upholstery Cleaning Services,3,true,true,true,13,145,7,4
+2162565,372,Fireplaces,Home & Garden > Fireplaces,2,false,false,true,0,0,0,0
+2161865,1229,Fireplace Installations,Home & Garden > Fireplaces > Fireplace Installations,3,true,true,true,20,101,5,3
+2162566,373,Electric Fireplaces,Home & Garden > Fireplaces > Electric Fireplaces,3,true,true,true,51,125,6,4
+2162567,374,Fireplace Mantels,Home & Garden > Fireplaces > Fireplace Mantels,3,true,true,true,46,117,6,4
+2162568,375,Fireplace Repairs,Home & Garden > Fireplaces > Fireplace Repairs,3,true,true,true,28,100,8,4
+2162569,1664,Fireplace Supplies,Home & Garden > Fireplaces > Fireplace Supplies,3,true,true,true,22,98,7,4
+2162570,376,Gas Fireplaces,Home & Garden > Fireplaces > Gas Fireplaces,3,true,true,true,60,104,6,4
+2162571,377,Outdoor Fireplaces,Home & Garden > Fireplaces > Outdoor Fireplaces,3,true,true,true,47,100,5,4
+2284775,2751,Fireplaces - General,Home & Garden > Fireplaces > Fireplaces - General,3,true,true,true,36,128,5,4
+2162576,354,Furniture Rentals,Home & Garden > Furniture Rentals,2,true,true,true,41,148,8,4
+2162577,355,Furniture Repairs & Restorations,Home & Garden > Furniture Repairs & Restorations,2,false,false,true,0,0,0,0
+2162578,1666,Commercial Furniture Repairs & Restorations,Home & Garden > Furniture Repairs & Restorations > Commercial Furniture Repairs & Restorations,3,true,true,true,16,105,7,4
+2284777,2753,Furniture Repairs & Restorations - General,Home & Garden > Furniture Repairs & Restorations > Furniture Repairs & Restorations - General,3,true,true,true,42,143,7,4
+2162580,345,Furniture Stores,Home & Garden > Furniture Stores,2,false,false,true,0,0,0,0
+2162581,388,Bedroom Furniture,Home & Garden > Furniture Stores > Bedroom Furniture,3,true,true,true,14,226,12,4
+2162584,1672,Custom Furniture,Home & Garden > Furniture Stores > Custom Furniture,3,true,true,true,22,146,7,4
+2162585,357,Dining Room Furniture,Home & Garden > Furniture Stores > Dining Room Furniture,3,true,true,true,14,217,12,4
+2162586,358,Discount Furniture,Home & Garden > Furniture Stores > Discount Furniture,3,true,true,true,40,149,5,4
+2162587,1673,Furniture Outlets & Warehouses,Home & Garden > Furniture Stores > Furniture Outlets & Warehouses,3,true,true,true,32,156,7,4
+2162590,361,Italian Furniture,Home & Garden > Furniture Stores > Italian Furniture,3,true,true,true,28,150,8,4
+2162592,363,Living Room Furniture,Home & Garden > Furniture Stores > Living Room Furniture,3,true,true,true,18,220,12,4
+2162593,1674,Modern Furniture,Home & Garden > Furniture Stores > Modern Furniture,3,true,true,true,28,148,7,4
+2162595,1675,Online Furniture,Home & Garden > Furniture Stores > Online Furniture,3,true,true,true,22,145,6,4
+2162596,365,Outdoor & Patio Furniture,Home & Garden > Furniture Stores > Outdoor & Patio Furniture,3,true,true,true,46,150,6,4
+2162598,366,Unfinished Furniture,Home & Garden > Furniture Stores > Unfinished Furniture,3,true,true,true,22,147,8,4
+2162601,367,Wicker Furniture,Home & Garden > Furniture Stores > Wicker Furniture,3,true,true,true,24,144,5,4
+2163364,770,Home Furnishings,Home & Garden > Furniture Stores > Home Furnishings,3,true,true,true,24,156,12,4
+2284778,2754,Furniture Stores - General,Home & Garden > Furniture Stores > Furniture Stores - General,3,true,true,true,20,228,14,4
+2373745,2373745,Residential Bar Furniture,Home & Garden > Furniture Stores > Residential Bar Furniture,3,true,true,true,72,141,4,4
+2931970,2931970,Futons,Home & Garden > Furniture Stores > Futons,3,true,true,true,35,139,8,4
+3339302,3339302,Recliners,Home & Garden > Furniture Stores > Recliners,3,true,true,true,18,135,5,4
+3480321,3480321,Massage Chairs,Home & Garden > Furniture Stores > Massage Chairs,3,true,true,true,34,106,8,4
+6487165,6487165,Beds,Home & Garden > Furniture Stores > Beds,3,false,false,true,0,0,0,0
+2924450,2924450,Waterbeds,Home & Garden > Furniture Stores > Beds > Waterbeds,4,true,true,true,39,97,8,4
+6919040,6919040,Beds - General,Home & Garden > Furniture Stores > Beds > Beds - General,4,true,true,true,29,162,12,4
+6919041,6919041,Children's Beds,Home & Garden > Furniture Stores > Beds > Children's Beds,4,true,true,true,22,163,12,4
+6599959,6599959,Farmhouse Kitchen Tables,Home & Garden > Furniture Stores > Farmhouse Kitchen Tables,3,true,true,true,5,97,8,4
+6599960,6599960,Farmhouse Tables,Home & Garden > Furniture Stores > Farmhouse Tables,3,true,true,true,9,100,8,4
+6599961,6599961,Farmhouse Tables By Shape,Home & Garden > Furniture Stores > Farmhouse Tables By Shape,3,true,true,true,12,95,8,4
+6599962,6599962,Farmhouse Tables & Chairs,Home & Garden > Furniture Stores > Farmhouse Tables & Chairs,3,true,true,true,9,94,6,4
+6599963,6599963,Farmhouse Tables & Chairs By Color,Home & Garden > Furniture Stores > Farmhouse Tables & Chairs By Color,3,true,true,true,5,98,8,4
+6599964,6599964,Farmhouse Tables With Bench,Home & Garden > Furniture Stores > Farmhouse Tables With Bench,3,true,true,true,9,95,8,4
+6919165,6919165,Armchairs,Home & Garden > Furniture Stores > Armchairs,3,true,true,true,0,0,0,0
+6920040,6920040,TV Stands & Furniture,Home & Garden > Furniture Stores > TV Stands & Furniture,3,false,false,true,0,0,0,0
+2162597,1676,TV Stands,Home & Garden > Furniture Stores > TV Stands & Furniture > TV Stands,4,true,true,true,12,152,8,4
+6927922,6927922,TV Furniture,Home & Garden > Furniture Stores > TV Stands & Furniture > TV Furniture,4,true,true,true,5,152,7,4
+7822660,7822660,Sofas,Home & Garden > Furniture Stores > Sofas,3,false,true,true,27,154,12,4
+3339303,3339303,Sectionals,Home & Garden > Furniture Stores > Sofas > Sectionals,4,true,true,true,37,195,12,4
+6919166,6919166,Sofas - General,Home & Garden > Furniture Stores > Sofas > Sofas - General,4,true,true,true,8,88,8,4
+7898038,7898038,Settees,Home & Garden > Furniture Stores > Sofas > Settees,4,true,true,true,8,120,8,4
+7898039,7898039,Sleeper Sofas,Home & Garden > Furniture Stores > Sofas > Sleeper Sofas,4,true,true,true,6,119,5,4
+7898040,7898040,Sofa Beds,Home & Garden > Furniture Stores > Sofas > Sofa Beds,4,true,true,true,8,118,6,4
+7898066,7898066,Chaise Lounges,Home & Garden > Furniture Stores > Sofas > Chaise Lounges,4,true,true,true,12,120,5,4
+7898086,7898086,Couches,Home & Garden > Furniture Stores > Sofas > Couches,4,true,true,true,8,120,7,4
+7898087,7898087,Loveseats,Home & Garden > Furniture Stores > Sofas > Loveseats,4,true,true,true,11,120,7,4
+7898088,7898088,Ottomans,Home & Garden > Furniture Stores > Sofas > Ottomans,4,true,true,true,10,119,8,4
+7898089,7898089,Recliner Sofas,Home & Garden > Furniture Stores > Sofas > Recliner Sofas,4,true,true,true,8,119,5,4
+7822661,7822661,Rustic Furniture,Home & Garden > Furniture Stores > Rustic Furniture,3,false,false,true,0,0,0,0
+5942781,5942781,Rustic Beds,Home & Garden > Furniture Stores > Rustic Furniture > Rustic Beds,4,true,true,true,8,92,8,4
+5942783,5942783,Rustic Furniture - General,Home & Garden > Furniture Stores > Rustic Furniture > Rustic Furniture - General,4,true,true,true,10,93,8,4
+6599965,6599965,Rustic Coffee Tables,Home & Garden > Furniture Stores > Rustic Furniture > Rustic Coffee Tables,4,true,true,true,6,103,8,4
+6599966,6599966,Rustic Farmhouse Tables,Home & Garden > Furniture Stores > Rustic Furniture > Rustic Farmhouse Tables,4,true,true,true,7,99,6,4
+8657140,8657140,Living Room Tables,Home & Garden > Furniture Stores > Living Room Tables,3,true,true,true,9,160,8,4
+8676076,8676076,Tall Chests Of Drawers,Home & Garden > Furniture Stores > Tall Chests Of Drawers,3,true,true,true,11,147,10,4
+8729625,8729625,Coffee Tables,Home & Garden > Furniture Stores > Coffee Tables,3,false,false,true,0,0,0,0
+8729699,8729699,Coffee Tables - General,Home & Garden > Furniture Stores > Coffee Tables > Coffee Tables - General,4,true,true,true,8,155,8,4
+8729703,8729703,Glass Coffee Tables,Home & Garden > Furniture Stores > Coffee Tables > Glass Coffee Tables,4,true,true,true,13,158,8,4
+8729709,8729709,Dining Tables,Home & Garden > Furniture Stores > Dining Tables,3,false,false,true,0,0,0,0
+6599958,6599958,Farmhouse Dining Tables,Home & Garden > Furniture Stores > Dining Tables > Farmhouse Dining Tables,4,true,true,true,9,104,8,4
+8657143,8657143,Dining Room Tables,Home & Garden > Furniture Stores > Dining Tables > Dining Room Tables,4,true,true,true,22,225,12,4
+8729711,8729711,10 Seater Dining Tables,Home & Garden > Furniture Stores > Dining Tables > 10 Seater Dining Tables,4,true,true,true,9,126,8,4
+8729714,8729714,Dining Tables - General,Home & Garden > Furniture Stores > Dining Tables > Dining Tables - General,4,true,true,true,26,201,12,4
+8729715,8729715,12 Seater Dining Tables,Home & Garden > Furniture Stores > Dining Tables > 12 Seater Dining Tables,4,true,true,true,5,124,6,4
+8733373,8733373,8 Seater Dining Tables,Home & Garden > Furniture Stores > Dining Tables > 8 Seater Dining Tables,4,true,true,true,13,144,8,4
+8729712,8729712,Accent Tables,Home & Garden > Furniture Stores > Accent Tables,3,true,true,true,17,139,8,4
+9056984,9056984,Tallboy Chests Of Drawers,Home & Garden > Furniture Stores > Tallboy Chests Of Drawers,3,true,true,true,10,117,10,4
+9058759,9058759,Tall Bedside Tables,Home & Garden > Furniture Stores > Tall Bedside Tables,3,true,true,true,8,147,12,4
+9916404,,Desks,Home & Garden > Furniture Stores > Desks,3,true,true,true,19,94,13,4
+9916411,,Dressing Tables,Home & Garden > Furniture Stores > Dressing Tables,3,true,true,true,20,102,13,4
+9940342,,Home Office Furniture,Home & Garden > Furniture Stores > Home Office Furniture,3,true,true,true,19,112,11,4
+9974948,,Used Furniture,Home & Garden > Furniture Stores > Used Furniture,3,false,false,true,0,0,0,0
+9974949,,Used Furniture - General,Home & Garden > Furniture Stores > Used Furniture > Used Furniture - General,4,true,true,true,16,100,12,4
+9974950,,Used Office Furniture,Home & Garden > Furniture Stores > Used Furniture > Used Office Furniture,4,true,true,true,19,111,10,4
+10863530,,Children's Furniture,Home & Garden > Furniture Stores > Children's Furniture,3,true,true,true,30,167,12,4
+13187979,,Nightstands,Home & Garden > Furniture Stores > Nightstands,3,false,false,true,0,0,0,0
+8676043,8676043,Nightstands - General,Home & Garden > Furniture Stores > Nightstands > Nightstands - General,4,true,true,true,10,118,8,4
+8676091,8676091,Tall Nightstands,Home & Garden > Furniture Stores > Nightstands > Tall Nightstands,4,true,true,true,12,151,14,4
+9058695,9058695,Wooden Tall Nightstands,Home & Garden > Furniture Stores > Nightstands > Wooden Tall Nightstands,4,true,true,true,5,148,12,4
+9058696,9058696,Tall Nightstands By Color,Home & Garden > Furniture Stores > Nightstands > Tall Nightstands By Color,4,true,true,true,4,151,12,4
+9058697,9058697,Tall Nightstands With Drawers,Home & Garden > Furniture Stores > Nightstands > Tall Nightstands With Drawers,4,true,true,true,4,147,11,4
+9058758,9058758,Tall Nightstands By Size,Home & Garden > Furniture Stores > Nightstands > Tall Nightstands By Size,4,true,true,true,9,151,12,4
+13188119,,Dressers,Home & Garden > Furniture Stores > Dressers,3,false,false,true,0,0,0,0
+8676044,8676044,Dressers - General,Home & Garden > Furniture Stores > Dressers > Dressers - General,4,true,true,true,8,125,7,4
+8676077,8676077,Tall Dressers,Home & Garden > Furniture Stores > Dressers > Tall Dressers,4,true,true,true,12,144,12,4
+9056980,9056980,Tall Dressers By Color,Home & Garden > Furniture Stores > Dressers > Tall Dressers By Color,4,true,true,true,6,147,12,4
+9056981,9056981,Tall Dressers With Drawers,Home & Garden > Furniture Stores > Dressers > Tall Dressers With Drawers,4,true,true,true,5,147,14,4
+9056982,9056982,Tall Dressers By Width,Home & Garden > Furniture Stores > Dressers > Tall Dressers By Width,4,true,true,true,7,146,13,4
+9056983,9056983,Tall Wood Dressers,Home & Garden > Furniture Stores > Dressers > Tall Wood Dressers,4,true,true,true,9,148,12,4
+9056985,9056985,Tallboy Dressers,Home & Garden > Furniture Stores > Dressers > Tallboy Dressers,4,true,true,true,5,146,12,4
+13222599,,Leather Furniture,Home & Garden > Furniture Stores > Leather Furniture,3,false,false,true,0,0,0,0
+6599999,6599999,Leather Sofas,Home & Garden > Furniture Stores > Leather Furniture > Leather Sofas,4,true,true,true,17,168,12,4
+8841177,8841177,Leather Furniture - General,Home & Garden > Furniture Stores > Leather Furniture > Leather Furniture - General,4,true,true,true,5,187,8,4
+8841199,8841199,Leather Couches,Home & Garden > Furniture Stores > Leather Furniture > Leather Couches,4,true,true,true,6,148,8,4
+8841200,8841200,Leather Recliners,Home & Garden > Furniture Stores > Leather Furniture > Leather Recliners,4,true,true,true,5,142,8,4
+8841201,8841201,Leather Chairs,Home & Garden > Furniture Stores > Leather Furniture > Leather Chairs,4,true,true,true,10,142,8,4
+8841202,8841202,Leather Beds,Home & Garden > Furniture Stores > Leather Furniture > Leather Beds,4,true,true,true,14,137,8,4
+8841203,8841203,Leather Sectionals,Home & Garden > Furniture Stores > Leather Furniture > Leather Sectionals,4,true,true,true,8,139,8,4
+8841204,8841204,Leather Armchairs,Home & Garden > Furniture Stores > Leather Furniture > Leather Armchairs,4,true,true,true,9,140,8,4
+8841205,8841205,Leather Loveseats,Home & Garden > Furniture Stores > Leather Furniture > Leather Loveseats,4,true,true,true,6,140,8,4
+8841206,8841206,Leather Ottomans,Home & Garden > Furniture Stores > Leather Furniture > Leather Ottomans,4,true,true,true,9,136,8,4
+2162602,1678,Garden Centers & Nurseries,Home & Garden > Garden Centers & Nurseries,2,false,false,true,0,0,0,0
+2162603,1679,Bamboo Plants,Home & Garden > Garden Centers & Nurseries > Bamboo Plants,3,true,true,true,29,105,8,4
+2162604,1680,Bonsai Trees,Home & Garden > Garden Centers & Nurseries > Bonsai Trees,3,true,true,true,44,109,7,4
+2162606,1690,Flowering Plants,Home & Garden > Garden Centers & Nurseries > Flowering Plants,3,true,true,true,46,118,7,4
+2162608,1683,Garden Accessories,Home & Garden > Garden Centers & Nurseries > Garden Accessories,3,true,true,true,24,123,6,4
+2162609,1684,Garden Benches,Home & Garden > Garden Centers & Nurseries > Garden Benches,3,true,true,true,22,104,6,3
+2162610,1685,Garden Lights,Home & Garden > Garden Centers & Nurseries > Garden Lights,3,true,true,true,24,102,6,4
+2162611,1686,Garden Plants,Home & Garden > Garden Centers & Nurseries > Garden Plants,3,true,true,true,34,113,5,4
+2162614,1689,Mulch,Home & Garden > Garden Centers & Nurseries > Mulch,3,true,true,true,31,124,8,4
+2162616,1694,Nursery Products,Home & Garden > Garden Centers & Nurseries > Nursery Products,3,true,true,true,12,113,4,3
+2162617,1695,Rose Plants,Home & Garden > Garden Centers & Nurseries > Rose Plants,3,true,true,true,23,107,5,3
+2162618,1696,Sods,Home & Garden > Garden Centers & Nurseries > Sods,3,true,true,true,26,99,4,3
+2162619,1697,Topsoil,Home & Garden > Garden Centers & Nurseries > Topsoil,3,true,true,true,24,120,6,4
+2162621,1692,Vegetable Plants,Home & Garden > Garden Centers & Nurseries > Vegetable Plants,3,true,true,true,29,115,6,4
+2162622,1698,Wholesale Nursery Products,Home & Garden > Garden Centers & Nurseries > Wholesale Nursery Products,3,true,true,true,13,102,6,4
+2284779,2755,Garden Centers & Nurseries - General,Home & Garden > Garden Centers & Nurseries > Garden Centers & Nurseries - General,3,true,true,true,12,131,5,4
+2961413,2961413,Planters,Home & Garden > Garden Centers & Nurseries > Planters,3,false,false,true,0,0,0,0
+2961415,2961415,Indoor Planters,Home & Garden > Garden Centers & Nurseries > Planters > Indoor Planters,4,true,true,true,12,114,7,4
+2961416,2961416,Vertical Planters,Home & Garden > Garden Centers & Nurseries > Planters > Vertical Planters,4,true,true,true,10,114,7,4
+6279583,6279583,Large Planters,Home & Garden > Garden Centers & Nurseries > Planters > Large Planters,4,true,true,true,16,92,8,4
+6279585,6279585,Metal Planters,Home & Garden > Garden Centers & Nurseries > Planters > Metal Planters,4,true,true,true,13,87,8,4
+6916398,6916398,Plant Containers,Home & Garden > Garden Centers & Nurseries > Planters > Plant Containers,4,true,true,true,9,84,8,4
+6279605,6279605,Flower Pots,Home & Garden > Garden Centers & Nurseries > Flower Pots,3,true,true,true,19,95,8,4
+6916392,6916392,Fruit Plants,Home & Garden > Garden Centers & Nurseries > Fruit Plants,3,true,true,true,14,105,12,4
+6916395,6916395,Indoor Plants,Home & Garden > Garden Centers & Nurseries > Indoor Plants,3,true,true,true,18,105,12,4
+6916396,6916396,Outdoor Plants,Home & Garden > Garden Centers & Nurseries > Outdoor Plants,3,true,true,true,20,96,12,4
+6918795,6918795,Vegetable Seeds,Home & Garden > Garden Centers & Nurseries > Vegetable Seeds,3,true,true,true,12,98,11,4
+6919044,6919044,Garden Topsoil,Home & Garden > Garden Centers & Nurseries > Garden Topsoil,3,true,true,true,7,89,10,4
+6919045,6919045,Plant Topsoil,Home & Garden > Garden Centers & Nurseries > Plant Topsoil,3,true,true,true,6,95,11,4
+8583421,8583421,Garden Insecticides,Home & Garden > Garden Centers & Nurseries > Garden Insecticides,3,true,true,true,5,93,13,4
+9697577,,Plant Pots,Home & Garden > Garden Centers & Nurseries > Plant Pots,3,false,false,true,0,0,0,0
+2162612,1687,Garden Pots,Home & Garden > Garden Centers & Nurseries > Plant Pots > Garden Pots,4,true,true,true,23,118,5,4
+6279607,6279607,Outdoor Pots,Home & Garden > Garden Centers & Nurseries > Plant Pots > Outdoor Pots,4,true,true,true,7,113,12,4
+6279609,6279609,Plant Pots - General,Home & Garden > Garden Centers & Nurseries > Plant Pots > Plant Pots - General,4,true,true,true,17,115,11,4
+9697718,,Hanging Pots,Home & Garden > Garden Centers & Nurseries > Plant Pots > Hanging Pots,4,true,true,true,11,116,5,4
+9697719,,Indoor Plant Pots,Home & Garden > Garden Centers & Nurseries > Plant Pots > Indoor Plant Pots,4,true,true,true,13,113,6,4
+9697600,,Tree Nurseries,Home & Garden > Garden Centers & Nurseries > Tree Nurseries,3,false,false,true,0,0,0,0
+2162607,1682,Fruit Trees,Home & Garden > Garden Centers & Nurseries > Tree Nurseries > Fruit Trees,4,true,true,true,28,107,7,4
+2162620,1691,Tree Nurseries - General,Home & Garden > Garden Centers & Nurseries > Tree Nurseries > Tree Nurseries - General,4,true,true,true,35,117,6,4
+9697689,,Birch Trees,Home & Garden > Garden Centers & Nurseries > Tree Nurseries > Birch Trees,4,true,true,true,18,136,6,4
+9697692,,Indoor Trees,Home & Garden > Garden Centers & Nurseries > Tree Nurseries > Indoor Trees,4,true,true,true,12,130,5,3
+9697865,,Large Trees,Home & Garden > Garden Centers & Nurseries > Tree Nurseries > Large Trees,4,true,true,true,9,131,5,4
+9701119,,Dwarf Birch Trees,Home & Garden > Garden Centers & Nurseries > Tree Nurseries > Dwarf Birch Trees,4,true,true,true,10,138,6,4
+9700298,,Outdoor Potted Plants,Home & Garden > Garden Centers & Nurseries > Outdoor Potted Plants,3,true,true,true,6,96,5,4
+9700299,,Outdoor Succulents,Home & Garden > Garden Centers & Nurseries > Outdoor Succulents,3,true,true,true,9,98,6,4
+9700300,,Patio Plants,Home & Garden > Garden Centers & Nurseries > Patio Plants,3,true,true,true,11,96,7,4
+9700301,,Garden Soil,Home & Garden > Garden Centers & Nurseries > Garden Soil,3,true,true,true,28,97,12,4
+9710262,,Berry Bushes,Home & Garden > Garden Centers & Nurseries > Berry Bushes,3,true,true,true,12,109,5,4
+9710263,,Berry Plants,Home & Garden > Garden Centers & Nurseries > Berry Plants,3,true,true,true,11,64,6,4
+9710264,,House Plants,Home & Garden > Garden Centers & Nurseries > House Plants,3,true,true,true,18,106,11,4
+9710265,,Office & Desk Plants,Home & Garden > Garden Centers & Nurseries > Office & Desk Plants,3,true,true,true,16,104,5,4
+9710266,,Plants,Home & Garden > Garden Centers & Nurseries > Plants,3,true,true,true,13,104,12,4
+2162628,384,Lamps & Lighting Fixtures,Home & Garden > Lamps & Lighting Fixtures,2,false,false,true,0,0,0,0
+2162629,1701,Ceiling Fans,Home & Garden > Lamps & Lighting Fixtures > Ceiling Fans,3,true,true,true,33,122,8,4
+2162630,1702,Chandeliers,Home & Garden > Lamps & Lighting Fixtures > Chandeliers,3,true,true,true,43,130,7,4
+2162631,1703,Energy Efficient Lighting,Home & Garden > Lamps & Lighting Fixtures > Energy Efficient Lighting,3,true,true,true,39,127,4,3
+2162632,1704,Lamp Shades & Accessories,Home & Garden > Lamps & Lighting Fixtures > Lamp Shades & Accessories,3,true,true,true,39,127,4,4
+2162633,1705,Lighting Repairs & Rewiring,Home & Garden > Lamps & Lighting Fixtures > Lighting Repairs & Rewiring,3,true,true,true,35,132,7,4
+2162634,1706,Outdoor Lighting,Home & Garden > Lamps & Lighting Fixtures > Outdoor Lighting,3,true,true,true,50,106,4,4
+2162635,1707,Track Lighting,Home & Garden > Lamps & Lighting Fixtures > Track Lighting,3,true,true,true,26,125,7,4
+2251459,2251459,Energy Efficient Industrial Lighting,Home & Garden > Lamps & Lighting Fixtures > Energy Efficient Industrial Lighting,3,true,true,true,23,135,3,4
+2251460,2251460,Office Lighting,Home & Garden > Lamps & Lighting Fixtures > Office Lighting,3,true,true,true,17,133,6,4
+2284781,2757,Lamps & Lighting Fixtures - General,Home & Garden > Lamps & Lighting Fixtures > Lamps & Lighting Fixtures - General,3,true,true,true,15,106,8,4
+2992647,2992647,Outdoor Post Lights,Home & Garden > Lamps & Lighting Fixtures > Outdoor Post Lights,3,true,true,true,18,98,5,4
+2162647,343,Lawn & Garden Equipment,Home & Garden > Lawn & Garden Equipment,2,false,false,true,0,0,0,0
+2162648,1714,Commercial Lawn Equipment & Supplies,Home & Garden > Lawn & Garden Equipment > Commercial Lawn Equipment & Supplies,3,true,true,true,36,98,4,4
+2162649,1715,Lawn Mowers,Home & Garden > Lawn & Garden Equipment > Lawn Mowers,3,true,true,true,45,103,5,4
+2162650,1716,Lawn Mowers Sharpening & Repairing,Home & Garden > Lawn & Garden Equipment > Lawn Mowers Sharpening & Repairing,3,true,true,true,47,101,6,4
+2284783,2759,Lawn & Garden Equipment - General,Home & Garden > Lawn & Garden Equipment > Lawn & Garden Equipment - General,3,true,true,true,53,116,5,4
+2985320,2985320,Leaf Blower Sales,Home & Garden > Lawn & Garden Equipment > Leaf Blower Sales,3,true,true,true,17,106,8,4
+3858234,3858234,Landscaping Materials,Home & Garden > Lawn & Garden Equipment > Landscaping Materials,3,true,true,true,7,158,5,4
+2162651,344,Mattress Dealers,Home & Garden > Mattress Dealers,2,false,false,true,0,0,0,0
+2162652,1718,Air Mattresses,Home & Garden > Mattress Dealers > Air Mattresses,3,true,true,true,44,107,7,4
+2162653,1719,Crib Mattresses,Home & Garden > Mattress Dealers > Crib Mattresses,3,true,true,true,42,105,7,4
+2162654,1720,Discount Mattress Stores,Home & Garden > Mattress Dealers > Discount Mattress Stores,3,true,true,true,48,103,5,4
+2162656,1722,Mattress Toppers,Home & Garden > Mattress Dealers > Mattress Toppers,3,true,true,true,41,101,6,4
+2162657,1723,Memory Foam Mattresses,Home & Garden > Mattress Dealers > Memory Foam Mattresses,3,true,true,true,29,103,4,4
+2162658,1724,Natural & Organic Mattresses,Home & Garden > Mattress Dealers > Natural & Organic Mattresses,3,true,true,true,62,100,7,4
+2162659,1725,Pillow Top Mattresses,Home & Garden > Mattress Dealers > Pillow Top Mattresses,3,true,true,true,25,102,6,4
+2162660,2460,Tempur-Pedic Mattresses,Home & Garden > Mattress Dealers > Tempur-Pedic Mattresses,3,true,true,true,43,104,5,4
+2162661,1726,Wholesale Mattresses,Home & Garden > Mattress Dealers > Wholesale Mattresses,3,true,true,true,31,103,5,4
+2284784,2760,Mattress Dealers - General,Home & Garden > Mattress Dealers > Mattress Dealers - General,3,true,true,true,58,139,8,4
+6279560,6279560,Double Mattresses,Home & Garden > Mattress Dealers > Double Mattresses,3,true,true,true,5,104,7,4
+6279561,6279561,Full Mattresses,Home & Garden > Mattress Dealers > Full Mattresses,3,true,true,true,9,109,10,4
+6279562,6279562,King Mattresses,Home & Garden > Mattress Dealers > King Mattresses,3,true,true,true,7,109,8,4
+6279564,6279564,Mattress Deals,Home & Garden > Mattress Dealers > Mattress Deals,3,true,true,true,10,100,8,4
+6279565,6279565,Mattress Online,Home & Garden > Mattress Dealers > Mattress Online,3,true,true,true,21,96,12,4
+6279566,6279566,Mattress Sale,Home & Garden > Mattress Dealers > Mattress Sale,3,true,true,true,7,101,7,4
+6279567,6279567,Mattress Sets,Home & Garden > Mattress Dealers > Mattress Sets,3,true,true,true,9,103,6,4
+6279569,6279569,Mattress Stores,Home & Garden > Mattress Dealers > Mattress Stores,3,true,true,true,17,105,14,4
+6279571,6279571,Queen Mattress,Home & Garden > Mattress Dealers > Queen Mattress,3,true,true,true,6,106,10,4
+6279572,6279572,Single Mattresses,Home & Garden > Mattress Dealers > Single Mattresses,3,true,true,true,5,110,8,4
+6279573,6279573,Spring Mattresses,Home & Garden > Mattress Dealers > Spring Mattresses,3,true,true,true,7,102,8,4
+6279574,6279574,Twin Mattresses,Home & Garden > Mattress Dealers > Twin Mattresses,3,true,true,true,9,105,8,4
+6435025,6435025,Memory Foam Mattress Sets,Home & Garden > Mattress Dealers > Memory Foam Mattress Sets,3,true,true,true,7,93,7,4
+6461070,6461070,Mattress Outlets,Home & Garden > Mattress Dealers > Mattress Outlets,3,true,true,true,9,90,8,4
+6735220,6735220,Sealy Brand Mattresses,Home & Garden > Mattress Dealers > Sealy Brand Mattresses,3,true,true,true,8,104,8,4
+6916397,6916397,Children's Mattresses,Home & Garden > Mattress Dealers > Children's Mattresses,3,true,true,true,4,93,7,4
+2162662,1727,Outdoor Grills,Home & Garden > Outdoor Grills,2,true,true,true,37,130,6,4
+2162681,337,Swimming Pools,Home & Garden > Swimming Pools,2,false,false,true,0,0,0,0
+2162682,1735,Above-Ground Swimming Pools,Home & Garden > Swimming Pools > Above-Ground Swimming Pools,3,true,true,true,15,132,12,4
+2162683,1736,Commercial Swimming Pools,Home & Garden > Swimming Pools > Commercial Swimming Pools,3,true,true,true,28,137,12,4
+2162685,349,Residential Swimming Pools,Home & Garden > Swimming Pools > Residential Swimming Pools,3,true,true,true,47,134,12,4
+8507293,8507293,Fiberglass Swimming Pools,Home & Garden > Swimming Pools > Fiberglass Swimming Pools,3,true,true,true,13,155,12,4
+8507296,8507296,Saltwater Swimming Pools,Home & Garden > Swimming Pools > Saltwater Swimming Pools,3,true,true,true,12,156,12,4
+8507301,8507301,Swimming Pool Cleaning Services,Home & Garden > Swimming Pools > Swimming Pool Cleaning Services,3,true,true,true,22,149,12,4
+8507302,8507302,Swimming Pool Companies,Home & Garden > Swimming Pools > Swimming Pool Companies,3,true,true,true,9,143,12,4
+8507303,8507303,Swimming Pool Covers,Home & Garden > Swimming Pools > Swimming Pool Covers,3,true,true,true,24,200,12,4
+8507308,8507308,Swimming Pool Maintenance,Home & Garden > Swimming Pools > Swimming Pool Maintenance,3,true,true,true,17,149,12,4
+8507310,8507310,Swimming Pool Parts,Home & Garden > Swimming Pools > Swimming Pool Parts,3,true,true,true,19,177,12,4
+8507313,8507313,Swimming Pool Suppliers,Home & Garden > Swimming Pools > Swimming Pool Suppliers,3,true,true,true,7,104,12,4
+8507314,8507314,Swimming Pool Supplies,Home & Garden > Swimming Pools > Swimming Pool Supplies,3,true,true,true,16,116,12,4
+8507315,8507315,Swimming Pool Supplies Online,Home & Garden > Swimming Pools > Swimming Pool Supplies Online,3,true,true,true,11,109,12,4
+8507317,8507317,Swimming Pools - General,Home & Garden > Swimming Pools > Swimming Pools - General,3,true,true,true,12,146,12,4
+8932015,8932015,Swimming Pool Repairs,Home & Garden > Swimming Pools > Swimming Pool Repairs,3,true,true,true,12,140,12,4
+8932017,8932017,Vinyl Swimming Pool Repairs,Home & Garden > Swimming Pools > Vinyl Swimming Pool Repairs,3,true,true,true,5,125,12,4
+8932018,8932018,Fiberglass Swimming Pool Repairs,Home & Garden > Swimming Pools > Fiberglass Swimming Pool Repairs,3,true,true,true,5,109,12,4
+9680762,,Swimming Pool Stores,Home & Garden > Swimming Pools > Swimming Pool Stores,3,true,true,true,6,146,12,4
+9680763,,Swimming Pool Installations,Home & Garden > Swimming Pools > Swimming Pool Installations,3,true,true,true,10,150,12,4
+9680764,,Swimming Pool Construction,Home & Garden > Swimming Pools > Swimming Pool Construction,3,true,true,true,12,150,12,4
+9680765,,Swimming Pool Sales,Home & Garden > Swimming Pools > Swimming Pool Sales,3,true,true,true,16,146,12,4
+10511377,,Swimming Pool Cleaning Supplies,Home & Garden > Swimming Pools > Swimming Pool Cleaning Supplies,3,false,false,true,0,0,0,0
+8507299,8507299,Swimming Pool Chemicals,Home & Garden > Swimming Pools > Swimming Pool Cleaning Supplies > Swimming Pool Chemicals,4,true,true,true,25,154,4,4
+8507311,8507311,Swimming Pool Pumps,Home & Garden > Swimming Pools > Swimming Pool Cleaning Supplies > Swimming Pool Pumps,4,true,true,true,21,172,4,4
+10511486,,Swimming Pool Cleaning Supplies - General,Home & Garden > Swimming Pools > Swimming Pool Cleaning Supplies > Swimming Pool Cleaning Supplies - General,4,true,true,true,18,131,4,4
+10511487,,In-Ground Swimming Pools,Home & Garden > Swimming Pools > In-Ground Swimming Pools,3,true,true,true,24,131,12,4
+10511589,,Swimming Pool Services,Home & Garden > Swimming Pools > Swimming Pool Services,3,true,true,true,8,114,12,4
+10511831,,Swimming Pool Safety Covers,Home & Garden > Swimming Pools > Swimming Pool Safety Covers,3,true,true,true,14,140,12,4
+2162686,338,Tree Services,Home & Garden > Tree Services,2,false,false,true,0,0,0,0
+2162687,1738,Commercial Tree Services,Home & Garden > Tree Services > Commercial Tree Services,3,true,true,true,22,116,5,4
+2162689,1740,Residential Tree Services,Home & Garden > Tree Services > Residential Tree Services,3,true,true,true,25,112,5,4
+2162690,1741,Stump Removal & Grinding,Home & Garden > Tree Services > Stump Removal & Grinding,3,true,true,true,26,118,11,4
+9984964,,Emergency Tree Removal,Home & Garden > Tree Services > Emergency Tree Removal,3,true,true,true,12,107,12,4
+9984965,,Tree Removal Services,Home & Garden > Tree Services > Tree Removal Services,3,true,true,true,16,106,12,4
+9984966,,Tree Services - General,Home & Garden > Tree Services > Tree Services - General,3,true,true,true,18,99,12,4
+9984967,,Tree Surgery Services,Home & Garden > Tree Services > Tree Surgery Services,3,true,true,true,7,119,12,4
+9984978,,Tree Trimming Services,Home & Garden > Tree Services > Tree Trimming Services,3,true,true,true,16,119,12,4
+9984979,,Arborists,Home & Garden > Tree Services > Arborists,3,true,true,true,12,102,12,4
+2162694,339,Upholstery,Home & Garden > Upholstery,2,false,false,true,0,0,0,0
+2162696,1744,Leather Upholstery,Home & Garden > Upholstery > Leather Upholstery,3,true,true,true,23,113,6,4
+2162697,1745,Upholstery Fabrics,Home & Garden > Upholstery > Upholstery Fabrics,3,true,true,true,30,114,5,3
+2284789,2765,Upholstery - General,Home & Garden > Upholstery > Upholstery - General,3,true,true,true,21,117,7,4
+2162699,352,Vacuum Cleaners,Home & Garden > Vacuum Cleaners,2,false,false,true,0,0,0,0
+2162703,1751,Commercial Vacuum Cleaners,Home & Garden > Vacuum Cleaners > Commercial Vacuum Cleaners,3,true,true,true,42,109,7,4
+2284790,2766,Vacuum Cleaners - General,Home & Garden > Vacuum Cleaners > Vacuum Cleaners - General,3,true,true,true,51,113,7,4
+2162713,1760,Water Filtration,Home & Garden > Water Filtration,2,true,true,true,66,141,8,4
+2162724,1769,Consumer Electronics,Home & Garden > Consumer Electronics,2,false,false,true,0,0,0,0
+2162725,1770,Consumer Electronics Rentals,Home & Garden > Consumer Electronics > Consumer Electronics Rentals,3,true,true,true,15,104,12,4
+2284792,2768,Consumer Electronics - General,Home & Garden > Consumer Electronics > Consumer Electronics - General,3,true,true,true,15,104,8,4
+2162726,1771,Home Theater Systems,Home & Garden > Home Theater Systems,2,true,true,true,21,119,4,4
+2163356,781,Glassware,Home & Garden > Glassware,2,true,true,true,16,118,12,4
+2163510,2561,Specialty Stoves,Home & Garden > Specialty Stoves,2,false,false,true,0,0,0,0
+2163512,2563,Stove Installation,Home & Garden > Specialty Stoves > Stove Installation,3,true,true,true,27,136,7,4
+2163513,2562,Stove Sales,Home & Garden > Specialty Stoves > Stove Sales,3,true,true,true,32,102,6,4
+2163514,2564,Stove Services & Repairs,Home & Garden > Specialty Stoves > Stove Services & Repairs,3,true,true,true,48,129,6,4
+11362211,,Pellet Stoves,Home & Garden > Specialty Stoves > Pellet Stoves,3,true,true,true,24,115,12,4
+11362212,,Wood Pellets,Home & Garden > Specialty Stoves > Wood Pellets,3,true,true,true,30,117,12,4
+2223681,2223681,Indoor Growing Supplies,Home & Garden > Indoor Growing Supplies,2,true,true,true,25,128,8,4
+2284793,2773,Home Electronics,Home & Garden > Home Electronics,2,true,true,true,13,136,5,4
+2994284,2994284,Water Savings Tips,Home & Garden > Water Savings Tips,2,true,true,true,28,98,7,4
+2994286,2994286,Home Energy Efficiency Program,Home & Garden > Home Energy Efficiency Program,2,true,true,true,24,119,4,4
+4255365,4255365,"Home & Garden, Custom Categories","Home & Garden > Home & Garden, Custom Categories",2,false,false,true,0,0,0,0
+4255627,4255627,"Home & Garden, Merchant Brand Category 001","Home & Garden > Home & Garden, Custom Categories > Home & Garden, Merchant Brand Category 001",3,true,true,true,0,0,0,0
+4255628,4255628,"Home & Garden, Merchant Brand Category 002","Home & Garden > Home & Garden, Custom Categories > Home & Garden, Merchant Brand Category 002",3,true,true,true,0,0,0,0
+4255629,4255629,"Home & Garden, Merchant Brand Category 003","Home & Garden > Home & Garden, Custom Categories > Home & Garden, Merchant Brand Category 003",3,true,true,true,0,0,0,0
+4255630,4255630,"Home & Garden, Merchant Brand Category 004","Home & Garden > Home & Garden, Custom Categories > Home & Garden, Merchant Brand Category 004",3,true,true,true,0,0,0,0
+4255631,4255631,"Home & Garden, Merchant Brand Category 005","Home & Garden > Home & Garden, Custom Categories > Home & Garden, Merchant Brand Category 005",3,true,true,true,0,0,0,0
+4255632,4255632,"Home & Garden, Merchant Competitor Category 001","Home & Garden > Home & Garden, Custom Categories > Home & Garden, Merchant Competitor Category 001",3,true,true,true,0,0,0,0
+4255633,4255633,"Home & Garden, Merchant Competitor Category 002","Home & Garden > Home & Garden, Custom Categories > Home & Garden, Merchant Competitor Category 002",3,true,true,true,0,0,0,0
+4255634,4255634,"Home & Garden, Merchant Competitor Category 003","Home & Garden > Home & Garden, Custom Categories > Home & Garden, Merchant Competitor Category 003",3,true,true,true,0,0,0,0
+4255635,4255635,"Home & Garden, Merchant Competitor Category 004","Home & Garden > Home & Garden, Custom Categories > Home & Garden, Merchant Competitor Category 004",3,true,true,true,0,0,0,0
+4255636,4255636,"Home & Garden, Merchant Competitor Category 005","Home & Garden > Home & Garden, Custom Categories > Home & Garden, Merchant Competitor Category 005",3,true,true,true,0,0,0,0
+4255637,4255637,"Home & Garden, Merchant Specific Category 002","Home & Garden > Home & Garden, Custom Categories > Home & Garden, Merchant Specific Category 002",3,true,true,true,0,0,0,0
+4255638,4255638,"Home & Garden, Merchant Specific Category 001","Home & Garden > Home & Garden, Custom Categories > Home & Garden, Merchant Specific Category 001",3,true,true,true,0,0,0,0
+4255639,4255639,"Home & Garden, Merchant Specific Category 003","Home & Garden > Home & Garden, Custom Categories > Home & Garden, Merchant Specific Category 003",3,true,true,true,0,0,0,0
+4255640,4255640,"Home & Garden, Merchant Specific Category 004","Home & Garden > Home & Garden, Custom Categories > Home & Garden, Merchant Specific Category 004",3,true,true,true,0,0,0,0
+4255641,4255641,"Home & Garden, Merchant Specific Category 005","Home & Garden > Home & Garden, Custom Categories > Home & Garden, Merchant Specific Category 005",3,true,true,true,0,0,0,0
+4333481,4333481,Spas & Hot Tubs,Home & Garden > Spas & Hot Tubs,2,false,false,true,0,0,0,0
+2162676,383,Spa & Hot Tub Dealers,Home & Garden > Spas & Hot Tubs > Spa & Hot Tub Dealers,3,true,true,true,33,126,8,4
+4371796,4371796,Spa & Hot Tub Filters,Home & Garden > Spas & Hot Tubs > Spa & Hot Tub Filters,3,true,true,true,12,91,12,4
+4371797,4371797,Spa & Hot Tub Cleaning Supplies,Home & Garden > Spas & Hot Tubs > Spa & Hot Tub Cleaning Supplies,3,true,true,true,14,90,6,4
+4371798,4371798,Spa & Hot Tub Equipment & Supplies,Home & Garden > Spas & Hot Tubs > Spa & Hot Tub Equipment & Supplies,3,true,true,true,9,96,4,4
+10511588,,Spa Repairs & Maintenance,Home & Garden > Spas & Hot Tubs > Spa Repairs & Maintenance,3,true,true,true,26,143,4,4
+6201551,6201551,Barbecues,Home & Garden > Barbecues,2,false,false,true,0,0,0,0
+6201580,6201580,American Barbecues,Home & Garden > Barbecues > American Barbecues,3,true,true,true,6,111,12,4
+6201581,6201581,Barbecues - General,Home & Garden > Barbecues > Barbecues - General,3,true,true,true,10,113,13,4
+6201582,6201582,BBQ Smoker,Home & Garden > Barbecues > BBQ Smoker,3,true,true,true,9,108,12,4
+6201583,6201583,Brick Barbecues,Home & Garden > Barbecues > Brick Barbecues,3,true,true,true,6,119,12,4
+6201584,6201584,Built-In Barbecues,Home & Garden > Barbecues > Built-In Barbecues,3,true,true,true,6,118,8,4
+6201585,6201585,Charcoal Barbecues,Home & Garden > Barbecues > Charcoal Barbecues,3,true,true,true,5,124,8,4
+6201586,6201586,Electric Barbecues,Home & Garden > Barbecues > Electric Barbecues,3,true,true,true,4,124,13,4
+6201587,6201587,Home Barbecues,Home & Garden > Barbecues > Home Barbecues,3,true,true,true,4,128,12,4
+6201588,6201588,Lava Stone Barbecues,Home & Garden > Barbecues > Lava Stone Barbecues,3,true,true,true,13,140,12,4
+6201589,6201589,Metal Barbecues,Home & Garden > Barbecues > Metal Barbecues,3,true,true,true,7,124,12,4
+6201590,6201590,Portable Barbecues,Home & Garden > Barbecues > Portable Barbecues,3,true,true,true,6,122,12,4
+6201592,6201592,Tabletop Barbecues,Home & Garden > Barbecues > Tabletop Barbecues,3,true,true,true,7,119,8,4
+6201593,6201593,Wood Barbecues,Home & Garden > Barbecues > Wood Barbecues,3,true,true,true,6,123,8,4
+6201644,6201644,Balcony Barbecues,Home & Garden > Barbecues > Balcony Barbecues,3,true,true,true,6,120,12,4
+6201646,6201646,Outdoor Barbecues,Home & Garden > Barbecues > Outdoor Barbecues,3,true,true,true,11,121,8,4
+6201647,6201647,Patio Barbecues,Home & Garden > Barbecues > Patio Barbecues,3,true,true,true,6,109,8,4
+6235375,6235375,Appliance Repairs & Services,Home & Garden > Appliance Repairs & Services,2,false,false,true,0,0,0,0
+2162527,370,Appliance Rentals,Home & Garden > Appliance Repairs & Services > Appliance Rentals,3,true,true,true,24,112,12,4
+2162529,1637,Appliance Repairs & Services - General,Home & Garden > Appliance Repairs & Services > Appliance Repairs & Services - General,3,true,true,true,35,143,6,4
+2163491,2088,Refrigerator Repairs & Services,Home & Garden > Appliance Repairs & Services > Refrigerator Repairs & Services,3,true,true,true,33,121,3,4
+3108850,3108850,Washer & Dryer Repairs,Home & Garden > Appliance Repairs & Services > Washer & Dryer Repairs,3,true,true,true,29,105,7,4
+3108855,3108855,Dishwasher Repairs,Home & Garden > Appliance Repairs & Services > Dishwasher Repairs,3,true,true,true,10,105,7,4
+3108856,3108856,Oven Repairs,Home & Garden > Appliance Repairs & Services > Oven Repairs,3,true,true,true,9,105,7,4
+3108857,3108857,Garbage Disposal Repairs,Home & Garden > Appliance Repairs & Services > Garbage Disposal Repairs,3,true,true,true,8,105,5,4
+6783091,6783091,Freezer Repairs,Home & Garden > Appliance Repairs & Services > Freezer Repairs,3,true,true,true,15,138,8,4
+6783095,6783095,Microwave Repairs,Home & Garden > Appliance Repairs & Services > Microwave Repairs,3,true,true,true,6,121,8,4
+6279628,6279628,Fertilizers,Home & Garden > Fertilizers,2,false,false,true,0,0,0,0
+2162605,1681,Fertilizers - General,Home & Garden > Fertilizers > Fertilizers - General,3,true,true,true,29,103,12,4
+6279636,6279636,Fertilizer Sale,Home & Garden > Fertilizers > Fertilizer Sale,3,true,true,true,6,100,12,4
+6279637,6279637,Flower Fertilizers,Home & Garden > Fertilizers > Flower Fertilizers,3,true,true,true,20,111,12,4
+6279638,6279638,Garden Fertilizers,Home & Garden > Fertilizers > Garden Fertilizers,3,true,true,true,12,102,12,4
+6279639,6279639,Good Fertilizers,Home & Garden > Fertilizers > Good Fertilizers,3,true,true,true,9,94,12,4
+6279641,6279641,Lawn Fertilizers,Home & Garden > Fertilizers > Lawn Fertilizers,3,true,true,true,10,113,12,4
+6279647,6279647,Organic Fertilizers,Home & Garden > Fertilizers > Organic Fertilizers,3,true,true,true,6,87,12,4
+6279649,6279649,Soil Fertilizer,Home & Garden > Fertilizers > Soil Fertilizer,3,true,true,true,7,103,7,4
+6279650,6279650,Vegetable Fertilizers,Home & Garden > Fertilizers > Vegetable Fertilizers,3,true,true,true,10,101,12,4
+6531827,6531827,Fall & Winter Lawn Fertilizer,Home & Garden > Fertilizers > Fall & Winter Lawn Fertilizer,3,true,true,true,6,128,12,4
+6531828,6531828,Spring Lawn Fertilizer,Home & Garden > Fertilizers > Spring Lawn Fertilizer,3,true,true,true,5,125,12,4
+6531829,6531829,Summer Lawn Fertilizer,Home & Garden > Fertilizers > Summer Lawn Fertilizer,3,true,true,true,6,120,12,4
+6545929,6545929,Disposable Dinnerware,Home & Garden > Disposable Dinnerware,2,false,false,true,0,0,0,0
+6549087,6549087,Disposable Dinnerware - General,Home & Garden > Disposable Dinnerware > Disposable Dinnerware - General,3,true,true,true,0,0,0,0
+9631633,,Birthday Paper Plates,Home & Garden > Disposable Dinnerware > Birthday Paper Plates,3,true,true,true,0,0,0,0
+9631704,,Paper Plates,Home & Garden > Disposable Dinnerware > Paper Plates,3,false,false,true,0,0,0,0
+6916295,6916295,Gardening Services,Home & Garden > Gardening Services,2,true,true,true,27,130,12,4
+8716697,8716697,Closets,Home & Garden > Closets,2,false,false,true,0,0,0,0
+2161849,165,Closets - General,Home & Garden > Closets > Closets - General,3,true,true,true,12,101,7,4
+6919043,6919043,Wooden Closets,Home & Garden > Closets > Wooden Closets,3,true,true,true,8,120,8,4
+8756589,8756589,Handyman Services,Home & Garden > Handyman Services,2,false,false,true,0,0,0,0
+2161946,196,Handyman Services - General,Home & Garden > Handyman Services > Handyman Services - General,3,true,true,true,26,138,10,4
+8760279,8760279,Find A Handyman,Home & Garden > Handyman Services > Find A Handyman,3,true,true,true,12,113,8,4
+8760280,8760280,Looking For Handyman,Home & Garden > Handyman Services > Looking For Handyman,3,true,true,true,4,111,6,4
+8760283,8760283,Handyman Needed,Home & Garden > Handyman Services > Handyman Needed,3,true,true,true,5,122,5,4
+8760284,8760284,Affordable Handyman,Home & Garden > Handyman Services > Affordable Handyman,3,true,true,true,6,112,8,4
+8760285,8760285,Call Handyman,Home & Garden > Handyman Services > Call Handyman,3,true,true,true,5,132,8,4
+8760295,8760295,Handyman Repair Services,Home & Garden > Handyman Services > Handyman Repair Services,3,true,true,true,4,108,7,4
+8760296,8760296,Domestic Handyman,Home & Garden > Handyman Services > Domestic Handyman,3,true,true,true,7,118,8,4
+9920838,,Bakeware,Home & Garden > Bakeware,2,false,false,true,0,0,0,0
+6502008,6502008,Bakeware - General,Home & Garden > Bakeware > Bakeware - General,3,true,true,true,17,102,12,4
+6586646,6586646,Cookie Cutters,Home & Garden > Bakeware > Cookie Cutters,3,false,false,true,0,0,0,0
+6502016,6502016,Cookie Cutter Sets,Home & Garden > Bakeware > Cookie Cutters > Cookie Cutter Sets,4,true,true,true,13,132,12,4
+6586680,6586680,Plastic Cookie Cutters,Home & Garden > Bakeware > Cookie Cutters > Plastic Cookie Cutters,4,true,true,true,13,123,11,4
+6659854,6659854,3D Christmas Cookie Cutters,Home & Garden > Bakeware > Cookie Cutters > 3D Christmas Cookie Cutters,4,true,true,true,7,135,12,4
+6586647,6586647,Dough Rollers,Home & Garden > Bakeware > Dough Rollers,3,false,false,true,0,0,0,0
+6502022,6502022,Embossed Rolling Pins,Home & Garden > Bakeware > Dough Rollers > Embossed Rolling Pins,4,true,true,true,23,120,12,4
+6586684,6586684,Dough Rollers - General,Home & Garden > Bakeware > Dough Rollers > Dough Rollers - General,4,true,true,true,0,0,0,0
+6586712,6586712,Cake Decorating Supplies,Home & Garden > Bakeware > Cake Decorating Supplies,3,true,true,true,12,96,11,4
+6643195,6643195,Christmas Baking Molds,Home & Garden > Bakeware > Christmas Baking Molds,3,true,true,true,5,189,12,4
+10664993,,Home Accessories,Home & Garden > Home Accessories,2,false,false,true,0,0,0,0
+2792619,2792619,Housewares,Home & Garden > Home Accessories > Housewares,3,false,false,true,0,0,0,0
+2792629,2792629,Housewares - General,Home & Garden > Home Accessories > Housewares > Housewares - General,4,true,true,true,11,105,8,4
+2792638,2792638,Kitchen & Dining Housewares,Home & Garden > Home Accessories > Housewares > Kitchen & Dining Housewares,4,true,true,true,33,103,7,4
+10664997,,Home Accessories - General,Home & Garden > Home Accessories > Home Accessories - General,3,true,true,true,28,97,12,4
+10797603,,Dinnerware,Home & Garden > Dinnerware,2,false,false,true,0,0,0,0
+10834578,,Bed & Bath Stores,Home & Garden > Bed & Bath Stores,2,false,false,true,0,0,0,0
+10834579,,Bed & Bath Stores - General,Home & Garden > Bed & Bath Stores > Bed & Bath Stores - General,3,true,true,true,10,144,12,4
+10834580,,Bathroom Accessories,Home & Garden > Bed & Bath Stores > Bathroom Accessories,3,true,true,true,26,144,12,4
+10834582,,Bedding,Home & Garden > Bed & Bath Stores > Bedding,3,true,true,true,27,158,12,4
+11353591,,Outdoor Kitchens,Home & Garden > Outdoor Kitchens,2,true,true,true,34,126,12,4

@@ -1,0 +1,722 @@
+﻿category_id,xref_id,name,path,depth,is_leaf,selectable_by_merchant,assignable,positive_keywords,negative_keywords,rsa_headlines,rsa_descriptions
+2162422,300,Health Services,Health Services,1,false,false,true,0,0,0,0
+2161323,1,Alternative Medicine,Health Services > Alternative Medicine,2,false,false,true,0,0,0,0
+2161325,5,Ayurveda Specialists,Health Services > Alternative Medicine > Ayurveda Specialists,3,true,true,true,34,123,7,4
+2161326,1105,Biofeedback Specialists,Health Services > Alternative Medicine > Biofeedback Specialists,3,true,true,true,16,117,6,4
+2161329,1106,Herbalists,Health Services > Alternative Medicine > Herbalists,3,true,true,true,10,116,6,4
+2161330,1107,Holistic Medicine Specialists,Health Services > Alternative Medicine > Holistic Medicine Specialists,3,true,true,true,15,133,4,4
+2161332,2,Hypnotherapy Specialists,Health Services > Alternative Medicine > Hypnotherapy Specialists,3,true,true,true,41,120,6,3
+2161333,1108,Naturopathy Specialists,Health Services > Alternative Medicine > Naturopathy Specialists,3,true,true,true,12,111,8,4
+2161334,1109,Osteopathy Specialists,Health Services > Alternative Medicine > Osteopathy Specialists,3,true,true,true,18,123,12,4
+2161335,3,Reflexology,Health Services > Alternative Medicine > Reflexology,3,true,true,true,25,123,6,3
+2284620,2596,Alternative Medicine - General,Health Services > Alternative Medicine > Alternative Medicine - General,3,true,true,true,18,127,4,4
+10276442,,Functional Medicine Specialists,Health Services > Alternative Medicine > Functional Medicine Specialists,3,true,true,true,21,95,12,4
+10276443,,Integrative Medicine Specialists,Health Services > Alternative Medicine > Integrative Medicine Specialists,3,true,true,true,14,94,12,4
+2161331,8,Homeopathy Specialists,Health Services > Homeopathy Specialists,2,true,true,true,7,127,5,4
+2161336,1110,Wellness Programs,Health Services > Wellness Programs,2,true,true,true,14,146,12,4
+2162169,214,Weight Management Programs,Health Services > Weight Management Programs,2,true,true,true,41,154,12,4
+2162425,1562,AIDS & HIV Services,Health Services > AIDS & HIV Services,2,true,true,true,18,114,7,4
+2162428,303,Assisted Living Facilities,Health Services > Assisted Living Facilities,2,false,false,true,0,0,0,0
+2162429,2446,Alzheimer's Special Care,Health Services > Assisted Living Facilities > Alzheimer's Special Care,3,true,true,true,11,141,15,4
+2162430,2470,Nursing Homes,Health Services > Assisted Living Facilities > Nursing Homes,3,true,true,true,6,195,15,4
+2162431,304,Private Nursing Homes,Health Services > Assisted Living Facilities > Private Nursing Homes,3,true,true,true,5,148,15,4
+2162432,1564,Semi-Private Nursing Homes,Health Services > Assisted Living Facilities > Semi-Private Nursing Homes,3,true,true,true,5,147,15,4
+2284758,2734,Assisted Living Facilities - General,Health Services > Assisted Living Facilities > Assisted Living Facilities - General,3,true,true,true,12,221,12,4
+2324366,2324366,Dementia Special Care,Health Services > Assisted Living Facilities > Dementia Special Care,3,true,true,true,21,164,12,4
+2640773,2640773,Memory Care Facility,Health Services > Assisted Living Facilities > Memory Care Facility,3,true,true,true,9,153,15,4
+6662810,6662810,Assisted Living Facilities - Young Adults,Health Services > Assisted Living Facilities > Assisted Living Facilities - Young Adults,3,true,true,true,7,222,15,4
+6662811,6662811,Assisted Living Facilities - Disabled,Health Services > Assisted Living Facilities > Assisted Living Facilities - Disabled,3,true,true,true,11,216,15,4
+6662812,6662812,Assisted Living Facilities - Seniors,Health Services > Assisted Living Facilities > Assisted Living Facilities - Seniors,3,true,true,true,8,222,15,4
+8657139,8657139,Senior Care Facilities,Health Services > Assisted Living Facilities > Senior Care Facilities,3,true,true,true,6,206,12,4
+9106588,9106588,Assisted Living Homes,Health Services > Assisted Living Facilities > Assisted Living Homes,3,true,true,true,5,179,13,4
+9106596,9106596,Luxury Assisted Living,Health Services > Assisted Living Facilities > Luxury Assisted Living,3,true,true,true,16,146,12,4
+2162433,1566,Birthing Centers,Health Services > Birthing Centers,2,true,true,true,5,115,15,4
+2162434,2515,Blood Donation Center,Health Services > Blood Donation Center,2,true,true,true,12,109,4,2
+2162436,305,Health Clinics,Health Services > Health Clinics,2,false,false,true,0,0,0,0
+2162437,1568,Diet Clinics,Health Services > Health Clinics > Diet Clinics,3,true,true,true,20,131,4,4
+2162438,1569,Free Health Clinics,Health Services > Health Clinics > Free Health Clinics,3,true,true,true,20,101,6,4
+2284759,2735,Health Clinics - General,Health Services > Health Clinics > Health Clinics - General,3,true,true,true,5,109,15,4
+2851117,2851117,Men's Health Care,Health Services > Health Clinics > Men's Health Care,3,true,true,true,13,116,5,4
+6835534,6835534,Health Service Clinics,Health Services > Health Clinics > Health Service Clinics,3,true,true,true,5,109,7,4
+6861957,6861957,Men's Health Clinics,Health Services > Health Clinics > Men's Health Clinics,3,true,true,true,5,153,12,4
+9840478,,Women's Health Centers,Health Services > Health Clinics > Women's Health Centers,3,true,true,true,11,133,11,4
+2162439,1570,Health Information & Referral Services,Health Services > Health Information & Referral Services,2,true,true,true,25,112,7,4
+2162440,1571,Health Services & Agencies,Health Services > Health Services & Agencies,2,true,true,true,15,111,7,4
+2162441,306,Home Health Care Services,Health Services > Home Health Care Services,2,false,false,true,0,0,0,0
+2162442,307,Home Health Agency (HHA) Centers,Health Services > Home Health Care Services > Home Health Agency (HHA) Centers,3,true,true,true,24,113,4,4
+2162443,308,Home Healthcare Equipment & Supplies,Health Services > Home Health Care Services > Home Healthcare Equipment & Supplies,3,true,true,true,8,106,15,4
+2162444,1572,Live-In Health Services,Health Services > Home Health Care Services > Live-In Health Services,3,true,true,true,18,120,3,4
+2284761,2736,Home Health Care Services - General,Health Services > Home Health Care Services > Home Health Care Services - General,3,true,true,true,31,109,5,4
+2162445,309,Hospice Services,Health Services > Hospice Services,2,true,true,true,26,108,4,4
+2162446,1573,Hospital Equipment & Supplies,Health Services > Hospital Equipment & Supplies,2,false,false,true,0,0,0,0
+2162447,1574,Hospital & Medical Supplies,Health Services > Hospital Equipment & Supplies > Hospital & Medical Supplies,3,true,true,true,10,127,15,4
+2162448,1575,Hospital & Medical Supplies Rentals,Health Services > Hospital Equipment & Supplies > Hospital & Medical Supplies Rentals,3,true,true,true,26,122,9,4
+2162449,1576,Hospital Bed Rentals,Health Services > Hospital Equipment & Supplies > Hospital Bed Rentals,3,true,true,true,22,129,12,4
+2162451,1578,Medical Equipment Repairs,Health Services > Hospital Equipment & Supplies > Medical Equipment Repairs,3,true,true,true,10,108,6,4
+2162452,1579,Medical Lab Equipment,Health Services > Hospital Equipment & Supplies > Medical Lab Equipment,3,true,true,true,34,113,5,4
+2162453,1580,Oxygen Supplies,Health Services > Hospital Equipment & Supplies > Oxygen Supplies,3,true,true,true,32,109,12,4
+2162454,1581,Prosthetics,Health Services > Hospital Equipment & Supplies > Prosthetics,3,true,true,true,33,124,12,4
+2284762,2737,Hospital Equipment & Supplies - General,Health Services > Hospital Equipment & Supplies > Hospital Equipment & Supplies - General,3,true,true,true,0,0,0,0
+2162458,1585,Hospitals,Health Services > Hospitals,2,false,false,true,0,0,0,0
+2162460,1587,Cancer Hospitals,Health Services > Hospitals > Cancer Hospitals,3,true,true,true,6,130,12,4
+2162462,1589,Emergency Medical Services,Health Services > Hospitals > Emergency Medical Services,3,true,true,true,28,159,12,4
+2162464,1591,Maternity Centers,Health Services > Hospitals > Maternity Centers,3,true,true,true,36,163,12,4
+2162465,1592,Neonatal Intensive Care Centers,Health Services > Hospitals > Neonatal Intensive Care Centers,3,true,true,true,33,115,5,4
+2162471,1598,Pediatric Hospitals,Health Services > Hospitals > Pediatric Hospitals,3,true,true,true,45,101,6,4
+2162474,1601,Psychiatric Hospitals,Health Services > Hospitals > Psychiatric Hospitals,3,true,true,true,24,102,7,4
+2162476,1603,Rehabilitation Hospitals,Health Services > Hospitals > Rehabilitation Hospitals,3,true,true,true,26,134,12,4
+2162477,1604,Respiratory Therapy Centers,Health Services > Hospitals > Respiratory Therapy Centers,3,true,true,true,25,112,5,4
+2162478,2252,Geriatrics Hospitals,Health Services > Hospitals > Geriatrics Hospitals,3,true,true,true,38,108,5,4
+2162480,1607,Surgery Centers,Health Services > Hospitals > Surgery Centers,3,true,true,true,20,145,12,4
+2162481,1608,Trauma Centers,Health Services > Hospitals > Trauma Centers,3,true,true,true,31,158,12,4
+2162482,1609,Urgent Care Centers,Health Services > Hospitals > Urgent Care Centers,3,true,true,true,21,163,12,4
+2284763,2738,Hospitals - General,Health Services > Hospitals > Hospitals - General,3,true,true,true,26,164,12,4
+2825220,2825220,Breast Cancer Hospitals,Health Services > Hospitals > Breast Cancer Hospitals,3,true,true,true,15,146,12,4
+2825221,2825221,Lung Cancer Hospitals,Health Services > Hospitals > Lung Cancer Hospitals,3,true,true,true,16,150,12,4
+2825222,2825222,Leukemia Hospitals,Health Services > Hospitals > Leukemia Hospitals,3,true,true,true,14,125,7,4
+3921500,3921500,Bladder Cancer Hospital,Health Services > Hospitals > Bladder Cancer Hospital,3,true,true,true,15,127,12,4
+6861807,6861807,Walk-In Clinics,Health Services > Hospitals > Walk-In Clinics,3,true,true,true,8,157,12,4
+6861820,6861820,Emergency Clinics,Health Services > Hospitals > Emergency Clinics,3,true,true,true,7,152,12,4
+6861821,6861821,Hospital Clinics,Health Services > Hospitals > Hospital Clinics,3,true,true,true,4,153,12,4
+6861829,6861829,Respiratory Clinics,Health Services > Hospitals > Respiratory Clinics,3,true,true,true,4,110,8,4
+6861830,6861830,Seniors' Clinics,Health Services > Hospitals > Seniors' Clinics,3,true,true,true,5,114,8,4
+6861968,6861968,Urgent Care Clinics,Health Services > Hospitals > Urgent Care Clinics,3,true,true,true,11,153,12,4
+6861969,6861969,Surgical Clinics,Health Services > Hospitals > Surgical Clinics,3,true,true,true,6,132,12,4
+2162484,2568,Hyperbaric Oxygen Treatment (HBOT),Health Services > Hyperbaric Oxygen Treatment (HBOT),2,true,true,true,46,135,7,4
+2162486,1612,Medical Groups,Health Services > Medical Groups,2,true,true,true,13,128,6,4
+2162487,1613,Medical Laboratories,Health Services > Medical Laboratories,2,true,true,true,36,130,7,4
+2162488,1614,Medical Transportation,Health Services > Medical Transportation,2,true,true,true,28,119,7,4
+2162490,311,Nursing Services,Health Services > Nursing Services,2,false,false,true,0,0,0,0
+2162491,1615,Advanced Practice Nurses,Health Services > Nursing Services > Advanced Practice Nurses,3,true,true,true,32,107,5,4
+2162492,1616,Licensed Practical Nurses,Health Services > Nursing Services > Licensed Practical Nurses,3,true,true,true,37,107,5,4
+2162493,1617,Licensed Vocational Nurses,Health Services > Nursing Services > Licensed Vocational Nurses,3,true,true,true,12,121,5,4
+2162495,1619,Pediatric Nurses,Health Services > Nursing Services > Pediatric Nurses,3,true,true,true,40,109,7,4
+2162496,1620,Registered Nurses,Health Services > Nursing Services > Registered Nurses,3,true,true,true,24,108,5,4
+2284764,2739,Nursing Services - General,Health Services > Nursing Services > Nursing Services - General,3,true,true,true,28,115,8,4
+2162497,312,Pharmacies & Drug Stores,Health Services > Pharmacies & Drug Stores,2,false,false,true,0,0,0,0
+2162498,1621,24-Hour Pharmacies,Health Services > Pharmacies & Drug Stores > 24-Hour Pharmacies,3,true,true,true,21,103,7,4
+2162499,1622,Blood Pressure Monitoring Supplies,Health Services > Pharmacies & Drug Stores > Blood Pressure Monitoring Supplies,3,true,true,true,27,114,10,4
+2162500,1623,Pharmacy Delivery,Health Services > Pharmacies & Drug Stores > Pharmacy Delivery,3,true,true,true,16,121,12,4
+2162501,1624,Diabetic Monitoring Supplies,Health Services > Pharmacies & Drug Stores > Diabetic Monitoring Supplies,3,true,true,true,29,120,12,4
+2162502,1625,Homeopathic Pharmacies,Health Services > Pharmacies & Drug Stores > Homeopathic Pharmacies,3,true,true,true,11,117,12,4
+2162503,1626,Online Pharmacies,Health Services > Pharmacies & Drug Stores > Online Pharmacies,3,true,true,true,10,102,5,4
+2284765,2740,Pharmacies & Drug Stores - General,Health Services > Pharmacies & Drug Stores > Pharmacies & Drug Stores - General,3,true,true,true,21,102,3,4
+2389869,2389869,Compounding Pharmacies,Health Services > Pharmacies & Drug Stores > Compounding Pharmacies,3,true,true,true,43,128,13,4
+9660645,,Face Masks,Health Services > Pharmacies & Drug Stores > Face Masks,3,false,false,true,0,0,0,0
+9660646,,Black Surgical Face Masks,Health Services > Pharmacies & Drug Stores > Face Masks > Black Surgical Face Masks,4,true,true,true,6,111,8,4
+9660650,,N95 Masks,Health Services > Pharmacies & Drug Stores > Face Masks > N95 Masks,4,true,true,true,13,108,11,4
+9660651,,Surgical Face Masks,Health Services > Pharmacies & Drug Stores > Face Masks > Surgical Face Masks,4,true,true,true,11,102,12,4
+9660652,,Medical Face Shields,Health Services > Pharmacies & Drug Stores > Face Masks > Medical Face Shields,4,true,true,true,11,114,12,4
+9663212,,Respirators,Health Services > Pharmacies & Drug Stores > Respirators,3,true,true,true,14,102,12,4
+11027227,,Heating Pads,Health Services > Pharmacies & Drug Stores > Heating Pads,3,true,true,true,0,0,0,0
+11027230,,Pregnancy Tests,Health Services > Pharmacies & Drug Stores > Pregnancy Tests,3,true,true,true,0,0,0,0
+2162505,313,Physical Therapists,Health Services > Physical Therapists,2,false,false,true,0,0,0,0
+2162472,1599,Physical Therapy Centers,Health Services > Physical Therapists > Physical Therapy Centers,3,true,true,true,26,105,5,4
+2162506,314,Massage Therapy Centers,Health Services > Physical Therapists > Massage Therapy Centers,3,true,true,true,13,134,5,3
+2162508,316,Pediatric Physical Therapists,Health Services > Physical Therapists > Pediatric Physical Therapists,3,true,true,true,35,126,6,4
+2284766,2741,Physical Therapists - General,Health Services > Physical Therapists > Physical Therapists - General,3,true,true,true,20,132,5,4
+6850647,6850647,Massage Therapy Clinics,Health Services > Physical Therapists > Massage Therapy Clinics,3,true,true,true,5,134,7,4
+6850648,6850648,Pediatric Physical Therapy Clinics,Health Services > Physical Therapists > Pediatric Physical Therapy Clinics,3,true,true,true,4,126,6,4
+6861826,6861826,Physical Therapy Clinics,Health Services > Physical Therapists > Physical Therapy Clinics,3,true,true,true,7,113,8,4
+10790684,,Dry Needling,Health Services > Physical Therapists > Dry Needling,3,true,true,true,22,138,12,4
+2162511,318,Retirement Communities & Homes,Health Services > Retirement Communities & Homes,2,false,false,true,0,0,0,0
+2162512,1629,Independent Living Retirement Communities,Health Services > Retirement Communities & Homes > Independent Living Retirement Communities,3,true,true,true,19,120,15,4
+2162513,2389,Over 55 Retirement Communities,Health Services > Retirement Communities & Homes > Over 55 Retirement Communities,3,true,true,true,9,125,15,4
+2162514,2471,Retirement Homes,Health Services > Retirement Communities & Homes > Retirement Homes,3,true,true,true,8,103,15,4
+2284767,2742,Life Care Communities,Health Services > Retirement Communities & Homes > Life Care Communities,3,true,true,true,7,129,15,4
+9100783,9100783,55 & Older Housing,Health Services > Retirement Communities & Homes > 55 & Older Housing,3,true,true,true,12,131,14,4
+9100784,9100784,Active Senior Living,Health Services > Retirement Communities & Homes > Active Senior Living,3,true,true,true,6,131,12,4
+9100785,9100785,Senior Respite Care,Health Services > Retirement Communities & Homes > Senior Respite Care,3,true,true,true,4,131,12,4
+9100786,9100786,Senior Apartments,Health Services > Retirement Communities & Homes > Senior Apartments,3,true,true,true,6,131,12,4
+9100787,9100787,Senior Condos,Health Services > Retirement Communities & Homes > Senior Condos,3,true,true,true,8,131,13,4
+9100828,9100828,Senior Day Care,Health Services > Retirement Communities & Homes > Senior Day Care,3,true,true,true,5,132,13,4
+9100829,9100829,Senior Homes,Health Services > Retirement Communities & Homes > Senior Homes,3,true,true,true,6,131,12,4
+9100830,9100830,Senior Housing,Health Services > Retirement Communities & Homes > Senior Housing,3,true,true,true,6,132,12,4
+9100831,9100831,Senior Living Rentals,Health Services > Retirement Communities & Homes > Senior Living Rentals,3,true,true,true,17,138,12,4
+9100832,9100832,Senior Retirement Communities,Health Services > Retirement Communities & Homes > Senior Retirement Communities,3,true,true,true,5,132,14,4
+9106589,9106589,Convalescent Homes,Health Services > Retirement Communities & Homes > Convalescent Homes,3,true,true,true,11,137,12,4
+9106590,9106590,Elderly Homes,Health Services > Retirement Communities & Homes > Elderly Homes,3,true,true,true,8,137,13,4
+9106591,9106591,Residential Care Homes,Health Services > Retirement Communities & Homes > Residential Care Homes,3,true,true,true,6,137,13,4
+9106592,9106592,Retirement Communities,Health Services > Retirement Communities & Homes > Retirement Communities,3,true,true,true,6,136,14,4
+9106595,9106595,Luxury Retirement Homes & Communities,Health Services > Retirement Communities & Homes > Luxury Retirement Homes & Communities,3,true,true,true,8,135,13,4
+9713626,,55 & Older Apartment Rentals,Health Services > Retirement Communities & Homes > 55 & Older Apartment Rentals,3,true,true,true,10,138,12,4
+9713627,,Retirement Rentals,Health Services > Retirement Communities & Homes > Retirement Rentals,3,true,true,true,8,138,4,4
+9865019,,Continuing Care Retirement Communities,Health Services > Retirement Communities & Homes > Continuing Care Retirement Communities,3,true,true,true,19,139,11,4
+2162515,2498,Skilled Nursing Facilities,Health Services > Skilled Nursing Facilities,2,true,true,true,20,125,5,4
+2162516,2560,Smoking Cessation Classes,Health Services > Smoking Cessation Classes,2,true,true,true,6,147,15,4
+2162521,1632,Reproductive Health,Health Services > Reproductive Health,2,false,false,true,0,0,0,0
+2162522,1633,Abortion Clinics,Health Services > Reproductive Health > Abortion Clinics,3,true,true,true,33,121,7,4
+9840477,,Fertility Clinics,Health Services > Reproductive Health > Fertility Clinics,3,true,true,true,14,133,12,4
+9840482,,Fertility Specialists,Health Services > Reproductive Health > Fertility Specialists,3,true,true,true,13,132,11,4
+9840483,,IVF Clinics,Health Services > Reproductive Health > IVF Clinics,3,true,true,true,9,132,13,4
+9840484,,Men's Fertility Specialists,Health Services > Reproductive Health > Men's Fertility Specialists,3,true,true,true,12,136,12,4
+9840485,,Reproductive Centers,Health Services > Reproductive Health > Reproductive Centers,3,true,true,true,12,133,12,4
+11027221,,Fertility Tests,Health Services > Reproductive Health > Fertility Tests,3,true,true,true,25,85,12,4
+2162848,454,Anesthesiologists,Health Services > Anesthesiologists,2,true,true,true,8,141,12,4
+2162849,1830,Audiologists,Health Services > Audiologists,2,false,false,true,0,0,0,0
+2162850,1831,Hearing Aids,Health Services > Audiologists > Hearing Aids,3,true,true,true,27,153,15,4
+2284809,2785,Audiologists - General,Health Services > Audiologists > Audiologists - General,3,true,true,true,11,135,11,4
+2343012,2343012,Tinnitus Treatments,Health Services > Audiologists > Tinnitus Treatments,3,true,true,true,27,117,9,4
+2844050,2844050,Assistive Listening Devices,Health Services > Audiologists > Assistive Listening Devices,3,true,true,true,20,107,12,4
+5131244,5131244,Hearing Centers & Hearing Tests,Health Services > Audiologists > Hearing Centers & Hearing Tests,3,true,true,true,24,102,10,4
+6833248,6833248,Audiology Clinics,Health Services > Audiologists > Audiology Clinics,3,true,true,true,9,136,11,4
+10269842,,Hearing Aids For Children,Health Services > Audiologists > Hearing Aids For Children,3,true,true,true,9,127,11,4
+2162852,1832,Biological Scientists,Health Services > Biological Scientists,2,true,true,true,10,116,6,4
+2162856,458,Dentists,Health Services > Dentists,2,false,false,true,0,0,0,0
+2162853,2242,BriteSmile Teeth Whitening,Health Services > Dentists > BriteSmile Teeth Whitening,3,true,true,true,9,118,15,4
+2162857,459,Cosmetic Dentists,Health Services > Dentists > Cosmetic Dentists,3,true,true,true,15,155,12,4
+2162858,2510,Dental Implants,Health Services > Dentists > Dental Implants,3,true,true,true,18,160,13,4
+2162859,2578,Dentures,Health Services > Dentists > Dentures,3,true,true,true,21,132,15,4
+2162860,460,Emergency Dentists,Health Services > Dentists > Emergency Dentists,3,true,true,true,28,139,14,4
+2162861,1833,Endodontists,Health Services > Dentists > Endodontists,3,true,true,true,18,148,15,4
+2162862,1834,Laser Teeth Whitening,Health Services > Dentists > Laser Teeth Whitening,3,true,true,true,12,139,15,4
+2162863,462,Orthodontists,Health Services > Dentists > Orthodontists,3,true,true,true,25,149,15,4
+2162864,1835,Pediatric Dentists,Health Services > Dentists > Pediatric Dentists,3,true,true,true,20,133,15,4
+2162865,463,Periodontists,Health Services > Dentists > Periodontists,3,true,true,true,17,101,15,4
+2162866,1836,Prosthodontists,Health Services > Dentists > Prosthodontists,3,true,true,true,10,137,15,4
+2162867,1837,Sedation Dentistry,Health Services > Dentists > Sedation Dentistry,3,true,true,true,13,132,15,4
+2162868,464,Teeth Whitening,Health Services > Dentists > Teeth Whitening,3,true,true,true,11,132,15,4
+2162869,1838,Zoom Teeth Whitening,Health Services > Dentists > Zoom Teeth Whitening,3,true,true,true,14,146,15,4
+2284810,2786,Dentists - General,Health Services > Dentists > Dentists - General,3,true,true,true,23,180,13,4
+2657543,2657543,Veneers,Health Services > Dentists > Veneers,3,true,true,true,15,103,15,4
+2657710,2657710,Laser Dentistry,Health Services > Dentists > Laser Dentistry,3,true,true,true,13,151,15,4
+2764493,2764493,TMJ Surgery,Health Services > Dentists > TMJ Surgery,3,true,true,true,21,147,15,4
+2922926,2922926,Dental Bonding,Health Services > Dentists > Dental Bonding,3,true,true,true,13,148,15,4
+2922927,2922927,Dental Cleaning,Health Services > Dentists > Dental Cleaning,3,true,true,true,13,176,15,4
+2922928,2922928,Single Visit Dentistry,Health Services > Dentists > Single Visit Dentistry,3,true,true,true,11,133,15,4
+2924414,2924414,Dental Extractions,Health Services > Dentists > Dental Extractions,3,true,true,true,15,142,15,4
+2924444,2924444,Tooth Sealing,Health Services > Dentists > Tooth Sealing,3,true,true,true,13,145,15,4
+3486617,3486617,Dental Labs,Health Services > Dentists > Dental Labs,3,true,true,true,17,139,15,4
+4126193,4126193,Pediatric Orthodontists,Health Services > Dentists > Pediatric Orthodontists,3,true,true,true,11,117,15,4
+4126194,4126194,Emergency Pediatric Dentists,Health Services > Dentists > Emergency Pediatric Dentists,3,true,true,true,13,146,15,4
+5921451,5921451,Dental Bridges,Health Services > Dentists > Dental Bridges,3,true,true,true,11,142,15,4
+5921453,5921453,Dental Hygienists,Health Services > Dentists > Dental Hygienists,3,true,true,true,7,126,15,4
+5921454,5921454,Family Dentists,Health Services > Dentists > Family Dentists,3,true,true,true,14,123,15,4
+5921462,5921462,Find Dentists,Health Services > Dentists > Find Dentists,3,true,true,true,20,137,12,4
+6621278,6621278,Composite Veneers,Health Services > Dentists > Composite Veneers,3,true,true,true,5,94,15,4
+6621279,6621279,Lumineers Veneers,Health Services > Dentists > Lumineers Veneers,3,true,true,true,6,106,15,4
+6621280,6621280,Porcelain Veneers,Health Services > Dentists > Porcelain Veneers,3,true,true,true,6,95,15,4
+6833263,6833263,Orthodontic Clinics,Health Services > Dentists > Orthodontic Clinics,3,true,true,true,4,107,14,4
+6833264,6833264,Cosmetic Dental Clinics,Health Services > Dentists > Cosmetic Dental Clinics,3,true,true,true,6,104,13,4
+6833266,6833266,Dental Clinics,Health Services > Dentists > Dental Clinics,3,true,true,true,14,106,14,4
+6833268,6833268,Family Dental Clinics,Health Services > Dentists > Family Dental Clinics,3,true,true,true,5,99,15,4
+8572457,8572457,Dental Abscess Treatment,Health Services > Dentists > Dental Abscess Treatment,3,false,false,true,0,0,0,0
+8572459,8572459,Abscess Above Tooth,Health Services > Dentists > Dental Abscess Treatment > Abscess Above Tooth,4,true,true,true,5,91,12,4
+8572468,8572468,Dental Abscess Treatment - General,Health Services > Dentists > Dental Abscess Treatment > Dental Abscess Treatment - General,4,true,true,true,5,94,11,4
+8584362,8584362,Mouth Abscess,Health Services > Dentists > Dental Abscess Treatment > Mouth Abscess,4,true,true,true,8,96,13,4
+8584363,8584363,Root Abscess,Health Services > Dentists > Dental Abscess Treatment > Root Abscess,4,true,true,true,5,108,13,4
+8584364,8584364,Severe Dental Abscess,Health Services > Dentists > Dental Abscess Treatment > Severe Dental Abscess,4,true,true,true,6,102,13,4
+8584365,8584365,Toothache Abscess,Health Services > Dentists > Dental Abscess Treatment > Toothache Abscess,4,true,true,true,8,110,15,4
+8572483,8572483,Dental Crowns,Health Services > Dentists > Dental Crowns,3,false,false,true,0,0,0,0
+5921452,5921452,Dental Crowns - General,Health Services > Dentists > Dental Crowns > Dental Crowns - General,4,true,true,true,17,142,15,4
+8584423,8584423,Front Teeth Crowns,Health Services > Dentists > Dental Crowns > Front Teeth Crowns,4,true,true,true,9,152,12,4
+8584425,8584425,Gold Dental Crowns,Health Services > Dentists > Dental Crowns > Gold Dental Crowns,4,true,true,true,6,216,12,4
+8584426,8584426,Molar Crowns,Health Services > Dentists > Dental Crowns > Molar Crowns,4,true,true,true,5,162,12,4
+8584427,8584427,Permanent Dental Crowns,Health Services > Dentists > Dental Crowns > Permanent Dental Crowns,4,true,true,true,4,170,12,4
+8584428,8584428,Porcelain Dental Crowns,Health Services > Dentists > Dental Crowns > Porcelain Dental Crowns,4,true,true,true,9,179,12,4
+8584429,8584429,Silver Dental Crowns,Health Services > Dentists > Dental Crowns > Silver Dental Crowns,4,true,true,true,7,165,12,4
+8584430,8584430,Tooth Crowns,Health Services > Dentists > Dental Crowns > Tooth Crowns,4,true,true,true,6,113,14,4
+8584431,8584431,Gingivitis Treatment,Health Services > Dentists > Gingivitis Treatment,3,true,true,true,8,146,12,4
+8584432,8584432,Gum Disease Treatment,Health Services > Dentists > Gum Disease Treatment,3,true,true,true,6,138,12,4
+8584434,8584434,Gum Treatment,Health Services > Dentists > Gum Treatment,3,true,true,true,9,141,13,4
+8584435,8584435,Impacted Tooth Treatment,Health Services > Dentists > Impacted Tooth Treatment,3,true,true,true,16,164,11,4
+8584437,8584437,Tooth Infection Treatment,Health Services > Dentists > Tooth Infection Treatment,3,true,true,true,8,136,13,4
+8584438,8584438,Dental Fillings,Health Services > Dentists > Dental Fillings,3,true,true,true,18,98,12,4
+8584441,8584441,Tooth Pain,Health Services > Dentists > Tooth Pain,3,true,true,true,10,111,15,4
+8584442,8584442,Toothache Relief,Health Services > Dentists > Toothache Relief,3,true,true,true,17,156,12,4
+8676060,8676060,Dental Implant Procedures,Health Services > Dentists > Dental Implant Procedures,3,true,true,true,5,154,12,4
+8676061,8676061,Tooth Implants,Health Services > Dentists > Tooth Implants,3,true,true,true,9,162,13,4
+8676062,8676062,Tooth Replacements,Health Services > Dentists > Tooth Replacements,3,true,true,true,15,173,11,4
+8682916,8682859,Dental Braces,Health Services > Dentists > Dental Braces,3,false,false,true,0,0,0,0
+2657702,2657702,Invisalign,Health Services > Dentists > Dental Braces > Invisalign,4,true,true,true,13,119,15,4
+6943468,6943468,Dental Braces - General,Health Services > Dentists > Dental Braces > Dental Braces - General,4,true,true,true,21,137,12,4
+8682917,8682917,Adult Braces,Health Services > Dentists > Dental Braces > Adult Braces,4,true,true,true,13,128,12,4
+8682928,8682928,Affordable Braces,Health Services > Dentists > Dental Braces > Affordable Braces,4,true,true,true,11,112,12,4
+8682931,8682931,Kids' Braces,Health Services > Dentists > Dental Braces > Kids' Braces,4,true,true,true,19,114,12,4
+2162870,503,Dermatologists,Health Services > Dermatologists,2,false,false,true,0,0,0,0
+2284811,2787,Dermatologists - General,Health Services > Dermatologists > Dermatologists - General,3,true,true,true,11,103,15,4
+2940205,2940205,Cosmetic Fillers,Health Services > Dermatologists > Cosmetic Fillers,3,true,true,true,5,106,15,4
+6833250,6833250,Dermatology Clinics,Health Services > Dermatologists > Dermatology Clinics,3,true,true,true,11,103,8,4
+2162879,470,General Surgeons,Health Services > General Surgeons,2,true,true,true,12,139,15,4
+2162885,471,Hematologists,Health Services > Hematologists,2,true,true,true,20,115,7,4
+2162886,492,Infectious Disease Specialists,Health Services > Infectious Disease Specialists,2,true,true,true,14,123,7,4
+2162888,490,Lipoplasty Surgeons,Health Services > Lipoplasty Surgeons,2,true,true,true,9,195,15,4
+2162894,472,Ophthalmologists,Health Services > Ophthalmologists,2,false,false,true,0,0,0,0
+2162895,484,Laser Vision Surgery,Health Services > Ophthalmologists > Laser Vision Surgery,3,true,true,true,46,128,6,4
+2162896,1839,LASIK Eye Surgery,Health Services > Ophthalmologists > LASIK Eye Surgery,3,true,true,true,24,130,4,4
+2264426,2264426,Glaucoma Laser Treatment,Health Services > Ophthalmologists > Glaucoma Laser Treatment,3,true,true,true,13,140,15,4
+2284813,2788,Ophthalmologists - General,Health Services > Ophthalmologists > Ophthalmologists - General,3,true,true,true,4,127,15,4
+3329749,3329749,Epi-LASIK Surgery,Health Services > Ophthalmologists > Epi-LASIK Surgery,3,true,true,true,27,108,7,4
+3632066,3632066,Eye Care Centers,Health Services > Ophthalmologists > Eye Care Centers,3,true,true,true,16,111,7,4
+6833253,6833253,Eye Care Clinics,Health Services > Ophthalmologists > Eye Care Clinics,3,true,true,true,9,105,6,4
+6861955,6861955,LASIK Eye Clinics,Health Services > Ophthalmologists > LASIK Eye Clinics,3,true,true,true,6,112,8,4
+6939724,6939724,Eye Surgery,Health Services > Ophthalmologists > Eye Surgery,3,true,true,true,7,112,8,4
+8853767,8853767,Cataract Surgery,Health Services > Ophthalmologists > Cataract Surgery,3,true,true,true,15,115,15,4
+8853769,8853769,Vision Surgery,Health Services > Ophthalmologists > Vision Surgery,3,true,true,true,0,0,0,0
+8994566,8994566,Cataract Clinics,Health Services > Ophthalmologists > Cataract Clinics,3,true,true,true,4,98,12,4
+9277389,9277389,Emergency Eye Doctors & Care,Health Services > Ophthalmologists > Emergency Eye Doctors & Care,3,true,true,true,0,0,0,0
+9277391,9277391,Eye Tests,Health Services > Ophthalmologists > Eye Tests,3,true,true,true,13,126,11,4
+9277394,9277394,Eye Doctors,Health Services > Ophthalmologists > Eye Doctors,3,true,true,true,13,124,8,4
+9277395,9277395,Pediatric Eye Doctors,Health Services > Ophthalmologists > Pediatric Eye Doctors,3,true,true,true,12,124,8,4
+9277396,9277396,Eye Exams,Health Services > Ophthalmologists > Eye Exams,3,true,true,true,15,123,14,4
+9277397,9277397,Advanced Eye Exams,Health Services > Ophthalmologists > Advanced Eye Exams,3,true,true,true,12,132,12,4
+9369104,,Children's Eye Tests,Health Services > Ophthalmologists > Children's Eye Tests,3,true,true,true,8,126,13,4
+9369105,,Vision Tests,Health Services > Ophthalmologists > Vision Tests,3,true,true,true,11,152,12,4
+9369106,,Eye Checkup,Health Services > Ophthalmologists > Eye Checkup,3,true,true,true,12,128,12,4
+9369110,,Glaucoma Surgery,Health Services > Ophthalmologists > Glaucoma Surgery,3,true,true,true,12,100,12,4
+10280374,,Diabetic Eye Treatment,Health Services > Ophthalmologists > Diabetic Eye Treatment,3,true,true,true,20,99,12,4
+2162899,498,Orthopedics,Health Services > Orthopedics,2,false,false,true,0,0,0,0
+2162469,1596,Orthopedic Centers,Health Services > Orthopedics > Orthopedic Centers,3,true,true,true,13,135,15,4
+2162900,2447,Non-Invasive Spine Surgery,Health Services > Orthopedics > Non-Invasive Spine Surgery,3,true,true,true,7,134,15,4
+2284814,2789,Orthopedic Surgeons,Health Services > Orthopedics > Orthopedic Surgeons,3,true,true,true,21,129,15,4
+2982190,2982190,Back Surgery,Health Services > Orthopedics > Back Surgery,3,true,true,true,13,134,15,4
+2982191,2982191,Elbow Surgery,Health Services > Orthopedics > Elbow Surgery,3,true,true,true,5,134,15,4
+2982203,2982203,Foot Surgery,Health Services > Orthopedics > Foot Surgery,3,true,true,true,11,134,15,4
+2982204,2982204,Hand Surgery,Health Services > Orthopedics > Hand Surgery,3,true,true,true,9,138,15,4
+2982205,2982205,Hip Surgery,Health Services > Orthopedics > Hip Surgery,3,true,true,true,14,129,15,4
+2982206,2982206,Knee Surgery,Health Services > Orthopedics > Knee Surgery,3,true,true,true,10,130,15,4
+2982207,2982207,Shoulder Surgery,Health Services > Orthopedics > Shoulder Surgery,3,true,true,true,12,135,15,4
+6777053,6777053,Rotator Cuff Surgery,Health Services > Orthopedics > Rotator Cuff Surgery,3,true,true,true,11,141,15,4
+6777054,6777054,Laser Spine Surgery,Health Services > Orthopedics > Laser Spine Surgery,3,true,true,true,8,112,15,4
+6777074,6777074,Spine Surgery,Health Services > Orthopedics > Spine Surgery,3,true,true,true,16,131,15,4
+6777075,6777075,Ankle Surgery,Health Services > Orthopedics > Ankle Surgery,3,true,true,true,15,146,15,4
+6777076,6777076,Wrist Surgery,Health Services > Orthopedics > Wrist Surgery,3,true,true,true,7,136,15,4
+6777077,6777077,Carpal Tunnel Specialists,Health Services > Orthopedics > Carpal Tunnel Specialists,3,true,true,true,9,138,15,4
+6777078,6777078,Trigger Finger Surgery,Health Services > Orthopedics > Trigger Finger Surgery,3,true,true,true,8,148,15,4
+6861824,6861824,Orthopedic Clinics,Health Services > Orthopedics > Orthopedic Clinics,3,true,true,true,6,133,15,4
+10267631,,Tennis Elbow Treatment,Health Services > Orthopedics > Tennis Elbow Treatment,3,true,true,true,13,114,11,4
+10276444,,Hip Replacement Surgery,Health Services > Orthopedics > Hip Replacement Surgery,3,true,true,true,21,155,12,4
+10276445,,Knee Replacement Surgery,Health Services > Orthopedics > Knee Replacement Surgery,3,true,true,true,21,155,12,4
+2162905,478,Plastic Surgeons,Health Services > Plastic Surgeons,2,false,false,true,0,0,0,0
+2162473,1600,Plastic Surgery Centers,Health Services > Plastic Surgeons > Plastic Surgery Centers,3,true,true,true,8,140,12,4
+2162906,479,Cosmetic Surgeons,Health Services > Plastic Surgeons > Cosmetic Surgeons,3,true,true,true,9,134,12,4
+2162907,480,Reconstructive Surgeons,Health Services > Plastic Surgeons > Reconstructive Surgeons,3,true,true,true,6,138,15,4
+2284815,2790,Plastic Surgeons - General,Health Services > Plastic Surgeons > Plastic Surgeons - General,3,true,true,true,16,129,12,4
+5880233,5880233,Blepharoplasty,Health Services > Plastic Surgeons > Blepharoplasty,3,true,true,true,24,149,12,4
+6709866,6709866,Reconstructive Surgeons - Breast,Health Services > Plastic Surgeons > Reconstructive Surgeons - Breast,3,true,true,true,5,149,12,4
+6709867,6709867,Reconstructive Surgeons - Nose,Health Services > Plastic Surgeons > Reconstructive Surgeons - Nose,3,true,true,true,11,167,12,4
+6861819,6861819,Cosmetic Surgery Clinics,Health Services > Plastic Surgeons > Cosmetic Surgery Clinics,3,true,true,true,9,135,12,4
+6943470,6943470,Buttocks Plastic Surgery,Health Services > Plastic Surgeons > Buttocks Plastic Surgery,3,true,true,true,21,155,12,4
+6943472,6943472,Rhinoplasty,Health Services > Plastic Surgeons > Rhinoplasty,3,true,true,true,15,160,12,4
+2162908,481,Podiatrists,Health Services > Podiatrists,2,false,false,true,0,0,0,0
+2162909,2497,Foot Pain Treatment,Health Services > Podiatrists > Foot Pain Treatment,3,true,true,true,42,102,6,3
+2284816,2791,Podiatrists - General,Health Services > Podiatrists > Podiatrists - General,3,true,true,true,47,139,12,4
+6852340,6852340,Podiatry Clinics,Health Services > Podiatrists > Podiatry Clinics,3,true,true,true,8,136,12,4
+2162925,510,Thoracic Surgeons,Health Services > Thoracic Surgeons,2,true,true,true,21,131,7,4
+2162926,511,Transplant Surgeons,Health Services > Transplant Surgeons,2,true,true,true,6,159,12,4
+2217450,2217450,Childbirth Classes,Health Services > Childbirth Classes,2,true,true,true,22,114,6,4
+2284760,2744,Health Services - General,Health Services > Health Services - General,2,true,true,true,39,125,5,4
+2284812,2793,Medical Specialists,Health Services > Medical Specialists,2,true,true,true,12,122,8,4
+2649004,2649004,Vestibular Rehabilitation,Health Services > Vestibular Rehabilitation,2,true,true,true,46,180,12,4
+2652678,2652678,Pain Management Specialists,Health Services > Pain Management Specialists,2,false,false,true,0,0,0,0
+2162902,1849,Pain Management Specialists - General,Health Services > Pain Management Specialists > Pain Management Specialists - General,3,true,true,true,63,117,6,4
+2652704,2652704,Headache Pain Specialists,Health Services > Pain Management Specialists > Headache Pain Specialists,3,true,true,true,27,98,8,4
+2652707,2652707,Migraine Pain Specialists,Health Services > Pain Management Specialists > Migraine Pain Specialists,3,true,true,true,30,98,7,4
+2652709,2652709,TMJ/D Pain Specialists,Health Services > Pain Management Specialists > TMJ/D Pain Specialists,3,true,true,true,58,98,8,4
+6835536,6835536,Pain Management Clinics,Health Services > Pain Management Specialists > Pain Management Clinics,3,true,true,true,12,98,5,4
+2745726,2745726,Cellulite Reduction Surgery,Health Services > Cellulite Reduction Surgery,2,true,true,true,55,116,4,4
+2756265,2756265,Respite Care,Health Services > Respite Care,2,true,true,true,10,105,15,4
+2762902,2762902,Parkinson's Treatment/Therapy,Health Services > Parkinson's Treatment/Therapy,2,true,true,true,26,110,4,2
+2904227,2904227,Imaging Centers,Health Services > Imaging Centers,2,false,false,true,0,0,0,0
+2162475,1602,Radiology Centers,Health Services > Imaging Centers > Radiology Centers,3,true,true,true,29,122,12,4
+2679698,2679698,3D/4D Ultrasounds,Health Services > Imaging Centers > 3D/4D Ultrasounds,3,true,true,true,12,100,15,4
+6424390,6424390,CT Scans,Health Services > Imaging Centers > CT Scans,3,true,true,true,19,128,10,4
+9496057,,MRIs,Health Services > Imaging Centers > MRIs,3,false,false,true,0,0,0,0
+9496068,,Back MRIs,Health Services > Imaging Centers > MRIs > Back MRIs,4,true,true,true,13,145,12,4
+9496069,,Brain MRIs,Health Services > Imaging Centers > MRIs > Brain MRIs,4,true,true,true,15,150,13,4
+9496070,,Breast MRIs,Health Services > Imaging Centers > MRIs > Breast MRIs,4,true,true,true,14,145,12,4
+9496071,,Cervical MRIs,Health Services > Imaging Centers > MRIs > Cervical MRIs,4,true,true,true,11,146,11,4
+9496072,,Foot & Ankle MRIs,Health Services > Imaging Centers > MRIs > Foot & Ankle MRIs,4,true,true,true,19,170,12,4
+9496073,,Head & Neck MRIs,Health Services > Imaging Centers > MRIs > Head & Neck MRIs,4,true,true,true,7,150,13,4
+9496074,,Heart MRIs,Health Services > Imaging Centers > MRIs > Heart MRIs,4,true,true,true,16,109,12,4
+9496075,,Hip & Pelvis MRIs,Health Services > Imaging Centers > MRIs > Hip & Pelvis MRIs,4,true,true,true,14,145,11,4
+9496076,,Knee MRIs,Health Services > Imaging Centers > MRIs > Knee MRIs,4,true,true,true,12,145,11,4
+9496077,,Liver MRIs,Health Services > Imaging Centers > MRIs > Liver MRIs,4,true,true,true,17,124,12,4
+9496078,,MRIs - General,Health Services > Imaging Centers > MRIs > MRIs - General,4,true,true,true,12,133,11,4
+9496079,,Open MRIs,Health Services > Imaging Centers > MRIs > Open MRIs,4,true,true,true,12,133,12,4
+9496080,,Shoulder MRIs,Health Services > Imaging Centers > MRIs > Shoulder MRIs,4,true,true,true,18,145,11,4
+9496081,,Stand Up MRIs,Health Services > Imaging Centers > MRIs > Stand Up MRIs,4,true,true,true,7,135,12,4
+9521666,,Lumbar & Spine MRIs,Health Services > Imaging Centers > MRIs > Lumbar & Spine MRIs,4,true,true,true,12,147,11,4
+9521667,,Herniated Disc MRIs,Health Services > Imaging Centers > MRIs > Herniated Disc MRIs,4,true,true,true,11,146,11,4
+9603889,,Meniscus MRIs,Health Services > Imaging Centers > MRIs > Meniscus MRIs,4,true,true,true,11,145,11,4
+9496108,,CAT Scans,Health Services > Imaging Centers > CAT Scans,3,true,true,true,12,136,11,4
+9496109,,Prenatal Ultrasounds,Health Services > Imaging Centers > Prenatal Ultrasounds,3,true,true,true,9,135,11,4
+9496111,,Ultrasounds,Health Services > Imaging Centers > Ultrasounds,3,true,true,true,18,137,11,4
+9496112,,Radiologists,Health Services > Imaging Centers > Radiologists,3,true,true,true,13,125,12,4
+9496113,,X-Ray Centers,Health Services > Imaging Centers > X-Ray Centers,3,true,true,true,18,136,10,4
+9496114,,Imaging Centers - General,Health Services > Imaging Centers > Imaging Centers - General,3,true,true,true,8,131,13,4
+9840479,,Breast Imaging Centers,Health Services > Imaging Centers > Breast Imaging Centers,3,true,true,true,10,131,11,4
+9840480,,Mammography,Health Services > Imaging Centers > Mammography,3,true,true,true,25,132,14,4
+9840481,,Tomosynthesis,Health Services > Imaging Centers > Tomosynthesis,3,true,true,true,12,133,13,4
+10273528,,Mobile Imaging,Health Services > Imaging Centers > Mobile Imaging,3,true,true,true,21,110,12,4
+2955978,2955978,Medical Alert Systems,Health Services > Medical Alert Systems,2,true,true,true,50,111,7,4
+3049829,3049829,Clinical Trials,Health Services > Clinical Trials,2,false,false,true,0,0,0,0
+3049869,3049869,Alzheimer's Clinical Trials,Health Services > Clinical Trials > Alzheimer's Clinical Trials,3,true,true,true,13,101,7,4
+3049870,3049870,Cancer Clinical Trials,Health Services > Clinical Trials > Cancer Clinical Trials,3,true,true,true,13,117,12,4
+3049871,3049871,Parkinson's Clinical Trials,Health Services > Clinical Trials > Parkinson's Clinical Trials,3,true,true,true,10,101,7,4
+3049872,3049872,Multiple Sclerosis Clinical Trials,Health Services > Clinical Trials > Multiple Sclerosis Clinical Trials,3,true,true,true,13,100,6,4
+3093067,3093067,Health Coaches,Health Services > Health Coaches,2,true,true,true,36,110,6,4
+3093099,3093099,STD Testing & Support,Health Services > STD Testing & Support,2,true,true,true,28,106,7,4
+3921497,3921497,Vasectomy Clinics,Health Services > Vasectomy Clinics,2,true,true,true,14,91,4,4
+4255364,4255364,"Health Services, Custom Categories","Health Services > Health Services, Custom Categories",2,false,false,true,0,0,0,0
+4255619,4255619,"Health Services, Merchant Competitor Category 003","Health Services > Health Services, Custom Categories > Health Services, Merchant Competitor Category 003",3,true,true,true,0,0,0,0
+4255620,4255620,"Health Services, Merchant Competitor Category 004","Health Services > Health Services, Custom Categories > Health Services, Merchant Competitor Category 004",3,true,true,true,0,0,0,0
+4255621,4255621,"Health Services, Merchant Competitor Category 005","Health Services > Health Services, Custom Categories > Health Services, Merchant Competitor Category 005",3,true,true,true,0,0,0,0
+4255622,4255622,"Health Services, Merchant Specific Category 001","Health Services > Health Services, Custom Categories > Health Services, Merchant Specific Category 001",3,true,true,true,0,0,0,0
+4255623,4255623,"Health Services, Merchant Specific Category 002","Health Services > Health Services, Custom Categories > Health Services, Merchant Specific Category 002",3,true,true,true,0,0,0,0
+4255624,4255624,"Health Services, Merchant Specific Category 003","Health Services > Health Services, Custom Categories > Health Services, Merchant Specific Category 003",3,true,true,true,0,0,0,0
+4255625,4255625,"Health Services, Merchant Specific Category 004","Health Services > Health Services, Custom Categories > Health Services, Merchant Specific Category 004",3,true,true,true,0,0,0,0
+4255626,4255626,"Health Services, Merchant Specific Category 005","Health Services > Health Services, Custom Categories > Health Services, Merchant Specific Category 005",3,true,true,true,0,0,0,0
+4255822,4255822,"Health Services, Merchant Brand Category 001","Health Services > Health Services, Custom Categories > Health Services, Merchant Brand Category 001",3,true,true,true,0,0,0,0
+4255824,4255824,"Health Services, Merchant Brand Category 002","Health Services > Health Services, Custom Categories > Health Services, Merchant Brand Category 002",3,true,true,true,0,0,0,0
+4255826,4255826,"Health Services, Merchant Brand Category 003","Health Services > Health Services, Custom Categories > Health Services, Merchant Brand Category 003",3,true,true,true,0,0,0,0
+4255827,4255827,"Health Services, Merchant Brand Category 004","Health Services > Health Services, Custom Categories > Health Services, Merchant Brand Category 004",3,true,true,true,0,0,0,0
+4255828,4255828,"Health Services, Merchant Brand Category 005","Health Services > Health Services, Custom Categories > Health Services, Merchant Brand Category 005",3,true,true,true,0,0,0,0
+4255829,4255829,"Health Services, Merchant Competitor Category 001","Health Services > Health Services, Custom Categories > Health Services, Merchant Competitor Category 001",3,true,true,true,0,0,0,0
+4255832,4255832,"Health Services, Merchant Competitor Category 002","Health Services > Health Services, Custom Categories > Health Services, Merchant Competitor Category 002",3,true,true,true,0,0,0,0
+4374920,4374920,Physical Exams,Health Services > Physical Exams,2,true,true,true,17,116,6,4
+4458915,4458915,Alcohol Testing,Health Services > Alcohol Testing,2,true,true,true,15,115,7,4
+4458916,4458916,Drug Testing,Health Services > Drug Testing,2,true,true,true,27,115,8,4
+6424368,6424368,Cardiology,Health Services > Cardiology,2,false,false,true,0,0,0,0
+2162461,1588,Cardiology Centers,Health Services > Cardiology > Cardiology Centers,3,true,true,true,25,139,12,4
+2162854,456,Cardiac Surgeons,Health Services > Cardiology > Cardiac Surgeons,3,true,true,true,9,225,15,4
+6424373,6424373,Electrophysiology Cardiologists,Health Services > Cardiology > Electrophysiology Cardiologists,3,true,true,true,10,141,12,4
+6424374,6424374,Heart Failure Cardiologists,Health Services > Cardiology > Heart Failure Cardiologists,3,true,true,true,10,148,12,4
+6424376,6424376,Interventional Cardiologist,Health Services > Cardiology > Interventional Cardiologist,3,true,true,true,11,130,11,4
+6424377,6424377,Invasive Cardiologists,Health Services > Cardiology > Invasive Cardiologists,3,true,true,true,7,202,12,4
+6424378,6424378,Non-Invasive Cardiologists,Health Services > Cardiology > Non-Invasive Cardiologists,3,true,true,true,7,200,12,4
+6424379,6424379,Pediatric Cardiac Surgeons,Health Services > Cardiology > Pediatric Cardiac Surgeons,3,true,true,true,7,210,12,4
+6424380,6424380,Pediatric Cardiologists,Health Services > Cardiology > Pediatric Cardiologists,3,true,true,true,12,185,12,4
+6424381,6424381,Transplant Cardiologist,Health Services > Cardiology > Transplant Cardiologist,3,true,true,true,7,156,12,4
+6744863,6744863,Cardiothoracic Surgeons,Health Services > Cardiology > Cardiothoracic Surgeons,3,true,true,true,4,178,15,4
+6833249,6833249,Cardiology Clinics,Health Services > Cardiology > Cardiology Clinics,3,true,true,true,8,142,12,4
+7417831,7417831,Heart Disease Awareness,Health Services > Cardiology > Heart Disease Awareness,3,true,true,true,7,91,7,4
+7417836,7417836,MUGA Scans,Health Services > Cardiology > MUGA Scans,3,true,true,true,21,100,15,4
+10283190,,Cardiology Tests,Health Services > Cardiology > Cardiology Tests,3,true,true,true,28,147,12,4
+10283191,,Heart Stress Tests,Health Services > Cardiology > Heart Stress Tests,3,true,true,true,14,100,12,4
+10283192,,Cardiac Imaging,Health Services > Cardiology > Cardiac Imaging,3,true,true,true,18,96,12,4
+10292233,,Cardiologists,Health Services > Cardiology > Cardiologists,3,true,true,true,14,114,12,4
+10292237,,Transcatheter Aortic Valve Replacement (TAVR),Health Services > Cardiology > Transcatheter Aortic Valve Replacement (TAVR),3,true,true,true,16,119,12,4
+6450632,6450632,Breast Surgery,Health Services > Breast Surgery,2,false,false,true,0,0,0,0
+6450634,6450634,Breast Enhancement,Health Services > Breast Surgery > Breast Enhancement,3,true,true,true,7,128,7,4
+6450635,6450635,Breast Enlargement,Health Services > Breast Surgery > Breast Enlargement,3,true,true,true,8,120,8,4
+6450636,6450636,Breast Implants,Health Services > Breast Surgery > Breast Implants,3,true,true,true,11,128,8,4
+6450637,6450637,Breast Lifts,Health Services > Breast Surgery > Breast Lifts,3,true,true,true,6,130,7,4
+6450638,6450638,Breast Reduction,Health Services > Breast Surgery > Breast Reduction,3,true,true,true,8,123,8,4
+6450639,6450639,Lumpectomy,Health Services > Breast Surgery > Lumpectomy,3,true,true,true,11,118,8,4
+6450640,6450640,Male Breast Surgery,Health Services > Breast Surgery > Male Breast Surgery,3,true,true,true,5,121,7,4
+6450641,6450641,Mastopexy,Health Services > Breast Surgery > Mastopexy,3,true,true,true,12,114,8,4
+9895304,,Breast Augmentation,Health Services > Breast Surgery > Breast Augmentation,3,true,true,true,16,93,10,4
+6728171,6728171,Bariatrics,Health Services > Bariatrics,2,false,false,true,0,0,0,0
+2162851,455,Bariatric Doctors,Health Services > Bariatrics > Bariatric Doctors,3,true,true,true,10,192,12,4
+6728175,6728175,Obesity Doctors,Health Services > Bariatrics > Obesity Doctors,3,true,true,true,8,191,12,4
+6728176,6728176,Gastric Bypass Surgery,Health Services > Bariatrics > Gastric Bypass Surgery,3,true,true,true,9,189,13,4
+6728177,6728177,Bariatric Centers,Health Services > Bariatrics > Bariatric Centers,3,true,true,true,9,190,10,4
+6728188,6728188,Bariatric Clinics,Health Services > Bariatrics > Bariatric Clinics,3,true,true,true,5,192,11,4
+6728189,6728189,Obesity Centers,Health Services > Bariatrics > Obesity Centers,3,true,true,true,9,191,12,4
+6728191,6728191,Surgical Weight Loss,Health Services > Bariatrics > Surgical Weight Loss,3,true,true,true,8,192,8,4
+6728192,6728192,Stomach Bariatric Surgery,Health Services > Bariatrics > Stomach Bariatric Surgery,3,true,true,true,10,193,8,4
+6728193,6728193,Gastric Surgery,Health Services > Bariatrics > Gastric Surgery,3,true,true,true,8,188,15,4
+6728194,6728194,Gastric Sleeve Surgery,Health Services > Bariatrics > Gastric Sleeve Surgery,3,true,true,true,9,197,12,4
+6728195,6728195,Bariatric Sleeve Surgery,Health Services > Bariatrics > Bariatric Sleeve Surgery,3,true,true,true,6,197,10,4
+6728196,6728196,Gastric Sleeve Surgery Doctors,Health Services > Bariatrics > Gastric Sleeve Surgery Doctors,3,true,true,true,5,191,11,4
+6728197,6728197,Gastric Band Surgery,Health Services > Bariatrics > Gastric Band Surgery,3,true,true,true,5,200,12,4
+6728198,6728198,Vertical Sleeve Surgery,Health Services > Bariatrics > Vertical Sleeve Surgery,3,true,true,true,7,193,8,4
+6728199,6728199,Lap Band Surgery,Health Services > Bariatrics > Lap Band Surgery,3,true,true,true,6,207,11,4
+6728200,6728200,Obesity Surgery,Health Services > Bariatrics > Obesity Surgery,3,true,true,true,10,137,8,4
+6728201,6728201,Laparoscopic Bariatric Surgery,Health Services > Bariatrics > Laparoscopic Bariatric Surgery,3,true,true,true,4,195,10,4
+6728202,6728202,Laparoscopic Sleeve Surgery,Health Services > Bariatrics > Laparoscopic Sleeve Surgery,3,true,true,true,6,193,11,4
+7417829,7417829,Obesity Prevention,Health Services > Bariatrics > Obesity Prevention,3,true,true,true,18,100,12,4
+7417830,7417830,Childhood Obesity Prevention,Health Services > Bariatrics > Childhood Obesity Prevention,3,true,true,true,20,108,12,4
+6777055,6777055,Family Practices,Health Services > Family Practices,2,false,false,true,0,0,0,0
+2162876,467,Family Physicians,Health Services > Family Practices > Family Physicians,3,true,true,true,6,121,15,4
+2162878,469,General Practitioners,Health Services > Family Practices > General Practitioners,3,true,true,true,9,118,15,4
+6777056,6777056,Family Practices - General,Health Services > Family Practices > Family Practices - General,3,true,true,true,17,125,15,4
+6777068,6777068,Family Practice Specialists,Health Services > Family Practices > Family Practice Specialists,3,true,true,true,4,124,15,4
+6777069,6777069,Family Doctors,Health Services > Family Practices > Family Doctors,3,true,true,true,11,124,15,4
+6777070,6777070,Family Practitioners,Health Services > Family Practices > Family Practitioners,3,true,true,true,7,128,15,4
+6777071,6777071,Female Family Doctor,Health Services > Family Practices > Female Family Doctor,3,true,true,true,8,142,15,4
+6835514,6835514,Family Medical Walk-In Clinics,Health Services > Family Practices > Family Medical Walk-In Clinics,3,true,true,true,6,104,8,4
+6835515,6835515,Family Medical Clinics,Health Services > Family Practices > Family Medical Clinics,3,true,true,true,18,96,10,4
+6778552,6778552,Oral & Maxillofacial Surgeons,Health Services > Oral & Maxillofacial Surgeons,2,false,false,true,0,0,0,0
+6777072,6777072,Oral Surgeons,Health Services > Oral & Maxillofacial Surgeons > Oral Surgeons,3,true,true,true,7,143,15,4
+6777073,6777073,Maxillofacial Surgeons,Health Services > Oral & Maxillofacial Surgeons > Maxillofacial Surgeons,3,true,true,true,5,141,15,4
+6824189,6824189,Rheumatology,Health Services > Rheumatology,2,false,false,true,0,0,0,0
+2162922,507,Rheumatologists - General,Health Services > Rheumatology > Rheumatologists - General,3,true,true,true,44,128,8,4
+6824205,6824205,Arthritis Treatment,Health Services > Rheumatology > Arthritis Treatment,3,true,true,true,8,92,7,4
+6824207,6824207,Osteoarthritis Doctors,Health Services > Rheumatology > Osteoarthritis Doctors,3,true,true,true,14,94,14,4
+7186192,7186192,Pediatric Rheumatologists,Health Services > Rheumatology > Pediatric Rheumatologists,3,true,true,true,6,134,12,4
+9013231,9013231,Osteoarthritis Treatment,Health Services > Rheumatology > Osteoarthritis Treatment,3,true,true,true,6,100,13,4
+6824208,6824208,Endocrinology,Health Services > Endocrinology,2,false,false,true,0,0,0,0
+6824210,6824210,Diabetes Treatment,Health Services > Endocrinology > Diabetes Treatment,3,true,true,true,9,122,8,4
+6824211,6824211,Pediatric Endocrinologists,Health Services > Endocrinology > Pediatric Endocrinologists,3,true,true,true,5,90,7,4
+6833252,6833252,Endocrinology Clinics,Health Services > Endocrinology > Endocrinology Clinics,3,true,true,true,5,113,5,4
+10267633,,Thyroid Specialists,Health Services > Endocrinology > Thyroid Specialists,3,true,true,true,18,107,12,4
+10267883,,Endocrinologists - General,Health Services > Endocrinology > Endocrinologists - General,3,true,true,true,19,113,11,4
+6824212,6824212,Acupuncture,Health Services > Acupuncture,2,false,false,true,0,0,0,0
+2161324,4,Acupuncture - General,Health Services > Acupuncture > Acupuncture - General,3,true,true,true,14,123,12,4
+6824217,6824217,Acupuncture Treatments,Health Services > Acupuncture > Acupuncture Treatments,3,true,true,true,6,123,12,4
+6824218,6824218,Back Acupuncture,Health Services > Acupuncture > Back Acupuncture,3,true,true,true,5,123,12,4
+6824219,6824219,Chinese Acupuncture,Health Services > Acupuncture > Chinese Acupuncture,3,true,true,true,4,123,12,4
+6824220,6824220,Fertility Acupuncture,Health Services > Acupuncture > Fertility Acupuncture,3,true,true,true,6,130,12,4
+6824221,6824221,Infertility Acupuncture,Health Services > Acupuncture > Infertility Acupuncture,3,true,true,true,4,129,11,4
+6824222,6824222,IVF Acupuncture,Health Services > Acupuncture > IVF Acupuncture,3,true,true,true,6,127,12,4
+6824223,6824223,Neck Acupuncture,Health Services > Acupuncture > Neck Acupuncture,3,true,true,true,7,133,12,4
+6824224,6824224,Pregnancy Acupuncture,Health Services > Acupuncture > Pregnancy Acupuncture,3,true,true,true,6,130,12,4
+6824225,6824225,Smoke Cessation Acupuncture,Health Services > Acupuncture > Smoke Cessation Acupuncture,3,true,true,true,5,132,12,4
+6835533,6835533,Acupuncture Clinics,Health Services > Acupuncture > Acupuncture Clinics,3,true,true,true,7,119,12,4
+6934720,6934720,Arthritis Acupuncture,Health Services > Acupuncture > Arthritis Acupuncture,3,true,true,true,6,132,12,4
+6835123,6835123,Chiropractors,Health Services > Chiropractors,2,false,false,true,0,0,0,0
+6833237,6833237,Chiropractic Clinics,Health Services > Chiropractors > Chiropractic Clinics,3,true,true,true,7,120,8,4
+6835124,6835124,Therapeutic Chiropractors,Health Services > Chiropractors > Therapeutic Chiropractors,3,true,true,true,11,106,7,4
+8927963,8927963,Back Chiropractor,Health Services > Chiropractors > Back Chiropractor,3,true,true,true,6,124,8,4
+8927964,8927964,Family Chiropractor,Health Services > Chiropractors > Family Chiropractor,3,true,true,true,5,121,8,4
+8927965,8927965,Neck Chiropractor,Health Services > Chiropractors > Neck Chiropractor,3,true,true,true,6,123,8,4
+8927966,8927966,Pediatric Chiropractor,Health Services > Chiropractors > Pediatric Chiropractor,3,true,true,true,5,118,7,4
+8927967,8927967,Sciatica Chiropractor,Health Services > Chiropractors > Sciatica Chiropractor,3,true,true,true,9,123,8,4
+8927978,8927978,Spine Chiropractor,Health Services > Chiropractors > Spine Chiropractor,3,true,true,true,6,123,8,4
+8927979,8927979,Sports Chiropractor,Health Services > Chiropractors > Sports Chiropractor,3,true,true,true,5,123,8,4
+8927980,8927980,Walk-In Chiropractor,Health Services > Chiropractors > Walk-In Chiropractor,3,true,true,true,4,120,8,4
+8928009,8928009,Chiropractors - General,Health Services > Chiropractors > Chiropractors - General,3,true,true,true,8,116,8,4
+6835132,6835132,Occupational Therapists,Health Services > Occupational Therapists,2,false,false,true,0,0,0,0
+2162507,315,Occupational Therapists - General,Health Services > Occupational Therapists > Occupational Therapists - General,3,true,true,true,30,132,5,4
+6835133,6835133,Pediatric Occupational Therapists,Health Services > Occupational Therapists > Pediatric Occupational Therapists,3,true,true,true,14,126,11,4
+6852295,6852295,Substance Abuse Rehabilitation,Health Services > Substance Abuse Rehabilitation,2,false,false,true,0,0,0,0
+2162426,2545,Alcohol Rehabilitation Centers,Health Services > Substance Abuse Rehabilitation > Alcohol Rehabilitation Centers,3,true,true,true,22,117,8,4
+2162517,2544,Substance Abuse Rehabilitation Centers,Health Services > Substance Abuse Rehabilitation > Substance Abuse Rehabilitation Centers,3,true,true,true,39,115,8,4
+6833236,6833236,Alcohol Rehabilitation Clinics,Health Services > Substance Abuse Rehabilitation > Alcohol Rehabilitation Clinics,3,true,true,true,5,117,7,4
+6852297,6852297,"Ear, Nose, & Throat Doctors","Health Services > Ear, Nose, & Throat Doctors",2,false,false,true,0,0,0,0
+2162874,465,"Ear, Nose, & Throat Doctors - General","Health Services > Ear, Nose, & Throat Doctors > Ear, Nose, & Throat Doctors - General",3,true,true,true,34,111,4,4
+6833251,6833251,"Ear, Nose, & Throat Clinics","Health Services > Ear, Nose, & Throat Doctors > Ear, Nose, & Throat Clinics",3,true,true,true,8,111,6,4
+9683742,,ENT Doctors,"Health Services > Ear, Nose, & Throat Doctors > ENT Doctors",3,true,true,true,25,118,12,4
+6852299,6852299,Gastroenterology,Health Services > Gastroenterology,2,false,false,true,0,0,0,0
+2162463,1590,Gastroenterology Centers,Health Services > Gastroenterology > Gastroenterology Centers,3,true,true,true,35,119,7,4
+2162877,468,Gastroenterologists,Health Services > Gastroenterology > Gastroenterologists,3,true,true,true,30,119,3,2
+2508925,2508925,Acid Reflux Treatment,Health Services > Gastroenterology > Acid Reflux Treatment,3,true,true,true,27,99,7,4
+4645599,4645599,IBS (Irritable Bowel Syndrome) Treatments,Health Services > Gastroenterology > IBS (Irritable Bowel Syndrome) Treatments,3,true,true,true,16,118,6,3
+4645600,4645600,Crohn's Disease & Fecal Incontinence Treatments,Health Services > Gastroenterology > Crohn's Disease & Fecal Incontinence Treatments,3,true,true,true,7,119,5,4
+4645634,4645634,Colitis Treatments,Health Services > Gastroenterology > Colitis Treatments,3,true,true,true,8,119,6,3
+4645636,4645636,Colonoscopy Procedures,Health Services > Gastroenterology > Colonoscopy Procedures,3,true,true,true,7,128,6,2
+4645641,4645641,Endoscopy Procedures,Health Services > Gastroenterology > Endoscopy Procedures,3,true,true,true,6,135,5,4
+6833254,6833254,Gastroenterology Clinics,Health Services > Gastroenterology > Gastroenterology Clinics,3,true,true,true,6,119,4,4
+6943469,6943469,Pediatric Gastroenterologists,Health Services > Gastroenterology > Pediatric Gastroenterologists,3,true,true,true,8,126,4,4
+6852302,6852302,Mental Health Services,Health Services > Mental Health Services,2,false,false,true,0,0,0,0
+2162489,310,Mental Health Services - General,Health Services > Mental Health Services > Mental Health Services - General,3,true,true,true,43,101,7,4
+2162913,494,Psychology,Health Services > Mental Health Services > Psychology,3,false,false,true,0,0,0,0
+2162914,495,Child Psychologists,Health Services > Mental Health Services > Psychology > Child Psychologists,4,true,true,true,21,141,7,4
+2162915,1850,Clinical Psychologists,Health Services > Mental Health Services > Psychology > Clinical Psychologists,4,true,true,true,15,107,7,4
+2162917,497,Marriage & Family Psychologists,Health Services > Mental Health Services > Psychology > Marriage & Family Psychologists,4,true,true,true,15,104,6,4
+2162918,1851,School Psychologists,Health Services > Mental Health Services > Psychology > School Psychologists,4,true,true,true,27,148,7,4
+2284817,2792,Psychologists - General,Health Services > Mental Health Services > Psychology > Psychologists - General,4,true,true,true,19,104,8,4
+6903908,6903908,Cognitive Therapy,Health Services > Mental Health Services > Psychology > Cognitive Therapy,4,true,true,true,6,127,8,4
+2163014,566,Counseling Services,Health Services > Mental Health Services > Counseling Services,3,false,false,true,0,0,0,0
+2162916,496,Depression Counseling,Health Services > Mental Health Services > Counseling Services > Depression Counseling,4,true,true,true,7,145,8,4
+2163016,2250,Children's Counselors,Health Services > Mental Health Services > Counseling Services > Children's Counselors,4,true,true,true,25,108,8,4
+2163017,568,Christian Marriage & Family Counselors,Health Services > Mental Health Services > Counseling Services > Christian Marriage & Family Counselors,4,true,true,true,13,107,7,4
+2163018,569,Marriage & Family Counselors,Health Services > Mental Health Services > Counseling Services > Marriage & Family Counselors,4,true,true,true,31,103,8,4
+2284828,2804,Counseling Services - General,Health Services > Mental Health Services > Counseling Services > Counseling Services - General,4,true,true,true,12,147,11,4
+6943353,6943353,Anxiety Counseling,Health Services > Mental Health Services > Counseling Services > Anxiety Counseling,4,true,true,true,9,148,8,4
+9380568,,Anger Management Counseling,Health Services > Mental Health Services > Counseling Services > Anger Management Counseling,4,true,true,true,17,127,10,4
+9380569,,Children's Therapists,Health Services > Mental Health Services > Counseling Services > Children's Therapists,4,true,true,true,14,116,12,4
+9380570,,Couples Counseling,Health Services > Mental Health Services > Counseling Services > Couples Counseling,4,true,true,true,17,113,12,4
+9380571,,Faith-Based Counseling,Health Services > Mental Health Services > Counseling Services > Faith-Based Counseling,4,true,true,true,8,112,10,4
+9380572,,Grief Counseling,Health Services > Mental Health Services > Counseling Services > Grief Counseling,4,true,true,true,20,119,12,4
+9380573,,Group Counseling,Health Services > Mental Health Services > Counseling Services > Group Counseling,4,true,true,true,17,112,11,4
+9380574,,Pediatric Counseling Services,Health Services > Mental Health Services > Counseling Services > Pediatric Counseling Services,4,true,true,true,11,139,14,4
+9380576,,Mental Health Counseling,Health Services > Mental Health Services > Counseling Services > Mental Health Counseling,4,true,true,true,10,118,11,4
+9695345,,Anorexia Therapy,Health Services > Mental Health Services > Counseling Services > Anorexia Therapy,4,true,true,true,9,125,11,4
+9695348,,Child Behavioral Therapists,Health Services > Mental Health Services > Counseling Services > Child Behavioral Therapists,4,true,true,true,13,116,10,4
+9695349,,Eating Disorder Therapy,Health Services > Mental Health Services > Counseling Services > Eating Disorder Therapy,4,true,true,true,16,133,12,4
+9710261,,Pregnancy Counseling,Health Services > Mental Health Services > Counseling Services > Pregnancy Counseling,4,true,true,true,16,119,12,4
+9799770,,Child Anger Management Counseling,Health Services > Mental Health Services > Counseling Services > Child Anger Management Counseling,4,true,true,true,12,127,12,4
+9799775,,Christian Counseling,Health Services > Mental Health Services > Counseling Services > Christian Counseling,4,true,true,true,9,112,11,4
+6835535,6835535,Mental Health Clinics,Health Services > Mental Health Services > Mental Health Clinics,3,true,true,true,6,102,5,4
+7032059,7032059,Psychotherapy,Health Services > Mental Health Services > Psychotherapy,3,false,false,true,0,0,0,0
+2162919,504,Psychotherapists,Health Services > Mental Health Services > Psychotherapy > Psychotherapists,4,true,true,true,6,142,5,4
+9695350,,Psychotherapy For Eating Disorders,Health Services > Mental Health Services > Psychotherapy > Psychotherapy For Eating Disorders,4,true,true,true,6,124,9,4
+7032060,7032060,Psychiatry,Health Services > Mental Health Services > Psychiatry,3,false,false,true,0,0,0,0
+2162912,493,Psychiatrists,Health Services > Mental Health Services > Psychiatry > Psychiatrists,4,true,true,true,16,134,5,4
+6852303,6852303,Osteoporosis Specialists,Health Services > Osteoporosis Specialists,2,false,false,true,0,0,0,0
+2162901,500,Osteoporosis Specialists - General,Health Services > Osteoporosis Specialists > Osteoporosis Specialists - General,3,true,true,true,18,133,3,2
+6835537,6835537,Osteoporosis Clinics,Health Services > Osteoporosis Specialists > Osteoporosis Clinics,3,true,true,true,5,133,5,4
+6852304,6852304,Speech-Language Therapy,Health Services > Speech-Language Therapy,2,false,false,true,0,0,0,0
+2410012,2410012,Dyslexia Treatment,Health Services > Speech-Language Therapy > Dyslexia Treatment,3,true,true,true,38,120,7,4
+2649005,2649005,Speech-Language Therapy - General,Health Services > Speech-Language Therapy > Speech-Language Therapy - General,3,true,true,true,58,113,7,4
+6835539,6835539,Speech-Language Therapy Clinics,Health Services > Speech-Language Therapy > Speech-Language Therapy Clinics,3,true,true,true,7,113,5,4
+6852305,6852305,Sports Medicine,Health Services > Sports Medicine,2,false,false,true,0,0,0,0
+10280376,,Sports Medicine Clinics,Health Services > Sports Medicine > Sports Medicine Clinics,3,true,true,true,9,107,11,4
+10280377,,Sports Medicine Doctors,Health Services > Sports Medicine > Sports Medicine Doctors,3,true,true,true,22,107,12,4
+10280398,,Sports Medicine Therapy,Health Services > Sports Medicine > Sports Medicine Therapy,3,true,true,true,21,114,12,4
+6852306,6852306,Vaccinations,Health Services > Vaccinations,2,false,false,true,0,0,0,0
+2162518,2409,Vaccinations - General,Health Services > Vaccinations > Vaccinations - General,3,true,true,true,5,132,5,4
+6835541,6835541,Vaccination Clinics - General,Health Services > Vaccinations > Vaccination Clinics - General,3,true,true,true,6,132,7,4
+7355373,7355373,Chickenpox Vaccinations,Health Services > Vaccinations > Chickenpox Vaccinations,3,true,true,true,7,132,5,4
+7355391,7355391,Hepatitis Vaccinations,Health Services > Vaccinations > Hepatitis Vaccinations,3,true,true,true,9,132,5,4
+7355423,7355423,HPV Vaccinations,Health Services > Vaccinations > HPV Vaccinations,3,true,true,true,6,132,5,4
+7355439,7355439,Rabies Vaccinations,Health Services > Vaccinations > Rabies Vaccinations,3,true,true,true,5,132,5,4
+7355444,7355444,Shingles Vaccinations,Health Services > Vaccinations > Shingles Vaccinations,3,true,true,true,9,132,5,4
+7355445,7355445,Tetanus Shots,Health Services > Vaccinations > Tetanus Shots,3,true,true,true,5,132,5,4
+7355447,7355447,Vaccine Boosters,Health Services > Vaccinations > Vaccine Boosters,3,true,true,true,11,132,5,4
+9874716,,Influenza Vaccines,Health Services > Vaccinations > Influenza Vaccines,3,true,true,true,25,144,12,4
+10280373,,COVID-19 Vaccines,Health Services > Vaccinations > COVID-19 Vaccines,3,true,true,true,12,156,12,4
+6852307,6852307,Oncology,Health Services > Oncology,2,false,false,true,0,0,0,0
+2162468,1595,Oncology Centers,Health Services > Oncology > Oncology Centers,3,true,true,true,22,135,12,4
+2162893,485,Oncologists,Health Services > Oncology > Oncologists,3,true,true,true,20,153,14,4
+2163381,2591,Mastectomy Items,Health Services > Oncology > Mastectomy Items,3,true,true,true,35,123,8,4
+2825224,2825224,Breast Oncologists,Health Services > Oncology > Breast Oncologists,3,true,true,true,18,168,12,4
+2825225,2825225,Lung Oncologists,Health Services > Oncology > Lung Oncologists,3,true,true,true,20,176,12,4
+2825226,2825226,Blood Cancer Oncologists,Health Services > Oncology > Blood Cancer Oncologists,3,true,true,true,21,166,12,4
+6861823,6861823,Oncology Clinics,Health Services > Oncology > Oncology Clinics,3,true,true,true,6,142,12,4
+7186190,7186190,Pediatric Oncologists,Health Services > Oncology > Pediatric Oncologists,3,true,true,true,8,159,12,4
+7186214,7186214,Gynecologic Oncologists,Health Services > Oncology > Gynecologic Oncologists,3,true,true,true,15,175,12,4
+10267630,,Colorectal Oncologists,Health Services > Oncology > Colorectal Oncologists,3,true,true,true,18,151,12,4
+6934733,6934733,Wheelchairs,Health Services > Wheelchairs,2,false,false,true,0,0,0,0
+2162456,1583,Wheelchairs - General,Health Services > Wheelchairs > Wheelchairs - General,3,true,true,true,13,120,15,4
+2162457,1584,Wheelchair Rentals,Health Services > Wheelchairs > Wheelchair Rentals,3,true,true,true,30,140,12,4
+6709865,6709865,Motorized Wheelchairs,Health Services > Wheelchairs > Motorized Wheelchairs,3,true,true,true,9,95,8,4
+7221585,7221585,Electric Wheelchairs,Health Services > Wheelchairs > Electric Wheelchairs,3,true,true,true,6,115,10,4
+7221588,7221588,Purchase Wheelchairs,Health Services > Wheelchairs > Purchase Wheelchairs,3,true,true,true,4,116,8,4
+6934778,6934778,Urology,Health Services > Urology,2,false,false,true,0,0,0,0
+2162483,1610,Urology Centers,Health Services > Urology > Urology Centers,3,true,true,true,17,153,12,4
+2162927,512,Urologists,Health Services > Urology > Urologists,3,true,true,true,11,153,12,4
+6961024,6961024,Erectile Dysfunction Doctors,Health Services > Urology > Erectile Dysfunction Doctors,3,true,true,true,12,147,12,4
+6961025,6961025,Pediatric Urologists,Health Services > Urology > Pediatric Urologists,3,true,true,true,6,141,12,4
+6961026,6961026,Urology Clinics,Health Services > Urology > Urology Clinics,3,true,true,true,6,139,12,4
+6961027,6961027,Urology Surgeons,Health Services > Urology > Urology Surgeons,3,true,true,true,4,139,15,4
+10292241,,Prostate Cancer Specialists,Health Services > Urology > Prostate Cancer Specialists,3,true,true,true,19,107,12,4
+10292242,,Prostate Exams,Health Services > Urology > Prostate Exams,3,true,true,true,17,130,12,4
+10292243,,Prostate Treatments,Health Services > Urology > Prostate Treatments,3,true,true,true,24,126,12,4
+6939907,6939907,Proctology,Health Services > Proctology,2,false,false,true,0,0,0,0
+2162911,482,Proctologists,Health Services > Proctology > Proctologists,3,true,true,true,13,119,15,4
+6995962,6995962,Colorectal Surgeons,Health Services > Proctology > Colorectal Surgeons,3,true,true,true,7,119,8,4
+10267615,,Colorectal Exams,Health Services > Proctology > Colorectal Exams,3,true,true,true,17,101,12,4
+6943466,6943466,Traumatologists,Health Services > Traumatologists,2,true,true,true,9,149,12,4
+7032010,7032010,Vascular Medicine,Health Services > Vascular Medicine,2,false,false,true,0,0,0,0
+6628357,6628357,Laser Vein Treatments,Health Services > Vascular Medicine > Laser Vein Treatments,3,true,true,true,11,120,15,4
+10283165,,Vascular Doctors,Health Services > Vascular Medicine > Vascular Doctors,3,true,true,true,19,124,12,4
+10283177,,Vascular Surgeons,Health Services > Vascular Medicine > Vascular Surgeons,3,true,true,true,14,129,12,4
+10283188,,Vein Treatments,Health Services > Vascular Medicine > Vein Treatments,3,true,true,true,22,129,12,4
+10283189,,Peripheral Artery Disease (PAD) Specialists,Health Services > Vascular Medicine > Peripheral Artery Disease (PAD) Specialists,3,true,true,true,20,142,12,4
+7032012,7032012,Nephrology,Health Services > Nephrology,2,false,false,true,0,0,0,0
+2162510,1628,Renal Disease & Dialysis Treatment Centers,Health Services > Nephrology > Renal Disease & Dialysis Treatment Centers,3,true,true,true,29,130,8,4
+2162889,489,Nephrologists,Health Services > Nephrology > Nephrologists,3,true,true,true,14,127,8,4
+3921489,3921489,Kidney Stone Treatments,Health Services > Nephrology > Kidney Stone Treatments,3,true,true,true,15,104,4,4
+7186189,7186189,Pediatric Nephrologists,Health Services > Nephrology > Pediatric Nephrologists,3,true,true,true,4,126,3,4
+7032013,7032013,Gynecology,Health Services > Gynecology,2,false,false,true,0,0,0,0
+2162467,1594,Obstetrics & Gynecological Centers,Health Services > Gynecology > Obstetrics & Gynecological Centers,3,true,true,true,55,160,12,4
+2162891,487,Obstetricians,Health Services > Gynecology > Obstetricians,3,true,true,true,9,135,5,4
+7186209,7186209,Urogynecologists,Health Services > Gynecology > Urogynecologists,3,true,true,true,6,135,5,4
+7186210,7186210,Maternal Fetal Specialists,Health Services > Gynecology > Maternal Fetal Specialists,3,true,true,true,6,135,5,4
+7186211,7186211,Midwives,Health Services > Gynecology > Midwives,3,true,true,true,9,135,5,4
+7186213,7186213,Doulas,Health Services > Gynecology > Doulas,3,true,true,true,11,135,8,4
+7186215,7186215,Gynecologists,Health Services > Gynecology > Gynecologists,3,true,true,true,16,135,6,4
+7186216,7186216,High Risk Pregnancy Specialists,Health Services > Gynecology > High Risk Pregnancy Specialists,3,true,true,true,12,133,5,4
+7032014,7032014,Neurology,Health Services > Neurology,2,false,false,true,0,0,0,0
+2162466,1593,Neurology Centers,Health Services > Neurology > Neurology Centers,3,true,true,true,29,152,12,4
+2162890,488,Neurologists,Health Services > Neurology > Neurologists,3,true,true,true,15,156,12,4
+2909201,2909201,Neuropathy,Health Services > Neurology > Neuropathy,3,true,true,true,60,105,8,4
+6861818,6861818,Neurology Clinics,Health Services > Neurology > Neurology Clinics,3,true,true,true,4,143,12,4
+6943465,6943465,Pediatric Neurologists,Health Services > Neurology > Pediatric Neurologists,3,true,true,true,4,162,12,4
+10292238,,Stroke Rehabilitation,Health Services > Neurology > Stroke Rehabilitation,3,true,true,true,15,130,12,4
+10292239,,Stroke Specialists,Health Services > Neurology > Stroke Specialists,3,true,true,true,22,126,12,4
+10292240,,Stroke Therapy,Health Services > Neurology > Stroke Therapy,3,true,true,true,22,130,11,4
+7032015,7032015,Pediatrics,Health Services > Pediatrics,2,false,false,true,0,0,0,0
+2162904,502,Pediatricians,Health Services > Pediatrics > Pediatricians,3,true,true,true,14,127,6,4
+6861825,6861825,Pediatric Clinics,Health Services > Pediatrics > Pediatric Clinics,3,true,true,true,6,112,6,4
+7186155,7186155,Developmental-Behavioral Pediatric Specialists,Health Services > Pediatrics > Developmental-Behavioral Pediatric Specialists,3,true,true,true,6,126,6,4
+7032017,7032017,Pneumology,Health Services > Pneumology,2,false,false,true,0,0,0,0
+2162920,505,Pulmonologists,Health Services > Pneumology > Pulmonologists,3,true,true,true,37,131,3,2
+7186191,7186191,Pediatric Pulmonologists,Health Services > Pneumology > Pediatric Pulmonologists,3,true,true,true,4,126,4,4
+10273606,,COPD,Health Services > Pneumology > COPD,3,false,false,true,0,0,0,0
+10273607,,COPD Testing,Health Services > Pneumology > COPD > COPD Testing,4,true,true,true,20,99,12,4
+10273628,,COPD Spirometry Testing,Health Services > Pneumology > COPD > COPD Spirometry Testing,4,true,true,true,15,99,12,4
+10273629,,COPD Imaging,Health Services > Pneumology > COPD > COPD Imaging,4,true,true,true,12,100,12,4
+10273630,,COPD Treatment,Health Services > Pneumology > COPD > COPD Treatment,4,true,true,true,12,96,12,4
+10273631,,COPD Doctors,Health Services > Pneumology > COPD > COPD Doctors,4,true,true,true,12,95,12,4
+10273632,,Pulmonary Function Testing,Health Services > Pneumology > Pulmonary Function Testing,3,true,true,true,20,103,12,4
+7032058,7032058,Optometry,Health Services > Optometry,2,false,false,true,0,0,0,0
+2162520,2587,Vision Therapy,Health Services > Optometry > Vision Therapy,3,true,true,true,20,140,7,4
+2162897,476,Optometrists,Health Services > Optometry > Optometrists,3,true,true,true,7,129,15,4
+2163424,473,Opticians,Health Services > Optometry > Opticians,3,true,true,true,16,131,6,4
+7032061,7032061,Internists,Health Services > Internists,2,false,false,true,0,0,0,0
+2162887,491,Internal Medicine Doctors,Health Services > Internists > Internal Medicine Doctors,3,true,true,true,5,130,4,4
+7355366,7355366,Internists - General,Health Services > Internists > Internists - General,3,true,true,true,6,130,4,4
+7032087,7032087,Autism Spectrum Services,Health Services > Autism Spectrum Services,2,false,false,true,0,0,0,0
+2162423,2586,ADD/ADHD Treatment,Health Services > Autism Spectrum Services > ADD/ADHD Treatment,3,true,true,true,31,124,12,4
+2409954,2409954,Autism Treatment,Health Services > Autism Spectrum Services > Autism Treatment,3,true,true,true,22,124,12,4
+8670817,8670817,ABA Therapy,Health Services > Autism Spectrum Services > ABA Therapy,3,true,true,true,9,126,12,4
+7032088,7032088,Allergology & Immunology,Health Services > Allergology & Immunology,2,false,false,true,0,0,0,0
+2162847,453,Allergists,Health Services > Allergology & Immunology > Allergists,3,true,true,true,12,134,12,4
+7186228,7186228,Immunologists,Health Services > Allergology & Immunology > Immunologists,3,true,true,true,10,126,12,4
+11027106,,Allergy Test Kits,Health Services > Allergology & Immunology > Allergy Test Kits,3,true,true,true,0,0,0,0
+11027107,,HIV Tests,Health Services > Allergology & Immunology > HIV Tests,3,true,true,true,8,92,12,4
+7032131,7032131,Crutches,Health Services > Crutches,2,false,false,true,0,0,0,0
+4253758,4253758,Crutches - General,Health Services > Crutches > Crutches - General,3,true,true,true,23,130,12,4
+7186234,7186234,Canes,Health Services > Crutches > Canes,3,true,true,true,9,124,7,4
+7644067,7644067,Asthma Specialists,Health Services > Asthma Specialists,2,false,false,true,0,0,0,0
+6943464,6943464,Asthma Specialists - General,Health Services > Asthma Specialists > Asthma Specialists - General,3,true,true,true,5,100,9,4
+7644079,7644079,Asthma Clinics,Health Services > Asthma Specialists > Asthma Clinics,3,true,true,true,4,100,9,4
+7644080,7644080,Asthma Doctors,Health Services > Asthma Specialists > Asthma Doctors,3,true,true,true,6,98,9,4
+7644081,7644081,Asthma Treatments,Health Services > Asthma Specialists > Asthma Treatments,3,true,true,true,9,98,9,4
+9367569,,Behavioral Care,Health Services > Behavioral Care,2,false,false,true,0,0,0,0
+9369074,,Lewy Body Dementia Care,Health Services > Behavioral Care > Lewy Body Dementia Care,3,true,true,true,8,112,12,4
+9369075,,Behavioral Care - General,Health Services > Behavioral Care > Behavioral Care - General,3,true,true,true,11,97,13,4
+9369100,,Senior Behavioral Care,Health Services > Behavioral Care > Senior Behavioral Care,3,true,true,true,8,95,12,4
+9384873,,Dietitians & Nutritionists,Health Services > Dietitians & Nutritionists,2,false,false,true,0,0,0,0
+2284725,2702,Diet & Fitness Specialists,Health Services > Dietitians & Nutritionists > Diet & Fitness Specialists,3,true,true,true,23,122,11,4
+9384875,,Eating Disorder Dietitians,Health Services > Dietitians & Nutritionists > Eating Disorder Dietitians,3,true,true,true,7,118,12,4
+9384907,,Weight Management Nutritionists,Health Services > Dietitians & Nutritionists > Weight Management Nutritionists,3,true,true,true,13,92,12,4
+9384919,,Diet & Exercise Plans,Health Services > Dietitians & Nutritionists > Diet & Exercise Plans,3,true,true,true,6,92,12,4
+9384945,,Dietitians,Health Services > Dietitians & Nutritionists > Dietitians,3,true,true,true,21,129,12,4
+9384951,,Nutritionists,Health Services > Dietitians & Nutritionists > Nutritionists,3,true,true,true,22,129,12,4
+9979959,,Diet Plans,Health Services > Dietitians & Nutritionists > Diet Plans,3,true,true,true,13,98,12,4
+9409713,,Acupressure,Health Services > Acupressure,2,true,true,true,0,0,0,0
+9614788,,Health Care Equipment & Supplies,Health Services > Health Care Equipment & Supplies,2,false,false,true,0,0,0,0
+2162450,1577,Lift Chairs,Health Services > Health Care Equipment & Supplies > Lift Chairs,3,true,true,true,9,112,12,4
+8507209,8507209,Mobility Aids,Health Services > Health Care Equipment & Supplies > Mobility Aids,3,true,true,true,11,114,13,4
+9763071,,Chair Lifts,Health Services > Health Care Equipment & Supplies > Chair Lifts,3,true,true,true,16,115,12,4
+9763075,,Disability Ramps,Health Services > Health Care Equipment & Supplies > Disability Ramps,3,true,true,true,19,119,12,4
+9763076,,Wheelchair & Mobility Scooter Ramps,Health Services > Health Care Equipment & Supplies > Wheelchair & Mobility Scooter Ramps,3,true,true,true,21,119,12,4
+9763077,,Stairlifts,Health Services > Health Care Equipment & Supplies > Stairlifts,3,true,true,true,16,108,12,4
+9763078,,Stairlift Installation,Health Services > Health Care Equipment & Supplies > Stairlift Installation,3,true,true,true,11,138,12,4
+9763079,,Bathtub Lifts,Health Services > Health Care Equipment & Supplies > Bathtub Lifts,3,true,true,true,18,111,12,4
+9763082,,Vehicle Wheelchair & Mobility Scooter Lifts,Health Services > Health Care Equipment & Supplies > Vehicle Wheelchair & Mobility Scooter Lifts,3,true,true,true,21,115,10,4
+9763083,,Wheelchair & Mobility Scooter Carriers,Health Services > Health Care Equipment & Supplies > Wheelchair & Mobility Scooter Carriers,3,true,true,true,15,115,13,4
+9769405,,Walkers,Health Services > Health Care Equipment & Supplies > Walkers,3,true,true,true,18,131,12,4
+9769409,,Rollators,Health Services > Health Care Equipment & Supplies > Rollators,3,true,true,true,14,116,12,4
+11027218,,Bed Pans,Health Services > Health Care Equipment & Supplies > Bed Pans,3,true,true,true,0,0,0,0
+11369374,,Mobility Scooter Rentals,Health Services > Health Care Equipment & Supplies > Mobility Scooter Rentals,3,true,true,true,27,139,12,4
+9660683,,Meditation,Health Services > Meditation,2,true,true,true,12,109,12,4
+9775163,,Virtual Health Care Services,Health Services > Virtual Health Care Services,2,false,false,true,0,0,0,0
+9625227,,Teladoc,Health Services > Virtual Health Care Services > Teladoc,3,true,true,true,8,105,15,4
+9625238,,Telehealth,Health Services > Virtual Health Care Services > Telehealth,3,true,true,true,7,92,14,4
+9625239,,Telemedicine,Health Services > Virtual Health Care Services > Telemedicine,3,true,true,true,9,102,12,4
+9625240,,Telemedicine For Mental Health,Health Services > Virtual Health Care Services > Telemedicine For Mental Health,3,true,true,true,16,102,12,4
+9625241,,Virtual Health Care,Health Services > Virtual Health Care Services > Virtual Health Care,3,true,true,true,16,107,12,4
+9627990,,Online Counseling,Health Services > Virtual Health Care Services > Online Counseling,3,true,true,true,7,107,11,4
+9627992,,Online Doctors,Health Services > Virtual Health Care Services > Online Doctors,3,true,true,true,19,120,12,4
+9627993,,Online Psychotherapy,Health Services > Virtual Health Care Services > Online Psychotherapy,3,true,true,true,7,107,12,4
+9627994,,Online Therapists,Health Services > Virtual Health Care Services > Online Therapists,3,true,true,true,8,107,10,4
+9627995,,Online Therapy,Health Services > Virtual Health Care Services > Online Therapy,3,true,true,true,15,119,12,4
+9627996,,Online Therapy For Anxiety & Depression,Health Services > Virtual Health Care Services > Online Therapy For Anxiety & Depression,3,true,true,true,10,108,12,4
+9627997,,Online Urgent Care,Health Services > Virtual Health Care Services > Online Urgent Care,3,true,true,true,8,99,12,4
+9633800,,Online Dermatologists,Health Services > Virtual Health Care Services > Online Dermatologists,3,true,true,true,10,111,12,4
+9633801,,Online Pediatricians,Health Services > Virtual Health Care Services > Online Pediatricians,3,true,true,true,10,111,13,4
+9775164,,Online Occupational Therapists,Health Services > Virtual Health Care Services > Online Occupational Therapists,3,true,true,true,8,133,13,4
+10099905,,Sleep Doctors,Health Services > Sleep Doctors,2,false,false,true,0,0,0,0
+2162479,1606,Sleep Disorder Centers,Health Services > Sleep Doctors > Sleep Disorder Centers,3,true,true,true,27,158,12,4
+6861831,6861831,Sleep Disorder Clinics,Health Services > Sleep Doctors > Sleep Disorder Clinics,3,true,true,true,5,150,12,4
+10099907,,Pediatric Sleep Doctors,Health Services > Sleep Doctors > Pediatric Sleep Doctors,3,true,true,true,18,157,12,4
+10099908,,Sleep Apnea & Snoring Doctors,Health Services > Sleep Doctors > Sleep Apnea & Snoring Doctors,3,true,true,true,17,103,12,4
+10099914,,Insomnia Doctors,Health Services > Sleep Doctors > Insomnia Doctors,3,true,true,true,12,103,12,4
+10099915,,Sleep Doctors - General,Health Services > Sleep Doctors > Sleep Doctors - General,3,true,true,true,18,155,12,4
+10101496,,Sleep Apnea Surgery,Health Services > Sleep Doctors > Sleep Apnea Surgery,3,true,true,true,13,168,12,4
+10267632,,Non-Oncology Infusion,Health Services > Non-Oncology Infusion,2,true,true,true,7,94,11,4
+13173968,,Menopause Specialists,Health Services > Menopause Specialists,2,false,false,true,0,0,0,0
+2389847,2389847,Hormone Replacement Therapy,Health Services > Menopause Specialists > Hormone Replacement Therapy,3,true,true,true,31,116,4,4
+2508924,2508924,Menopause Specialists - General,Health Services > Menopause Specialists > Menopause Specialists - General,3,true,true,true,44,99,6,4
+6659905,6659905,BHRT Therapy,Health Services > Menopause Specialists > BHRT Therapy,3,true,true,true,6,111,6,4
+13174382,,Rehabilitation Centers,Health Services > Rehabilitation Centers,2,false,false,true,0,0,0,0
+2162504,1627,Physical & Occupational Rehabilitation Centers,Health Services > Rehabilitation Centers > Physical & Occupational Rehabilitation Centers,3,true,true,true,35,177,12,4
+2649003,2649003,Brain Injury Rehabilitation,Health Services > Rehabilitation Centers > Brain Injury Rehabilitation,3,true,true,true,26,118,4,4
+6861828,6861828,Rehabilitation Clinics,Health Services > Rehabilitation Centers > Rehabilitation Clinics,3,true,true,true,10,146,12,4

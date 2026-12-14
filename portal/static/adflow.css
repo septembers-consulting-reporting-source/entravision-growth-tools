@@ -1,0 +1,53 @@
+/* Flightdeck (round 144): the agency's pacing at the ad account level. The
+   account list, one account's pacing and its plan. Colours come from the
+   theme (base.css), so the pages follow light and dark; the plan form wears
+   budgets.css and the pacing section pacing.css. */
+.af{max-width:1180px;margin:0 auto;padding:4px 0 32px}
+.af h1{margin:2px 0 6px;font-size:1.6rem;overflow-wrap:anywhere}
+.af-kick{margin:0;color:var(--muted);font-size:.9rem}
+.af-kick a{color:inherit}
+.af-name{margin:0 0 6px;color:var(--muted)}
+.af-note{margin:0 0 14px;color:var(--muted);max-width:78ch}
+.af-note.bad{color:var(--t-err-ink,var(--neg))}
+.af-search{display:flex;gap:10px;align-items:end;flex-wrap:wrap;margin:6px 0 14px}
+.af-search label{display:flex;flex-direction:column;gap:4px;font-size:.85rem;color:var(--muted)}
+.af-search input{min-width:min(320px,100%);padding:9px 12px;border-radius:10px;border:1px solid var(--border2);
+  background:var(--surface);color:var(--text);font:inherit;box-sizing:border-box}
+.af-switch{display:flex;gap:12px;align-items:center;flex-wrap:wrap;border:1px solid var(--border);border-radius:12px;
+  padding:10px 14px;margin:0 0 14px;background:var(--inset)}
+.af-switch p{margin:0}
+.af-agencies{border:1px solid var(--border);border-radius:12px;padding:10px 14px;margin:0 0 14px}
+.af-agencies summary{cursor:pointer;font-weight:600}
+.af-agencies ul{margin:8px 0 4px;padding-left:18px}
+.af-table-scroll{overflow-x:auto;border:1px solid var(--border);border-radius:12px}
+.af-table{width:100%;border-collapse:collapse;font-size:.92rem}
+.af-table th,.af-table td{padding:10px 12px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
+.af-table thead th{font-size:.8rem;color:var(--muted);font-weight:600;background:var(--inset)}
+.af-table tbody tr:last-child th,.af-table tbody tr:last-child td{border-bottom:0}
+.af-table small{display:block;color:var(--muted);font-size:.8rem;margin-top:2px}
+.af-table a{color:var(--text)}
+/* Round 907: the agency, account and Open links in a row measured 17 to 18 px; inline padding makes each 26 px
+   inside the cell's 10 px padding, so no line or row moves. */
+.af-table a{padding:4px 0}
+.af-open{color:var(--accent)!important;font-weight:600;white-space:nowrap}
+/* Round 146: links read like the rest of the admin area, underlined on hover. */
+.af-kick a,.af-table a{text-decoration:none}
+.af-kick a:hover,.af-table a:hover{text-decoration:underline}
+.af-chip{display:inline-block;font-size:.72rem;font-weight:700;padding:2px 8px;border-radius:999px;border:1px solid var(--border);
+  color:var(--muted);margin-right:4px;white-space:nowrap}
+.af-chip-gads{border-color:var(--accent);color:var(--accent)}
+.af-tone-warn{color:var(--warn)}
+.af-tone-pos{color:var(--pos)}
+.af-tone-muted{color:var(--muted)}
+.af-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.af-pacing{margin:12px 0 20px}
+.af-account .adflow-plan{margin-top:8px}
+@media (max-width:640px){
+  .af h1{font-size:1.3rem}
+  .af-table thead{display:none}
+  .af-table,.af-table tbody,.af-table tr,.af-table th,.af-table td{display:block;width:100%;box-sizing:border-box}
+  .af-table tr{border-bottom:1px solid var(--border);padding:6px 0}
+  .af-table th,.af-table td{border-bottom:0;padding:4px 12px}
+  .af-table td[data-label]::before{content:attr(data-label) ": ";color:var(--muted);font-size:.8rem}
+  .af-search input{min-width:0;width:100%}
+}

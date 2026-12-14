@@ -1,0 +1,30 @@
+﻿category_id,xref_id,name,path,depth,is_leaf,selectable_by_merchant,assignable,positive_keywords,negative_keywords,rsa_headlines,rsa_descriptions
+8262415,8262415,Advocacy,Advocacy,1,false,false,true,0,0,0,0
+8262438,8262438,Alzheimer's Associations,Advocacy > Alzheimer's Associations,2,true,true,true,5,112,9,4
+8262439,8262439,Anti-Discrimination Advocacy,Advocacy > Anti-Discrimination Advocacy,2,true,true,true,12,99,12,4
+8262440,8262440,Child Advocacy,Advocacy > Child Advocacy,2,true,true,true,6,100,12,4
+8262441,8262441,Education Rights,Advocacy > Education Rights,2,true,true,true,5,100,9,4
+8262442,8262442,Equal Justice,Advocacy > Equal Justice,2,true,true,true,7,100,12,4
+8262443,8262443,Human Rights Advocacy,Advocacy > Human Rights Advocacy,2,true,true,true,7,100,10,4
+8262444,8262444,Immigrants' Rights,Advocacy > Immigrants' Rights,2,true,true,true,6,100,13,4
+8262445,8262445,LGBTQ Rights,Advocacy > LGBTQ Rights,2,false,false,true,0,0,0,0
+2709525,2709525,LGBTQ Family Services,Advocacy > LGBTQ Rights > LGBTQ Family Services,3,true,true,true,45,110,9,4
+8262447,8262447,Gay Organizations,Advocacy > LGBTQ Rights > Gay Organizations,3,true,true,true,8,100,12,4
+8262448,8262448,LGBTQ Organizations,Advocacy > LGBTQ Rights > LGBTQ Organizations,3,true,true,true,8,100,12,4
+8262446,8262446,Women's Rights,Advocacy > Women's Rights,2,true,true,true,8,100,9,4
+8327515,8327515,"Advocacy, Custom Categories","Advocacy > Advocacy, Custom Categories",2,false,true,true,0,0,0,0
+8327548,8327548,"Advocacy, Merchant Brand Category 001","Advocacy > Advocacy, Custom Categories > Advocacy, Merchant Brand Category 001",3,true,true,true,0,0,0,0
+8327549,8327549,"Advocacy, Merchant Brand Category 002","Advocacy > Advocacy, Custom Categories > Advocacy, Merchant Brand Category 002",3,true,true,true,0,0,0,0
+8327550,8327550,"Advocacy, Merchant Brand Category 003","Advocacy > Advocacy, Custom Categories > Advocacy, Merchant Brand Category 003",3,true,true,true,0,0,0,0
+8327551,8327551,"Advocacy, Merchant Brand Category 004","Advocacy > Advocacy, Custom Categories > Advocacy, Merchant Brand Category 004",3,true,true,true,0,0,0,0
+8327552,8327552,"Advocacy, Merchant Brand Category 005","Advocacy > Advocacy, Custom Categories > Advocacy, Merchant Brand Category 005",3,true,true,true,0,0,0,0
+8327553,8327553,"Advocacy, Merchant Competitor Category 001","Advocacy > Advocacy, Custom Categories > Advocacy, Merchant Competitor Category 001",3,true,true,true,0,0,0,0
+8327554,8327554,"Advocacy, Merchant Competitor Category 002","Advocacy > Advocacy, Custom Categories > Advocacy, Merchant Competitor Category 002",3,true,true,true,0,0,0,0
+8327555,8327555,"Advocacy, Merchant Competitor Category 003","Advocacy > Advocacy, Custom Categories > Advocacy, Merchant Competitor Category 003",3,true,true,true,0,0,0,0
+8327556,8327556,"Advocacy, Merchant Competitor Category 004","Advocacy > Advocacy, Custom Categories > Advocacy, Merchant Competitor Category 004",3,true,true,true,0,0,0,0
+8327557,8327557,"Advocacy, Merchant Competitor Category 005","Advocacy > Advocacy, Custom Categories > Advocacy, Merchant Competitor Category 005",3,true,true,true,0,0,0,0
+8327558,8327558,"Advocacy, Merchant Specific Category 001","Advocacy > Advocacy, Custom Categories > Advocacy, Merchant Specific Category 001",3,true,true,true,0,0,0,0
+8327559,8327559,"Advocacy, Merchant Specific Category 002","Advocacy > Advocacy, Custom Categories > Advocacy, Merchant Specific Category 002",3,true,true,true,0,0,0,0
+8327560,8327560,"Advocacy, Merchant Specific Category 003","Advocacy > Advocacy, Custom Categories > Advocacy, Merchant Specific Category 003",3,true,true,true,0,0,0,0
+8327561,8327561,"Advocacy, Merchant Specific Category 004","Advocacy > Advocacy, Custom Categories > Advocacy, Merchant Specific Category 004",3,true,true,true,0,0,0,0
+8327562,8327562,"Advocacy, Merchant Specific Category 005","Advocacy > Advocacy, Custom Categories > Advocacy, Merchant Specific Category 005",3,true,true,true,0,0,0,0

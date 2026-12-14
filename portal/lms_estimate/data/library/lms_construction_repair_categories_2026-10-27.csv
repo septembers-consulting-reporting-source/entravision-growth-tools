@@ -1,0 +1,760 @@
+﻿category_id,xref_id,name,path,depth,is_leaf,selectable_by_merchant,assignable,positive_keywords,negative_keywords,rsa_headlines,rsa_descriptions
+2161816,102,Construction & Repair,Construction & Repair,1,false,false,true,0,0,0,0
+2161817,121,Air Conditioning Services & Supplies,Construction & Repair > Air Conditioning Services & Supplies,2,false,false,true,0,0,0,0
+2161819,2379,Air Duct Installations,Construction & Repair > Air Conditioning Services & Supplies > Air Duct Installations,3,true,true,true,24,188,12,4
+2161820,2380,Air Purification Services,Construction & Repair > Air Conditioning Services & Supplies > Air Purification Services,3,true,true,true,22,184,12,4
+2161821,2455,Central Air Conditioning Services,Construction & Repair > Air Conditioning Services & Supplies > Central Air Conditioning Services,3,true,true,true,23,189,12,4
+2161822,123,Commercial & Industrial Air Conditioning,Construction & Repair > Air Conditioning Services & Supplies > Commercial & Industrial Air Conditioning,3,true,true,true,31,196,12,4
+2161823,124,Residential Air Conditioning Services,Construction & Repair > Air Conditioning Services & Supplies > Residential Air Conditioning Services,3,true,true,true,22,214,12,4
+2161824,2381,Rooftop Air Conditioning Services,Construction & Repair > Air Conditioning Services & Supplies > Rooftop Air Conditioning Services,3,true,true,true,17,204,12,4
+2161825,2473,Air Conditioning Supplies,Construction & Repair > Air Conditioning Services & Supplies > Air Conditioning Supplies,3,true,true,true,28,170,12,4
+2161826,161,Air Duct Cleaning & Services,Construction & Repair > Air Conditioning Services & Supplies > Air Duct Cleaning & Services,3,true,true,true,51,175,12,4
+2787617,2787617,Ductless Air Conditioning,Construction & Repair > Air Conditioning Services & Supplies > Ductless Air Conditioning,3,true,true,true,24,199,12,4
+3107836,3107836,Air Conditioning Installations & Replacements,Construction & Repair > Air Conditioning Services & Supplies > Air Conditioning Installations & Replacements,3,true,true,true,30,226,12,4
+5414787,5414787,Emergency Air Conditioning Repair & Services,Construction & Repair > Air Conditioning Services & Supplies > Emergency Air Conditioning Repair & Services,3,true,true,true,19,224,12,4
+8999030,8999030,Air Conditioning Repairs,Construction & Repair > Air Conditioning Services & Supplies > Air Conditioning Repairs,3,true,true,true,24,199,12,4
+8999032,8999032,Air Conditioning Services,Construction & Repair > Air Conditioning Services & Supplies > Air Conditioning Services,3,true,true,true,18,186,12,4
+8999036,8999036,Air Conditioning Contractors,Construction & Repair > Air Conditioning Services & Supplies > Air Conditioning Contractors,3,true,true,true,19,161,12,4
+13204678,,Air Conditioners,Construction & Repair > Air Conditioning Services & Supplies > Air Conditioners,3,true,true,true,25,205,12,4
+2161827,1204,Air Purification Systems,Construction & Repair > Air Purification Systems,2,false,false,true,0,0,0,0
+2161828,1205,Commercial Air Purification Systems,Construction & Repair > Air Purification Systems > Commercial Air Purification Systems,3,true,true,true,14,141,8,4
+2162525,1635,Air Purifiers,Construction & Repair > Air Purification Systems > Air Purifiers,3,true,true,true,19,125,12,4
+6916234,6916234,Air Humidifiers,Construction & Repair > Air Purification Systems > Air Humidifiers,3,true,true,true,10,111,9,4
+6916236,6916236,Home Air Purifiers,Construction & Repair > Air Purification Systems > Home Air Purifiers,3,true,true,true,10,116,12,4
+6916237,6916237,Home Air Humidifiers,Construction & Repair > Air Purification Systems > Home Air Humidifiers,3,true,true,true,5,112,12,4
+2161829,2571,Awnings,Construction & Repair > Awnings,2,true,true,true,15,102,12,4
+2161830,103,Bathroom Supplies,Construction & Repair > Bathroom Supplies,2,false,false,true,0,0,0,0
+2161831,1206,Bathroom Fixtures & Accessories,Construction & Repair > Bathroom Supplies > Bathroom Fixtures & Accessories,3,true,true,true,12,101,10,4
+2163302,2590,Bath Safety Products,Construction & Repair > Bathroom Supplies > Bath Safety Products,3,true,true,true,8,124,12,4
+6857823,6857823,Bathroom Faucets,Construction & Repair > Bathroom Supplies > Bathroom Faucets,3,true,true,true,11,123,12,4
+6857824,6857824,Bathroom Sinks,Construction & Repair > Bathroom Supplies > Bathroom Sinks,3,true,true,true,11,128,12,4
+6857829,6857829,Medicine Cabinets,Construction & Repair > Bathroom Supplies > Medicine Cabinets,3,true,true,true,6,128,13,4
+6857831,6857831,Bathroom Mirrors,Construction & Repair > Bathroom Supplies > Bathroom Mirrors,3,false,true,true,7,126,12,4
+6857832,6857832,Bathroom Fans,Construction & Repair > Bathroom Supplies > Bathroom Fans,3,true,true,true,6,127,12,4
+6857833,6857833,Bathroom Safety Products,Construction & Repair > Bathroom Supplies > Bathroom Safety Products,3,true,true,true,10,126,12,4
+6871050,6871050,Bathroom Grab Bars,Construction & Repair > Bathroom Supplies > Bathroom Grab Bars,3,false,true,true,6,125,11,4
+6891101,6891101,Bathroom Vents,Construction & Repair > Bathroom Supplies > Bathroom Vents,3,true,true,true,4,128,13,4
+8853827,8853827,Bathtub Safety Products,Construction & Repair > Bathroom Supplies > Bathtub Safety Products,3,true,true,true,10,86,12,4
+8853909,8853909,Shower Safety Products,Construction & Repair > Bathroom Supplies > Shower Safety Products,3,true,true,true,7,91,12,4
+10653155,,Bathroom Vanities,Construction & Repair > Bathroom Supplies > Bathroom Vanities,3,false,false,true,0,0,0,0
+6857828,6857828,Bathroom Vanities - General,Construction & Repair > Bathroom Supplies > Bathroom Vanities > Bathroom Vanities - General,4,true,true,true,27,143,12,4
+10362147,,Double Bathroom Vanities,Construction & Repair > Bathroom Supplies > Bathroom Vanities > Double Bathroom Vanities,4,true,true,true,20,85,12,4
+2161835,162,Building Contractors,Construction & Repair > Building Contractors,2,false,false,true,0,0,0,0
+2161836,1208,Commercial Building Contractors,Construction & Repair > Building Contractors > Commercial Building Contractors,3,true,true,true,17,101,12,4
+2161837,1209,Residential Building Contractors,Construction & Repair > Building Contractors > Residential Building Contractors,3,true,true,true,13,120,9,4
+2284686,2662,Building Contractors - General,Construction & Repair > Building Contractors > Building Contractors - General,3,true,true,true,10,113,9,4
+9662077,,Commercial Building Renovation,Construction & Repair > Building Contractors > Commercial Building Renovation,3,true,true,true,12,129,12,4
+9662078,,Office Renovation,Construction & Repair > Building Contractors > Office Renovation,3,true,true,true,12,130,11,4
+2161838,163,Building Materials,Construction & Repair > Building Materials,2,false,false,true,0,0,0,0
+2161839,1210,Commercial Building Materials,Construction & Repair > Building Materials > Commercial Building Materials,3,true,true,true,18,112,9,4
+2161841,1211,Residential Building Materials,Construction & Repair > Building Materials > Residential Building Materials,3,true,true,true,19,122,9,3
+2161842,1212,Wholesale Building Materials,Construction & Repair > Building Materials > Wholesale Building Materials,3,true,true,true,12,108,10,4
+2284687,2663,Building Materials - General,Construction & Repair > Building Materials > Building Materials - General,3,true,true,true,24,120,10,4
+10342843,,Insulation Materials,Construction & Repair > Building Materials > Insulation Materials,3,true,true,true,20,100,12,4
+2161843,1213,Cabinets,Construction & Repair > Cabinets,2,false,false,true,0,0,0,0
+2161846,1215,Custom Cabinets,Construction & Repair > Cabinets > Custom Cabinets,3,true,true,true,14,105,8,4
+2608469,2608469,Bathroom Cabinets,Construction & Repair > Cabinets > Bathroom Cabinets,3,true,true,true,15,101,9,4
+2608471,2608471,Kitchen Cabinets,Construction & Repair > Cabinets > Kitchen Cabinets,3,true,true,true,17,99,12,4
+6865674,6865674,Commercial Cabinets,Construction & Repair > Cabinets > Commercial Cabinets,3,true,true,true,6,97,12,4
+8970905,8970905,Cabinet Painting,Construction & Repair > Cabinets > Cabinet Painting,3,true,true,true,9,112,12,4
+8970907,8970907,Cabinet Refinishing,Construction & Repair > Cabinets > Cabinet Refinishing,3,true,true,true,7,112,12,4
+8970908,8970908,Cabinet Staining,Construction & Repair > Cabinets > Cabinet Staining,3,true,true,true,11,112,12,4
+8998953,8998953,Cabinet Repainting,Construction & Repair > Cabinets > Cabinet Repainting,3,true,true,true,4,145,12,4
+8998955,8998955,Cabinet Refacing,Construction & Repair > Cabinets > Cabinet Refacing,3,true,true,true,13,142,12,4
+8998956,8998956,Cabinet Resurfacing,Construction & Repair > Cabinets > Cabinet Resurfacing,3,true,true,true,12,139,12,4
+8998968,8998968,Cabinet Replacing,Construction & Repair > Cabinets > Cabinet Replacing,3,true,true,true,6,141,13,4
+9008427,9008427,Cabinet Maintenance,Construction & Repair > Cabinets > Cabinet Maintenance,3,true,true,true,13,158,12,4
+9008438,9008438,Cabinet Contractors,Construction & Repair > Cabinets > Cabinet Contractors,3,true,true,true,7,142,12,4
+9008439,9008439,Cabinet Repairs,Construction & Repair > Cabinets > Cabinet Repairs,3,true,true,true,15,156,12,4
+9008440,9008440,Cabinet Installation,Construction & Repair > Cabinets > Cabinet Installation,3,true,true,true,13,152,12,4
+9008441,9008441,Cabinet Service,Construction & Repair > Cabinets > Cabinet Service,3,true,true,true,13,158,12,4
+9008442,9008442,Amish Cabinets,Construction & Repair > Cabinets > Amish Cabinets,3,true,true,true,12,121,12,3
+9008443,9008443,Amish Cabinet Makers,Construction & Repair > Cabinets > Amish Cabinet Makers,3,true,true,true,5,121,12,4
+9008444,9008444,Cabinets - General,Construction & Repair > Cabinets > Cabinets - General,3,true,true,true,11,123,12,4
+2161847,104,Carpenters,Construction & Repair > Carpenters,2,false,false,true,0,0,0,0
+2161848,1216,Custom Woodworking,Construction & Repair > Carpenters > Custom Woodworking,3,true,true,true,28,126,10,4
+2284689,2665,Carpenters - General,Construction & Repair > Carpenters > Carpenters - General,3,true,true,true,34,101,12,4
+2161858,107,Concrete & Masonry Services,Construction & Repair > Concrete & Masonry Services,2,false,false,true,0,0,0,0
+2161859,1224,Brick Contractors,Construction & Repair > Concrete & Masonry Services > Brick Contractors,3,true,true,true,16,121,9,4
+2161860,1225,Commercial Concrete Contractors,Construction & Repair > Concrete & Masonry Services > Commercial Concrete Contractors,3,true,true,true,9,123,12,4
+2161861,1226,Commercial Mason Contractors,Construction & Repair > Concrete & Masonry Services > Commercial Mason Contractors,3,true,true,true,12,125,11,4
+2161862,166,Concrete Contractors,Construction & Repair > Concrete & Masonry Services > Concrete Contractors,3,true,true,true,17,118,8,4
+2161863,1227,Concrete Products,Construction & Repair > Concrete & Masonry Services > Concrete Products,3,true,true,true,20,125,8,4
+2161864,1228,Concrete Repairs,Construction & Repair > Concrete & Masonry Services > Concrete Repairs,3,true,true,true,16,134,11,4
+2161866,108,Foundation Contractors,Construction & Repair > Concrete & Masonry Services > Foundation Contractors,3,true,true,true,25,129,8,4
+2161867,1230,Mason Contractors,Construction & Repair > Concrete & Masonry Services > Mason Contractors,3,true,true,true,20,116,12,4
+2161868,109,Ready-Mixed Concrete,Construction & Repair > Concrete & Masonry Services > Ready-Mixed Concrete,3,true,true,true,15,118,8,4
+2161869,1231,Residential Concrete Contractors,Construction & Repair > Concrete & Masonry Services > Residential Concrete Contractors,3,true,true,true,10,126,8,4
+2161870,1232,Residential Mason Contractors,Construction & Repair > Concrete & Masonry Services > Residential Mason Contractors,3,true,true,true,10,118,11,4
+2161871,1233,Stonework Contractors,Construction & Repair > Concrete & Masonry Services > Stonework Contractors,3,true,true,true,11,114,9,4
+2161872,1234,Tennis Court Construction,Construction & Repair > Concrete & Masonry Services > Tennis Court Construction,3,true,true,true,11,99,10,4
+2291591,2291591,Foundation Repair,Construction & Repair > Concrete & Masonry Services > Foundation Repair,3,true,true,true,21,123,10,4
+3056162,3056162,Stamped Concrete Contractors,Construction & Repair > Concrete & Masonry Services > Stamped Concrete Contractors,3,true,true,true,54,107,10,4
+6824144,6824144,Ready-Mixed Mortar,Construction & Repair > Concrete & Masonry Services > Ready-Mixed Mortar,3,true,true,true,4,92,12,4
+2161875,110,Deck & Patio Services,Construction & Repair > Deck & Patio Services,2,false,false,true,0,0,0,0
+2161876,111,Deck Building,Construction & Repair > Deck & Patio Services > Deck Building,3,true,true,true,32,124,12,4
+2161877,112,Deck Staining,Construction & Repair > Deck & Patio Services > Deck Staining,3,true,true,true,24,146,12,4
+2284693,2668,Deck & Patio Services - General,Construction & Repair > Deck & Patio Services > Deck & Patio Services - General,3,true,true,true,28,144,9,4
+6871026,6871026,Pergolas,Construction & Repair > Deck & Patio Services > Pergolas,3,true,true,true,6,120,12,4
+2161878,1235,Demolition Contractors,Construction & Repair > Demolition Contractors,2,true,true,true,13,117,12,4
+2161879,2372,Disaster Restoration Services,Construction & Repair > Disaster Restoration Services,2,false,false,true,0,0,0,0
+2161880,2373,Fire Damage Restoration,Construction & Repair > Disaster Restoration Services > Fire Damage Restoration,3,true,true,true,24,123,9,3
+2161881,2374,Mold Damage Restoration,Construction & Repair > Disaster Restoration Services > Mold Damage Restoration,3,true,true,true,18,99,8,4
+2161882,2376,Smoke Damage Restoration,Construction & Repair > Disaster Restoration Services > Smoke Damage Restoration,3,true,true,true,19,129,9,4
+2161883,2377,Storm Damage Restoration,Construction & Repair > Disaster Restoration Services > Storm Damage Restoration,3,true,true,true,30,120,7,4
+2161885,2378,Wind & Hail Damage Restoration,Construction & Repair > Disaster Restoration Services > Wind & Hail Damage Restoration,3,true,true,true,29,130,9,4
+2284694,2669,Disaster Restoration Services - General,Construction & Repair > Disaster Restoration Services > Disaster Restoration Services - General,3,true,true,true,15,102,12,4
+9893578,,Flood Damage Restoration,Construction & Repair > Disaster Restoration Services > Flood Damage Restoration,3,true,true,true,17,131,11,4
+9893579,,Water Damage Restoration,Construction & Repair > Disaster Restoration Services > Water Damage Restoration,3,true,true,true,18,131,11,4
+2161886,113,Doors,Construction & Repair > Doors,2,false,false,true,0,0,0,0
+2161887,1236,Commercial & Industrial Doors,Construction & Repair > Doors > Commercial & Industrial Doors,3,true,true,true,29,130,11,4
+2161888,1237,Door & Gate Operating Devices,Construction & Repair > Doors > Door & Gate Operating Devices,3,true,true,true,25,113,12,4
+2161889,168,Door Installations,Construction & Repair > Doors > Door Installations,3,true,true,true,31,107,11,4
+2161890,187,Door Repairs & Services,Construction & Repair > Doors > Door Repairs & Services,3,true,true,true,66,129,9,4
+2161891,1238,Residential Doors,Construction & Repair > Doors > Residential Doors,3,true,true,true,17,112,10,4
+2284695,2670,Doors - General,Construction & Repair > Doors > Doors - General,3,true,true,true,37,105,12,4
+3088220,3088220,Sliding Doors,Construction & Repair > Doors > Sliding Doors,3,true,true,true,17,102,10,4
+8507278,8507278,Bedroom Doors,Construction & Repair > Doors > Bedroom Doors,3,true,true,true,0,0,0,0
+8507279,8507279,Entrance Doors,Construction & Repair > Doors > Entrance Doors,3,true,true,true,12,139,12,4
+8507280,8507280,Fiberglass Doors,Construction & Repair > Doors > Fiberglass Doors,3,true,true,true,10,147,12,4
+8507281,8507281,French Doors,Construction & Repair > Doors > French Doors,3,true,true,true,16,173,12,4
+8507282,8507282,Interior Doors,Construction & Repair > Doors > Interior Doors,3,true,true,true,21,136,12,4
+8507283,8507283,Patio Doors,Construction & Repair > Doors > Patio Doors,3,true,true,true,11,157,11,4
+8507284,8507284,Steel Doors,Construction & Repair > Doors > Steel Doors,3,true,true,true,0,0,0,0
+8507285,8507285,Storm Doors,Construction & Repair > Doors > Storm Doors,3,true,true,true,15,168,12,4
+8507286,8507286,Wooden Doors,Construction & Repair > Doors > Wooden Doors,3,true,true,true,0,0,0,0
+8689171,8689171,Bathroom Doors,Construction & Repair > Doors > Bathroom Doors,3,true,true,true,10,103,11,4
+8689173,8689173,French Patio Doors,Construction & Repair > Doors > French Patio Doors,3,true,true,true,22,82,12,4
+8689174,8689174,Glass Doors,Construction & Repair > Doors > Glass Doors,3,true,true,true,15,122,10,4
+8689177,8689177,Glass French Doors,Construction & Repair > Doors > Glass French Doors,3,true,true,true,12,122,12,4
+8689184,8689184,Screen Doors,Construction & Repair > Doors > Screen Doors,3,true,true,true,17,145,12,4
+8822224,8822224,Small Bathroom Doors,Construction & Repair > Doors > Small Bathroom Doors,3,true,true,true,4,109,10,4
+9493246,,Hurricane Impact Glass Doors,Construction & Repair > Doors > Hurricane Impact Glass Doors,3,true,true,true,0,0,0,0
+9493268,,Storm Doors With Screen & Glass,Construction & Repair > Doors > Storm Doors With Screen & Glass,3,true,true,true,12,122,10,4
+2161893,188,Electric Contractors & Electricians,Construction & Repair > Electric Contractors & Electricians,2,false,false,true,0,0,0,0
+2161894,1240,Commercial Electricians,Construction & Repair > Electric Contractors & Electricians > Commercial Electricians,3,true,true,true,19,183,12,4
+2161895,189,Lighting Contractors,Construction & Repair > Electric Contractors & Electricians > Lighting Contractors,3,true,true,true,22,167,12,4
+2161896,1241,Residential Electricians,Construction & Repair > Electric Contractors & Electricians > Residential Electricians,3,true,true,true,50,178,12,4
+2284696,2671,Electric Contractors & Electricians - General,Construction & Repair > Electric Contractors & Electricians > Electric Contractors & Electricians - General,3,true,true,true,47,199,12,4
+3107824,3107824,Commercial Lighting Contractors,Construction & Repair > Electric Contractors & Electricians > Commercial Lighting Contractors,3,true,true,true,10,177,12,4
+3107825,3107825,Landscape Lighting Contractors,Construction & Repair > Electric Contractors & Electricians > Landscape Lighting Contractors,3,true,true,true,20,168,12,4
+13229658,,Industrial Electricians,Construction & Repair > Electric Contractors & Electricians > Industrial Electricians,3,true,true,true,17,182,12,4
+2161897,190,Electrical Equipment & Supplies,Construction & Repair > Electrical Equipment & Supplies,2,false,false,true,0,0,0,0
+2161898,1242,Electrical Equipment Rentals,Construction & Repair > Electrical Equipment & Supplies > Electrical Equipment Rentals,3,true,true,true,10,106,11,4
+2161900,1244,Wholesale Electrical Equipment & Supplies,Construction & Repair > Electrical Equipment & Supplies > Wholesale Electrical Equipment & Supplies,3,true,true,true,11,107,9,4
+2284697,2672,Electrical Equipment & Supplies - General,Construction & Repair > Electrical Equipment & Supplies > Electrical Equipment & Supplies - General,3,true,true,true,66,122,12,4
+5943086,5943086,Electric Wires,Construction & Repair > Electrical Equipment & Supplies > Electric Wires,3,true,true,true,18,74,12,4
+2161902,1246,Excavating Contractors,Construction & Repair > Excavating Contractors,2,false,false,true,0,0,0,0
+2161903,1247,Commercial Excavating Contractors,Construction & Repair > Excavating Contractors > Commercial Excavating Contractors,3,true,true,true,40,118,10,4
+2161904,1248,Residential Excavating Contractors,Construction & Repair > Excavating Contractors > Residential Excavating Contractors,3,true,true,true,35,117,10,4
+2284698,2673,Excavating Contractors - General,Construction & Repair > Excavating Contractors > Excavating Contractors - General,3,true,true,true,15,119,12,4
+11362213,,Land Clearing Services,Construction & Repair > Excavating Contractors > Land Clearing Services,3,true,true,true,28,120,12,4
+11382403,,Land Grading & Leveling,Construction & Repair > Excavating Contractors > Land Grading & Leveling,3,true,true,true,26,120,12,4
+2161906,191,Fence & Gate Contractors,Construction & Repair > Fence & Gate Contractors,2,false,false,true,0,0,0,0
+2161907,1250,Aluminum Fences,Construction & Repair > Fence & Gate Contractors > Aluminum Fences,3,true,true,true,17,130,11,4
+2161908,1251,Chain Link Fences,Construction & Repair > Fence & Gate Contractors > Chain Link Fences,3,true,true,true,22,93,11,4
+2161909,1252,Commercial Fences,Construction & Repair > Fence & Gate Contractors > Commercial Fences,3,true,true,true,52,109,8,4
+2161910,1253,Fence Repairs,Construction & Repair > Fence & Gate Contractors > Fence Repairs,3,true,true,true,16,124,12,4
+2161911,1254,Fence Installations,Construction & Repair > Fence & Gate Contractors > Fence Installations,3,true,true,true,35,121,9,4
+2161912,1255,Fence Supplies,Construction & Repair > Fence & Gate Contractors > Fence Supplies,3,true,true,true,12,117,11,4
+2161913,1256,Gates Dealers,Construction & Repair > Fence & Gate Contractors > Gates Dealers,3,true,true,true,22,104,9,4
+2161914,1257,Horse Fencing,Construction & Repair > Fence & Gate Contractors > Horse Fencing,3,true,true,true,21,121,11,4
+2161915,1258,Invisible Fences,Construction & Repair > Fence & Gate Contractors > Invisible Fences,3,true,true,true,24,122,11,4
+2161916,1259,Iron Fences,Construction & Repair > Fence & Gate Contractors > Iron Fences,3,true,true,true,18,128,11,4
+2161917,1260,Privacy Fences,Construction & Repair > Fence & Gate Contractors > Privacy Fences,3,true,true,true,19,101,10,4
+2161918,1261,Residential Fences,Construction & Repair > Fence & Gate Contractors > Residential Fences,3,true,true,true,90,124,10,4
+2161919,1262,Security Fences,Construction & Repair > Fence & Gate Contractors > Security Fences,3,true,true,true,17,111,12,4
+2161920,1263,Vinyl Fences,Construction & Repair > Fence & Gate Contractors > Vinyl Fences,3,true,true,true,19,133,11,4
+2161921,1264,Wire Fences,Construction & Repair > Fence & Gate Contractors > Wire Fences,3,true,true,true,29,101,11,4
+2161922,1265,Wood Fences,Construction & Repair > Fence & Gate Contractors > Wood Fences,3,true,true,true,28,100,10,4
+6824431,6824431,Metal Pool Fences,Construction & Repair > Fence & Gate Contractors > Metal Pool Fences,3,true,true,true,6,97,12,4
+6824432,6824432,Metal Fences,Construction & Repair > Fence & Gate Contractors > Metal Fences,3,true,true,true,9,98,12,4
+6857525,6857525,Metal Gates,Construction & Repair > Fence & Gate Contractors > Metal Gates,3,true,true,true,8,99,12,4
+6857788,6857788,Metal Bar Fences,Construction & Repair > Fence & Gate Contractors > Metal Bar Fences,3,true,true,true,7,130,10,4
+6865778,6865778,Automatic Gates,Construction & Repair > Fence & Gate Contractors > Automatic Gates,3,true,true,true,9,91,12,4
+8327667,8327667,Fence Contractors,Construction & Repair > Fence & Gate Contractors > Fence Contractors,3,true,true,true,9,127,12,4
+8327708,8327708,Gate Contractors,Construction & Repair > Fence & Gate Contractors > Gate Contractors,3,true,true,true,7,127,12,4
+2161923,114,Flooring Services,Construction & Repair > Flooring Services,2,false,false,true,0,0,0,0
+2161934,1273,Tile Flooring Contractors,Construction & Repair > Flooring Services > Tile Flooring Contractors,3,true,true,true,18,178,12,4
+2284700,2675,Flooring Installations,Construction & Repair > Flooring Services > Flooring Installations,3,true,true,true,16,191,12,4
+2409942,2409942,Industrial Floor Coatings,Construction & Repair > Flooring Services > Industrial Floor Coatings,3,true,true,true,17,160,12,4
+3107834,3107834,Granite Flooring Installations & Services,Construction & Repair > Flooring Services > Granite Flooring Installations & Services,3,true,true,true,18,188,12,4
+6871040,6871040,Floor Polishing,Construction & Repair > Flooring Services > Floor Polishing,3,true,true,true,12,171,12,4
+9337232,9337232,Concrete Floor Refinishing & Polishing,Construction & Repair > Flooring Services > Concrete Floor Refinishing & Polishing,3,true,true,true,11,175,12,4
+9337233,9337233,Floor Buffing,Construction & Repair > Flooring Services > Floor Buffing,3,true,true,true,12,160,12,4
+9337234,9337234,Floor Sanding & Sealing,Construction & Repair > Flooring Services > Floor Sanding & Sealing,3,true,true,true,13,155,12,4
+9337235,9337235,Floor Stripping & Waxing,Construction & Repair > Flooring Services > Floor Stripping & Waxing,3,true,true,true,14,161,12,4
+9337236,9337236,Wood Floor Polishing,Construction & Repair > Flooring Services > Wood Floor Polishing,3,true,true,true,10,178,12,4
+9971438,,Hardwood Floor Refinishing,Construction & Repair > Flooring Services > Hardwood Floor Refinishing,3,true,true,true,15,184,12,4
+9971439,,Floor Resurfacing,Construction & Repair > Flooring Services > Floor Resurfacing,3,true,true,true,20,170,12,4
+9971440,,Floor Repairs,Construction & Repair > Flooring Services > Floor Repairs,3,true,true,true,19,169,12,4
+9971441,,Hardwood Flooring Installation,Construction & Repair > Flooring Services > Hardwood Flooring Installation,3,true,true,true,13,190,12,4
+13203640,,Marble Flooring Installations & Services,Construction & Repair > Flooring Services > Marble Flooring Installations & Services,3,true,true,true,12,189,12,4
+13205865,,Garage Flooring Contractors,Construction & Repair > Flooring Services > Garage Flooring Contractors,3,true,true,true,11,151,12,4
+2161925,116,Flooring Dealers,Construction & Repair > Flooring Dealers,2,false,false,true,0,0,0,0
+2161926,1266,Commercial & Industrial Flooring,Construction & Repair > Flooring Dealers > Commercial & Industrial Flooring,3,true,true,true,18,100,10,4
+2161927,1267,Discount Flooring,Construction & Repair > Flooring Dealers > Discount Flooring,3,true,true,true,25,127,10,4
+2161932,1271,Residential Flooring,Construction & Repair > Flooring Dealers > Residential Flooring,3,true,true,true,24,145,12,4
+2161935,1274,Wholesale Flooring,Construction & Repair > Flooring Dealers > Wholesale Flooring,3,true,true,true,16,137,9,4
+2284701,2676,Flooring Sales,Construction & Repair > Flooring Dealers > Flooring Sales,3,true,true,true,17,161,12,4
+2967950,2967950,Vinyl Flooring,Construction & Repair > Flooring Dealers > Vinyl Flooring,3,true,true,true,19,160,12,4
+2967951,2967951,Vinyl Plank Flooring,Construction & Repair > Flooring Dealers > Vinyl Plank Flooring,3,true,true,true,11,153,12,4
+2967965,2967965,Vinyl Tile Flooring,Construction & Repair > Flooring Dealers > Vinyl Tile Flooring,3,true,true,true,17,153,12,4
+6713396,6713396,Sustainable Flooring,Construction & Repair > Flooring Dealers > Sustainable Flooring,3,false,false,true,0,0,0,0
+2161931,1270,Linoleum,Construction & Repair > Flooring Dealers > Sustainable Flooring > Linoleum,4,true,true,true,16,134,12,4
+6731800,6731800,Concrete Flooring,Construction & Repair > Flooring Dealers > Sustainable Flooring > Concrete Flooring,4,true,true,true,14,111,12,4
+6731804,6731804,Glass Tile Flooring,Construction & Repair > Flooring Dealers > Sustainable Flooring > Glass Tile Flooring,4,true,true,true,4,115,10,4
+6731805,6731805,Grasscrete,Construction & Repair > Flooring Dealers > Sustainable Flooring > Grasscrete,4,true,true,true,6,112,12,4
+6731813,6731813,Rubber Flooring,Construction & Repair > Flooring Dealers > Sustainable Flooring > Rubber Flooring,4,true,true,true,9,108,12,4
+9974698,,Green Flooring,Construction & Repair > Flooring Dealers > Sustainable Flooring > Green Flooring,4,true,true,true,11,122,12,4
+9974699,,Natural Flooring,Construction & Repair > Flooring Dealers > Sustainable Flooring > Natural Flooring,4,true,true,true,10,123,12,4
+9974700,,Non-Toxic Flooring,Construction & Repair > Flooring Dealers > Sustainable Flooring > Non-Toxic Flooring,4,true,true,true,11,122,11,4
+9974701,,Eco-Friendly Flooring,Construction & Repair > Flooring Dealers > Sustainable Flooring > Eco-Friendly Flooring,4,true,true,true,15,123,11,4
+9974702,,Recycled Flooring,Construction & Repair > Flooring Dealers > Sustainable Flooring > Recycled Flooring,4,true,true,true,11,125,11,4
+9974706,,Sustainable Flooring - General,Construction & Repair > Flooring Dealers > Sustainable Flooring > Sustainable Flooring - General,4,true,true,true,17,156,12,4
+6731799,6731799,Wooden Flooring,Construction & Repair > Flooring Dealers > Wooden Flooring,3,false,false,true,0,0,0,0
+2161929,1269,Hardwood Flooring,Construction & Repair > Flooring Dealers > Wooden Flooring > Hardwood Flooring,4,true,true,true,26,173,12,4
+6731801,6731801,Cork Flooring,Construction & Repair > Flooring Dealers > Wooden Flooring > Cork Flooring,4,true,true,true,13,155,12,4
+6731817,6731817,Bamboo Flooring,Construction & Repair > Flooring Dealers > Wooden Flooring > Bamboo Flooring,4,true,true,true,14,156,12,4
+6731819,6731819,Parquet Flooring,Construction & Repair > Flooring Dealers > Wooden Flooring > Parquet Flooring,4,true,true,true,7,152,12,4
+6731820,6731820,Reclaimed Wood Flooring,Construction & Repair > Flooring Dealers > Wooden Flooring > Reclaimed Wood Flooring,4,true,true,true,16,145,12,4
+11351643,,Epoxy Flooring Contractors,Construction & Repair > Flooring Dealers > Epoxy Flooring Contractors,3,true,true,true,21,99,12,4
+2161939,195,General Contractors,Construction & Repair > General Contractors,2,true,true,true,11,96,11,4
+2161940,118,Gutters & Downspouts Services,Construction & Repair > Gutters & Downspouts Services,2,false,false,true,0,0,0,0
+2161941,119,Gutter & Downspout Cleaning,Construction & Repair > Gutters & Downspouts Services > Gutter & Downspout Cleaning,3,true,true,true,34,135,12,4
+2161942,1275,Gutter & Downspout Guards,Construction & Repair > Gutters & Downspouts Services > Gutter & Downspout Guards,3,true,true,true,27,126,10,4
+2161943,120,Gutter & Downspout Repairs,Construction & Repair > Gutters & Downspouts Services > Gutter & Downspout Repairs,3,true,true,true,38,132,10,4
+2161944,1276,Gutter & Downspout Sales & Installation,Construction & Repair > Gutters & Downspouts Services > Gutter & Downspout Sales & Installation,3,true,true,true,55,126,9,4
+2161947,2475,Heating Services,Construction & Repair > Heating Services,2,false,false,true,0,0,0,0
+2161948,2476,Boiler Sales & Installations,Construction & Repair > Heating Services > Boiler Sales & Installations,3,true,true,true,25,151,12,4
+2161949,2477,Boiler Services & Repairs,Construction & Repair > Heating Services > Boiler Services & Repairs,3,true,true,true,33,182,12,4
+2161950,2478,Commercial Heating Contractors,Construction & Repair > Heating Services > Commercial Heating Contractors,3,true,true,true,18,153,9,4
+2161953,2481,Heating Sales & Installations,Construction & Repair > Heating Services > Heating Sales & Installations,3,true,true,true,21,163,10,4
+2161954,2482,Residential Heating Contractors,Construction & Repair > Heating Services > Residential Heating Contractors,3,true,true,true,19,175,9,4
+2284703,2678,Heating Services - General,Construction & Repair > Heating Services > Heating Services - General,3,true,true,true,34,170,13,4
+2787616,2787616,Ductless Heating,Construction & Repair > Heating Services > Ductless Heating,3,true,true,true,30,169,12,4
+8939127,8939127,Furnace Installations,Construction & Repair > Heating Services > Furnace Installations,3,true,true,true,11,114,11,4
+8939148,8939148,Furnace Repairs,Construction & Repair > Heating Services > Furnace Repairs,3,true,true,true,10,127,12,4
+8939149,8939149,Furnace Sales,Construction & Repair > Heating Services > Furnace Sales,3,true,true,true,7,118,12,4
+8939150,8939150,Furnace Services,Construction & Repair > Heating Services > Furnace Services,3,true,true,true,8,130,10,4
+2161955,2472,Heating Supplies,Construction & Repair > Heating Supplies,2,false,false,true,0,0,0,0
+2161956,2474,Commercial Heating Supplies,Construction & Repair > Heating Supplies > Commercial Heating Supplies,3,true,true,true,16,180,11,4
+2284704,2679,Heating Supplies - General,Construction & Repair > Heating Supplies > Heating Supplies - General,3,true,true,true,33,160,8,4
+2161960,198,Home Improvement Centers,Construction & Repair > Home Improvement Centers,2,true,true,true,17,115,8,4
+2161964,200,Ironwork & Welding Services,Construction & Repair > Ironwork & Welding Services,2,false,false,true,0,0,0,0
+2161966,1286,Commercial Welding,Construction & Repair > Ironwork & Welding Services > Commercial Welding,3,true,true,true,13,112,9,4
+2161967,1287,Industrial Welding,Construction & Repair > Ironwork & Welding Services > Industrial Welding,3,true,true,true,12,115,11,4
+2161968,1288,Marine Welding,Construction & Repair > Ironwork & Welding Services > Marine Welding,3,true,true,true,10,111,11,4
+2161969,1289,Residential Welding,Construction & Repair > Ironwork & Welding Services > Residential Welding,3,true,true,true,23,110,11,4
+11373134,,Ironwork,Construction & Repair > Ironwork & Welding Services > Ironwork,3,true,true,true,14,146,12,4
+11373135,,Welding Services,Construction & Repair > Ironwork & Welding Services > Welding Services,3,true,true,true,18,158,12,4
+2161971,201,Lumber Dealers,Construction & Repair > Lumber Dealers,2,false,false,true,0,0,0,0
+2161972,1291,Discount Lumber Products,Construction & Repair > Lumber Dealers > Discount Lumber Products,3,true,true,true,19,109,12,4
+2161973,1292,Lumber Products,Construction & Repair > Lumber Dealers > Lumber Products,3,true,true,true,32,110,10,4
+2161974,1293,Wholesale Lumber Products,Construction & Repair > Lumber Dealers > Wholesale Lumber Products,3,true,true,true,11,99,9,4
+2284706,2681,Lumber Dealers - General,Construction & Repair > Lumber Dealers > Lumber Dealers - General,3,true,true,true,11,111,10,4
+2161988,126,Marble & Granite,Construction & Repair > Marble & Granite,2,false,false,true,0,0,0,0
+2161989,1306,Marble & Granite Cutting,Construction & Repair > Marble & Granite > Marble & Granite Cutting,3,true,true,true,21,130,10,4
+2161990,127,Marble & Granite Installations & Services,Construction & Repair > Marble & Granite > Marble & Granite Installations & Services,3,true,true,true,35,99,10,4
+10128469,,Marble,Construction & Repair > Marble & Granite > Marble,3,true,true,true,10,125,12,4
+10128470,,Granite,Construction & Repair > Marble & Granite > Granite,3,true,true,true,15,129,12,4
+2161991,129,Millwork,Construction & Repair > Millwork,2,false,false,true,0,0,0,0
+2161992,130,Molding & Trim,Construction & Repair > Millwork > Molding & Trim,3,true,true,true,26,111,8,4
+2284709,2684,Millwork - General,Construction & Repair > Millwork > Millwork - General,3,true,true,true,17,111,9,4
+2161994,169,Paint Stores,Construction & Repair > Paint Stores,2,false,false,true,0,0,0,0
+2161996,1308,Exterior Paints,Construction & Repair > Paint Stores > Exterior Paints,3,true,true,true,19,123,12,4
+2161997,1309,Interior Paints,Construction & Repair > Paint Stores > Interior Paints,3,true,true,true,22,124,10,4
+2161998,1310,Painting Supplies,Construction & Repair > Paint Stores > Painting Supplies,3,true,true,true,22,119,9,4
+2162000,1312,Varnishes & Stains,Construction & Repair > Paint Stores > Varnishes & Stains,3,true,true,true,27,106,8,4
+2284710,2685,Paint Stores - General,Construction & Repair > Paint Stores > Paint Stores - General,3,true,true,true,51,133,11,4
+2162002,170,Painting Contractors,Construction & Repair > Painting Contractors,2,false,false,true,0,0,0,0
+2162003,2467,Commercial Painting Contractors,Construction & Repair > Painting Contractors > Commercial Painting Contractors,3,true,true,true,13,127,7,4
+2162004,1317,Faux Commercial Painting Contractors,Construction & Repair > Painting Contractors > Faux Commercial Painting Contractors,3,true,true,true,16,107,10,4
+2162005,2469,Industrial Painting Contractors,Construction & Repair > Painting Contractors > Industrial Painting Contractors,3,true,true,true,14,103,11,4
+2162006,2468,Residential Painting Contractors,Construction & Repair > Painting Contractors > Residential Painting Contractors,3,true,true,true,33,132,9,4
+2284711,2686,Painting Contractors - General,Construction & Repair > Painting Contractors > Painting Contractors - General,3,true,true,true,32,115,10,4
+3097835,3097835,Paint Removal,Construction & Repair > Painting Contractors > Paint Removal,3,true,true,true,28,102,12,4
+3097837,3097837,Stucco,Construction & Repair > Painting Contractors > Stucco,3,true,true,true,21,97,12,4
+2162007,131,Paving Contractors,Construction & Repair > Paving Contractors,2,false,false,true,0,0,0,0
+2162008,1321,Asphalt Contractors & Products,Construction & Repair > Paving Contractors > Asphalt Contractors & Products,3,true,true,true,62,131,12,4
+3417250,3417250,Asphalt Repairs,Construction & Repair > Paving Contractors > Asphalt Repairs,3,true,true,true,23,119,12,4
+3417251,3417251,Asphalt Sealcoating,Construction & Repair > Paving Contractors > Asphalt Sealcoating,3,true,true,true,12,114,9,4
+9677360,,Brick Paving Contractors,Construction & Repair > Paving Contractors > Brick Paving Contractors,3,true,true,true,8,134,10,4
+9677361,,Brick Sidewalk Contractors,Construction & Repair > Paving Contractors > Brick Sidewalk Contractors,3,true,true,true,5,138,9,3
+9677362,,Concrete Paving Contractors,Construction & Repair > Paving Contractors > Concrete Paving Contractors,3,true,true,true,8,131,12,4
+9677363,,Concrete Sidewalk Contractors,Construction & Repair > Paving Contractors > Concrete Sidewalk Contractors,3,true,true,true,9,137,9,3
+9677364,,Pavement Repairs & Patching,Construction & Repair > Paving Contractors > Pavement Repairs & Patching,3,true,true,true,9,126,10,4
+9677365,,Paving Contractors - General,Construction & Repair > Paving Contractors > Paving Contractors - General,3,true,true,true,29,126,11,4
+9677366,,Sidewalk Contractors,Construction & Repair > Paving Contractors > Sidewalk Contractors,3,true,true,true,13,136,12,4
+9680766,,Driveway Contractors,Construction & Repair > Paving Contractors > Driveway Contractors,3,false,false,true,0,0,0,0
+9680788,,Concrete Driveway Contractors,Construction & Repair > Paving Contractors > Driveway Contractors > Concrete Driveway Contractors,4,true,true,true,12,128,9,4
+9680789,,Driveway Contractors - General,Construction & Repair > Paving Contractors > Driveway Contractors > Driveway Contractors - General,4,true,true,true,14,126,11,4
+9680790,,Gravel Driveway Contractors,Construction & Repair > Paving Contractors > Driveway Contractors > Gravel Driveway Contractors,4,true,true,true,10,133,11,4
+2162012,135,Plumbers,Construction & Repair > Plumbers,2,false,false,true,0,0,0,0
+2162014,1323,Bathroom Plumbing,Construction & Repair > Plumbers > Bathroom Plumbing,3,true,true,true,7,134,12,4
+2162015,136,Commercial Plumbing,Construction & Repair > Plumbers > Commercial Plumbing,3,true,true,true,11,161,12,4
+2162017,137,Drain Cleaning,Construction & Repair > Plumbers > Drain Cleaning,3,true,true,true,18,256,11,4
+2162018,138,Emergency Plumbing Services,Construction & Repair > Plumbers > Emergency Plumbing Services,3,true,true,true,8,191,12,4
+2162019,1325,Kitchen Plumbing,Construction & Repair > Plumbers > Kitchen Plumbing,3,true,true,true,10,170,12,4
+2162020,1326,Piping Installations,Construction & Repair > Plumbers > Piping Installations,3,true,true,true,10,205,12,4
+2162022,139,Residential Plumbing,Construction & Repair > Plumbers > Residential Plumbing,3,true,true,true,12,137,15,4
+2162027,140,Trenchless Technology Solutions,Construction & Repair > Plumbers > Trenchless Technology Solutions,3,true,true,true,7,113,12,4
+2162029,152,Water Leak Repairs,Construction & Repair > Plumbers > Water Leak Repairs,3,true,true,true,12,135,15,3
+2284713,2688,Plumbers - General,Construction & Repair > Plumbers > Plumbers - General,3,true,true,true,58,177,15,4
+2829707,2829707,Pipefitters,Construction & Repair > Plumbers > Pipefitters,3,true,true,true,7,114,12,4
+3099812,3099812,Piping Repairs,Construction & Repair > Plumbers > Piping Repairs,3,true,true,true,11,158,15,4
+3106561,3106561,Drain Repairs,Construction & Repair > Plumbers > Drain Repairs,3,true,true,true,10,215,12,4
+5943133,5943133,Water Pressure Testing,Construction & Repair > Plumbers > Water Pressure Testing,3,true,true,true,0,0,0,0
+6496375,6496375,Storm Drains Services,Construction & Repair > Plumbers > Storm Drains Services,3,true,true,true,9,136,12,4
+6916293,6916293,Drain Contractors & Installations,Construction & Repair > Plumbers > Drain Contractors & Installations,3,true,true,true,11,209,12,4
+8417938,8417938,Toilet Snaking Services,Construction & Repair > Plumbers > Toilet Snaking Services,3,true,true,true,8,144,13,4
+8756576,8756576,Bathroom Plumbing Repairs,Construction & Repair > Plumbers > Bathroom Plumbing Repairs,3,true,true,true,6,132,12,4
+8756577,8756577,Drain Unclogging,Construction & Repair > Plumbers > Drain Unclogging,3,true,true,true,19,208,12,4
+8756588,8756588,Industrial Plumbing,Construction & Repair > Plumbers > Industrial Plumbing,3,true,true,true,4,148,12,4
+8762219,8762219,24-Hour Plumbing Services,Construction & Repair > Plumbers > 24-Hour Plumbing Services,3,true,true,true,16,200,12,4
+8762222,8762222,After Hours Plumbers,Construction & Repair > Plumbers > After Hours Plumbers,3,true,true,true,6,189,12,4
+8762223,8762223,Open Plumbers,Construction & Repair > Plumbers > Open Plumbers,3,true,true,true,6,189,12,4
+8762224,8762224,Bathtub Plumbing,Construction & Repair > Plumbers > Bathtub Plumbing,3,true,true,true,7,131,12,4
+8762225,8762225,Sewer Inspections,Construction & Repair > Plumbers > Sewer Inspections,3,true,true,true,7,144,8,4
+8762226,8762226,Sewer Repairs,Construction & Repair > Plumbers > Sewer Repairs,3,true,true,true,16,149,12,4
+8762227,8762227,Sewer Replacements,Construction & Repair > Plumbers > Sewer Replacements,3,true,true,true,7,145,12,4
+8762238,8762238,Toilet Repairs,Construction & Repair > Plumbers > Toilet Repairs,3,true,true,true,14,117,12,4
+8762239,8762239,Trenchless Drain Repair,Construction & Repair > Plumbers > Trenchless Drain Repair,3,true,true,true,3,214,11,4
+8762241,8762241,Trenchless Sewer Repair,Construction & Repair > Plumbers > Trenchless Sewer Repair,3,true,true,true,3,213,11,4
+8762242,8762242,Water Heater Maintenance,Construction & Repair > Plumbers > Water Heater Maintenance,3,true,true,true,6,114,10,4
+8762243,8762243,Water Heater Replacement,Construction & Repair > Plumbers > Water Heater Replacement,3,true,true,true,8,113,12,4
+8762244,8762244,Water Heater Services,Construction & Repair > Plumbers > Water Heater Services,3,true,true,true,5,113,10,4
+8822245,8822245,Sewer Cleaning,Construction & Repair > Plumbers > Sewer Cleaning,3,true,true,true,9,150,12,4
+8822246,8822246,Shower Plumbing,Construction & Repair > Plumbers > Shower Plumbing,3,true,true,true,7,131,12,4
+8823308,8823308,Toilet Plumbing,Construction & Repair > Plumbers > Toilet Plumbing,3,true,true,true,8,112,12,4
+8823309,8823309,Water Heater Installation,Construction & Repair > Plumbers > Water Heater Installation,3,true,true,true,7,113,11,4
+8823310,8823310,Water Heater Repairs,Construction & Repair > Plumbers > Water Heater Repairs,3,true,true,true,12,125,12,4
+8868776,8868775,Sump Pumps,Construction & Repair > Plumbers > Sump Pumps,3,true,true,true,16,114,12,4
+8868777,8868773,Sump Pump Installation,Construction & Repair > Plumbers > Sump Pump Installation,3,true,true,true,10,112,12,4
+8868798,8868774,Sump Pump Repairs & Services,Construction & Repair > Plumbers > Sump Pump Repairs & Services,3,true,true,true,7,112,12,4
+9045555,9045555,Drain Snaking Services,Construction & Repair > Plumbers > Drain Snaking Services,3,true,true,true,10,136,13,4
+9047713,9047713,Rooter Service,Construction & Repair > Plumbers > Rooter Service,3,true,true,true,6,136,12,4
+9294755,9294755,Broken Bathtub Repairs,Construction & Repair > Plumbers > Broken Bathtub Repairs,3,true,true,true,9,87,15,4
+9294756,9294756,Cracked Bathtub Repairs,Construction & Repair > Plumbers > Cracked Bathtub Repairs,3,true,true,true,11,86,15,4
+9294773,9294773,Leaky Sink Repairs,Construction & Repair > Plumbers > Leaky Sink Repairs,3,true,true,true,9,92,12,4
+9294775,9294775,Leaky Bathroom Sink Repairs,Construction & Repair > Plumbers > Leaky Bathroom Sink Repairs,3,true,true,true,14,89,11,4
+9294776,9294776,Leaky Bathtub Repairs,Construction & Repair > Plumbers > Leaky Bathtub Repairs,3,true,true,true,14,86,11,4
+9294777,9294777,Leaky Kitchen Sink Repairs,Construction & Repair > Plumbers > Leaky Kitchen Sink Repairs,3,true,true,true,12,91,11,4
+9294780,9294780,Leaky Shower Repairs,Construction & Repair > Plumbers > Leaky Shower Repairs,3,true,true,true,13,93,12,4
+9294781,9294781,Leaky Shower Faucet Repairs,Construction & Repair > Plumbers > Leaky Shower Faucet Repairs,3,true,true,true,15,94,12,4
+9294782,9294782,Shower Faucet Repairs,Construction & Repair > Plumbers > Shower Faucet Repairs,3,true,true,true,9,94,12,4
+9294784,9294784,Broken Shower Repairs,Construction & Repair > Plumbers > Broken Shower Repairs,3,true,true,true,12,89,15,4
+9294785,9294785,Broken Sink Repairs,Construction & Repair > Plumbers > Broken Sink Repairs,3,true,true,true,8,98,15,4
+2162032,2487,Radiant Heat - Products,Construction & Repair > Radiant Heat - Products,2,true,true,true,18,140,9,4
+2162033,173,Railing Systems & Installations,Construction & Repair > Railing Systems & Installations,2,true,true,true,36,123,12,4
+2162034,153,Remodeling Contractors,Construction & Repair > Remodeling Contractors,2,false,false,true,0,0,0,0
+2162035,1331,Finished Basement Contractors,Construction & Repair > Remodeling Contractors > Finished Basement Contractors,3,true,true,true,11,106,9,4
+2162036,1332,Room Addition Contractors,Construction & Repair > Remodeling Contractors > Room Addition Contractors,3,true,true,true,18,105,9,4
+2162037,2243,Sunroom Installations & Construction,Construction & Repair > Remodeling Contractors > Sunroom Installations & Construction,3,true,true,true,12,124,9,4
+2284714,2689,Remodeling Contractors - General,Construction & Repair > Remodeling Contractors > Remodeling Contractors - General,3,true,true,true,24,130,10,4
+2446869,2446869,Accessibility Remodeling,Construction & Repair > Remodeling Contractors > Accessibility Remodeling,3,true,true,true,18,93,11,4
+11008454,,Drywall Services,Construction & Repair > Remodeling Contractors > Drywall Services,3,true,true,true,28,115,12,4
+2162038,174,Residential Ceiling Contractors,Construction & Repair > Residential Ceiling Contractors,2,true,true,true,27,107,11,4
+2162039,176,Roofing Contractors,Construction & Repair > Roofing Contractors,2,false,false,true,0,0,0,0
+2162040,2577,Aluminum Roofing,Construction & Repair > Roofing Contractors > Aluminum Roofing,3,true,true,true,15,175,11,4
+2162041,1333,Attic Ventilation Contractors,Construction & Repair > Roofing Contractors > Attic Ventilation Contractors,3,true,true,true,14,242,12,4
+2162042,1334,Commercial Roofing Contractors,Construction & Repair > Roofing Contractors > Commercial Roofing Contractors,3,true,true,true,26,243,15,4
+2162043,1335,Flat Roofing Contractors,Construction & Repair > Roofing Contractors > Flat Roofing Contractors,3,true,true,true,12,225,15,4
+2162044,2384,Metal Roofing Contractors,Construction & Repair > Roofing Contractors > Metal Roofing Contractors,3,true,true,true,20,245,15,4
+2162045,175,Residential Roofing Contractors,Construction & Repair > Roofing Contractors > Residential Roofing Contractors,3,true,true,true,21,242,15,4
+2162046,2385,Roof Inspections,Construction & Repair > Roofing Contractors > Roof Inspections,3,true,true,true,19,228,15,4
+2162047,1337,Roofing Repairs,Construction & Repair > Roofing Contractors > Roofing Repairs,3,true,true,true,26,232,15,4
+2162048,2386,Shingle Roofing Contractors,Construction & Repair > Roofing Contractors > Shingle Roofing Contractors,3,true,true,true,13,256,15,4
+2162049,1338,Skylight Contractors,Construction & Repair > Roofing Contractors > Skylight Contractors,3,true,true,true,21,228,15,4
+2162050,2387,Slate Roofing Contractors,Construction & Repair > Roofing Contractors > Slate Roofing Contractors,3,true,true,true,11,220,15,4
+2162051,1339,Solar Roofing Contractors,Construction & Repair > Roofing Contractors > Solar Roofing Contractors,3,true,true,true,14,238,15,4
+2162052,2388,Tile Roofing Contractors,Construction & Repair > Roofing Contractors > Tile Roofing Contractors,3,true,true,true,13,248,15,4
+2284715,2690,Roofing Contractors - General,Construction & Repair > Roofing Contractors > Roofing Contractors - General,3,true,true,true,40,241,15,4
+6810539,6810539,Clay Roofing Contractors,Construction & Repair > Roofing Contractors > Clay Roofing Contractors,3,false,true,true,11,157,12,4
+6871027,6871027,Roofing Equipment & Supplies,Construction & Repair > Roofing Contractors > Roofing Equipment & Supplies,3,true,true,true,12,150,11,4
+8942555,8942554,Roofing Materials,Construction & Repair > Roofing Contractors > Roofing Materials,3,true,true,true,8,100,11,4
+8942706,8942706,Metal Roofing Supplies & Materials,Construction & Repair > Roofing Contractors > Metal Roofing Supplies & Materials,3,true,true,true,13,137,11,4
+8942710,8942710,Roofing Shingles,Construction & Repair > Roofing Contractors > Roofing Shingles,3,true,true,true,8,104,12,4
+9056976,9056976,Metal Roofing Panels,Construction & Repair > Roofing Contractors > Metal Roofing Panels,3,true,true,true,8,95,12,4
+9056977,9056977,Metal Roofing Sheets,Construction & Repair > Roofing Contractors > Metal Roofing Sheets,3,true,true,true,7,93,13,4
+9056978,9056978,Metal Roofing Systems,Construction & Repair > Roofing Contractors > Metal Roofing Systems,3,true,true,true,10,139,11,4
+9617014,,Roof Tiles,Construction & Repair > Roofing Contractors > Roof Tiles,3,false,false,true,0,0,0,0
+8942711,8942711,Roof Tiles - General,Construction & Repair > Roofing Contractors > Roof Tiles > Roof Tiles - General,4,true,true,true,11,102,12,4
+9617062,,Ceramic Roof Tiles,Construction & Repair > Roofing Contractors > Roof Tiles > Ceramic Roof Tiles,4,true,true,true,5,112,13,4
+9617064,,Clay Roof Tiles,Construction & Repair > Roofing Contractors > Roof Tiles > Clay Roof Tiles,4,true,true,true,8,113,13,4
+9617065,,Concrete Roof Tiles,Construction & Repair > Roofing Contractors > Roof Tiles > Concrete Roof Tiles,4,true,true,true,8,113,11,4
+9617066,,Metal Roof Tiles,Construction & Repair > Roofing Contractors > Roof Tiles > Metal Roof Tiles,4,true,true,true,8,110,12,4
+2162054,142,Sand & Gravel Products,Construction & Repair > Sand & Gravel Products,2,false,false,true,0,0,0,0
+2162055,143,Commercial Sand & Gravel Products,Construction & Repair > Sand & Gravel Products > Commercial Sand & Gravel Products,3,true,true,true,19,103,9,4
+2162056,144,Industrial Sand & Gravel Products,Construction & Repair > Sand & Gravel Products > Industrial Sand & Gravel Products,3,true,true,true,11,117,9,4
+2162057,145,Residential Sand & Gravel Products,Construction & Repair > Sand & Gravel Products > Residential Sand & Gravel Products,3,true,true,true,20,116,9,4
+2284716,2691,Sand & Gravel Products - General,Construction & Repair > Sand & Gravel Products > Sand & Gravel Products - General,3,true,true,true,39,123,10,4
+6871024,6871024,Construction Gravel,Construction & Repair > Sand & Gravel Products > Construction Gravel,3,true,true,true,5,106,12,3
+6871025,6871025,Construction Sand,Construction & Repair > Sand & Gravel Products > Construction Sand,3,true,true,true,8,117,12,4
+2162058,1341,Sandblasting Contractors,Construction & Repair > Sandblasting Contractors,2,true,true,true,21,116,11,4
+2162059,146,Septic & Sewage Services,Construction & Repair > Septic & Sewage Services,2,false,false,true,0,0,0,0
+2162060,1342,Commercial Septic Tanks & Systems,Construction & Repair > Septic & Sewage Services > Commercial Septic Tanks & Systems,3,true,true,true,12,103,9,4
+2162061,1343,Industrial Septic Tanks & Systems,Construction & Repair > Septic & Sewage Services > Industrial Septic Tanks & Systems,3,true,true,true,14,108,10,4
+2162062,1344,Residential Septic Tanks & Systems,Construction & Repair > Septic & Sewage Services > Residential Septic Tanks & Systems,3,true,true,true,36,116,10,4
+2162063,147,Septic Tank & Systems Cleaning,Construction & Repair > Septic & Sewage Services > Septic Tank & Systems Cleaning,3,true,true,true,19,135,12,4
+2162064,177,Septic Tank & System Repairs,Construction & Repair > Septic & Sewage Services > Septic Tank & System Repairs,3,true,true,true,11,137,8,4
+2162065,148,Septic Tank & Systems Installations,Construction & Repair > Septic & Sewage Services > Septic Tank & Systems Installations,3,true,true,true,15,138,9,4
+2162066,1345,Septic Tank & Systems Dealers,Construction & Repair > Septic & Sewage Services > Septic Tank & Systems Dealers,3,true,true,true,16,133,10,4
+2284717,2692,Sewage Services,Construction & Repair > Septic & Sewage Services > Sewage Services,3,true,true,true,31,107,11,4
+2162067,149,Siding Contractors,Construction & Repair > Siding Contractors,2,false,false,true,0,0,0,0
+2162068,1346,Aluminum Siding,Construction & Repair > Siding Contractors > Aluminum Siding,3,true,true,true,13,118,12,4
+2162069,150,Commercial Siding Contractors,Construction & Repair > Siding Contractors > Commercial Siding Contractors,3,true,true,true,23,125,10,4
+2162070,151,Residential Siding Contractors,Construction & Repair > Siding Contractors > Residential Siding Contractors,3,true,true,true,27,125,10,4
+2162071,1347,Siding Repairs,Construction & Repair > Siding Contractors > Siding Repairs,3,true,true,true,29,125,10,4
+2162072,1348,Steel Siding,Construction & Repair > Siding Contractors > Steel Siding,3,true,true,true,15,121,11,4
+2162073,1349,Vinyl Siding,Construction & Repair > Siding Contractors > Vinyl Siding,3,true,true,true,18,103,12,4
+2162075,1351,Wood Siding,Construction & Repair > Siding Contractors > Wood Siding,3,true,true,true,17,119,12,4
+2284718,2693,Siding Contractors - General,Construction & Repair > Siding Contractors > Siding Contractors - General,3,true,true,true,22,129,11,4
+2162076,1352,Siding Materials,Construction & Repair > Siding Materials,2,true,true,true,13,110,12,4
+2162084,156,Tile Suppliers,Construction & Repair > Tile Suppliers,2,false,false,true,0,0,0,0
+2162085,1358,Bathroom Tiles,Construction & Repair > Tile Suppliers > Bathroom Tiles,3,true,true,true,14,136,10,4
+2162086,1359,Commercial Tile Suppliers,Construction & Repair > Tile Suppliers > Commercial Tile Suppliers,3,true,true,true,11,143,10,4
+2162087,1360,Kitchen Tiles,Construction & Repair > Tile Suppliers > Kitchen Tiles,3,true,true,true,21,133,12,4
+2162088,1361,Mosaic Tiles,Construction & Repair > Tile Suppliers > Mosaic Tiles,3,true,true,true,22,139,12,4
+2162089,1362,Residential Tile Suppliers,Construction & Repair > Tile Suppliers > Residential Tile Suppliers,3,true,true,true,13,99,9,4
+2162090,1363,Tile Retailers,Construction & Repair > Tile Suppliers > Tile Retailers,3,true,true,true,26,120,12,4
+2162091,1364,Terrazzo Tiles,Construction & Repair > Tile Suppliers > Terrazzo Tiles,3,true,true,true,18,137,12,4
+2162092,1365,Wholesale Tiles,Construction & Repair > Tile Suppliers > Wholesale Tiles,3,true,true,true,14,101,10,3
+3230413,3230413,Natural Stone Tile,Construction & Repair > Tile Suppliers > Natural Stone Tile,3,true,true,true,11,113,11,4
+6871039,6871039,Tile Suppliers - General,Construction & Repair > Tile Suppliers > Tile Suppliers - General,3,true,true,true,9,105,12,4
+2162093,179,Hardware Stores,Construction & Repair > Hardware Stores,2,false,false,true,0,0,0,0
+2162094,1370,Air Tools,Construction & Repair > Hardware Stores > Air Tools,3,true,true,true,12,154,12,4
+2162095,1366,Automobile Tools,Construction & Repair > Hardware Stores > Automobile Tools,3,true,true,true,11,145,11,4
+2162096,1367,Building Tools,Construction & Repair > Hardware Stores > Building Tools,3,true,true,true,10,106,12,4
+2162098,1369,Hand Tools,Construction & Repair > Hardware Stores > Hand Tools,3,true,true,true,12,99,12,4
+2162099,180,Hardware Supplies,Construction & Repair > Hardware Stores > Hardware Supplies,3,true,true,true,12,103,9,3
+2162103,1373,Power Tools,Construction & Repair > Hardware Stores > Power Tools,3,true,true,true,21,99,9,4
+2162105,1375,Used Tools,Construction & Repair > Hardware Stores > Used Tools,3,true,true,true,12,132,12,4
+2162106,1376,Wholesale Tools,Construction & Repair > Hardware Stores > Wholesale Tools,3,true,true,true,12,130,11,4
+2162107,1377,Woodworking Tools,Construction & Repair > Hardware Stores > Woodworking Tools,3,true,true,true,23,113,11,4
+2284721,2696,Hardware Stores - General,Construction & Repair > Hardware Stores > Hardware Stores - General,3,true,true,true,24,119,11,4
+3081580,3081580,Scaffolding,Construction & Repair > Hardware Stores > Scaffolding,3,true,true,true,21,102,10,4
+3314295,3314295,Fire Extinguishers,Construction & Repair > Hardware Stores > Fire Extinguishers,3,true,true,true,27,110,12,4
+2162108,182,Tool Sharpening & Repairs,Construction & Repair > Tool Sharpening & Repairs,2,true,true,true,36,120,11,4
+2162112,157,Water Heater Dealers,Construction & Repair > Water Heater Dealers,2,false,false,true,0,0,0,0
+2162113,1379,Commercial Water Heaters,Construction & Repair > Water Heater Dealers > Commercial Water Heaters,3,true,true,true,13,132,8,4
+2162114,1380,Electric Water Heater Dealers,Construction & Repair > Water Heater Dealers > Electric Water Heater Dealers,3,true,true,true,10,137,12,4
+2162115,1381,Gas Water Heater Dealers,Construction & Repair > Water Heater Dealers > Gas Water Heater Dealers,3,true,true,true,11,142,10,4
+2162116,1382,Oil Water Heater Dealers,Construction & Repair > Water Heater Dealers > Oil Water Heater Dealers,3,true,true,true,11,118,11,3
+2162117,1383,Residential Water Heaters,Construction & Repair > Water Heater Dealers > Residential Water Heaters,3,true,true,true,13,135,12,4
+2162118,1385,Solar Water Heater Dealers,Construction & Repair > Water Heater Dealers > Solar Water Heater Dealers,3,true,true,true,16,108,10,4
+2162119,1386,Tankless Water Heater Dealers,Construction & Repair > Water Heater Dealers > Tankless Water Heater Dealers,3,true,true,true,15,143,9,4
+2162120,1387,Wholesale Water Heaters,Construction & Repair > Water Heater Dealers > Wholesale Water Heaters,3,true,true,true,10,102,12,4
+2284722,2697,Water Heater Dealers - General,Construction & Repair > Water Heater Dealers > Water Heater Dealers - General,3,true,true,true,12,98,10,4
+2162122,1388,Water Well Drilling & Services,Construction & Repair > Water Well Drilling & Services,2,false,false,true,0,0,0,0
+2162123,1389,Commercial Water Well Drilling & Services,Construction & Repair > Water Well Drilling & Services > Commercial Water Well Drilling & Services,3,true,true,true,12,100,12,4
+2162124,1390,Residential Water Well Drilling & Services,Construction & Repair > Water Well Drilling & Services > Residential Water Well Drilling & Services,3,true,true,true,10,102,12,4
+2162125,1391,Water Well Drilling Repairs,Construction & Repair > Water Well Drilling & Services > Water Well Drilling Repairs,3,true,true,true,12,127,12,4
+2162126,1392,Water Well Drilling Sales & Installations,Construction & Repair > Water Well Drilling & Services > Water Well Drilling Sales & Installations,3,true,true,true,24,115,12,4
+2162128,159,Window & Glass Dealers,Construction & Repair > Window & Glass Dealers,2,false,false,true,0,0,0,0
+2162129,1393,Basement Windows,Construction & Repair > Window & Glass Dealers > Basement Windows,3,true,true,true,13,162,10,3
+2162130,1394,Bay & Bow Windows,Construction & Repair > Window & Glass Dealers > Bay & Bow Windows,3,true,true,true,24,177,9,4
+2162131,1395,Commercial Windows,Construction & Repair > Window & Glass Dealers > Commercial Windows,3,true,true,true,19,175,9,4
+2162132,1396,Custom Windows,Construction & Repair > Window & Glass Dealers > Custom Windows,3,true,true,true,16,188,11,4
+2162133,1397,Dual Pane Windows,Construction & Repair > Window & Glass Dealers > Dual Pane Windows,3,true,true,true,15,155,10,4
+2162134,1398,Energy Efficient Windows,Construction & Repair > Window & Glass Dealers > Energy Efficient Windows,3,true,true,true,19,161,12,4
+2162135,1399,Glass Block Windows,Construction & Repair > Window & Glass Dealers > Glass Block Windows,3,true,true,true,10,170,13,4
+2162136,2419,Glaziers,Construction & Repair > Window & Glass Dealers > Glaziers,3,true,true,true,13,166,11,4
+2162137,1400,Hurricane Windows,Construction & Repair > Window & Glass Dealers > Hurricane Windows,3,true,true,true,13,171,11,4
+2162138,1401,Insulated Windows,Construction & Repair > Window & Glass Dealers > Insulated Windows,3,true,true,true,12,173,9,4
+2162139,185,Glass Replacements & Repairs,Construction & Repair > Window & Glass Dealers > Glass Replacements & Repairs,3,true,true,true,30,317,12,4
+2162140,1402,Sliding Windows,Construction & Repair > Window & Glass Dealers > Sliding Windows,3,true,true,true,13,175,9,4
+2162141,1403,Solar Windows,Construction & Repair > Window & Glass Dealers > Solar Windows,3,true,true,true,13,185,11,4
+2162142,1404,Soundproof Windows,Construction & Repair > Window & Glass Dealers > Soundproof Windows,3,true,true,true,15,158,11,4
+2162143,1405,Stained Glass Windows,Construction & Repair > Window & Glass Dealers > Stained Glass Windows,3,true,true,true,20,168,9,4
+2162144,1406,Storm Windows,Construction & Repair > Window & Glass Dealers > Storm Windows,3,true,true,true,19,165,8,4
+2162145,1407,Wholesale Windows,Construction & Repair > Window & Glass Dealers > Wholesale Windows,3,true,true,true,10,187,10,4
+2162146,1408,Window Repairs,Construction & Repair > Window & Glass Dealers > Window Repairs,3,true,true,true,21,267,12,4
+2162147,160,Window Installations,Construction & Repair > Window & Glass Dealers > Window Installations,3,true,true,true,20,291,12,4
+2162148,1409,Window Screens,Construction & Repair > Window & Glass Dealers > Window Screens,3,true,true,true,16,180,12,4
+2162149,2566,Window Shutters,Construction & Repair > Window & Glass Dealers > Window Shutters,3,true,true,true,23,158,10,4
+2162150,1410,Window Tinting,Construction & Repair > Window & Glass Dealers > Window Tinting,3,true,true,true,24,164,11,4
+3076851,3076851,Double Hung Windows,Construction & Repair > Window & Glass Dealers > Double Hung Windows,3,true,true,true,26,156,10,4
+3076852,3076852,Picture Windows,Construction & Repair > Window & Glass Dealers > Picture Windows,3,true,true,true,26,150,10,4
+3076853,3076853,Awning Windows,Construction & Repair > Window & Glass Dealers > Awning Windows,3,true,true,true,20,153,9,4
+3076890,3076890,Casement Windows,Construction & Repair > Window & Glass Dealers > Casement Windows,3,true,true,true,32,155,12,4
+3106568,3106568,Vinyl Windows,Construction & Repair > Window & Glass Dealers > Vinyl Windows,3,true,true,true,13,214,10,4
+3720743,3720743,Replacement Windows,Construction & Repair > Window & Glass Dealers > Replacement Windows,3,true,true,true,24,201,12,4
+10295518,,Window Dealers,Construction & Repair > Window & Glass Dealers > Window Dealers,3,true,true,true,13,200,12,4
+10295520,,Glass Dealers,Construction & Repair > Window & Glass Dealers > Glass Dealers,3,true,true,true,11,196,12,4
+2162151,186,Woodworking Supplies,Construction & Repair > Woodworking Supplies,2,true,true,true,13,116,12,4
+2162270,2421,Solar Energy Equipment & Services,Construction & Repair > Solar Energy Equipment & Services,2,false,false,true,0,0,0,0
+2162271,2423,Solar Panel Equipment,Construction & Repair > Solar Energy Equipment & Services > Solar Panel Equipment,3,true,true,true,19,125,9,4
+2162272,2424,Solar Panel Installation,Construction & Repair > Solar Energy Equipment & Services > Solar Panel Installation,3,true,true,true,19,111,9,4
+2162273,2425,Solar Panel Repair,Construction & Repair > Solar Energy Equipment & Services > Solar Panel Repair,3,true,true,true,20,132,12,4
+2162274,2399,Wind Energy Equipment & Services,Construction & Repair > Wind Energy Equipment & Services,2,false,false,true,0,0,0,0
+2162276,2401,Wind Turbine Installation,Construction & Repair > Wind Energy Equipment & Services > Wind Turbine Installation,3,true,true,true,12,109,10,4
+2162277,2402,Wind Turbine Repair,Construction & Repair > Wind Energy Equipment & Services > Wind Turbine Repair,3,true,true,true,13,112,12,4
+2162328,1502,Architects,Construction & Repair > Architects,2,false,false,true,0,0,0,0
+2162329,1503,Commercial Architects,Construction & Repair > Architects > Commercial Architects,3,true,true,true,15,103,11,4
+2162330,1504,Residential Architects,Construction & Repair > Architects > Residential Architects,3,true,true,true,18,118,12,4
+2284747,2723,Architects - General,Construction & Repair > Architects > Architects - General,3,true,true,true,19,104,10,4
+2162556,326,Chimney Services,Construction & Repair > Chimney Services,2,false,false,true,0,0,0,0
+2162557,327,Chimney Cleaning,Construction & Repair > Chimney Services > Chimney Cleaning,3,true,true,true,12,120,10,4
+2162558,1661,Chimney Liners & Materials,Construction & Repair > Chimney Services > Chimney Liners & Materials,3,true,true,true,27,99,12,4
+2162559,328,Chimney Repairs,Construction & Repair > Chimney Services > Chimney Repairs,3,true,true,true,22,119,10,4
+2162560,1662,Commercial Chimney Cleaning & Repairs,Construction & Repair > Chimney Services > Commercial Chimney Cleaning & Repairs,3,true,true,true,33,119,12,4
+2284773,2749,Chimney Services - General,Construction & Repair > Chimney Services > Chimney Services - General,3,true,true,true,20,99,9,4
+2162573,1665,"Fountains, Ponds & Waterfalls","Construction & Repair > Fountains, Ponds & Waterfalls",2,false,false,true,0,0,0,0
+2162574,1761,Pond Installations,"Construction & Repair > Fountains, Ponds & Waterfalls > Pond Installations",3,true,true,true,23,101,12,4
+2162575,341,Pond Equipment & Supplies,"Construction & Repair > Fountains, Ponds & Waterfalls > Pond Equipment & Supplies",3,true,true,true,17,98,10,4
+2162646,387,Waterfall Installations,"Construction & Repair > Fountains, Ponds & Waterfalls > Waterfall Installations",3,true,true,true,21,109,11,4
+2284776,2752,"Fountains, Ponds & Waterfalls - General","Construction & Repair > Fountains, Ponds & Waterfalls > Fountains, Ponds & Waterfalls - General",3,true,true,true,28,103,8,4
+10861909,,Pond Restoration & Maintenance Services,"Construction & Repair > Fountains, Ponds & Waterfalls > Pond Restoration & Maintenance Services",3,true,true,true,24,92,12,4
+2162636,342,Landscape Contractors,Construction & Repair > Landscape Contractors,2,false,false,true,0,0,0,0
+2162637,1708,Commercial Irrigation,Construction & Repair > Landscape Contractors > Commercial Irrigation,3,true,true,true,14,122,13,4
+2162638,1709,Commercial Landscape Contractors,Construction & Repair > Landscape Contractors > Commercial Landscape Contractors,3,true,true,true,16,119,9,4
+2162640,386,New Lawns & Sod Installations,Construction & Repair > Landscape Contractors > New Lawns & Sod Installations,3,true,true,true,12,123,11,4
+2162641,348,Patio & Walkway Contractors,Construction & Repair > Landscape Contractors > Patio & Walkway Contractors,3,true,true,true,22,97,9,4
+2162642,1710,Residential Landscape Contractors,Construction & Repair > Landscape Contractors > Residential Landscape Contractors,3,true,true,true,11,118,8,4
+2162643,368,Sprinkler System Repairing,Construction & Repair > Landscape Contractors > Sprinkler System Repairing,3,true,true,true,24,118,10,4
+2162644,347,Sprinkler Systems,Construction & Repair > Landscape Contractors > Sprinkler Systems,3,true,true,true,12,125,9,4
+2162645,1711,Stone Walls & Retaining Walls,Construction & Repair > Landscape Contractors > Stone Walls & Retaining Walls,3,true,true,true,33,136,12,4
+2284782,2758,Landscape Contractors - General,Construction & Repair > Landscape Contractors > Landscape Contractors - General,3,true,true,true,18,136,9,4
+2422257,2422257,Weed Abatement,Construction & Repair > Landscape Contractors > Weed Abatement,3,true,true,true,21,123,9,4
+2454972,2454972,Hardscaping,Construction & Repair > Landscape Contractors > Hardscaping,3,true,true,true,26,123,11,4
+2497930,2497930,Yard Cleanup,Construction & Repair > Landscape Contractors > Yard Cleanup,3,true,true,true,60,94,12,4
+2767220,2767220,Concrete Curbing,Construction & Repair > Landscape Contractors > Concrete Curbing,3,true,true,true,14,94,10,4
+3145041,3145041,Landscape Design Services,Construction & Repair > Landscape Contractors > Landscape Design Services,3,true,true,true,18,114,12,4
+10533892,,Lawn Maintenance Services,Construction & Repair > Landscape Contractors > Lawn Maintenance Services,3,true,true,true,23,124,12,4
+2162712,1759,Wallpaper & Wall Coverings,Construction & Repair > Wallpaper & Wall Coverings,2,true,true,true,30,109,12,4
+2162714,2516,Waterproofing,Construction & Repair > Waterproofing,2,true,true,true,16,130,10,4
+2163163,2559,Home Builders,Construction & Repair > Home Builders,2,true,true,true,20,131,10,4
+2163165,1062,Real Estate Inspectors,Construction & Repair > Real Estate Inspectors,2,true,true,true,17,108,12,4
+2284692,2700,Construction & Repair - General,Construction & Repair > Construction & Repair - General,2,true,true,true,12,109,10,4
+2332978,2332978,Lifts,Construction & Repair > Lifts,2,false,false,true,0,0,0,0
+2332981,2332981,Lifts Sales & Installations,Construction & Repair > Lifts > Lifts Sales & Installations,3,true,true,true,80,129,11,4
+2332982,2332982,Lifts Maintenance & Service,Construction & Repair > Lifts > Lifts Maintenance & Service,3,true,true,true,78,134,11,4
+2332983,2332983,Residential Lifts Sales & Installations,Construction & Repair > Lifts > Residential Lifts Sales & Installations,3,true,true,true,111,126,10,4
+2332985,2332985,Commercial Lifts Sales & Installations,Construction & Repair > Lifts > Commercial Lifts Sales & Installations,3,true,true,true,111,126,11,4
+2332979,2332979,Elevators,Construction & Repair > Elevators,2,false,false,true,0,0,0,0
+2334266,2334266,Elevator Sales & Installations,Construction & Repair > Elevators > Elevator Sales & Installations,3,true,true,true,36,125,11,4
+2334268,2334268,Elevator Maintenance & Services,Construction & Repair > Elevators > Elevator Maintenance & Services,3,true,true,true,34,132,11,4
+2334275,2334275,Residential Elevator Sales & Installations,Construction & Repair > Elevators > Residential Elevator Sales & Installations,3,true,true,true,81,123,9,4
+2334277,2334277,Residential Elevator Maintenance & Services,Construction & Repair > Elevators > Residential Elevator Maintenance & Services,3,true,true,true,66,129,11,4
+2332980,2332980,Ramps,Construction & Repair > Ramps,2,false,false,true,0,0,0,0
+2333977,2333977,Ramp Sales & Installations,Construction & Repair > Ramps > Ramp Sales & Installations,3,true,true,true,36,125,10,4
+2334009,2334009,Ramp Maintenance & Services,Construction & Repair > Ramps > Ramp Maintenance & Services,3,true,true,true,34,136,11,4
+2334014,2334014,Residential Ramp Sales & Installations,Construction & Repair > Ramps > Residential Ramp Sales & Installations,3,true,true,true,80,122,10,4
+2334016,2334016,Commercial Ramp Sales & Installations,Construction & Repair > Ramps > Commercial Ramp Sales & Installations,3,true,true,true,81,122,11,4
+2334026,2334026,Commercial Ramp Maintenance & Services,Construction & Repair > Ramps > Commercial Ramp Maintenance & Services,3,true,true,true,66,133,11,4
+2678242,2678242,Inspection Services,Construction & Repair > Inspection Services,2,false,false,true,0,0,0,0
+2679722,2679722,Mold Inspection,Construction & Repair > Inspection Services > Mold Inspection,3,true,true,true,30,103,12,4
+2679723,2679723,Radon Inspection,Construction & Repair > Inspection Services > Radon Inspection,3,true,true,true,30,101,12,4
+2709515,2709515,Pressure & Power Washing,Construction & Repair > Pressure & Power Washing,2,false,false,true,0,0,0,0
+2709516,2709516,Residential Pressure & Power Washing,Construction & Repair > Pressure & Power Washing > Residential Pressure & Power Washing,3,true,true,true,37,122,11,4
+3067120,3067120,Commercial Pressure & Power Washing,Construction & Repair > Pressure & Power Washing > Commercial Pressure & Power Washing,3,true,true,true,32,128,10,4
+3067121,3067121,Pressure & Power Washing - General,Construction & Repair > Pressure & Power Washing > Pressure & Power Washing - General,3,true,true,true,24,112,12,4
+3067124,3067124,Pressure & Power Washing Equipment,Construction & Repair > Pressure & Power Washing > Pressure & Power Washing Equipment,3,true,true,true,54,107,7,4
+2744979,2744979,Commercial Safety Equipment,Construction & Repair > Commercial Safety Equipment,2,true,true,true,25,116,10,4
+2798384,2798384,Construction Management,Construction & Repair > Construction Management,2,true,true,true,15,101,7,4
+2866133,2866133,Kitchen Remodeling,Construction & Repair > Kitchen Remodeling,2,false,false,true,0,0,0,0
+2161970,1290,Kitchen Remodeling - General,Construction & Repair > Kitchen Remodeling > Kitchen Remodeling - General,3,true,true,true,27,94,12,4
+2162101,1372,Kitchen Fixtures,Construction & Repair > Kitchen Remodeling > Kitchen Fixtures,3,true,true,true,18,103,12,4
+6013000,6013000,Professional Kitchen Hoods,Construction & Repair > Kitchen Remodeling > Professional Kitchen Hoods,3,true,true,true,6,142,12,4
+6858055,6858055,Kitchen Faucets,Construction & Repair > Kitchen Remodeling > Kitchen Faucets,3,true,true,true,5,99,12,4
+6909432,6909432,Kitchen Sinks,Construction & Repair > Kitchen Remodeling > Kitchen Sinks,3,true,true,true,7,100,12,4
+6909433,6909433,Kitchen Fans,Construction & Repair > Kitchen Remodeling > Kitchen Fans,3,true,true,true,6,98,12,4
+6909434,6909434,Kitchen Backsplash,Construction & Repair > Kitchen Remodeling > Kitchen Backsplash,3,true,true,true,5,97,9,4
+2898952,2898952,Tile Services,Construction & Repair > Tile Services,2,false,false,true,0,0,0,0
+2161933,1272,Tile Cleaning,Construction & Repair > Tile Services > Tile Cleaning,3,true,true,true,18,128,8,4
+2898977,2898977,Tile Installations,Construction & Repair > Tile Services > Tile Installations,3,true,true,true,17,117,9,4
+2898978,2898978,Tile Repairs,Construction & Repair > Tile Services > Tile Repairs,3,true,true,true,43,119,10,4
+3107837,3107837,Grout Cleaning,Construction & Repair > Tile Services > Grout Cleaning,3,true,true,true,11,97,11,4
+3107838,3107838,Grouting Service,Construction & Repair > Tile Services > Grouting Service,3,true,true,true,12,100,11,4
+2924407,2924407,Garages,Construction & Repair > Garages,2,false,false,true,0,0,0,0
+2161936,192,Garage Door Installations,Construction & Repair > Garages > Garage Door Installations,3,true,true,true,23,128,9,4
+2161937,193,Garage Door Repairs,Construction & Repair > Garages > Garage Door Repairs,3,true,true,true,33,133,12,4
+2161938,194,Garage Door Sales,Construction & Repair > Garages > Garage Door Sales,3,true,true,true,35,126,12,4
+6871043,6871043,Carports & Garages,Construction & Repair > Garages > Carports & Garages,3,true,true,true,8,91,12,4
+8246082,8246082,Carports,Construction & Repair > Garages > Carports,3,true,true,true,7,90,13,4
+8246083,8246083,Garages - General,Construction & Repair > Garages > Garages - General,3,true,true,true,8,126,12,4
+11362324,,Garage Door Parts,Construction & Repair > Garages > Garage Door Parts,3,true,true,true,20,123,12,4
+2924411,2924411,Wire Basket Manufacturers,Construction & Repair > Wire Basket Manufacturers,2,true,true,true,16,108,12,4
+2924413,2924413,Dunnage Supplies,Construction & Repair > Dunnage Supplies,2,true,true,true,18,105,11,4
+2985321,2985321,Thermography Services,Construction & Repair > Thermography Services,2,true,true,true,27,97,10,4
+2994313,2994313,Geothermal Heating Systems,Construction & Repair > Geothermal Heating Systems,2,false,false,true,0,0,0,0
+2161957,2486,Geothermal Heating Systems - General,Construction & Repair > Geothermal Heating Systems > Geothermal Heating Systems - General,3,true,true,true,27,107,9,4
+2995459,2995459,Geothermal Heating Information,Construction & Repair > Geothermal Heating Systems > Geothermal Heating Information,3,true,true,true,12,108,8,4
+2995461,2995461,Commercial Geothermal Heating Systems,Construction & Repair > Geothermal Heating Systems > Commercial Geothermal Heating Systems,3,true,true,true,14,128,10,4
+3054397,3054397,Mobile & Modular Homes,Construction & Repair > Mobile & Modular Homes,2,false,false,true,0,0,0,0
+2161993,202,Mobile Home Repairs,Construction & Repair > Mobile & Modular Homes > Mobile Home Repairs,3,true,true,true,12,124,12,4
+2163153,1034,Mobile Home Sales,Construction & Repair > Mobile & Modular Homes > Mobile Home Sales,3,true,true,true,16,107,11,4
+2163155,1084,Mobile Home Parts & Accessories,Construction & Repair > Mobile & Modular Homes > Mobile Home Parts & Accessories,3,true,true,true,10,118,11,4
+2765555,2765555,Modular Homes,Construction & Repair > Mobile & Modular Homes > Modular Homes,3,true,true,true,10,107,9,4
+3056718,3056718,Heavy Equipment,Construction & Repair > Heavy Equipment,2,false,false,true,0,0,0,0
+2161905,1249,Excavating Equipment,Construction & Repair > Heavy Equipment > Excavating Equipment,3,true,true,true,19,126,12,4
+2161958,2511,Heavy Equipment Rental,Construction & Repair > Heavy Equipment > Heavy Equipment Rental,3,true,true,true,8,122,9,4
+2161959,2574,Heavy Equipment Sales,Construction & Repair > Heavy Equipment > Heavy Equipment Sales,3,true,true,true,22,126,10,4
+2380868,2380868,Used Excavating Equipment,Construction & Repair > Heavy Equipment > Used Excavating Equipment,3,true,true,true,17,119,9,4
+2380869,2380869,Excavating Equipment Rentals,Construction & Repair > Heavy Equipment > Excavating Equipment Rentals,3,true,true,true,22,116,9,4
+11358721,,Heavy Equipment Repairs & Services,Construction & Repair > Heavy Equipment > Heavy Equipment Repairs & Services,3,true,true,true,21,149,12,4
+3111761,3111761,Oil Tank Removal,Construction & Repair > Oil Tank Removal,2,true,true,true,13,100,11,4
+4255358,4255358,"Construction & Repair, Custom Categories","Construction & Repair > Construction & Repair, Custom Categories",2,false,false,true,0,0,0,0
+4255696,4255696,"Construction & Repair, Merchant Competitor Category 005","Construction & Repair > Construction & Repair, Custom Categories > Construction & Repair, Merchant Competitor Category 005",3,true,true,true,0,0,0,0
+4255697,4255697,"Construction & Repair, Merchant Specific Category 001","Construction & Repair > Construction & Repair, Custom Categories > Construction & Repair, Merchant Specific Category 001",3,true,true,true,0,0,0,0
+4255698,4255698,"Construction & Repair, Merchant Specific Category 002","Construction & Repair > Construction & Repair, Custom Categories > Construction & Repair, Merchant Specific Category 002",3,true,true,true,0,0,0,0
+4255699,4255699,"Construction & Repair, Merchant Specific Category 003","Construction & Repair > Construction & Repair, Custom Categories > Construction & Repair, Merchant Specific Category 003",3,true,true,true,0,0,0,0
+4255700,4255700,"Construction & Repair, Merchant Specific Category 004","Construction & Repair > Construction & Repair, Custom Categories > Construction & Repair, Merchant Specific Category 004",3,true,true,true,0,0,0,0
+4255701,4255701,"Construction & Repair, Merchant Specific Category 005","Construction & Repair > Construction & Repair, Custom Categories > Construction & Repair, Merchant Specific Category 005",3,true,true,true,0,0,0,0
+4255702,4255702,"Construction & Repair, Merchant Brand Category 001","Construction & Repair > Construction & Repair, Custom Categories > Construction & Repair, Merchant Brand Category 001",3,true,true,true,0,0,0,0
+4255703,4255703,"Construction & Repair, Merchant Brand Category 002","Construction & Repair > Construction & Repair, Custom Categories > Construction & Repair, Merchant Brand Category 002",3,true,true,true,0,0,0,0
+4255704,4255704,"Construction & Repair, Merchant Brand Category 003","Construction & Repair > Construction & Repair, Custom Categories > Construction & Repair, Merchant Brand Category 003",3,true,true,true,0,0,0,0
+4255705,4255705,"Construction & Repair, Merchant Brand Category 004","Construction & Repair > Construction & Repair, Custom Categories > Construction & Repair, Merchant Brand Category 004",3,true,true,true,0,0,0,0
+4255706,4255706,"Construction & Repair, Merchant Brand Category 005","Construction & Repair > Construction & Repair, Custom Categories > Construction & Repair, Merchant Brand Category 005",3,true,true,true,0,0,0,0
+4255707,4255707,"Construction & Repair, Merchant Competitor Category 001","Construction & Repair > Construction & Repair, Custom Categories > Construction & Repair, Merchant Competitor Category 001",3,true,true,true,0,0,0,0
+4255708,4255708,"Construction & Repair, Merchant Competitor Category 002","Construction & Repair > Construction & Repair, Custom Categories > Construction & Repair, Merchant Competitor Category 002",3,true,true,true,0,0,0,0
+4255709,4255709,"Construction & Repair, Merchant Competitor Category 003","Construction & Repair > Construction & Repair, Custom Categories > Construction & Repair, Merchant Competitor Category 003",3,true,true,true,0,0,0,0
+4255710,4255710,"Construction & Repair, Merchant Competitor Category 004","Construction & Repair > Construction & Repair, Custom Categories > Construction & Repair, Merchant Competitor Category 004",3,true,true,true,0,0,0,0
+5412769,5412769,HVAC Services,Construction & Repair > HVAC Services,2,false,false,true,0,0,0,0
+2161961,2483,Commercial HVAC Services,Construction & Repair > HVAC Services > Commercial HVAC Services,3,true,true,true,25,190,12,4
+2234434,2234434,Residential HVAC Services,Construction & Repair > HVAC Services > Residential HVAC Services,3,true,true,true,22,189,12,4
+5414595,5414595,Emergency HVAC Services,Construction & Repair > HVAC Services > Emergency HVAC Services,3,true,true,true,17,194,12,4
+6461765,6461765,HVAC Services - General,Construction & Repair > HVAC Services > HVAC Services - General,3,true,true,true,60,163,12,4
+6822552,6822552,Welding Equipment & Supplies,Construction & Repair > Welding Equipment & Supplies,2,false,false,true,0,0,0,0
+2162127,184,Welding Equipment & Supplies - General,Construction & Repair > Welding Equipment & Supplies > Welding Equipment & Supplies - General,3,true,true,true,5,124,12,4
+6916238,6916238,Welding Supplies,Construction & Repair > Welding Equipment & Supplies > Welding Supplies,3,true,true,true,7,122,12,4
+6850630,6850630,Portable Toilets,Construction & Repair > Portable Toilets,2,false,false,true,0,0,0,0
+6850631,6850631,Portable Toilets - General,Construction & Repair > Portable Toilets > Portable Toilets - General,3,true,true,true,13,105,11,4
+6850632,6850632,Portable Restroom Trailers,Construction & Repair > Portable Toilets > Portable Restroom Trailers,3,true,true,true,8,103,12,4
+6857836,6857836,Bathroom Remodeling,Construction & Repair > Bathroom Remodeling,2,false,false,true,0,0,0,0
+2161832,1207,Bathtubs & Sinks - Refinishing & Repairing,Construction & Repair > Bathroom Remodeling > Bathtubs & Sinks - Refinishing & Repairing,3,true,true,true,27,126,8,4
+2161833,2369,Shower Remodeling,Construction & Repair > Bathroom Remodeling > Shower Remodeling,3,true,true,true,25,99,12,4
+2161834,2370,Tub Conversions,Construction & Repair > Bathroom Remodeling > Tub Conversions,3,true,true,true,11,123,10,4
+2162013,1322,Bathroom Fixture Installations,Construction & Repair > Bathroom Remodeling > Bathroom Fixture Installations,3,true,true,true,15,135,12,4
+2284685,2661,Bathroom Remodeling - General,Construction & Repair > Bathroom Remodeling > Bathroom Remodeling - General,3,true,true,true,29,148,12,4
+6871041,6871041,Paving Materials,Construction & Repair > Paving Materials,2,false,true,true,10,159,12,4
+6871045,6871045,Staircases,Construction & Repair > Staircases,2,true,true,true,18,93,12,4
+6918750,6918750,Home Remodeling,Construction & Repair > Home Remodeling,2,false,false,true,0,0,0,0
+6918760,6918760,Home Remodeling - General,Construction & Repair > Home Remodeling > Home Remodeling - General,3,true,true,true,9,95,12,4
+7381562,7381562,Asbestos Services,Construction & Repair > Asbestos Services,2,false,false,true,0,0,0,0
+6857523,6857523,Asbestos Inspection,Construction & Repair > Asbestos Services > Asbestos Inspection,3,true,true,true,9,105,12,4
+7388862,7388862,Asbestos Removal,Construction & Repair > Asbestos Services > Asbestos Removal,3,true,true,true,19,105,12,4
+7388863,7388863,Asbestos Removal Companies,Construction & Repair > Asbestos Services > Asbestos Removal Companies,3,true,true,true,5,93,12,4
+7388865,7388865,Asbestos Abatement,Construction & Repair > Asbestos Services > Asbestos Abatement,3,true,true,true,7,97,12,4
+7389458,7389458,Asbestos Testing,Construction & Repair > Asbestos Services > Asbestos Testing,3,true,true,true,8,99,12,4
+7427655,7427655,Asphalt Painting,Construction & Repair > Asphalt Painting,2,false,false,true,0,0,0,0
+7435780,7435780,Asphalt Painting - General,Construction & Repair > Asphalt Painting > Asphalt Painting - General,3,true,true,true,7,96,8,4
+7435781,7435781,Asphalt Striping,Construction & Repair > Asphalt Painting > Asphalt Striping,3,true,true,true,7,95,8,4
+7435782,7435782,Curb Painting,Construction & Repair > Asphalt Painting > Curb Painting,3,true,true,true,8,96,9,4
+7435783,7435783,Parking Lot Painting,Construction & Repair > Asphalt Painting > Parking Lot Painting,3,true,true,true,10,96,8,4
+7435784,7435784,Parking Lot Striping,Construction & Repair > Asphalt Painting > Parking Lot Striping,3,true,true,true,9,96,9,4
+7435785,7435785,Pavement Striping,Construction & Repair > Asphalt Painting > Pavement Striping,3,true,true,true,4,96,9,4
+7435786,7435786,Road Markings,Construction & Repair > Asphalt Painting > Road Markings,3,true,true,true,11,96,8,4
+7785810,7785810,Toilets,Construction & Repair > Toilets,2,false,false,true,0,0,0,0
+6857794,6857794,Toilets - General,Construction & Repair > Toilets > Toilets - General,3,true,true,true,7,125,12,4
+7785966,7785966,Tankless Toilets,Construction & Repair > Toilets > Tankless Toilets,3,true,true,true,6,102,12,4
+7823047,7823047,Modern Toilets,Construction & Repair > Toilets > Modern Toilets,3,true,true,true,5,102,10,3
+7858327,7858327,Cranes,Construction & Repair > Cranes,2,false,false,true,0,0,0,0
+7858340,7858340,Crane Rentals,Construction & Repair > Cranes > Crane Rentals,3,true,true,true,30,72,12,4
+7858341,7858341,Crane Repairs,Construction & Repair > Cranes > Crane Repairs,3,true,true,true,0,0,0,0
+7858342,7858342,Crane Sales,Construction & Repair > Cranes > Crane Sales,3,true,true,true,0,0,0,0
+9087423,9087423,Boat Cranes,Construction & Repair > Cranes > Boat Cranes,3,true,true,true,0,0,0,0
+9087425,9087425,Crawler Cranes,Construction & Repair > Cranes > Crawler Cranes,3,true,true,true,0,0,0,0
+7920533,7920533,Fascias & Soffits,Construction & Repair > Fascias & Soffits,2,false,false,true,0,0,0,0
+6865673,6865673,Fascias,Construction & Repair > Fascias & Soffits > Fascias,3,true,true,true,7,127,12,4
+7940964,7940964,Fascia Repairs,Construction & Repair > Fascias & Soffits > Fascia Repairs,3,true,true,true,7,114,12,4
+7940967,7940967,Fascia Installations,Construction & Repair > Fascias & Soffits > Fascia Installations,3,true,true,true,10,112,11,4
+7940978,7940978,Soffits,Construction & Repair > Fascias & Soffits > Soffits,3,true,true,true,9,124,12,4
+7940980,7940980,Soffit Repairs,Construction & Repair > Fascias & Soffits > Soffit Repairs,3,true,true,true,7,120,12,4
+7940981,7940981,Soffit Installations,Construction & Repair > Fascias & Soffits > Soffit Installations,3,true,true,true,6,114,12,4
+8309060,8309060,Ladders,Construction & Repair > Ladders,2,false,false,true,0,0,0,0
+3081578,3081578,Ladders - General,Construction & Repair > Ladders > Ladders - General,3,true,true,true,7,105,12,4
+8318606,8318606,Window Ladders,Construction & Repair > Ladders > Window Ladders,3,true,true,true,0,0,0,0
+8371789,8371789,Plumbing Equipment & Supplies,Construction & Repair > Plumbing Equipment & Supplies,2,false,false,true,0,0,0,0
+2162016,1324,Commercial Plumbing Fixtures & Supplies,Construction & Repair > Plumbing Equipment & Supplies > Commercial Plumbing Fixtures & Supplies,3,true,true,true,17,133,12,4
+2162021,1327,Plumbing Fixtures & Supplies,Construction & Repair > Plumbing Equipment & Supplies > Plumbing Fixtures & Supplies,3,true,true,true,14,136,11,4
+2162023,171,Residential Plumbing Fixtures & Supplies,Construction & Repair > Plumbing Equipment & Supplies > Residential Plumbing Fixtures & Supplies,3,true,true,true,12,133,11,4
+2162030,1330,Wholesale Plumbing Fixtures & Supplies,Construction & Repair > Plumbing Equipment & Supplies > Wholesale Plumbing Fixtures & Supplies,3,true,true,true,12,98,12,4
+5942900,5942900,Storm Drains,Construction & Repair > Plumbing Equipment & Supplies > Storm Drains,3,true,true,true,11,115,12,4
+8417936,8417936,Snake Drain Cleaners,Construction & Repair > Plumbing Equipment & Supplies > Snake Drain Cleaners,3,true,true,true,9,87,10,4
+8435703,8435703,Showers,Construction & Repair > Showers,2,false,false,true,0,0,0,0
+2681646,2681646,Shower Doors & Enclosures,Construction & Repair > Showers > Shower Doors & Enclosures,3,true,true,true,22,122,13,4
+6857825,6857825,Showers - General,Construction & Repair > Showers > Showers - General,3,true,true,true,8,124,12,4
+6857826,6857826,Shower Accessories,Construction & Repair > Showers > Shower Accessories,3,true,true,true,14,123,12,4
+6857830,6857830,Shower Heads,Construction & Repair > Showers > Shower Heads,3,true,true,true,7,124,12,4
+6857835,6857835,Shower Curtains,Construction & Repair > Showers > Shower Curtains,3,true,true,true,5,126,12,4
+8507288,8507288,Glass Shower Doors,Construction & Repair > Showers > Glass Shower Doors,3,true,true,true,18,96,12,4
+8942712,8942712,Custom Glass Shower Doors,Construction & Repair > Showers > Custom Glass Shower Doors,3,true,true,true,10,104,12,4
+8942713,8942713,Frameless Glass Shower Doors,Construction & Repair > Showers > Frameless Glass Shower Doors,3,true,true,true,13,124,9,4
+8942714,8942714,Glass Shower Doors By Size,Construction & Repair > Showers > Glass Shower Doors By Size,3,true,true,true,11,147,12,4
+8942715,8942715,Glass Shower Doors By Type,Construction & Repair > Showers > Glass Shower Doors By Type,3,true,true,true,14,146,12,4
+8942716,8942716,Glass Shower Enclosures,Construction & Repair > Showers > Glass Shower Enclosures,3,true,true,true,11,150,9,4
+8942717,8942717,Glass Shower Panels,Construction & Repair > Showers > Glass Shower Panels,3,true,true,true,11,150,11,4
+8942719,8942719,Sliding Glass Shower Doors,Construction & Repair > Showers > Sliding Glass Shower Doors,3,true,true,true,10,126,10,4
+9212073,9212073,Glass Shower Wall Panels,Construction & Repair > Showers > Glass Shower Wall Panels,3,true,true,true,8,148,11,4
+9212076,9212076,Glass Shower Doors By Glass Type,Construction & Repair > Showers > Glass Shower Doors By Glass Type,3,true,true,true,11,149,12,4
+8435716,8435716,Accessible Showers,Construction & Repair > Accessible Showers,2,false,false,true,0,0,0,0
+2163543,2522,Wheelchair/Mobility Showers,Construction & Repair > Accessible Showers > Wheelchair/Mobility Showers,3,true,true,true,5,100,12,4
+7221557,7221557,ADA Showers,Construction & Repair > Accessible Showers > ADA Showers,3,true,true,true,5,100,12,4
+7221578,7221578,Wheelchair Showers,Construction & Repair > Accessible Showers > Wheelchair Showers,3,true,true,true,4,101,12,4
+7221579,7221579,Handicap Showers,Construction & Repair > Accessible Showers > Handicap Showers,3,true,true,true,5,102,12,4
+8507271,8507271,Disabled Showers,Construction & Repair > Accessible Showers > Disabled Showers,3,true,true,true,6,141,13,3
+8435717,8435717,Bathtubs,Construction & Repair > Bathtubs,2,false,false,true,0,0,0,0
+2163537,2521,Walk-In Bathtubs,Construction & Repair > Bathtubs > Walk-In Bathtubs,3,true,true,true,18,122,12,4
+6857791,6857791,Bathtubs - General,Construction & Repair > Bathtubs > Bathtubs - General,3,true,true,true,22,86,12,4
+8507270,8507270,Disabled Bathtubs,Construction & Repair > Bathtubs > Disabled Bathtubs,3,true,true,true,6,149,12,4
+8507275,8507275,Jacuzzi Bathtubs,Construction & Repair > Bathtubs > Jacuzzi Bathtubs,3,true,true,true,0,0,0,0
+8887206,8887206,Countertops,Construction & Repair > Countertops,2,false,false,true,0,0,0,0
+2161874,2418,Countertops - General,Construction & Repair > Countertops > Countertops - General,3,true,true,true,12,122,9,4
+6807268,6807268,Eco-Friendly Countertops,Construction & Repair > Countertops > Eco-Friendly Countertops,3,false,false,true,0,0,0,0
+6810542,6810542,Eco-Friendly Countertops - General,Construction & Repair > Countertops > Eco-Friendly Countertops > Eco-Friendly Countertops - General,4,true,true,true,6,113,12,4
+6810590,6810590,Bamboo Countertops,Construction & Repair > Countertops > Eco-Friendly Countertops > Bamboo Countertops,4,true,true,true,8,115,11,4
+6810592,6810592,Natural Stone Countertops,Construction & Repair > Countertops > Eco-Friendly Countertops > Natural Stone Countertops,4,true,true,true,5,115,11,4
+6810593,6810593,Quartz Countertops,Construction & Repair > Countertops > Eco-Friendly Countertops > Quartz Countertops,4,true,true,true,11,115,12,4
+6818186,6818186,Recycled Glass Countertops,Construction & Repair > Countertops > Eco-Friendly Countertops > Recycled Glass Countertops,4,true,true,true,10,112,12,4
+6818187,6818187,Recycled Paper Countertops,Construction & Repair > Countertops > Eco-Friendly Countertops > Recycled Paper Countertops,4,true,true,true,6,111,12,4
+6818188,6818188,Steel Countertops,Construction & Repair > Countertops > Eco-Friendly Countertops > Steel Countertops,4,true,true,true,10,113,12,4
+8887397,8887397,Bathroom Countertops,Construction & Repair > Countertops > Bathroom Countertops,3,true,true,true,8,141,12,4
+8887398,8887398,Cement Countertops,Construction & Repair > Countertops > Cement Countertops,3,true,true,true,4,138,12,4
+8887399,8887399,Concrete Countertops,Construction & Repair > Countertops > Concrete Countertops,3,true,true,true,8,142,12,4
+8887400,8887400,Glass Countertops,Construction & Repair > Countertops > Glass Countertops,3,true,true,true,6,150,12,4
+8887401,8887401,Granite Countertops,Construction & Repair > Countertops > Granite Countertops,3,true,true,true,13,153,12,4
+8887402,8887402,Kitchen Countertops,Construction & Repair > Countertops > Kitchen Countertops,3,true,true,true,7,141,12,4
+8887403,8887403,Laminate Countertops,Construction & Repair > Countertops > Laminate Countertops,3,true,true,true,4,150,12,4
+8887404,8887404,Marble Countertops,Construction & Repair > Countertops > Marble Countertops,3,true,true,true,5,150,11,4
+8887405,8887405,Soapstone Countertops,Construction & Repair > Countertops > Soapstone Countertops,3,true,true,true,8,148,12,4
+8887406,8887406,Solid Surface Countertops,Construction & Repair > Countertops > Solid Surface Countertops,3,true,true,true,7,141,10,4
+8887407,8887407,Stone Countertops,Construction & Repair > Countertops > Stone Countertops,3,true,true,true,4,141,11,4
+8887408,8887408,Tile Countertops,Construction & Repair > Countertops > Tile Countertops,3,true,true,true,10,146,12,4
+8887409,8887409,Wood Countertops,Construction & Repair > Countertops > Wood Countertops,3,true,true,true,11,141,12,4
+8979304,8979304,Water Treatment Systems,Construction & Repair > Water Treatment Systems,2,false,false,true,0,0,0,0
+8979542,8979542,Water Purification,Construction & Repair > Water Treatment Systems > Water Purification,3,true,true,true,10,128,12,4
+8979543,8979543,Water Softeners,Construction & Repair > Water Treatment Systems > Water Softeners,3,true,true,true,9,130,13,4
+8979544,8979544,Water Testing,Construction & Repair > Water Treatment Systems > Water Testing,3,true,true,true,11,133,11,4
+8979545,8979545,Water Softener Equipment,Construction & Repair > Water Treatment Systems > Water Softener Equipment,3,true,true,true,10,129,12,4
+8979546,8979546,Water Softener Installation,Construction & Repair > Water Treatment Systems > Water Softener Installation,3,true,true,true,5,125,10,4
+8979547,8979547,Water Softener Repairs,Construction & Repair > Water Treatment Systems > Water Softener Repairs,3,true,true,true,4,123,11,4
+8979578,8979578,Water Softener Service,Construction & Repair > Water Treatment Systems > Water Softener Service,3,true,true,true,7,125,12,4
+8979579,8979579,Water Treatment,Construction & Repair > Water Treatment Systems > Water Treatment,3,true,true,true,13,126,12,4
+9036219,9036219,Outdoor Cooling Systems,Construction & Repair > Outdoor Cooling Systems,2,false,false,true,0,0,0,0
+9036220,9036220,Commercial Misting Systems,Construction & Repair > Outdoor Cooling Systems > Commercial Misting Systems,3,true,true,true,9,149,12,4
+9036222,9036222,Outdoor Cooling Systems - General,Construction & Repair > Outdoor Cooling Systems > Outdoor Cooling Systems - General,3,true,true,true,10,146,12,4
+9036223,9036223,Residential Misting Systems,Construction & Repair > Outdoor Cooling Systems > Residential Misting Systems,3,true,true,true,6,148,11,4
+9829047,,Countertop Services,Construction & Repair > Countertop Services,2,false,false,true,0,0,0,0
+2161873,167,Countertop Installations,Construction & Repair > Countertop Services > Countertop Installations,3,true,true,true,26,112,12,4
+3107849,3107849,Countertop Services - General,Construction & Repair > Countertop Services > Countertop Services - General,3,true,true,true,12,106,11,4
+3107850,3107850,Countertop Refinishing,Construction & Repair > Countertop Services > Countertop Refinishing,3,true,true,true,12,107,12,4
+10342832,,Insulation Services,Construction & Repair > Insulation Services,2,false,false,true,0,0,0,0
+3949948,3949948,Air Sealing Services,Construction & Repair > Insulation Services > Air Sealing Services,3,true,true,true,12,93,9,4
+10342842,,Insulation Installations,Construction & Repair > Insulation Services > Insulation Installations,3,true,true,true,18,119,12,4
+10342844,,Sound-Proof Insulation,Construction & Repair > Insulation Services > Sound-Proof Insulation,3,true,true,true,0,0,0,0
+10533889,,Barns & Sheds,Construction & Repair > Barns & Sheds,2,false,false,true,0,0,0,0
+8583579,8583579,Livestock Shelters,Construction & Repair > Barns & Sheds > Livestock Shelters,3,true,true,true,19,123,12,4
+9861642,,Backyard Sheds,Construction & Repair > Barns & Sheds > Backyard Sheds,3,false,false,true,0,0,0,0
+9861646,,Backyard Office Sheds,Construction & Repair > Barns & Sheds > Backyard Sheds > Backyard Office Sheds,4,true,true,true,11,121,12,4
+9861647,,Backyard Sheds - General,Construction & Repair > Barns & Sheds > Backyard Sheds > Backyard Sheds - General,4,true,true,true,15,117,12,4
+9861648,,Backyard Storage Sheds,Construction & Repair > Barns & Sheds > Backyard Sheds > Backyard Storage Sheds,4,true,true,true,10,120,11,4
+9861649,,Backyard Studio Sheds,Construction & Repair > Barns & Sheds > Backyard Sheds > Backyard Studio Sheds,4,true,true,true,14,119,12,4
+9861650,,He Sheds,Construction & Repair > Barns & Sheds > Backyard Sheds > He Sheds,4,true,true,true,12,122,11,4
+9861651,,Prefab Backyard Sheds,Construction & Repair > Barns & Sheds > Backyard Sheds > Prefab Backyard Sheds,4,true,true,true,13,114,12,4
+9861652,,She Sheds,Construction & Repair > Barns & Sheds > Backyard Sheds > She Sheds,4,true,true,true,13,64,12,4
+10533890,,Storage Sheds,Construction & Repair > Barns & Sheds > Storage Sheds,3,true,true,true,25,148,12,4
+10533891,,Barns,Construction & Repair > Barns & Sheds > Barns,3,true,true,true,0,0,0,0
+10533893,,Garden Sheds,Construction & Repair > Barns & Sheds > Garden Sheds,3,true,true,true,17,154,12,4
+11373080,,Dock Builders,Construction & Repair > Dock Builders,2,true,true,true,25,121,12,4

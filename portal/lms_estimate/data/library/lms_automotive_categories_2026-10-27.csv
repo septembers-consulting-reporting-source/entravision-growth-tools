@@ -1,0 +1,1325 @@
+﻿category_id,xref_id,name,path,depth,is_leaf,selectable_by_merchant,assignable,positive_keywords,negative_keywords,rsa_headlines,rsa_descriptions
+2161462,918,Automotive,Automotive,1,false,false,true,0,0,0,0
+2161466,984,Automobile Body Repair & Painting,Automotive > Automobile Body Repair & Painting,2,false,false,true,0,0,0,0
+2161467,985,Paintless Dent Removals,Automotive > Automobile Body Repair & Painting > Paintless Dent Removals,3,true,true,true,27,115,11,4
+2284642,2618,Automobile Body Repair & Painting - General,Automotive > Automobile Body Repair & Painting > Automobile Body Repair & Painting - General,3,true,true,true,15,121,12,4
+2161470,923,Car Dealers,Automotive > Car Dealers,2,false,false,true,0,0,0,0
+2161473,944,Automobile Antiques & Classics,Automotive > Car Dealers > Automobile Antiques & Classics,3,true,true,true,15,399,12,4
+2161474,1002,Automobile Fleet Sales,Automotive > Car Dealers > Automobile Fleet Sales,3,true,true,true,12,412,12,4
+2161485,2453,Fuel Efficient Car Dealers,Automotive > Car Dealers > Fuel Efficient Car Dealers,3,true,true,true,36,522,10,4
+2161487,2284,Hyundai Dealers,Automotive > Car Dealers > Hyundai Dealers,3,false,false,true,0,0,0,0
+3164898,3164898,Hyundai Azera,Automotive > Car Dealers > Hyundai Dealers > Hyundai Azera,4,true,true,true,19,631,12,4
+3164902,3164902,Hyundai Equus,Automotive > Car Dealers > Hyundai Dealers > Hyundai Equus,4,true,true,true,18,656,12,4
+3164903,3164903,Hyundai Genesis,Automotive > Car Dealers > Hyundai Dealers > Hyundai Genesis,4,true,true,true,13,642,12,4
+9577803,,Hyundai Nexo Fuel Cell,Automotive > Car Dealers > Hyundai Dealers > Hyundai Nexo Fuel Cell,4,true,true,true,15,638,12,4
+9791999,,Hyundai Kona Electric,Automotive > Car Dealers > Hyundai Dealers > Hyundai Kona Electric,4,true,true,true,16,674,12,4
+9794357,,Hyundai Kona,Automotive > Car Dealers > Hyundai Dealers > Hyundai Kona,4,true,true,true,21,673,12,4
+9796354,,Hyundai Ioniq 5,Automotive > Car Dealers > Hyundai Dealers > Hyundai Ioniq 5,4,true,true,true,24,672,12,4
+10614075,,Hyundai Santa Cruz,Automotive > Car Dealers > Hyundai Dealers > Hyundai Santa Cruz,4,true,true,true,20,659,12,4
+10657865,,Hyundai Dealers - General,Automotive > Car Dealers > Hyundai Dealers > Hyundai Dealers - General,4,true,true,true,23,614,12,4
+10657866,,Hyundai Accent,Automotive > Car Dealers > Hyundai Dealers > Hyundai Accent,4,true,true,true,19,635,12,4
+10657867,,Hyundai Elantra,Automotive > Car Dealers > Hyundai Dealers > Hyundai Elantra,4,true,true,true,17,634,12,4
+10658068,,Hyundai Elantra Hybrid,Automotive > Car Dealers > Hyundai Dealers > Hyundai Elantra Hybrid,4,true,true,true,16,633,12,4
+10658069,,Hyundai Elantra N,Automotive > Car Dealers > Hyundai Dealers > Hyundai Elantra N,4,true,true,true,15,635,12,4
+10658070,,Hyundai Sonata,Automotive > Car Dealers > Hyundai Dealers > Hyundai Sonata,4,true,true,true,29,639,12,4
+10658073,,Used Hyundai Dealers,Automotive > Car Dealers > Hyundai Dealers > Used Hyundai Dealers,4,true,true,true,19,616,12,4
+10658074,,Used Hyundai SUVs,Automotive > Car Dealers > Hyundai Dealers > Used Hyundai SUVs,4,true,true,true,21,618,12,4
+10658555,,Hyundai Santa Fe,Automotive > Car Dealers > Hyundai Dealers > Hyundai Santa Fe,4,true,true,true,22,639,12,4
+10658557,,Hyundai Tucson,Automotive > Car Dealers > Hyundai Dealers > Hyundai Tucson,4,true,true,true,30,640,12,4
+10659429,,Hyundai Palisade,Automotive > Car Dealers > Hyundai Dealers > Hyundai Palisade,4,true,true,true,18,641,12,4
+10659430,,Hyundai Venue,Automotive > Car Dealers > Hyundai Dealers > Hyundai Venue,4,true,true,true,13,638,12,4
+10659431,,Hyundai Veloster,Automotive > Car Dealers > Hyundai Dealers > Hyundai Veloster,4,true,true,true,14,634,12,4
+10659432,,Hyundai Veloster N,Automotive > Car Dealers > Hyundai Dealers > Hyundai Veloster N,4,true,true,true,14,636,12,4
+13230647,,Hyundai Ioniq 9,Automotive > Car Dealers > Hyundai Dealers > Hyundai Ioniq 9,4,true,true,true,19,672,12,4
+13230655,,Hyundai Ioniq 6,Automotive > Car Dealers > Hyundai Dealers > Hyundai Ioniq 6,4,true,true,true,15,672,12,4
+13233104,,2027 Hyundai,Automotive > Car Dealers > Hyundai Dealers > 2027 Hyundai,4,true,true,true,19,672,12,4
+13233105,,2027 Hyundai Elantra,Automotive > Car Dealers > Hyundai Dealers > 2027 Hyundai Elantra,4,true,true,true,17,683,12,4
+13233438,,2027 Hyundai Ioniq 5,Automotive > Car Dealers > Hyundai Dealers > 2027 Hyundai Ioniq 5,4,true,true,true,14,682,12,4
+13233439,,2027 Hyundai Ioniq 6,Automotive > Car Dealers > Hyundai Dealers > 2027 Hyundai Ioniq 6,4,true,true,true,15,682,12,4
+13233440,,2027 Hyundai Ioniq 9,Automotive > Car Dealers > Hyundai Dealers > 2027 Hyundai Ioniq 9,4,true,true,true,18,682,12,4
+13233441,,2027 Hyundai Kona,Automotive > Car Dealers > Hyundai Dealers > 2027 Hyundai Kona,4,true,true,true,14,684,12,4
+13233442,,2027 Hyundai Palisade,Automotive > Car Dealers > Hyundai Dealers > 2027 Hyundai Palisade,4,true,true,true,16,685,12,4
+13233443,,2027 Hyundai Santa Cruz,Automotive > Car Dealers > Hyundai Dealers > 2027 Hyundai Santa Cruz,4,true,true,true,15,695,12,4
+13233444,,2027 Hyundai Santa Fe,Automotive > Car Dealers > Hyundai Dealers > 2027 Hyundai Santa Fe,4,true,true,true,15,691,12,4
+13233445,,2027 Hyundai Sonata,Automotive > Car Dealers > Hyundai Dealers > 2027 Hyundai Sonata,4,true,true,true,22,684,12,4
+13233446,,2027 Hyundai Tucson,Automotive > Car Dealers > Hyundai Dealers > 2027 Hyundai Tucson,4,true,true,true,17,692,12,4
+13233447,,2027 Hyundai Venue,Automotive > Car Dealers > Hyundai Dealers > 2027 Hyundai Venue,4,true,true,true,9,692,12,4
+2161498,2293,Used Mercury Dealers,Automotive > Car Dealers > Used Mercury Dealers,3,true,true,true,33,526,12,4
+2161500,926,New Car Dealers,Automotive > Car Dealers > New Car Dealers,3,true,true,true,33,572,12,4
+2161507,2300,Used Suzuki Dealers,Automotive > Car Dealers > Used Suzuki Dealers,3,true,true,true,23,603,12,4
+2284643,2619,Car Dealers - General,Automotive > Car Dealers > Car Dealers - General,3,true,true,true,34,675,12,4
+2315543,2315543,Used Pontiac Dealers,Automotive > Car Dealers > Used Pontiac Dealers,3,true,true,true,29,534,12,4
+5642960,5642960,Used Saab Dealers,Automotive > Car Dealers > Used Saab Dealers,3,true,true,true,29,648,12,4
+9436012,,Acura Dealers,Automotive > Car Dealers > Acura Dealers,3,false,false,true,0,0,0,0
+2161471,2274,Acura Dealers - General,Automotive > Car Dealers > Acura Dealers > Acura Dealers - General,4,true,true,true,30,669,12,4
+3147306,3147306,Used Acura Dealers,Automotive > Car Dealers > Acura Dealers > Used Acura Dealers,4,true,true,true,43,644,12,4
+3147313,3147313,Acura ILX,Automotive > Car Dealers > Acura Dealers > Acura ILX,4,true,true,true,14,654,12,4
+3147324,3147324,Acura MDX,Automotive > Car Dealers > Acura Dealers > Acura MDX,4,true,true,true,15,654,12,4
+3147325,3147325,Acura RDX,Automotive > Car Dealers > Acura Dealers > Acura RDX,4,true,true,true,17,654,12,4
+3147326,3147326,Acura RLX,Automotive > Car Dealers > Acura Dealers > Acura RLX,4,true,true,true,14,652,12,4
+3147332,3147332,Acura TLX,Automotive > Car Dealers > Acura Dealers > Acura TLX,4,true,true,true,16,652,12,4
+5547912,5547912,Acura NSX,Automotive > Car Dealers > Acura Dealers > Acura NSX,4,true,true,true,16,677,12,4
+10613925,,Acura Integra,Automotive > Car Dealers > Acura Dealers > Acura Integra,4,true,true,true,9,642,12,4
+11811264,,Acura ZDX,Automotive > Car Dealers > Acura Dealers > Acura ZDX,4,true,true,true,8,643,12,4
+13167921,,Acura ADX,Automotive > Car Dealers > Acura Dealers > Acura ADX,4,true,true,true,7,642,12,4
+13229786,,2027 Acura ADX,Automotive > Car Dealers > Acura Dealers > 2027 Acura ADX,4,true,true,true,6,673,12,4
+13229787,,2027 Acura,Automotive > Car Dealers > Acura Dealers > 2027 Acura,4,true,true,true,33,670,12,4
+13230388,,2027 Acura Integra,Automotive > Car Dealers > Acura Dealers > 2027 Acura Integra,4,true,true,true,5,673,12,4
+13230389,,2027 Acura MDX,Automotive > Car Dealers > Acura Dealers > 2027 Acura MDX,4,true,true,true,13,673,12,4
+13230390,,2027 Acura RDX,Automotive > Car Dealers > Acura Dealers > 2027 Acura RDX,4,true,true,true,15,673,12,4
+9436013,,Chevrolet Dealers,Automotive > Car Dealers > Chevrolet Dealers,3,false,false,true,0,0,0,0
+2161480,2279,Chevrolet Dealers - General,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Dealers - General,4,true,true,true,56,669,12,4
+2161481,2325,Chevrolet Truck Dealers,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Truck Dealers,4,true,true,true,35,629,12,4
+2335416,2335416,Used Chevrolet Dealers,Automotive > Car Dealers > Chevrolet Dealers > Used Chevrolet Dealers,4,true,true,true,147,588,12,4
+2336224,2336224,Chevrolet Spark,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Spark,4,true,true,true,22,664,12,4
+2336226,2336226,Chevrolet Sonic,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Sonic,4,true,true,true,23,699,12,4
+2336227,2336227,Chevrolet Cruze,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Cruze,4,true,true,true,20,521,12,4
+2336664,2336664,Chevrolet Volt,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Volt,4,true,true,true,19,664,12,4
+2336665,2336665,Chevrolet Malibu,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Malibu,4,true,true,true,25,712,12,4
+2336918,2336918,Chevrolet Impala,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Impala,4,true,true,true,22,681,12,4
+2336920,2336920,Chevrolet Camaro,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Camaro,4,true,true,true,28,689,12,4
+2336921,2336921,Chevrolet Corvette,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Corvette,4,true,true,true,32,686,12,4
+2336922,2336922,Chevrolet Equinox,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Equinox,4,true,true,true,26,681,12,4
+2336924,2336924,Chevrolet Traverse,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Traverse,4,true,true,true,27,668,12,4
+2336925,2336925,Chevrolet Tahoe,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Tahoe,4,true,true,true,22,674,12,4
+2336979,2336979,Chevrolet Suburban,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Suburban,4,true,true,true,29,664,12,4
+2336980,2336980,Chevrolet Colorado,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Colorado,4,true,true,true,31,682,12,4
+2336981,2336981,Chevrolet Avalanche,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Avalanche,4,true,true,true,21,689,12,4
+2336994,2336994,Chevrolet Silverado,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Silverado,4,true,true,true,28,704,12,4
+2336995,2336995,Chevrolet Express,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Express,4,true,true,true,22,683,12,4
+2825928,2825928,Chevrolet SS,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet SS,4,true,true,true,40,516,12,4
+2862642,2862642,Chevrolet Silverado 1500,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Silverado 1500,4,true,true,true,18,703,12,4
+2862659,2862659,Chevrolet Silverado 2500,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Silverado 2500,4,true,true,true,18,703,12,4
+2862660,2862660,Chevrolet Silverado 3500,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Silverado 3500,4,true,true,true,18,703,12,4
+3148636,3148636,Chevrolet Trax,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Trax,4,true,true,true,23,640,12,4
+5547913,5547913,Chevrolet Bolt EV,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Bolt EV,4,true,true,true,12,673,12,4
+5570899,5570899,Chevrolet Agile,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Agile,4,true,true,true,6,396,12,4
+5570900,5570900,Chevrolet Aveo,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Aveo,4,true,true,true,10,656,12,4
+5570901,5570901,Chevrolet Camaro Convertible,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Camaro Convertible,4,true,true,true,15,659,12,4
+5570905,5570905,Chevrolet Colorado Double Cab,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Colorado Double Cab,4,true,true,true,11,667,12,4
+5570906,5570906,Chevrolet Colorado Extended Cab,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Colorado Extended Cab,4,true,true,true,13,666,12,4
+5570907,5570907,Chevrolet Corvette Convertible,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Corvette Convertible,4,true,true,true,15,663,12,4
+5570908,5570908,Chevrolet Corvette Coupe,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Corvette Coupe,4,true,true,true,11,662,12,4
+5570909,5570909,Chevrolet Corvette Z06,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Corvette Z06,4,true,true,true,16,660,12,4
+5570910,5570910,Chevrolet Corvette Z06 Convertible,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Corvette Z06 Convertible,4,true,true,true,10,656,12,4
+5570917,5570917,Chevrolet Sonic Hatchback,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Sonic Hatchback,4,true,true,true,11,638,12,4
+5570918,5570918,Chevrolet Sonic RS,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Sonic RS,4,true,true,true,14,635,12,4
+5570919,5570919,Chevrolet Sonic Sedan,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Sonic Sedan,4,true,true,true,11,638,12,4
+5570922,5570922,Used Chevrolet Trailblazer,Automotive > Car Dealers > Chevrolet Dealers > Used Chevrolet Trailblazer,4,true,true,true,19,654,12,4
+6600072,6600072,Chevrolet Colorado Crew Cab,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Colorado Crew Cab,4,true,true,true,16,662,12,4
+10614064,,Chevrolet Low Cab Forward,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Low Cab Forward,4,true,true,true,26,680,12,4
+10616630,,Chevrolet Blazer,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Blazer,4,true,true,true,19,656,12,4
+10616631,,Chevrolet Bolt EUV,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Bolt EUV,4,true,true,true,17,652,12,4
+10616632,,Chevrolet Corvette Stingray,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Corvette Stingray,4,true,true,true,16,669,12,4
+10616633,,Chevrolet Trailblazer,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Trailblazer,4,true,true,true,22,629,12,4
+11956718,,Chevrolet Corvette E-Ray,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Corvette E-Ray,4,true,true,true,17,686,12,4
+11978364,,Chevrolet Silverado EV,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Silverado EV,4,true,true,true,14,701,12,4
+11978365,,Chevrolet Silverado HD,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet Silverado HD,4,true,true,true,16,701,12,4
+13229320,,Chevrolet BrightDrop,Automotive > Car Dealers > Chevrolet Dealers > Chevrolet BrightDrop,4,true,true,true,12,679,12,4
+13235443,,2027 Chevrolet Colorado,Automotive > Car Dealers > Chevrolet Dealers > 2027 Chevrolet Colorado,4,true,true,true,33,682,12,4
+13235444,,2027 Chevrolet Silverado,Automotive > Car Dealers > Chevrolet Dealers > 2027 Chevrolet Silverado,4,true,true,true,33,701,12,4
+13235446,,2027 Chevrolet Trailblazer,Automotive > Car Dealers > Chevrolet Dealers > 2027 Chevrolet Trailblazer,4,true,true,true,25,629,12,4
+13235529,,2027 Chevrolet ,Automotive > Car Dealers > Chevrolet Dealers > 2027 Chevrolet ,4,true,true,true,56,669,12,4
+13235530,,2027 Chevrolet Corvette,Automotive > Car Dealers > Chevrolet Dealers > 2027 Chevrolet Corvette,4,true,true,true,41,687,12,4
+13235531,,2027 Chevrolet Equinox,Automotive > Car Dealers > Chevrolet Dealers > 2027 Chevrolet Equinox,4,true,true,true,30,681,12,4
+13235532,,2027 Chevrolet Suburban,Automotive > Car Dealers > Chevrolet Dealers > 2027 Chevrolet Suburban,4,true,true,true,26,668,12,4
+13235533,,2027 Chevrolet Traverse,Automotive > Car Dealers > Chevrolet Dealers > 2027 Chevrolet Traverse,4,true,true,true,29,672,12,4
+13235543,,2027 Chevrolet Blazer EV,Automotive > Car Dealers > Chevrolet Dealers > 2027 Chevrolet Blazer EV,4,true,true,true,21,656,12,4
+13235544,,2027 Chevrolet Bolt,Automotive > Car Dealers > Chevrolet Dealers > 2027 Chevrolet Bolt,4,true,true,true,25,653,12,4
+13235545,,2027 Chevrolet Tahoe,Automotive > Car Dealers > Chevrolet Dealers > 2027 Chevrolet Tahoe,4,true,true,true,25,679,12,4
+13235546,,2027 Chevrolet Trax,Automotive > Car Dealers > Chevrolet Dealers > 2027 Chevrolet Trax,4,true,true,true,26,662,12,4
+9436014,,Used Car Dealers,Automotive > Car Dealers > Used Car Dealers,3,false,false,true,0,0,0,0
+2161509,927,Used Car Dealers - General,Automotive > Car Dealers > Used Car Dealers > Used Car Dealers - General,4,true,true,true,30,641,12,4
+2942329,2942329,Certified Pre-Owned Car Dealers,Automotive > Car Dealers > Used Car Dealers > Certified Pre-Owned Car Dealers,4,true,true,true,50,574,12,4
+8657141,8657141,Secondhand Cars,Automotive > Car Dealers > Used Car Dealers > Secondhand Cars,4,true,true,true,17,571,12,4
+8657142,8657142,Pre-Owned Cars,Automotive > Car Dealers > Used Car Dealers > Pre-Owned Cars,4,true,true,true,19,574,12,4
+9436124,,Buick Dealers,Automotive > Car Dealers > Buick Dealers,3,false,false,true,0,0,0,0
+2944393,2944393,Used Buick Dealers,Automotive > Car Dealers > Buick Dealers > Used Buick Dealers,4,true,true,true,49,689,12,4
+2953113,2953113,Buick Lucerne,Automotive > Car Dealers > Buick Dealers > Buick Lucerne,4,true,true,true,12,687,12,4
+2953119,2953119,Buick Verano,Automotive > Car Dealers > Buick Dealers > Buick Verano,4,true,true,true,21,684,12,4
+3148570,3148570,Buick Regal,Automotive > Car Dealers > Buick Dealers > Buick Regal,4,true,true,true,17,684,12,4
+7584030,7584030,Buick Regal TourX,Automotive > Car Dealers > Buick Dealers > Buick Regal TourX,4,true,true,true,13,699,12,4
+7584031,7584031,Buick Regal Sportback,Automotive > Car Dealers > Buick Dealers > Buick Regal Sportback,4,true,true,true,13,701,12,4
+10404798,,Buick Dealers - General,Automotive > Car Dealers > Buick Dealers > Buick Dealers - General,4,true,true,true,18,672,12,4
+10404799,,Buick Enclave,Automotive > Car Dealers > Buick Dealers > Buick Enclave,4,true,true,true,15,680,12,4
+10404800,,Buick Encore,Automotive > Car Dealers > Buick Dealers > Buick Encore,4,true,true,true,15,678,12,4
+10404801,,Buick Envision,Automotive > Car Dealers > Buick Dealers > Buick Envision,4,true,true,true,16,679,12,4
+11811270,,Buick Envista,Automotive > Car Dealers > Buick Dealers > Buick Envista,4,true,true,true,11,671,12,4
+13231520,,2027 Buick,Automotive > Car Dealers > Buick Dealers > 2027 Buick,4,true,true,true,14,670,12,4
+13231521,,2027 Buick Enclave,Automotive > Car Dealers > Buick Dealers > 2027 Buick Enclave,4,true,true,true,12,673,12,4
+13231522,,2027 Buick Encore,Automotive > Car Dealers > Buick Dealers > 2027 Buick Encore,4,true,true,true,13,673,12,4
+13231523,,2027 Buick Envision,Automotive > Car Dealers > Buick Dealers > 2027 Buick Envision,4,true,true,true,14,673,12,4
+13231524,,2027 Buick Envista,Automotive > Car Dealers > Buick Dealers > 2027 Buick Envista,4,true,true,true,0,0,0,0
+9436125,,Cadillac Dealers,Automotive > Car Dealers > Cadillac Dealers,3,false,false,true,0,0,0,0
+3177649,3177649,Used Cadillac Dealers,Automotive > Car Dealers > Cadillac Dealers > Used Cadillac Dealers,4,true,true,true,31,821,12,4
+5435806,5435806,Cadillac XT5,Automotive > Car Dealers > Cadillac Dealers > Cadillac XT5,4,true,true,true,16,693,12,4
+5570887,5570887,Cadillac CT6,Automotive > Car Dealers > Cadillac Dealers > Cadillac CT6,4,true,true,true,8,662,12,4
+7584033,7584033,Cadillac XT4,Automotive > Car Dealers > Cadillac Dealers > Cadillac XT4,4,true,true,true,10,676,12,4
+7584037,7584037,Cadillac Escalade ESV,Automotive > Car Dealers > Cadillac Dealers > Cadillac Escalade ESV,4,true,true,true,8,670,12,4
+10404802,,Cadillac Escalade,Automotive > Car Dealers > Cadillac Dealers > Cadillac Escalade,4,true,true,true,19,651,12,4
+10404803,,Cadillac Lyriq,Automotive > Car Dealers > Cadillac Dealers > Cadillac Lyriq,4,true,true,true,21,651,12,4
+10404804,,Cadillac XT6,Automotive > Car Dealers > Cadillac Dealers > Cadillac XT6,4,true,true,true,14,651,12,4
+10614059,,Cadillac Dealers - General,Automotive > Car Dealers > Cadillac Dealers > Cadillac Dealers - General,4,true,true,true,13,632,12,4
+10614060,,Cadillac CT4,Automotive > Car Dealers > Cadillac Dealers > Cadillac CT4,4,true,true,true,14,644,12,4
+10614061,,Cadillac CT5,Automotive > Car Dealers > Cadillac Dealers > Cadillac CT5,4,true,true,true,12,643,12,4
+10614062,,Cadillac Vistiq,Automotive > Car Dealers > Cadillac Dealers > Cadillac Vistiq,4,true,true,true,14,643,12,4
+10614063,,Cadillac Optiq,Automotive > Car Dealers > Cadillac Dealers > Cadillac Optiq,4,true,true,true,14,643,12,4
+12997091,,Cadillac Escalade EV,Automotive > Car Dealers > Cadillac Dealers > Cadillac Escalade EV,4,true,true,true,19,642,12,4
+13232096,,2027 Cadillac,Automotive > Car Dealers > Cadillac Dealers > 2027 Cadillac,4,true,true,true,14,670,12,4
+13232097,,2027 Cadillac CT4,Automotive > Car Dealers > Cadillac Dealers > 2027 Cadillac CT4,4,true,true,true,10,680,12,4
+13232378,,2027 Cadillac CT5,Automotive > Car Dealers > Cadillac Dealers > 2027 Cadillac CT5,4,true,true,true,11,679,12,4
+13232379,,2027 Cadillac Escalade,Automotive > Car Dealers > Cadillac Dealers > 2027 Cadillac Escalade,4,true,true,true,14,681,12,4
+13232380,,2027 Cadillac Lyriq,Automotive > Car Dealers > Cadillac Dealers > 2027 Cadillac Lyriq,4,true,true,true,12,681,12,4
+13232381,,2027 Cadillac Optiq,Automotive > Car Dealers > Cadillac Dealers > 2027 Cadillac Optiq,4,true,true,true,12,681,12,4
+13232382,,2027 Cadillac Vistiq,Automotive > Car Dealers > Cadillac Dealers > 2027 Cadillac Vistiq,4,true,true,true,10,679,12,4
+13232383,,2027 Cadillac XT5,Automotive > Car Dealers > Cadillac Dealers > 2027 Cadillac XT5,4,true,true,true,13,681,12,4
+9436126,,Subaru Dealers,Automotive > Car Dealers > Subaru Dealers,3,false,false,true,0,0,0,0
+2161506,2299,Subaru Dealers - General,Automotive > Car Dealers > Subaru Dealers > Subaru Dealers - General,4,true,true,true,29,670,12,4
+3166538,3166538,Subaru BRZ,Automotive > Car Dealers > Subaru Dealers > Subaru BRZ,4,true,true,true,22,662,12,4
+3166547,3166547,Subaru Forester,Automotive > Car Dealers > Subaru Dealers > Subaru Forester,4,true,true,true,23,663,12,4
+3166553,3166553,Subaru Impreza,Automotive > Car Dealers > Subaru Dealers > Subaru Impreza,4,true,true,true,19,662,12,4
+3166555,3166555,Subaru Legacy,Automotive > Car Dealers > Subaru Dealers > Subaru Legacy,4,true,true,true,21,663,12,4
+3166559,3166559,Subaru WRX,Automotive > Car Dealers > Subaru Dealers > Subaru WRX,4,true,true,true,24,664,12,4
+5642980,5642980,Used Subaru Dealers,Automotive > Car Dealers > Subaru Dealers > Used Subaru Dealers,4,true,true,true,63,653,12,4
+5642985,5642985,Subaru Crosstrek,Automotive > Car Dealers > Subaru Dealers > Subaru Crosstrek,4,true,true,true,16,670,12,4
+5642989,5642989,Subaru Outback,Automotive > Car Dealers > Subaru Dealers > Subaru Outback,4,true,true,true,29,691,12,4
+10614104,,Subaru Ascent,Automotive > Car Dealers > Subaru Dealers > Subaru Ascent,4,true,true,true,27,664,12,4
+10661403,,Subaru Solterra,Automotive > Car Dealers > Subaru Dealers > Subaru Solterra,4,true,true,true,15,650,12,4
+13229773,,Subaru Trailseeker,Automotive > Car Dealers > Subaru Dealers > Subaru Trailseeker,4,true,true,true,15,675,12,4
+13229785,,Subaru Uncharted,Automotive > Car Dealers > Subaru Dealers > Subaru Uncharted,4,true,true,true,10,684,12,4
+13233918,,2027 Subaru,Automotive > Car Dealers > Subaru Dealers > 2027 Subaru,4,true,true,true,19,676,12,4
+13233919,,2027 Subaru Ascent,Automotive > Car Dealers > Subaru Dealers > 2027 Subaru Ascent,4,true,true,true,16,685,12,4
+13233920,,2027 Subaru BRZ,Automotive > Car Dealers > Subaru Dealers > 2027 Subaru BRZ,4,true,true,true,10,685,12,4
+13233921,,2027 Subaru Crosstrek,Automotive > Car Dealers > Subaru Dealers > 2027 Subaru Crosstrek,4,true,true,true,19,685,12,4
+13233922,,2027 Subaru Forester,Automotive > Car Dealers > Subaru Dealers > 2027 Subaru Forester,4,true,true,true,20,685,12,4
+13233923,,2027 Subaru Impreza,Automotive > Car Dealers > Subaru Dealers > 2027 Subaru Impreza,4,true,true,true,12,685,12,4
+13233924,,2027 Subaru Outback,Automotive > Car Dealers > Subaru Dealers > 2027 Subaru Outback,4,true,true,true,15,701,12,4
+13233925,,2027 Subaru Solterra,Automotive > Car Dealers > Subaru Dealers > 2027 Subaru Solterra,4,true,true,true,18,685,12,4
+13233926,,2027 Subaru Trailseeker,Automotive > Car Dealers > Subaru Dealers > 2027 Subaru Trailseeker,4,true,true,true,15,685,12,4
+13233927,,2027 Subaru Uncharted,Automotive > Car Dealers > Subaru Dealers > 2027 Subaru Uncharted,4,true,true,true,18,685,12,4
+13233928,,2027 Subaru WRX,Automotive > Car Dealers > Subaru Dealers > 2027 Subaru WRX,4,true,true,true,19,685,12,4
+9436127,,Tesla Dealers,Automotive > Car Dealers > Tesla Dealers,3,false,false,true,0,0,0,0
+5710805,5710805,Tesla Dealers - General,Automotive > Car Dealers > Tesla Dealers > Tesla Dealers - General,4,true,true,true,30,706,12,4
+13229870,,Used Tesla Dealers,Automotive > Car Dealers > Tesla Dealers > Used Tesla Dealers,4,true,true,true,10,667,12,4
+13235198,,2027 Tesla Cybertruck,Automotive > Car Dealers > Tesla Dealers > 2027 Tesla Cybertruck,4,true,true,true,8,680,12,4
+13235199,,2027 Tesla Model 3,Automotive > Car Dealers > Tesla Dealers > 2027 Tesla Model 3,4,true,true,true,12,681,12,4
+13235200,,2027 Tesla Model S,Automotive > Car Dealers > Tesla Dealers > 2027 Tesla Model S,4,true,true,true,12,681,12,4
+13235201,,2027 Tesla Model X,Automotive > Car Dealers > Tesla Dealers > 2027 Tesla Model X,4,true,true,true,11,681,12,4
+13235202,,2027 Tesla Model Y,Automotive > Car Dealers > Tesla Dealers > 2027 Tesla Model Y,4,true,true,true,16,681,12,4
+13235203,,2027 Tesla,Automotive > Car Dealers > Tesla Dealers > 2027 Tesla,4,true,true,true,16,676,12,4
+9436588,,Alfa Romeo Dealers,Automotive > Car Dealers > Alfa Romeo Dealers,3,false,false,true,0,0,0,0
+5567500,5567500,Alfa Romeo 4C,Automotive > Car Dealers > Alfa Romeo Dealers > Alfa Romeo 4C,4,true,true,true,12,651,12,4
+5567501,5567501,Alfa Romeo Dealers - General,Automotive > Car Dealers > Alfa Romeo Dealers > Alfa Romeo Dealers - General,4,true,true,true,27,654,12,4
+5567502,5567502,Alfa Romeo Giulia,Automotive > Car Dealers > Alfa Romeo Dealers > Alfa Romeo Giulia,4,true,true,true,17,644,12,4
+5567506,5567506,Alfa Romeo Giulia Quadrifoglio,Automotive > Car Dealers > Alfa Romeo Dealers > Alfa Romeo Giulia Quadrifoglio,4,true,true,true,12,647,12,4
+5567508,5567508,Alfa Romeo Stelvio Quadrifoglio,Automotive > Car Dealers > Alfa Romeo Dealers > Alfa Romeo Stelvio Quadrifoglio,4,true,true,true,12,649,12,4
+5570750,5570750,Used Alfa Romeo Dealers,Automotive > Car Dealers > Alfa Romeo Dealers > Used Alfa Romeo Dealers,4,true,true,true,16,667,12,4
+10443638,,Alfa Romeo Stelvio,Automotive > Car Dealers > Alfa Romeo Dealers > Alfa Romeo Stelvio,4,true,true,true,17,644,12,4
+10613926,,Alfa Romeo Tonale,Automotive > Car Dealers > Alfa Romeo Dealers > Alfa Romeo Tonale,4,true,true,true,11,637,12,4
+13230628,,2027 Alfa Romeo,Automotive > Car Dealers > Alfa Romeo Dealers > 2027 Alfa Romeo,4,true,true,true,24,670,12,4
+13230638,,2027 Alfa Romeo Giulia,Automotive > Car Dealers > Alfa Romeo Dealers > 2027 Alfa Romeo Giulia,4,true,true,true,23,672,12,4
+13230648,,2027 Alfa Romeo Stelvio,Automotive > Car Dealers > Alfa Romeo Dealers > 2027 Alfa Romeo Stelvio,4,true,true,true,20,672,12,4
+13230649,,2027 Alfa Romeo Tonale,Automotive > Car Dealers > Alfa Romeo Dealers > 2027 Alfa Romeo Tonale,4,true,true,true,10,672,12,4
+9436589,,Aston Martin Dealers,Automotive > Car Dealers > Aston Martin Dealers,3,false,false,true,0,0,0,0
+5570734,5570734,Aston Martin DB11,Automotive > Car Dealers > Aston Martin Dealers > Aston Martin DB11,4,true,true,true,13,684,12,4
+5570745,5570745,Aston Martin Vanquish,Automotive > Car Dealers > Aston Martin Dealers > Aston Martin Vanquish,4,true,true,true,10,678,12,4
+5570751,5570751,Used Aston Martin Dealers,Automotive > Car Dealers > Aston Martin Dealers > Used Aston Martin Dealers,4,true,true,true,22,696,12,4
+5708334,5708334,Aston Martin Dealers - General,Automotive > Car Dealers > Aston Martin Dealers > Aston Martin Dealers - General,4,true,true,true,22,673,12,4
+9493245,,Aston Martin DBX,Automotive > Car Dealers > Aston Martin Dealers > Aston Martin DBX,4,true,true,true,16,683,12,4
+10443639,,Aston Martin Vantage,Automotive > Car Dealers > Aston Martin Dealers > Aston Martin Vantage,4,true,true,true,21,682,12,4
+10443640,,Aston Martin Valkyrie,Automotive > Car Dealers > Aston Martin Dealers > Aston Martin Valkyrie,4,true,true,true,14,692,12,4
+10443641,,Aston Martin DBS,Automotive > Car Dealers > Aston Martin Dealers > Aston Martin DBS,4,true,true,true,7,683,12,4
+11811265,,Aston Martin DB12,Automotive > Car Dealers > Aston Martin Dealers > Aston Martin DB12,4,true,true,true,9,676,12,4
+13229774,,2027 Aston Martin,Automotive > Car Dealers > Aston Martin Dealers > 2027 Aston Martin,4,true,true,true,18,508,12,4
+13229775,,2027 Aston Martin DB12,Automotive > Car Dealers > Aston Martin Dealers > 2027 Aston Martin DB12,4,true,true,true,9,682,12,4
+13229776,,2027 Aston Martin DBX,Automotive > Car Dealers > Aston Martin Dealers > 2027 Aston Martin DBX,4,true,true,true,14,682,12,4
+13229777,,2027 Aston Martin Valhalla,Automotive > Car Dealers > Aston Martin Dealers > 2027 Aston Martin Valhalla,4,true,true,true,12,699,12,4
+13229872,,2027 Aston Martin Valkyrie,Automotive > Car Dealers > Aston Martin Dealers > 2027 Aston Martin Valkyrie,4,true,true,true,14,698,12,4
+13230392,,2027 Aston Martin Valour,Automotive > Car Dealers > Aston Martin Dealers > 2027 Aston Martin Valour,4,true,true,true,7,688,12,4
+13230393,,2027 Aston Martin Vanquish,Automotive > Car Dealers > Aston Martin Dealers > 2027 Aston Martin Vanquish,4,true,true,true,11,700,12,4
+13230408,,2027 Aston Martin Valiant,Automotive > Car Dealers > Aston Martin Dealers > 2027 Aston Martin Valiant,4,true,true,true,9,688,12,4
+13230409,,2027 Aston Martin Vantage,Automotive > Car Dealers > Aston Martin Dealers > 2027 Aston Martin Vantage,4,true,true,true,11,688,12,4
+13230635,,Aston Martin Valhalla,Automotive > Car Dealers > Aston Martin Dealers > Aston Martin Valhalla,4,true,true,true,10,693,12,4
+13230645,,Aston Martin Valiant,Automotive > Car Dealers > Aston Martin Dealers > Aston Martin Valiant,4,true,true,true,7,687,12,4
+13230653,,Aston Martin Valour,Automotive > Car Dealers > Aston Martin Dealers > Aston Martin Valour,4,true,true,true,6,683,12,4
+9436590,,Audi Dealers,Automotive > Car Dealers > Audi Dealers,3,false,false,true,0,0,0,0
+2161472,2275,Audi Dealers - General,Automotive > Car Dealers > Audi Dealers > Audi Dealers - General,4,true,true,true,37,598,12,4
+3177419,3177419,Used Audi Dealers,Automotive > Car Dealers > Audi Dealers > Used Audi Dealers,4,true,true,true,52,588,12,4
+3264672,3264672,Audi allroad,Automotive > Car Dealers > Audi Dealers > Audi allroad,4,true,true,true,15,525,12,4
+3264673,3264673,Audi Q Series,Automotive > Car Dealers > Audi Dealers > Audi Q Series,4,true,true,true,13,522,12,4
+3264674,3264674,Audi R8,Automotive > Car Dealers > Audi Dealers > Audi R8,4,true,true,true,23,541,12,4
+3264691,3264691,Audi RS 3 Sedan,Automotive > Car Dealers > Audi Dealers > Audi RS 3 Sedan,4,true,true,true,10,388,12,4
+3264696,3264696,Audi SQ5,Automotive > Car Dealers > Audi Dealers > Audi SQ5,4,true,true,true,19,539,12,4
+3264697,3264697,Audi TT,Automotive > Car Dealers > Audi Dealers > Audi TT,4,true,true,true,30,539,12,4
+4016949,4016949,Audi A3,Automotive > Car Dealers > Audi Dealers > Audi A3,4,true,true,true,23,526,12,4
+4016950,4016950,Audi A4,Automotive > Car Dealers > Audi Dealers > Audi A4,4,true,true,true,14,530,12,4
+4016951,4016951,Audi A5,Automotive > Car Dealers > Audi Dealers > Audi A5,4,true,true,true,15,530,12,4
+4016952,4016952,Audi A6,Automotive > Car Dealers > Audi Dealers > Audi A6,4,true,true,true,14,530,12,4
+4016953,4016953,Audi A7,Automotive > Car Dealers > Audi Dealers > Audi A7,4,true,true,true,13,530,12,4
+4016954,4016954,Audi A8,Automotive > Car Dealers > Audi Dealers > Audi A8,4,true,true,true,12,540,12,4
+4016955,4016955,Audi Q3,Automotive > Car Dealers > Audi Dealers > Audi Q3,4,true,true,true,18,539,12,4
+4016956,4016956,Audi Q5,Automotive > Car Dealers > Audi Dealers > Audi Q5,4,true,true,true,23,538,12,4
+4016957,4016957,Audi Q7,Automotive > Car Dealers > Audi Dealers > Audi Q7,4,true,true,true,12,539,12,4
+5594390,5594390,Audi S3,Automotive > Car Dealers > Audi Dealers > Audi S3,4,true,true,true,12,650,12,4
+5594404,5594404,Audi SQ7,Automotive > Car Dealers > Audi Dealers > Audi SQ7,4,true,true,true,6,184,12,4
+9606263,,Audi e-tron,Automotive > Car Dealers > Audi Dealers > Audi e-tron,4,true,true,true,30,231,12,4
+10441060,,Audi Q8,Automotive > Car Dealers > Audi Dealers > Audi Q8,4,true,true,true,13,220,11,4
+13230636,,Audi SQ9,Automotive > Car Dealers > Audi Dealers > Audi SQ9,4,true,true,true,9,683,12,4
+13230637,,Audi Q9,Automotive > Car Dealers > Audi Dealers > Audi Q9,4,true,true,true,11,683,12,4
+13230654,,Audi S5,Automotive > Car Dealers > Audi Dealers > Audi S5,4,true,true,true,9,682,12,4
+13231519,,Audi SQ8,Automotive > Car Dealers > Audi Dealers > Audi SQ8,4,true,true,true,11,26,12,4
+13232028,,2027 Audi,Automotive > Car Dealers > Audi Dealers > 2027 Audi,4,true,true,true,20,618,12,4
+13232029,,2027 Audi A3,Automotive > Car Dealers > Audi Dealers > 2027 Audi A3,4,true,true,true,18,697,12,4
+13232030,,2027 Audi A4,Automotive > Car Dealers > Audi Dealers > 2027 Audi A4,4,true,true,true,12,697,12,4
+13232031,,2027 Audi A5,Automotive > Car Dealers > Audi Dealers > 2027 Audi A5,4,true,true,true,20,697,12,4
+13232032,,2027 Audi A6,Automotive > Car Dealers > Audi Dealers > 2027 Audi A6,4,true,true,true,20,697,12,4
+13232033,,2027 Audi A8,Automotive > Car Dealers > Audi Dealers > 2027 Audi A8,4,true,true,true,15,697,12,4
+13232034,,2027 Audi Q Series,Automotive > Car Dealers > Audi Dealers > 2027 Audi Q Series,4,true,true,true,14,688,12,4
+13232035,,2027 Audi Q3,Automotive > Car Dealers > Audi Dealers > 2027 Audi Q3,4,true,true,true,14,697,12,4
+13232036,,2027 Audi Q5,Automotive > Car Dealers > Audi Dealers > 2027 Audi Q5,4,true,true,true,20,697,12,4
+13232037,,2027 Audi Q7,Automotive > Car Dealers > Audi Dealers > 2027 Audi Q7,4,true,true,true,20,697,12,4
+13232038,,2027 Audi Q8,Automotive > Car Dealers > Audi Dealers > 2027 Audi Q8,4,true,true,true,0,0,0,0
+13232039,,2027 Audi e-tron,Automotive > Car Dealers > Audi Dealers > 2027 Audi e-tron,4,true,true,true,23,672,12,4
+13232040,,2027 Audi RS 3,Automotive > Car Dealers > Audi Dealers > 2027 Audi RS 3,4,true,true,true,12,700,12,4
+13232041,,2027 Audi S3,Automotive > Car Dealers > Audi Dealers > 2027 Audi S3,4,true,true,true,11,698,12,4
+13232042,,2027 Audi S5,Automotive > Car Dealers > Audi Dealers > 2027 Audi S5,4,true,true,true,20,698,12,4
+13232043,,2027 Audi SQ5,Automotive > Car Dealers > Audi Dealers > 2027 Audi SQ5,4,true,true,true,20,699,12,4
+13232044,,2027 Audi SQ7,Automotive > Car Dealers > Audi Dealers > 2027 Audi SQ7,4,true,true,true,18,699,12,4
+13232045,,2027 Audi Q9,Automotive > Car Dealers > Audi Dealers > 2027 Audi Q9,4,true,true,true,14,698,12,4
+13232046,,2027 Audi SQ9,Automotive > Car Dealers > Audi Dealers > 2027 Audi SQ9,4,true,true,true,12,699,12,4
+13232047,,2027 Audi SQ8,Automotive > Car Dealers > Audi Dealers > 2027 Audi SQ8,4,true,true,true,14,698,12,4
+13232048,,2027 Audi RS 7,Automotive > Car Dealers > Audi Dealers > 2027 Audi RS 7,4,true,true,true,12,701,12,4
+9436591,,Bentley Dealers,Automotive > Car Dealers > Bentley Dealers,3,false,false,true,0,0,0,0
+5570846,5570846,Bentley Bentayga,Automotive > Car Dealers > Bentley Dealers > Bentley Bentayga,4,true,true,true,14,678,12,4
+5570847,5570847,Bentley Continental GT,Automotive > Car Dealers > Bentley Dealers > Bentley Continental GT,4,true,true,true,19,677,12,4
+5570849,5570849,Bentley Flying Spur,Automotive > Car Dealers > Bentley Dealers > Bentley Flying Spur,4,true,true,true,22,678,12,4
+5570850,5570850,Bentley Mulsanne,Automotive > Car Dealers > Bentley Dealers > Bentley Mulsanne,4,true,true,true,7,678,12,4
+5570851,5570851,Used Bentley Dealers,Automotive > Car Dealers > Bentley Dealers > Used Bentley Dealers,4,true,true,true,15,666,12,4
+5710803,5710803,Bentley Dealers - General,Automotive > Car Dealers > Bentley Dealers > Bentley Dealers - General,4,true,true,true,15,679,12,4
+13232088,,2027 Bentley Continental GT Convertible,Automotive > Car Dealers > Bentley Dealers > 2027 Bentley Continental GT Convertible,4,true,true,true,12,672,12,4
+13232098,,2027 Bentley,Automotive > Car Dealers > Bentley Dealers > 2027 Bentley,4,true,true,true,10,672,12,4
+13232099,,2027 Bentley Bentayga,Automotive > Car Dealers > Bentley Dealers > 2027 Bentley Bentayga,4,true,true,true,24,676,12,4
+13232100,,2027 Bentley Continental GT,Automotive > Car Dealers > Bentley Dealers > 2027 Bentley Continental GT,4,true,true,true,23,673,12,4
+13232101,,2027 Bentley Flying Spur,Automotive > Car Dealers > Bentley Dealers > 2027 Bentley Flying Spur,4,true,true,true,22,672,12,4
+9436592,,BMW Dealers,Automotive > Car Dealers > BMW Dealers,3,false,false,true,0,0,0,0
+2161477,2276,BMW Dealers - General,Automotive > Car Dealers > BMW Dealers > BMW Dealers - General,4,true,true,true,21,665,12,4
+3177648,3177648,Used BMW Dealers,Automotive > Car Dealers > BMW Dealers > Used BMW Dealers,4,true,true,true,51,600,12,4
+3275132,3275132,BMW 2 Series,Automotive > Car Dealers > BMW Dealers > BMW 2 Series,4,true,true,true,42,566,12,4
+3275133,3275133,BMW 3 Series,Automotive > Car Dealers > BMW Dealers > BMW 3 Series,4,true,true,true,76,561,12,4
+3275134,3275134,BMW 4 Series,Automotive > Car Dealers > BMW Dealers > BMW 4 Series,4,true,true,true,37,565,12,4
+3275146,3275146,BMW 5 Series,Automotive > Car Dealers > BMW Dealers > BMW 5 Series,4,true,true,true,79,559,12,4
+3275149,3275149,BMW 6 Series,Automotive > Car Dealers > BMW Dealers > BMW 6 Series,4,true,true,true,35,564,12,4
+3275150,3275150,BMW 7 Series,Automotive > Car Dealers > BMW Dealers > BMW 7 Series,4,true,true,true,63,563,12,4
+3275155,3275155,BMW Z4,Automotive > Car Dealers > BMW Dealers > BMW Z4,4,true,true,true,11,498,12,4
+3275156,3275156,BMW M Series,Automotive > Car Dealers > BMW Dealers > BMW M Series,4,true,true,true,59,548,12,4
+3275157,3275157,BMW i Series,Automotive > Car Dealers > BMW Dealers > BMW i Series,4,true,true,true,40,543,12,4
+5594453,5594453,BMW X1,Automotive > Car Dealers > BMW Dealers > BMW X1,4,true,true,true,11,669,12,4
+5594454,5594454,BMW X3,Automotive > Car Dealers > BMW Dealers > BMW X3,4,true,true,true,15,668,12,4
+5594455,5594455,BMW X4,Automotive > Car Dealers > BMW Dealers > BMW X4,4,true,true,true,15,668,12,4
+5594456,5594456,BMW X5,Automotive > Car Dealers > BMW Dealers > BMW X5,4,true,true,true,22,665,12,4
+5594459,5594459,BMW X6,Automotive > Car Dealers > BMW Dealers > BMW X6,4,true,true,true,18,666,12,4
+9406780,,BMW X7,Automotive > Car Dealers > BMW Dealers > BMW X7,4,true,true,true,17,666,12,4
+10431517,,BMW X2,Automotive > Car Dealers > BMW Dealers > BMW X2,4,true,true,true,17,668,12,4
+10431528,,BMW 8 Series,Automotive > Car Dealers > BMW Dealers > BMW 8 Series,4,true,true,true,20,669,12,4
+10431534,,BMW M8,Automotive > Car Dealers > BMW Dealers > BMW M8,4,true,true,true,16,219,12,4
+10614058,,BMW XM,Automotive > Car Dealers > BMW Dealers > BMW XM,4,true,true,true,10,662,12,4
+13231370,,2027 BMW 2 Series,Automotive > Car Dealers > BMW Dealers > 2027 BMW 2 Series,4,true,true,true,30,572,12,4
+13231371,,2027 BMW 3 Series,Automotive > Car Dealers > BMW Dealers > 2027 BMW 3 Series,4,true,true,true,19,567,12,4
+13231372,,2027 BMW 5 Series,Automotive > Car Dealers > BMW Dealers > 2027 BMW 5 Series,4,true,true,true,18,565,12,4
+13231518,,2027 BMW,Automotive > Car Dealers > BMW Dealers > 2027 BMW,4,true,true,true,21,701,12,4
+13231528,,2027 BMW 4 Series,Automotive > Car Dealers > BMW Dealers > 2027 BMW 4 Series,4,true,true,true,11,571,12,4
+13231529,,2027 BMW 7 Series,Automotive > Car Dealers > BMW Dealers > 2027 BMW 7 Series,4,true,true,true,19,570,12,4
+13233106,,2027 BMW M Series,Automotive > Car Dealers > BMW Dealers > 2027 BMW M Series,4,true,true,true,37,555,12,4
+13233107,,2027 BMW X1,Automotive > Car Dealers > BMW Dealers > 2027 BMW X1,4,true,true,true,13,676,12,4
+13233308,,2027 BMW X2,Automotive > Car Dealers > BMW Dealers > 2027 BMW X2,4,true,true,true,15,675,12,4
+13233309,,2027 BMW X3,Automotive > Car Dealers > BMW Dealers > 2027 BMW X3,4,true,true,true,12,675,12,4
+13233310,,2027 BMW X5,Automotive > Car Dealers > BMW Dealers > 2027 BMW X5,4,true,true,true,18,672,12,4
+13233311,,2027 BMW X6,Automotive > Car Dealers > BMW Dealers > 2027 BMW X6,4,true,true,true,13,673,12,4
+13233312,,2027 BMW X7,Automotive > Car Dealers > BMW Dealers > 2027 BMW X7,4,true,true,true,14,673,12,4
+13233313,,2027 BMW XM,Automotive > Car Dealers > BMW Dealers > 2027 BMW XM,4,true,true,true,12,669,12,4
+13233314,,2027 BMW i3,Automotive > Car Dealers > BMW Dealers > 2027 BMW i3,4,true,true,true,11,553,12,4
+9436975,,Chrysler Dealers,Automotive > Car Dealers > Chrysler Dealers,3,false,false,true,0,0,0,0
+2862662,2862662,Chrysler 200,Automotive > Car Dealers > Chrysler Dealers > Chrysler 200,4,true,true,true,13,484,10,4
+2863750,2863750,Chrysler 400,Automotive > Car Dealers > Chrysler Dealers > Chrysler 400,4,true,true,true,7,484,12,4
+3177650,3177650,Used Chrysler Dealers,Automotive > Car Dealers > Chrysler Dealers > Used Chrysler Dealers,4,true,true,true,27,637,12,4
+10444549,,Chrysler 300,Automotive > Car Dealers > Chrysler Dealers > Chrysler 300,4,true,true,true,14,154,11,4
+10444550,,Chrysler Dealers - General,Automotive > Car Dealers > Chrysler Dealers > Chrysler Dealers - General,4,true,true,true,15,631,12,4
+10444551,,Chrysler Pacifica,Automotive > Car Dealers > Chrysler Dealers > Chrysler Pacifica,4,true,true,true,19,158,12,4
+10444552,,Chrysler Pacifica Hybrid,Automotive > Car Dealers > Chrysler Dealers > Chrysler Pacifica Hybrid,4,true,true,true,23,155,11,4
+13229783,,Chrysler Voyager,Automotive > Car Dealers > Chrysler Dealers > Chrysler Voyager,4,true,true,true,10,674,12,4
+13229875,,2027 Chrysler,Automotive > Car Dealers > Chrysler Dealers > 2027 Chrysler,4,true,true,true,8,672,12,4
+13229876,,2027 Chrysler Pacifica,Automotive > Car Dealers > Chrysler Dealers > 2027 Chrysler Pacifica,4,true,true,true,14,689,12,4
+13229877,,2027 Chrysler Voyager,Automotive > Car Dealers > Chrysler Dealers > 2027 Chrysler Voyager,4,true,true,true,10,681,12,4
+9436976,,Ferrari Dealers,Automotive > Car Dealers > Ferrari Dealers,3,false,false,true,0,0,0,0
+3177654,3177654,Used Ferrari Dealers,Automotive > Car Dealers > Ferrari Dealers > Used Ferrari Dealers,4,true,true,true,34,678,12,4
+10614065,,Ferrari 296 GTB,Automotive > Car Dealers > Ferrari Dealers > Ferrari 296 GTB,4,true,true,true,12,291,12,4
+10614066,,Ferrari 296 GTS,Automotive > Car Dealers > Ferrari Dealers > Ferrari 296 GTS,4,true,true,true,14,710,12,4
+10614070,,Ferrari SF90,Automotive > Car Dealers > Ferrari Dealers > Ferrari SF90,4,true,true,true,10,665,12,4
+10639175,,Ferrari Dealers - General,Automotive > Car Dealers > Ferrari Dealers > Ferrari Dealers - General,4,true,true,true,24,626,12,4
+11811273,,Ferrari 12Cilindri,Automotive > Car Dealers > Ferrari Dealers > Ferrari 12Cilindri,4,true,true,true,8,673,12,4
+13232838,,2027 Ferrari,Automotive > Car Dealers > Ferrari Dealers > 2027 Ferrari,4,true,true,true,14,668,12,4
+13232839,,2027 Ferrari 12Cilindri,Automotive > Car Dealers > Ferrari Dealers > 2027 Ferrari 12Cilindri,4,true,true,true,9,668,12,4
+13232840,,2027 Ferrari 296 GTB,Automotive > Car Dealers > Ferrari Dealers > 2027 Ferrari 296 GTB,4,true,true,true,6,668,12,4
+13232841,,2027 Ferrari 296 GTS,Automotive > Car Dealers > Ferrari Dealers > 2027 Ferrari 296 GTS,4,true,true,true,5,668,12,4
+13232842,,2027 Ferrari 849 Testarossa,Automotive > Car Dealers > Ferrari Dealers > 2027 Ferrari 849 Testarossa,4,true,true,true,0,0,0,0
+13232843,,2027 Ferrari Amalfi,Automotive > Car Dealers > Ferrari Dealers > 2027 Ferrari Amalfi,4,true,true,true,13,671,12,4
+13232844,,2027 Ferrari F80,Automotive > Car Dealers > Ferrari Dealers > 2027 Ferrari F80,4,true,true,true,7,668,12,4
+13232845,,2027 Ferrari Luce,Automotive > Car Dealers > Ferrari Dealers > 2027 Ferrari Luce,4,true,true,true,10,675,12,4
+13232846,,2027 Ferrari Purosangue,Automotive > Car Dealers > Ferrari Dealers > 2027 Ferrari Purosangue,4,true,true,true,14,667,12,4
+13232847,,2027 Ferrari SF90,Automotive > Car Dealers > Ferrari Dealers > 2027 Ferrari SF90,4,true,true,true,16,668,12,4
+13237470,,Ferrari Luce,Automotive > Car Dealers > Ferrari Dealers > Ferrari Luce,4,true,true,true,6,675,12,4
+13237471,,Ferrari Purosangue,Automotive > Car Dealers > Ferrari Dealers > Ferrari Purosangue,4,true,true,true,8,672,12,4
+9436977,,Dodge Dealers,Automotive > Car Dealers > Dodge Dealers,3,false,false,true,0,0,0,0
+2942221,2942221,Dodge Journey,Automotive > Car Dealers > Dodge Dealers > Dodge Journey,4,true,true,true,16,659,12,4
+2942222,2942222,Dodge Grand Caravan,Automotive > Car Dealers > Dodge Dealers > Dodge Grand Caravan,4,true,true,true,16,662,12,4
+3162864,3162864,Dodge RAM 1500,Automotive > Car Dealers > Dodge Dealers > Dodge RAM 1500,4,true,true,true,14,664,12,4
+3162865,3162865,Dodge RAM 2500,Automotive > Car Dealers > Dodge Dealers > Dodge RAM 2500,4,true,true,true,14,665,12,4
+3162866,3162866,Dodge RAM 3500,Automotive > Car Dealers > Dodge Dealers > Dodge RAM 3500,4,true,true,true,11,660,12,4
+5585674,5585674,Dodge RAM 1500 Classic,Automotive > Car Dealers > Dodge Dealers > Dodge RAM 1500 Classic,4,true,true,true,8,660,12,4
+9533967,,Used Dodge Dealers,Automotive > Car Dealers > Dodge Dealers > Used Dodge Dealers,4,true,true,true,12,643,12,4
+9533968,,Used Dodge RAM,Automotive > Car Dealers > Dodge Dealers > Used Dodge RAM,4,true,true,true,19,666,12,4
+10446297,,Dodge Dealers - General,Automotive > Car Dealers > Dodge Dealers > Dodge Dealers - General,4,true,true,true,29,651,12,4
+10446338,,Dodge Challenger,Automotive > Car Dealers > Dodge Dealers > Dodge Challenger,4,true,true,true,23,652,12,4
+10446339,,Dodge Charger,Automotive > Car Dealers > Dodge Dealers > Dodge Charger,4,true,true,true,25,658,12,4
+10446340,,Dodge Durango,Automotive > Car Dealers > Dodge Dealers > Dodge Durango,4,true,true,true,25,647,12,4
+11811272,,Dodge Hornet,Automotive > Car Dealers > Dodge Dealers > Dodge Hornet,4,true,true,true,17,661,12,4
+13232092,,2027 Dodge,Automotive > Car Dealers > Dodge Dealers > 2027 Dodge,4,true,true,true,20,669,12,4
+13232093,,2027 Dodge Charger,Automotive > Car Dealers > Dodge Dealers > 2027 Dodge Charger,4,true,true,true,13,669,12,4
+13232094,,2027 Dodge Durango,Automotive > Car Dealers > Dodge Dealers > 2027 Dodge Durango,4,true,true,true,20,669,12,4
+9436978,,FIAT Dealers,Automotive > Car Dealers > FIAT Dealers,3,false,false,true,0,0,0,0
+3151032,3151032,FIAT 500L,Automotive > Car Dealers > FIAT Dealers > FIAT 500L,4,true,true,true,15,621,11,4
+3178974,3178974,Used FIAT Dealers,Automotive > Car Dealers > FIAT Dealers > Used FIAT Dealers,4,true,true,true,36,648,12,4
+10616025,,FIAT Dealers - General,Automotive > Car Dealers > FIAT Dealers > FIAT Dealers - General,4,true,true,true,18,642,12,4
+13229779,,FIAT Topolino,Automotive > Car Dealers > FIAT Dealers > FIAT Topolino,4,true,true,true,12,682,12,4
+13229868,,FIAT 500e,Automotive > Car Dealers > FIAT Dealers > FIAT 500e,4,true,true,true,15,664,12,4
+13232086,,2027 FIAT,Automotive > Car Dealers > FIAT Dealers > 2027 FIAT,4,true,true,true,15,668,12,4
+13232095,,2027 FIAT 500e,Automotive > Car Dealers > FIAT Dealers > 2027 FIAT 500e,4,true,true,true,16,668,12,4
+13232102,,2027 FIAT Topolino,Automotive > Car Dealers > FIAT Dealers > 2027 FIAT Topolino,4,true,true,true,12,684,12,4
+9440339,,Land Rover Dealers,Automotive > Car Dealers > Land Rover Dealers,3,false,false,true,0,0,0,0
+2161493,2491,Land Rover Dealers - General,Automotive > Car Dealers > Land Rover Dealers > Land Rover Dealers - General,4,true,true,true,26,643,12,4
+2161503,2504,Range Rover,Automotive > Car Dealers > Land Rover Dealers > Range Rover,4,true,true,true,35,683,12,4
+3151923,3151923,Land Rover New Discovery,Automotive > Car Dealers > Land Rover Dealers > Land Rover New Discovery,4,true,true,true,22,641,12,4
+3188795,3188795,Used Land Rover Dealers,Automotive > Car Dealers > Land Rover Dealers > Used Land Rover Dealers,4,true,true,true,23,524,12,4
+5547921,5547921,Range Rover Evoque,Automotive > Car Dealers > Land Rover Dealers > Range Rover Evoque,4,true,true,true,24,694,12,4
+5610223,5610223,Land Rover Discovery Sport,Automotive > Car Dealers > Land Rover Dealers > Land Rover Discovery Sport,4,true,true,true,14,619,12,4
+5610226,5610226,Range Rover Sport,Automotive > Car Dealers > Land Rover Dealers > Range Rover Sport,4,true,true,true,26,671,12,4
+5610229,5610229,Range Rover Velar,Automotive > Car Dealers > Land Rover Dealers > Range Rover Velar,4,true,true,true,21,670,12,4
+10671772,,Land Rover Defender,Automotive > Car Dealers > Land Rover Dealers > Land Rover Defender,4,true,true,true,17,617,12,4
+13230651,,Land Rover Discovery,Automotive > Car Dealers > Land Rover Dealers > Land Rover Discovery,4,true,true,true,10,666,12,4
+13233995,,2027 Land Rover,Automotive > Car Dealers > Land Rover Dealers > 2027 Land Rover,4,true,true,true,9,671,12,4
+13233996,,2027 Land Rover Defender,Automotive > Car Dealers > Land Rover Dealers > 2027 Land Rover Defender,4,true,true,true,15,672,12,4
+13233997,,2027 Land Rover Discovery,Automotive > Car Dealers > Land Rover Dealers > 2027 Land Rover Discovery,4,true,true,true,9,672,12,4
+13234068,,2027 Range Rover,Automotive > Car Dealers > Land Rover Dealers > 2027 Range Rover,4,true,true,true,10,673,12,4
+9451166,,Lamborghini Dealers,Automotive > Car Dealers > Lamborghini Dealers,3,false,false,true,0,0,0,0
+5581074,5581074,Lamborghini Aventador,Automotive > Car Dealers > Lamborghini Dealers > Lamborghini Aventador,4,true,true,true,19,159,12,4
+5581076,5581076,Lamborghini Dealers - General,Automotive > Car Dealers > Lamborghini Dealers > Lamborghini Dealers - General,4,true,true,true,13,172,12,4
+5581078,5581078,Lamborghini Huracan,Automotive > Car Dealers > Lamborghini Dealers > Lamborghini Huracan,4,true,true,true,22,164,12,4
+10614085,,Lamborghini Urus,Automotive > Car Dealers > Lamborghini Dealers > Lamborghini Urus,4,true,true,true,12,167,12,4
+13234380,,2027 Lamborghini,Automotive > Car Dealers > Lamborghini Dealers > 2027 Lamborghini,4,true,true,true,10,671,12,4
+13234381,,2027 Lamborghini Revuelto,Automotive > Car Dealers > Lamborghini Dealers > 2027 Lamborghini Revuelto,4,true,true,true,10,673,12,4
+13234382,,2027 Lamborghini Temerario,Automotive > Car Dealers > Lamborghini Dealers > 2027 Lamborghini Temerario,4,true,true,true,15,673,12,4
+13234383,,2027 Lamborghini Urus,Automotive > Car Dealers > Lamborghini Dealers > 2027 Lamborghini Urus,4,true,true,true,17,673,12,4
+9451167,,Kia Dealers,Automotive > Car Dealers > Kia Dealers,3,false,false,true,0,0,0,0
+2161492,2288,Kia Dealers - General,Automotive > Car Dealers > Kia Dealers > Kia Dealers - General,4,true,true,true,49,681,12,4
+3166648,3166648,Kia Cadenza,Automotive > Car Dealers > Kia Dealers > Kia Cadenza,4,true,true,true,25,682,12,4
+3166649,3166649,Kia Forte,Automotive > Car Dealers > Kia Dealers > Kia Forte,4,true,true,true,31,675,12,4
+3166650,3166650,Kia K900,Automotive > Car Dealers > Kia Dealers > Kia K900,4,true,true,true,20,681,12,4
+3175453,3175453,Kia Rio,Automotive > Car Dealers > Kia Dealers > Kia Rio,4,true,true,true,27,670,12,4
+3175454,3175454,Kia Sedona,Automotive > Car Dealers > Kia Dealers > Kia Sedona,4,true,true,true,21,685,12,4
+3175455,3175455,Kia Sorento,Automotive > Car Dealers > Kia Dealers > Kia Sorento,4,true,true,true,37,670,12,4
+3175456,3175456,Kia Soul,Automotive > Car Dealers > Kia Dealers > Kia Soul,4,true,true,true,27,672,12,4
+3175457,3175457,Kia Sportage,Automotive > Car Dealers > Kia Dealers > Kia Sportage,4,true,true,true,38,670,12,4
+3188718,3188718,Used Kia Dealers,Automotive > Car Dealers > Kia Dealers > Used Kia Dealers,4,true,true,true,36,656,12,4
+5581029,5581029,Kia Telluride,Automotive > Car Dealers > Kia Dealers > Kia Telluride,4,true,true,true,25,717,12,4
+5581037,5581037,Kia Borrego,Automotive > Car Dealers > Kia Dealers > Kia Borrego,4,true,true,true,9,671,12,4
+5581044,5581044,Kia Niro,Automotive > Car Dealers > Kia Dealers > Kia Niro,4,true,true,true,35,661,12,4
+5581049,5581049,Kia Rondo,Automotive > Car Dealers > Kia Dealers > Kia Rondo,4,true,true,true,15,672,12,4
+5581050,5581050,Kia Stinger,Automotive > Car Dealers > Kia Dealers > Kia Stinger,4,true,true,true,23,718,12,4
+9887316,,Kia K5,Automotive > Car Dealers > Kia Dealers > Kia K5,4,true,true,true,23,687,12,4
+9940341,,Kia Optima,Automotive > Car Dealers > Kia Dealers > Kia Optima,4,true,true,true,26,697,12,4
+10614082,,Kia Carnival,Automotive > Car Dealers > Kia Dealers > Kia Carnival,4,true,true,true,25,660,12,4
+10614083,,Kia EV6,Automotive > Car Dealers > Kia Dealers > Kia EV6,4,true,true,true,23,662,12,4
+10614084,,Kia Seltos,Automotive > Car Dealers > Kia Dealers > Kia Seltos,4,true,true,true,20,661,12,4
+11811275,,Kia EV9,Automotive > Car Dealers > Kia Dealers > Kia EV9,4,true,true,true,9,660,12,4
+12320560,,Kia K4,Automotive > Car Dealers > Kia Dealers > Kia K4,4,true,true,true,12,660,12,4
+13230650,,Kia EV3,Automotive > Car Dealers > Kia Dealers > Kia EV3,4,true,true,true,13,686,12,4
+13233536,,2027 Kia,Automotive > Car Dealers > Kia Dealers > 2027 Kia,4,true,true,true,22,671,12,4
+13233537,,2027 Kia Carnival,Automotive > Car Dealers > Kia Dealers > 2027 Kia Carnival,4,true,true,true,14,695,12,4
+13234078,,2027 Kia EV3,Automotive > Car Dealers > Kia Dealers > 2027 Kia EV3,4,true,true,true,13,693,12,4
+13234079,,2027 Kia EV6,Automotive > Car Dealers > Kia Dealers > 2027 Kia EV6,4,true,true,true,13,693,12,4
+13234080,,2027 Kia EV9,Automotive > Car Dealers > Kia Dealers > 2027 Kia EV9,4,true,true,true,14,693,12,4
+13234081,,2027 Kia K4,Automotive > Car Dealers > Kia Dealers > 2027 Kia K4,4,true,true,true,13,693,12,4
+13234082,,2027 Kia K5,Automotive > Car Dealers > Kia Dealers > 2027 Kia K5,4,true,true,true,11,693,12,4
+13234083,,2027 Kia Niro,Automotive > Car Dealers > Kia Dealers > 2027 Kia Niro,4,true,true,true,21,694,12,4
+13234084,,2027 Kia Seltos,Automotive > Car Dealers > Kia Dealers > 2027 Kia Seltos,4,true,true,true,14,692,12,4
+13234085,,2027 Kia Sorento,Automotive > Car Dealers > Kia Dealers > 2027 Kia Sorento,4,true,true,true,25,692,12,4
+13234086,,2027 Kia Sportage,Automotive > Car Dealers > Kia Dealers > 2027 Kia Sportage,4,true,true,true,24,692,12,4
+13234087,,2027 Kia Telluride,Automotive > Car Dealers > Kia Dealers > 2027 Kia Telluride,4,true,true,true,19,704,12,4
+9451168,,Jeep Dealers,Automotive > Car Dealers > Jeep Dealers,3,false,false,true,0,0,0,0
+3162894,3162894,Jeep Patriot,Automotive > Car Dealers > Jeep Dealers > Jeep Patriot,4,true,true,true,13,655,12,4
+3188710,3188710,Used Jeep Dealers,Automotive > Car Dealers > Jeep Dealers > Used Jeep Dealers,4,true,true,true,34,646,12,4
+10614079,,Jeep Gladiator,Automotive > Car Dealers > Jeep Dealers > Jeep Gladiator,4,true,true,true,27,665,12,4
+10614080,,Jeep Grand Wagoneer,Automotive > Car Dealers > Jeep Dealers > Jeep Grand Wagoneer,4,true,true,true,20,652,12,4
+10614081,,Jeep Wagoneer,Automotive > Car Dealers > Jeep Dealers > Jeep Wagoneer,4,true,true,true,20,653,12,4
+10651085,,Jeep Dealers - General,Automotive > Car Dealers > Jeep Dealers > Jeep Dealers - General,4,true,true,true,32,642,12,4
+10651086,,Jeep Cherokee,Automotive > Car Dealers > Jeep Dealers > Jeep Cherokee,4,true,true,true,25,657,12,4
+10651087,,Jeep Compass,Automotive > Car Dealers > Jeep Dealers > Jeep Compass,4,true,true,true,23,681,12,4
+10651088,,Jeep Grand Cherokee,Automotive > Car Dealers > Jeep Dealers > Jeep Grand Cherokee,4,true,true,true,34,656,12,4
+10651089,,Jeep Renegade,Automotive > Car Dealers > Jeep Dealers > Jeep Renegade,4,true,true,true,29,672,12,4
+10651090,,Jeep Wrangler,Automotive > Car Dealers > Jeep Dealers > Jeep Wrangler,4,true,true,true,29,662,12,4
+13230639,,Jeep Recon,Automotive > Car Dealers > Jeep Dealers > Jeep Recon,4,true,true,true,10,671,12,4
+13233317,,2027 Jeep Cherokee,Automotive > Car Dealers > Jeep Dealers > 2027 Jeep Cherokee,4,true,true,true,13,681,12,4
+13233491,,2027 Jeep Compass,Automotive > Car Dealers > Jeep Dealers > 2027 Jeep Compass,4,true,true,true,11,680,12,4
+13233492,,2027 Jeep Gladiator,Automotive > Car Dealers > Jeep Dealers > 2027 Jeep Gladiator,4,true,true,true,15,690,12,4
+13233493,,2027 Jeep Grand Cherokee,Automotive > Car Dealers > Jeep Dealers > 2027 Jeep Grand Cherokee,4,true,true,true,12,678,12,4
+13233494,,2027 Jeep Wagoneer,Automotive > Car Dealers > Jeep Dealers > 2027 Jeep Wagoneer,4,true,true,true,16,680,12,4
+13233495,,2027 Jeep Recon,Automotive > Car Dealers > Jeep Dealers > 2027 Jeep Recon,4,true,true,true,10,681,12,4
+13233508,,2027 Jeep,Automotive > Car Dealers > Jeep Dealers > 2027 Jeep,4,true,true,true,13,675,12,4
+13233509,,2027 Jeep Wrangler,Automotive > Car Dealers > Jeep Dealers > 2027 Jeep Wrangler,4,true,true,true,12,692,12,4
+13233528,,2027 Jeep Grand Wagoneer,Automotive > Car Dealers > Jeep Dealers > 2027 Jeep Grand Wagoneer,4,true,true,true,10,678,12,4
+9451170,,GMC Dealers,Automotive > Car Dealers > GMC Dealers,3,false,false,true,0,0,0,0
+2161639,2304,GMC Truck Dealers,Automotive > Car Dealers > GMC Dealers > GMC Truck Dealers,4,true,true,true,14,651,12,4
+2339706,2339706,Used GMC Dealers,Automotive > Car Dealers > GMC Dealers > Used GMC Dealers,4,true,true,true,69,588,12,4
+2354631,2354631,GMC Sierra 2500,Automotive > Car Dealers > GMC Dealers > GMC Sierra 2500,4,true,true,true,36,527,12,4
+2354632,2354632,GMC Sierra 3500,Automotive > Car Dealers > GMC Dealers > GMC Sierra 3500,4,true,true,true,28,528,12,4
+7584035,7584035,GMC Sierra 3500HD,Automotive > Car Dealers > GMC Dealers > GMC Sierra 3500HD,4,true,true,true,5,495,12,4
+7584036,7584036,GMC Sierra 2500HD,Automotive > Car Dealers > GMC Dealers > GMC Sierra 2500HD,4,true,true,true,5,522,12,4
+10620858,,GMC Acadia,Automotive > Car Dealers > GMC Dealers > GMC Acadia,4,true,true,true,12,197,12,4
+10620859,,GMC Canyon,Automotive > Car Dealers > GMC Dealers > GMC Canyon,4,true,true,true,16,200,12,4
+10620860,,GMC Dealers - General,Automotive > Car Dealers > GMC Dealers > GMC Dealers - General,4,true,true,true,19,191,12,4
+10620861,,GMC Hummer EV,Automotive > Car Dealers > GMC Dealers > GMC Hummer EV,4,true,true,true,18,197,12,4
+10620862,,GMC Savana,Automotive > Car Dealers > GMC Dealers > GMC Savana,4,true,true,true,17,202,12,4
+10620863,,GMC Sierra 1500,Automotive > Car Dealers > GMC Dealers > GMC Sierra 1500,4,true,true,true,17,199,12,4
+10620864,,GMC Terrain,Automotive > Car Dealers > GMC Dealers > GMC Terrain,4,true,true,true,14,203,12,4
+10620865,,GMC Yukon,Automotive > Car Dealers > GMC Dealers > GMC Yukon,4,true,true,true,23,198,12,4
+12495724,,GMC Sierra,Automotive > Car Dealers > GMC Dealers > GMC Sierra,4,true,true,true,14,640,12,4
+13233047,,2027 GMC,Automotive > Car Dealers > GMC Dealers > 2027 GMC,4,true,true,true,12,668,12,4
+13233078,,2027 GMC Acadia,Automotive > Car Dealers > GMC Dealers > 2027 GMC Acadia,4,true,true,true,13,674,12,4
+13233079,,2027 GMC Canyon,Automotive > Car Dealers > GMC Dealers > 2027 GMC Canyon,4,true,true,true,17,679,12,4
+13233080,,2027 GMC Hummer EV,Automotive > Car Dealers > GMC Dealers > 2027 GMC Hummer EV,4,true,true,true,17,674,12,4
+13233081,,2027 GMC Savana,Automotive > Car Dealers > GMC Dealers > 2027 GMC Savana,4,true,true,true,13,674,12,4
+13233082,,2027 GMC Sierra,Automotive > Car Dealers > GMC Dealers > 2027 GMC Sierra,4,true,true,true,19,674,12,4
+13233083,,2027 GMC Terrain,Automotive > Car Dealers > GMC Dealers > 2027 GMC Terrain,4,true,true,true,18,674,12,4
+13233084,,2027 GMC Yukon,Automotive > Car Dealers > GMC Dealers > 2027 GMC Yukon,4,true,true,true,25,674,12,4
+9451174,,Jaguar Dealers,Automotive > Car Dealers > Jaguar Dealers,3,false,false,true,0,0,0,0
+5581023,5581023,Jaguar E-Pace,Automotive > Car Dealers > Jaguar Dealers > Jaguar E-Pace,4,true,true,true,19,677,12,4
+10614078,,Jaguar I-Pace,Automotive > Car Dealers > Jaguar Dealers > Jaguar I-Pace,4,true,true,true,15,678,12,4
+10648208,,Jaguar Dealers - General,Automotive > Car Dealers > Jaguar Dealers > Jaguar Dealers - General,4,true,true,true,29,681,12,4
+10648209,,Jaguar F-Pace,Automotive > Car Dealers > Jaguar Dealers > Jaguar F-Pace,4,true,true,true,19,677,12,4
+10648212,,Used Jaguar Dealers,Automotive > Car Dealers > Jaguar Dealers > Used Jaguar Dealers,4,true,true,true,25,673,12,4
+11811274,,Jaguar F-Type,Automotive > Car Dealers > Jaguar Dealers > Jaguar F-Type,4,true,true,true,21,673,12,4
+13232877,,2027 Jaguar,Automotive > Car Dealers > Jaguar Dealers > 2027 Jaguar,4,true,true,true,17,668,12,4
+13233048,,2027 Jaguar F-Pace,Automotive > Car Dealers > Jaguar Dealers > 2027 Jaguar F-Pace,4,true,true,true,11,672,12,4
+13233049,,2027 Jaguar F-Type,Automotive > Car Dealers > Jaguar Dealers > 2027 Jaguar F-Type,4,true,true,true,11,672,12,4
+9451175,,Ford Dealers,Automotive > Car Dealers > Ford Dealers,3,false,false,true,0,0,0,0
+2161484,2282,Ford Dealers - General,Automotive > Car Dealers > Ford Dealers > Ford Dealers - General,4,true,true,true,26,665,12,4
+2326732,2326732,Ford C-Max,Automotive > Car Dealers > Ford Dealers > Ford C-Max,4,true,true,true,24,517,10,4
+2326740,2326740,Ford Focus,Automotive > Car Dealers > Ford Dealers > Ford Focus,4,true,true,true,8,518,11,4
+2326741,2326741,Ford Fusion,Automotive > Car Dealers > Ford Dealers > Ford Fusion,4,true,true,true,16,532,12,4
+5610159,5610159,Ford B-Max,Automotive > Car Dealers > Ford Dealers > Ford B-Max,4,true,true,true,9,449,12,4
+5610162,5610162,Ford Explorer Sport Trac,Automotive > Car Dealers > Ford Dealers > Ford Explorer Sport Trac,4,true,true,true,11,451,12,4
+5610163,5610163,Ford F-150 SVT Raptor,Automotive > Car Dealers > Ford Dealers > Ford F-150 SVT Raptor,4,true,true,true,16,451,12,4
+5610164,5610164,Ford F-150 Regular Cab,Automotive > Car Dealers > Ford Dealers > Ford F-150 Regular Cab,4,true,true,true,10,448,12,4
+5610165,5610165,Ford F-150 SuperCab,Automotive > Car Dealers > Ford Dealers > Ford F-150 SuperCab,4,true,true,true,10,446,12,4
+5610166,5610166,Ford F-150 SuperCrew,Automotive > Car Dealers > Ford Dealers > Ford F-150 SuperCrew,4,true,true,true,13,447,12,4
+5610172,5610172,Ford Focus 5 Doors,Automotive > Car Dealers > Ford Dealers > Ford Focus 5 Doors,4,true,true,true,10,448,11,4
+5610173,5610173,Ford Focus RS,Automotive > Car Dealers > Ford Dealers > Ford Focus RS,4,true,true,true,8,452,11,4
+5610174,5610174,Ford Focus Sedan,Automotive > Car Dealers > Ford Dealers > Ford Focus Sedan,4,true,true,true,10,454,11,4
+5610176,5610176,Ford Focus ST Wagon,Automotive > Car Dealers > Ford Dealers > Ford Focus ST Wagon,4,true,true,true,4,448,11,4
+5610177,5610177,Ford Focus Wagon,Automotive > Car Dealers > Ford Dealers > Ford Focus Wagon,4,true,true,true,6,452,11,4
+5610178,5610178,Ford Fusion North American,Automotive > Car Dealers > Ford Dealers > Ford Fusion North American,4,true,true,true,9,442,12,4
+9106607,9106607,Ford Ranger Pickup Trucks,Automotive > Car Dealers > Ford Dealers > Ford Ranger Pickup Trucks,4,true,true,true,11,166,12,4
+9106608,9106608,Ford Ranger XL,Automotive > Car Dealers > Ford Dealers > Ford Ranger XL,4,true,true,true,11,183,12,4
+9106609,9106609,Ford Ranger XLT,Automotive > Car Dealers > Ford Dealers > Ford Ranger XLT,4,true,true,true,14,183,12,4
+9106610,9106610,Ford Ranger Lariat,Automotive > Car Dealers > Ford Dealers > Ford Ranger Lariat,4,true,true,true,12,183,12,4
+9394494,,Ford Bronco,Automotive > Car Dealers > Ford Dealers > Ford Bronco,4,true,true,true,30,230,12,4
+9404600,,Ford Baby Bronco,Automotive > Car Dealers > Ford Dealers > Ford Baby Bronco,4,true,true,true,8,668,12,4
+9791983,,Ford Bronco Sport,Automotive > Car Dealers > Ford Dealers > Ford Bronco Sport,4,true,true,true,20,231,12,4
+10646517,,Ford EcoSport,Automotive > Car Dealers > Ford Dealers > Ford EcoSport,4,true,true,true,19,197,12,4
+10646528,,Ford Edge,Automotive > Car Dealers > Ford Dealers > Ford Edge,4,true,true,true,22,214,12,4
+10646529,,Ford Escape,Automotive > Car Dealers > Ford Dealers > Ford Escape,4,true,true,true,23,201,12,4
+10646530,,Ford Escape Hybrid,Automotive > Car Dealers > Ford Dealers > Ford Escape Hybrid,4,true,true,true,22,199,11,4
+10646531,,Ford Expedition,Automotive > Car Dealers > Ford Dealers > Ford Expedition,4,true,true,true,18,198,12,4
+10646532,,Ford Explorer,Automotive > Car Dealers > Ford Dealers > Ford Explorer,4,true,true,true,26,198,12,4
+10646534,,Ford Maverick,Automotive > Car Dealers > Ford Dealers > Ford Maverick,4,true,true,true,27,208,12,4
+10646535,,Ford Mustang,Automotive > Car Dealers > Ford Dealers > Ford Mustang,4,true,true,true,23,198,12,4
+10646536,,Ford Mustang Mach-E,Automotive > Car Dealers > Ford Dealers > Ford Mustang Mach-E,4,true,true,true,26,200,12,4
+10646537,,Ford Ranger,Automotive > Car Dealers > Ford Dealers > Ford Ranger,4,true,true,true,20,199,12,4
+10646538,,Ford Ranger Raptor,Automotive > Car Dealers > Ford Dealers > Ford Ranger Raptor,4,true,true,true,7,202,12,4
+10647661,,Ford Electric Cars,Automotive > Car Dealers > Ford Dealers > Ford Electric Cars,4,true,true,true,18,640,12,4
+10647662,,Ford E-Transit,Automotive > Car Dealers > Ford Dealers > Ford E-Transit,4,true,true,true,13,669,12,4
+10647663,,Ford Transit,Automotive > Car Dealers > Ford Dealers > Ford Transit,4,true,true,true,24,671,12,4
+10647664,,Ford F-150,Automotive > Car Dealers > Ford Dealers > Ford F-150,4,true,true,true,34,658,12,4
+10647665,,Ford Transit Connect,Automotive > Car Dealers > Ford Dealers > Ford Transit Connect,4,true,true,true,19,669,12,4
+10647666,,Ford F-150 Lightning,Automotive > Car Dealers > Ford Dealers > Ford F-150 Lightning,4,true,true,true,17,656,12,4
+10647667,,Ford Super Duty,Automotive > Car Dealers > Ford Dealers > Ford Super Duty,4,true,true,true,23,657,12,4
+10647778,,Ford F-250,Automotive > Car Dealers > Ford Dealers > Ford F-250,4,true,true,true,16,662,12,4
+10647779,,Ford F-350,Automotive > Car Dealers > Ford Dealers > Ford F-350,4,true,true,true,16,662,12,4
+10647780,,Ford F-650,Automotive > Car Dealers > Ford Dealers > Ford F-650,4,true,true,true,24,660,12,4
+10647781,,Ford F-750,Automotive > Car Dealers > Ford Dealers > Ford F-750,4,true,true,true,17,660,12,4
+10647782,,Ford E-Series,Automotive > Car Dealers > Ford Dealers > Ford E-Series,4,true,true,true,27,668,12,4
+10647783,,Ford Truck Dealers,Automotive > Car Dealers > Ford Dealers > Ford Truck Dealers,4,true,true,true,20,666,12,4
+10647784,,Used Ford Trucks,Automotive > Car Dealers > Ford Dealers > Used Ford Trucks,4,true,true,true,28,665,12,4
+10647785,,Used Ford Dealers,Automotive > Car Dealers > Ford Dealers > Used Ford Dealers,4,true,true,true,16,666,12,4
+10647786,,Used Ford Cars,Automotive > Car Dealers > Ford Dealers > Used Ford Cars,4,true,true,true,18,656,12,4
+10647787,,Used Ford SUVs,Automotive > Car Dealers > Ford Dealers > Used Ford SUVs,4,true,true,true,27,658,12,4
+10647788,,Used Ford Vans,Automotive > Car Dealers > Ford Dealers > Used Ford Vans,4,true,true,true,18,671,12,4
+13232923,,2027 Ford,Automotive > Car Dealers > Ford Dealers > 2027 Ford,4,true,true,true,18,668,12,4
+13232924,,2027 Ford Bronco,Automotive > Car Dealers > Ford Dealers > 2027 Ford Bronco,4,true,true,true,19,680,12,4
+13232925,,2027 Ford Escape,Automotive > Car Dealers > Ford Dealers > 2027 Ford Escape,4,true,true,true,16,679,12,4
+13232926,,2027 Ford Expedition,Automotive > Car Dealers > Ford Dealers > 2027 Ford Expedition,4,true,true,true,14,678,12,4
+13232927,,2027 Ford Explorer,Automotive > Car Dealers > Ford Dealers > 2027 Ford Explorer,4,true,true,true,17,680,12,4
+13233038,,2027 Ford F-150,Automotive > Car Dealers > Ford Dealers > 2027 Ford F-150,4,true,true,true,20,683,12,4
+13233039,,2027 Ford Fathom,Automotive > Car Dealers > Ford Dealers > 2027 Ford Fathom,4,true,true,true,9,681,12,4
+13233040,,2027 Ford Maverick,Automotive > Car Dealers > Ford Dealers > 2027 Ford Maverick,4,true,true,true,15,688,12,4
+13233041,,2027 Ford Mustang,Automotive > Car Dealers > Ford Dealers > 2027 Ford Mustang,4,true,true,true,16,678,12,4
+13233042,,2027 Ford Ranger,Automotive > Car Dealers > Ford Dealers > 2027 Ford Ranger,4,true,true,true,18,683,12,4
+13233043,,2027 Ford Super Duty,Automotive > Car Dealers > Ford Dealers > 2027 Ford Super Duty,4,true,true,true,22,678,12,4
+13233044,,2027 Ford Transit,Automotive > Car Dealers > Ford Dealers > 2027 Ford Transit,4,true,true,true,15,678,12,4
+9451176,,Honda Dealers,Automotive > Car Dealers > Honda Dealers,3,false,false,true,0,0,0,0
+2161486,2283,Honda Dealers - General,Automotive > Car Dealers > Honda Dealers > Honda Dealers - General,4,true,true,true,34,681,12,4
+2339707,2339707,Used Honda Dealers,Automotive > Car Dealers > Honda Dealers > Used Honda Dealers,4,true,true,true,50,598,12,4
+2340758,2340758,Honda Accord,Automotive > Car Dealers > Honda Dealers > Honda Accord,4,true,true,true,29,683,12,4
+2340759,2340759,Honda Civic,Automotive > Car Dealers > Honda Dealers > Honda Civic,4,true,true,true,28,682,12,4
+2340760,2340760,Honda Crosstour,Automotive > Car Dealers > Honda Dealers > Honda Crosstour,4,true,true,true,11,684,12,4
+2340761,2340761,Honda CR-V,Automotive > Car Dealers > Honda Dealers > Honda CR-V,4,true,true,true,26,689,12,4
+2340763,2340763,Honda CR-Z,Automotive > Car Dealers > Honda Dealers > Honda CR-Z,4,true,true,true,13,687,12,4
+2340764,2340764,Honda Clarity,Automotive > Car Dealers > Honda Dealers > Honda Clarity,4,true,true,true,16,683,12,4
+2340765,2340765,Honda Fit,Automotive > Car Dealers > Honda Dealers > Honda Fit,4,true,true,true,13,679,12,4
+2340766,2340766,Honda Insight,Automotive > Car Dealers > Honda Dealers > Honda Insight,4,true,true,true,15,685,12,4
+2340767,2340767,Honda Odyssey,Automotive > Car Dealers > Honda Dealers > Honda Odyssey,4,true,true,true,17,691,12,4
+2340768,2340768,Honda Pilot,Automotive > Car Dealers > Honda Dealers > Honda Pilot,4,true,true,true,20,685,12,4
+2340770,2340770,Honda Ridgeline,Automotive > Car Dealers > Honda Dealers > Honda Ridgeline,4,true,true,true,17,693,12,4
+3148782,3148782,Honda HR-V,Automotive > Car Dealers > Honda Dealers > Honda HR-V,4,true,true,true,18,668,12,4
+5643077,5643077,Honda Civic Sedan,Automotive > Car Dealers > Honda Dealers > Honda Civic Sedan,4,true,true,true,18,670,12,4
+5643080,5643080,Honda Civic Type R,Automotive > Car Dealers > Honda Dealers > Honda Civic Type R,4,true,true,true,13,672,12,4
+10615993,,Honda Prologue,Automotive > Car Dealers > Honda Dealers > Honda Prologue,4,true,true,true,13,685,12,4
+10616890,,Honda Passport,Automotive > Car Dealers > Honda Dealers > Honda Passport,4,true,true,true,15,681,12,4
+13230646,,Honda Prelude,Automotive > Car Dealers > Honda Dealers > Honda Prelude,4,true,true,true,17,688,12,4
+13232862,,2027 Honda Accord,Automotive > Car Dealers > Honda Dealers > 2027 Honda Accord,4,true,true,true,21,737,12,4
+13232863,,2027 Honda Pilot,Automotive > Car Dealers > Honda Dealers > 2027 Honda Pilot,4,true,true,true,17,747,12,4
+13232864,,2027 Honda Prelude,Automotive > Car Dealers > Honda Dealers > 2027 Honda Prelude,4,true,true,true,15,738,12,4
+13232865,,2027 Honda Ridgeline,Automotive > Car Dealers > Honda Dealers > 2027 Honda Ridgeline,4,true,true,true,17,737,12,4
+13232875,,2027 Honda,Automotive > Car Dealers > Honda Dealers > 2027 Honda,4,true,true,true,22,720,12,4
+13232876,,2027 Honda Civic,Automotive > Car Dealers > Honda Dealers > 2027 Honda Civic,4,true,true,true,19,737,12,4
+13233045,,2027 Honda CR-V,Automotive > Car Dealers > Honda Dealers > 2027 Honda CR-V,4,true,true,true,23,736,12,4
+13233046,,2027 Honda HR-V,Automotive > Car Dealers > Honda Dealers > 2027 Honda HR-V,4,true,true,true,12,735,12,4
+13233050,,2027 Honda Odyssey,Automotive > Car Dealers > Honda Dealers > 2027 Honda Odyssey,4,true,true,true,16,744,12,4
+13233052,,2027 Honda Passport,Automotive > Car Dealers > Honda Dealers > 2027 Honda Passport,4,true,true,true,17,738,12,4
+13233053,,2027 Honda Prologue,Automotive > Car Dealers > Honda Dealers > 2027 Honda Prologue,4,true,true,true,15,737,12,4
+9451177,,Infiniti Dealers,Automotive > Car Dealers > Infiniti Dealers,3,false,false,true,0,0,0,0
+10614076,,Infiniti QX55,Automotive > Car Dealers > Infiniti Dealers > Infiniti QX55,4,true,true,true,16,649,12,4
+10614077,,Infiniti QX80,Automotive > Car Dealers > Infiniti Dealers > Infiniti QX80,4,true,true,true,16,649,12,4
+10651078,,Infiniti Dealers - General,Automotive > Car Dealers > Infiniti Dealers > Infiniti Dealers - General,4,true,true,true,25,643,12,4
+10651079,,Infiniti Q50,Automotive > Car Dealers > Infiniti Dealers > Infiniti Q50,4,true,true,true,25,649,12,4
+10651080,,Infiniti Q60,Automotive > Car Dealers > Infiniti Dealers > Infiniti Q60,4,true,true,true,25,648,12,4
+10651082,,Infiniti QX50,Automotive > Car Dealers > Infiniti Dealers > Infiniti QX50,4,true,true,true,21,648,12,4
+10651083,,Infiniti QX60,Automotive > Car Dealers > Infiniti Dealers > Infiniti QX60,4,true,true,true,22,650,12,4
+10651084,,Used Infiniti Dealers,Automotive > Car Dealers > Infiniti Dealers > Used Infiniti Dealers,4,true,true,true,27,644,12,4
+13230629,,Infiniti QX65,Automotive > Car Dealers > Infiniti Dealers > Infiniti QX65,4,true,true,true,13,671,12,4
+13233110,,2027 Infiniti,Automotive > Car Dealers > Infiniti Dealers > 2027 Infiniti,4,true,true,true,12,192,12,4
+13233111,,2027 Infiniti QX60,Automotive > Car Dealers > Infiniti Dealers > 2027 Infiniti QX60,4,true,true,true,12,194,12,4
+13233112,,2027 Infiniti QX65,Automotive > Car Dealers > Infiniti Dealers > 2027 Infiniti QX65,4,true,true,true,14,194,12,4
+13233113,,2027 Infiniti QX80,Automotive > Car Dealers > Infiniti Dealers > 2027 Infiniti QX80,4,true,true,true,14,674,12,4
+9467723,,Lexus Dealers,Automotive > Car Dealers > Lexus Dealers,3,false,false,true,0,0,0,0
+2161494,2289,Lexus Dealers - General,Automotive > Car Dealers > Lexus Dealers > Lexus Dealers - General,4,true,true,true,29,634,12,4
+3193201,3193201,Used Lexus Dealers,Automotive > Car Dealers > Lexus Dealers > Used Lexus Dealers,4,true,true,true,30,654,12,4
+5581066,5581066,Lexus LC,Automotive > Car Dealers > Lexus Dealers > Lexus LC,4,true,true,true,17,648,12,4
+10614086,,Lexus UX,Automotive > Car Dealers > Lexus Dealers > Lexus UX,4,true,true,true,17,648,12,4
+10696645,,Lexus ES,Automotive > Car Dealers > Lexus Dealers > Lexus ES,4,true,true,true,22,648,12,4
+10696646,,Lexus GX,Automotive > Car Dealers > Lexus Dealers > Lexus GX,4,true,true,true,17,649,12,4
+10696647,,Lexus IS,Automotive > Car Dealers > Lexus Dealers > Lexus IS,4,true,true,true,24,648,12,4
+10698368,,Lexus LS,Automotive > Car Dealers > Lexus Dealers > Lexus LS,4,true,true,true,13,648,12,4
+10698369,,Lexus LX,Automotive > Car Dealers > Lexus Dealers > Lexus LX,4,true,true,true,14,650,12,4
+10698370,,Lexus NX,Automotive > Car Dealers > Lexus Dealers > Lexus NX,4,true,true,true,27,653,12,4
+10698371,,Lexus RC,Automotive > Car Dealers > Lexus Dealers > Lexus RC,4,true,true,true,16,649,12,4
+10698372,,Lexus RC F,Automotive > Car Dealers > Lexus Dealers > Lexus RC F,4,true,true,true,15,648,12,4
+10698373,,Lexus RX,Automotive > Car Dealers > Lexus Dealers > Lexus RX,4,true,true,true,25,653,12,4
+10698374,,Lexus RZ,Automotive > Car Dealers > Lexus Dealers > Lexus RZ,4,true,true,true,12,653,12,4
+11811277,,Lexus TX,Automotive > Car Dealers > Lexus Dealers > Lexus TX,4,true,true,true,13,645,12,4
+13233496,,2027 Lexus,Automotive > Car Dealers > Lexus Dealers > 2027 Lexus,4,true,true,true,30,676,12,4
+13233497,,2027 Lexus ES,Automotive > Car Dealers > Lexus Dealers > 2027 Lexus ES,4,true,true,true,13,685,12,4
+13233598,,2027 Lexus GX,Automotive > Car Dealers > Lexus Dealers > 2027 Lexus GX,4,true,true,true,10,685,12,4
+13233599,,2027 Lexus IS,Automotive > Car Dealers > Lexus Dealers > 2027 Lexus IS,4,true,true,true,11,685,12,4
+13233600,,2027 Lexus LX,Automotive > Car Dealers > Lexus Dealers > 2027 Lexus LX,4,true,true,true,13,685,12,4
+13233601,,2027 Lexus NX,Automotive > Car Dealers > Lexus Dealers > 2027 Lexus NX,4,true,true,true,12,685,12,4
+13233602,,2027 Lexus RX,Automotive > Car Dealers > Lexus Dealers > 2027 Lexus RX,4,true,true,true,12,684,12,4
+13233603,,2027 Lexus RZ,Automotive > Car Dealers > Lexus Dealers > 2027 Lexus RZ,4,true,true,true,10,685,12,4
+13233604,,2027 Lexus TX,Automotive > Car Dealers > Lexus Dealers > 2027 Lexus TX,4,true,true,true,12,684,12,4
+13233605,,2027 Lexus TZ,Automotive > Car Dealers > Lexus Dealers > 2027 Lexus TZ,4,true,true,true,7,685,12,4
+13233606,,2027 Lexus UX,Automotive > Car Dealers > Lexus Dealers > 2027 Lexus UX,4,true,true,true,9,685,12,4
+13233607,,Lexus TZ,Automotive > Car Dealers > Lexus Dealers > Lexus TZ,4,true,true,true,13,677,12,4
+9467724,,Lincoln Dealers,Automotive > Car Dealers > Lincoln Dealers,3,false,false,true,0,0,0,0
+2161495,2290,Lincoln Dealers - General,Automotive > Car Dealers > Lincoln Dealers > Lincoln Dealers - General,4,true,true,true,31,689,12,4
+2920926,2920926,Lincoln MKS,Automotive > Car Dealers > Lincoln Dealers > Lincoln MKS,4,true,true,true,17,663,12,4
+2920929,2920929,Lincoln MKX,Automotive > Car Dealers > Lincoln Dealers > Lincoln MKX,4,true,true,true,26,658,12,4
+3151958,3151958,Lincoln Navigator,Automotive > Car Dealers > Lincoln Dealers > Lincoln Navigator,4,true,true,true,18,666,12,4
+3188803,3188803,Used Lincoln Dealers,Automotive > Car Dealers > Lincoln Dealers > Used Lincoln Dealers,4,true,true,true,41,660,12,4
+10614087,,Lincoln Aviator,Automotive > Car Dealers > Lincoln Dealers > Lincoln Aviator,4,true,true,true,15,654,12,4
+10614088,,Lincoln Corsair,Automotive > Car Dealers > Lincoln Dealers > Lincoln Corsair,4,true,true,true,17,659,12,4
+10614089,,Lincoln Nautilus,Automotive > Car Dealers > Lincoln Dealers > Lincoln Nautilus,4,true,true,true,15,669,12,4
+13235447,,2027 Lincoln,Automotive > Car Dealers > Lincoln Dealers > 2027 Lincoln,4,true,true,true,32,689,12,4
+13235534,,2027 Lincoln Corsair,Automotive > Car Dealers > Lincoln Dealers > 2027 Lincoln Corsair,4,true,true,true,19,665,12,4
+13235535,,2027 Lincoln Nautilus,Automotive > Car Dealers > Lincoln Dealers > 2027 Lincoln Nautilus,4,true,true,true,17,675,12,4
+13235536,,2027 Lincoln Navigator,Automotive > Car Dealers > Lincoln Dealers > 2027 Lincoln Navigator,4,true,true,true,20,672,12,4
+13235547,,2027 Lincoln Aviator,Automotive > Car Dealers > Lincoln Dealers > 2027 Lincoln Aviator,4,true,true,true,17,660,12,4
+9467728,,Lotus Dealers,Automotive > Car Dealers > Lotus Dealers,3,false,false,true,0,0,0,0
+2604703,2604703,Lotus Dealers - General,Automotive > Car Dealers > Lotus Dealers > Lotus Dealers - General,4,true,true,true,27,704,12,4
+3153990,3153990,Lotus Elise,Automotive > Car Dealers > Lotus Dealers > Lotus Elise,4,true,true,true,19,689,12,4
+3153996,3153996,Lotus Evora,Automotive > Car Dealers > Lotus Dealers > Lotus Evora,4,true,true,true,25,689,12,4
+3153997,3153997,Lotus Exige,Automotive > Car Dealers > Lotus Dealers > Lotus Exige,4,true,true,true,26,690,12,4
+3193210,3193210,Used Lotus Dealers,Automotive > Car Dealers > Lotus Dealers > Used Lotus Dealers,4,true,true,true,44,689,12,4
+10614090,,Lotus Eletre,Automotive > Car Dealers > Lotus Dealers > Lotus Eletre,4,true,true,true,10,682,12,4
+10614091,,Lotus Emira,Automotive > Car Dealers > Lotus Dealers > Lotus Emira,4,true,true,true,21,685,12,4
+13233116,,2027 Lotus,Automotive > Car Dealers > Lotus Dealers > 2027 Lotus,4,true,true,true,14,190,12,4
+13233117,,2027 Lotus Eletre,Automotive > Car Dealers > Lotus Dealers > 2027 Lotus Eletre,4,true,true,true,19,187,12,4
+13233488,,2027 Lotus Emeya,Automotive > Car Dealers > Lotus Dealers > 2027 Lotus Emeya,4,true,true,true,14,187,12,4
+13233489,,2027 Lotus Emira,Automotive > Car Dealers > Lotus Dealers > 2027 Lotus Emira,4,true,true,true,16,187,12,4
+13233490,,Lotus Emeya,Automotive > Car Dealers > Lotus Dealers > Lotus Emeya,4,true,true,true,8,672,12,4
+9467730,,Maserati Dealers,Automotive > Car Dealers > Maserati Dealers,3,false,false,true,0,0,0,0
+2604704,2604704,Maserati Dealers - General,Automotive > Car Dealers > Maserati Dealers > Maserati Dealers - General,4,true,true,true,31,648,12,4
+3162871,3162871,Maserati Ghibli,Automotive > Car Dealers > Maserati Dealers > Maserati Ghibli,4,true,true,true,20,647,12,4
+3162874,3162874,Maserati Quattroporte,Automotive > Car Dealers > Maserati Dealers > Maserati Quattroporte,4,true,true,true,15,636,12,4
+3193231,3193231,Used Maserati Dealers,Automotive > Car Dealers > Maserati Dealers > Used Maserati Dealers,4,true,true,true,21,634,12,4
+5547918,5547918,Maserati Levante,Automotive > Car Dealers > Maserati Dealers > Maserati Levante,4,true,true,true,13,677,12,4
+10614093,,Maserati Grecale,Automotive > Car Dealers > Maserati Dealers > Maserati Grecale,4,true,true,true,11,628,12,4
+10614094,,Maserati MC20,Automotive > Car Dealers > Maserati Dealers > Maserati MC20,4,true,true,true,12,625,12,4
+13229780,,Maserati GT2 Stradale,Automotive > Car Dealers > Maserati Dealers > Maserati GT2 Stradale,4,true,true,true,9,670,12,4
+13229781,,Maserati MCPura,Automotive > Car Dealers > Maserati Dealers > Maserati MCPura,4,true,true,true,8,671,12,4
+13237848,,2027 Maserati,Automotive > Car Dealers > Maserati Dealers > 2027 Maserati,4,true,true,true,31,648,12,4
+13237849,,2027 Maserati GranCabrio,Automotive > Car Dealers > Maserati Dealers > 2027 Maserati GranCabrio,4,true,true,true,26,635,12,4
+13237850,,2027 Maserati GranTurismo,Automotive > Car Dealers > Maserati Dealers > 2027 Maserati GranTurismo,4,true,true,true,30,635,12,4
+13237851,,2027 Maserati Grecale,Automotive > Car Dealers > Maserati Dealers > 2027 Maserati Grecale,4,true,true,true,13,635,12,4
+13237852,,2027 Maserati MCPura,Automotive > Car Dealers > Maserati Dealers > 2027 Maserati MCPura,4,true,true,true,31,634,12,4
+13237858,,2027 Maserati GT2 Stradale,Automotive > Car Dealers > Maserati Dealers > 2027 Maserati GT2 Stradale,4,true,true,true,25,633,12,4
+9467731,,Mazda Dealers,Automotive > Car Dealers > Mazda Dealers,3,false,false,true,0,0,0,0
+2161496,2291,Mazda Dealers - General,Automotive > Car Dealers > Mazda Dealers > Mazda Dealers - General,4,true,true,true,36,657,12,4
+2339781,2339781,Used Mazda Dealers,Automotive > Car Dealers > Mazda Dealers > Used Mazda Dealers,4,true,true,true,51,620,12,4
+2344390,2344390,Mazda3,Automotive > Car Dealers > Mazda Dealers > Mazda3,4,true,true,true,28,704,12,4
+2344395,2344395,Mazda6,Automotive > Car Dealers > Mazda Dealers > Mazda6,4,true,true,true,25,674,12,4
+2344398,2344398,Mazda CX-5,Automotive > Car Dealers > Mazda Dealers > Mazda CX-5,4,true,true,true,30,670,12,4
+2344399,2344399,Mazda CX-9,Automotive > Car Dealers > Mazda Dealers > Mazda CX-9,4,true,true,true,30,671,12,4
+4294995,4294995,Mazda CX-3,Automotive > Car Dealers > Mazda Dealers > Mazda CX-3,4,true,true,true,28,666,12,4
+5547919,5547919,Mazda MX-5 Miata RF,Automotive > Car Dealers > Mazda Dealers > Mazda MX-5 Miata RF,4,true,true,true,24,406,12,4
+10614095,,Mazda CX-30,Automotive > Car Dealers > Mazda Dealers > Mazda CX-30,4,true,true,true,21,637,12,4
+10614096,,Mazda CX-50,Automotive > Car Dealers > Mazda Dealers > Mazda CX-50,4,true,true,true,19,637,12,4
+10614097,,Mazda MX-30 EV,Automotive > Car Dealers > Mazda Dealers > Mazda MX-30 EV,4,true,true,true,13,636,12,4
+10614098,,Mazda MX-5 Miata,Automotive > Car Dealers > Mazda Dealers > Mazda MX-5 Miata,4,true,true,true,20,641,12,4
+10701632,,Mazda3 Hatchback,Automotive > Car Dealers > Mazda Dealers > Mazda3 Hatchback,4,true,true,true,10,640,12,4
+11811280,,Mazda CX-70,Automotive > Car Dealers > Mazda Dealers > Mazda CX-70,4,true,true,true,16,665,12,4
+11811281,,Mazda CX-90,Automotive > Car Dealers > Mazda Dealers > Mazda CX-90,4,true,true,true,16,665,12,4
+13234088,,2027 Mazda,Automotive > Car Dealers > Mazda Dealers > 2027 Mazda,4,true,true,true,15,675,12,4
+13234089,,2027 Mazda CX-30,Automotive > Car Dealers > Mazda Dealers > 2027 Mazda CX-30,4,true,true,true,20,682,12,4
+13234090,,2027 Mazda CX-5,Automotive > Car Dealers > Mazda Dealers > 2027 Mazda CX-5,4,true,true,true,18,682,12,4
+13234091,,2027 Mazda CX-50,Automotive > Car Dealers > Mazda Dealers > 2027 Mazda CX-50,4,true,true,true,16,682,12,4
+13234092,,2027 Mazda CX-70,Automotive > Car Dealers > Mazda Dealers > 2027 Mazda CX-70,4,true,true,true,20,682,12,4
+13234093,,2027 Mazda CX-90,Automotive > Car Dealers > Mazda Dealers > 2027 Mazda CX-90,4,true,true,true,19,682,12,4
+13234094,,2027 Mazda MX-5 Miata,Automotive > Car Dealers > Mazda Dealers > 2027 Mazda MX-5 Miata,4,true,true,true,21,683,12,4
+13234095,,2027 Mazda3,Automotive > Car Dealers > Mazda Dealers > 2027 Mazda3,4,true,true,true,13,675,12,4
+9467733,,McLaren Dealers,Automotive > Car Dealers > McLaren Dealers,3,false,true,true,27,641,12,4
+9467734,,Mercedes-Benz Dealers,Automotive > Car Dealers > Mercedes-Benz Dealers,3,false,false,true,0,0,0,0
+2361568,2361568,Mercedes-Benz CL-Class,Automotive > Car Dealers > Mercedes-Benz Dealers > Mercedes-Benz CL-Class,4,true,true,true,54,752,12,4
+2361844,2361844,Mercedes-Benz GLK,Automotive > Car Dealers > Mercedes-Benz Dealers > Mercedes-Benz GLK,4,true,true,true,39,753,12,4
+2361845,2361845,Mercedes-Benz M-Class,Automotive > Car Dealers > Mercedes-Benz Dealers > Mercedes-Benz M-Class,4,true,true,true,45,733,12,4
+2361847,2361847,Mercedes-Benz GL,Automotive > Car Dealers > Mercedes-Benz Dealers > Mercedes-Benz GL,4,true,true,true,41,746,12,4
+2361849,2361849,Mercedes-Benz SLK,Automotive > Car Dealers > Mercedes-Benz Dealers > Mercedes-Benz SLK,4,true,true,true,39,739,12,4
+2361852,2361852,Mercedes-Benz SL Roadster,Automotive > Car Dealers > Mercedes-Benz Dealers > Mercedes-Benz SL Roadster,4,true,true,true,19,744,12,4
+2361853,2361853,Mercedes-Benz SLS AMG,Automotive > Car Dealers > Mercedes-Benz Dealers > Mercedes-Benz SLS AMG,4,true,true,true,50,746,12,4
+3259995,3259995,Mercedes-Benz GT S,Automotive > Car Dealers > Mercedes-Benz Dealers > Mercedes-Benz GT S,4,true,true,true,10,726,12,4
+5655178,5655178,Mercedes-Benz EQS,Automotive > Car Dealers > Mercedes-Benz Dealers > Mercedes-Benz EQS,4,true,true,true,27,668,12,4
+5655182,5655182,Mercedes-Benz GLC,Automotive > Car Dealers > Mercedes-Benz Dealers > Mercedes-Benz GLC,4,true,true,true,23,668,12,4
+5655186,5655186,Mercedes-Benz GLE,Automotive > Car Dealers > Mercedes-Benz Dealers > Mercedes-Benz GLE,4,true,true,true,28,668,12,4
+5655188,5655188,Mercedes-Benz GLS,Automotive > Car Dealers > Mercedes-Benz Dealers > Mercedes-Benz GLS,4,true,true,true,25,669,12,4
+5655193,5655193,Mercedes-Maybach,Automotive > Car Dealers > Mercedes-Benz Dealers > Mercedes-Maybach,4,true,true,true,29,647,12,4
+10613808,,Mercedes-AMG,Automotive > Car Dealers > Mercedes-Benz Dealers > Mercedes-AMG,4,true,true,true,31,649,12,4
+10613809,,Mercedes-Benz GLB,Automotive > Car Dealers > Mercedes-Benz Dealers > Mercedes-Benz GLB,4,true,true,true,21,668,12,4
+10669748,,Mercedes-Benz C-Class,Automotive > Car Dealers > Mercedes-Benz Dealers > Mercedes-Benz C-Class,4,true,true,true,25,667,12,4
+10669749,,Mercedes-Benz E-Class,Automotive > Car Dealers > Mercedes-Benz Dealers > Mercedes-Benz E-Class,4,true,true,true,27,667,12,4
+10669750,,Mercedes-Benz Dealers - General,Automotive > Car Dealers > Mercedes-Benz Dealers > Mercedes-Benz Dealers - General,4,true,true,true,32,658,12,4
+10669751,,Mercedes-Benz Vans,Automotive > Car Dealers > Mercedes-Benz Dealers > Mercedes-Benz Vans,4,true,true,true,28,674,12,4
+10669752,,Used Mercedes-Benz Dealers,Automotive > Car Dealers > Mercedes-Benz Dealers > Used Mercedes-Benz Dealers,4,true,true,true,37,653,12,4
+10683058,,Mercedes-Benz CLA,Automotive > Car Dealers > Mercedes-Benz Dealers > Mercedes-Benz CLA,4,true,true,true,25,667,12,4
+10683060,,Mercedes-Benz EQB,Automotive > Car Dealers > Mercedes-Benz Dealers > Mercedes-Benz EQB,4,true,true,true,18,670,12,4
+10683061,,Mercedes-Benz G-Class,Automotive > Car Dealers > Mercedes-Benz Dealers > Mercedes-Benz G-Class,4,true,true,true,24,682,12,4
+10683062,,Mercedes-Benz GLA,Automotive > Car Dealers > Mercedes-Benz Dealers > Mercedes-Benz GLA,4,true,true,true,20,668,12,4
+10690066,,Mercedes-Benz S-Class,Automotive > Car Dealers > Mercedes-Benz Dealers > Mercedes-Benz S-Class,4,true,true,true,26,669,12,4
+11812062,,Mercedes-Benz EQE,Automotive > Car Dealers > Mercedes-Benz Dealers > Mercedes-Benz EQE,4,true,true,true,18,655,12,4
+12531850,,Mercedes-Benz CLE,Automotive > Car Dealers > Mercedes-Benz Dealers > Mercedes-Benz CLE,4,true,true,true,15,667,12,4
+13240268,,2027 Mercedes-AMG,Automotive > Car Dealers > Mercedes-Benz Dealers > 2027 Mercedes-AMG,4,true,true,true,39,649,12,4
+13240269,,2027 Mercedes-Benz S-Class,Automotive > Car Dealers > Mercedes-Benz Dealers > 2027 Mercedes-Benz S-Class,4,true,true,true,26,669,12,4
+13240270,,2027 Mercedes-Benz CLA,Automotive > Car Dealers > Mercedes-Benz Dealers > 2027 Mercedes-Benz CLA,4,true,true,true,22,667,12,4
+13240271,,2027 Mercedes-Benz CLE,Automotive > Car Dealers > Mercedes-Benz Dealers > 2027 Mercedes-Benz CLE,4,true,true,true,15,667,12,4
+13240272,,2027 Mercedes-Benz EQB,Automotive > Car Dealers > Mercedes-Benz Dealers > 2027 Mercedes-Benz EQB,4,true,true,true,17,670,12,4
+13240273,,2027 Mercedes-Benz GLE,Automotive > Car Dealers > Mercedes-Benz Dealers > 2027 Mercedes-Benz GLE,4,true,true,true,24,668,12,4
+13240278,,2027 Mercedes-Benz,Automotive > Car Dealers > Mercedes-Benz Dealers > 2027 Mercedes-Benz,4,true,true,true,31,688,12,4
+13240279,,2027 Mercedes-Benz E-Class,Automotive > Car Dealers > Mercedes-Benz Dealers > 2027 Mercedes-Benz E-Class,4,true,true,true,26,667,12,4
+13240280,,2027 Mercedes-Benz G-Class,Automotive > Car Dealers > Mercedes-Benz Dealers > 2027 Mercedes-Benz G-Class,4,true,true,true,24,682,12,4
+13240281,,2027 Mercedes-Benz Maybach,Automotive > Car Dealers > Mercedes-Benz Dealers > 2027 Mercedes-Benz Maybach,4,true,true,true,25,647,12,4
+13240282,,2027 Mercedes-Benz GLS,Automotive > Car Dealers > Mercedes-Benz Dealers > 2027 Mercedes-Benz GLS,4,true,true,true,25,669,12,4
+13240283,,2027 Mercedes-Benz EQS,Automotive > Car Dealers > Mercedes-Benz Dealers > 2027 Mercedes-Benz EQS,4,true,true,true,28,668,12,4
+13240284,,2027 Mercedes-Benz GLB,Automotive > Car Dealers > Mercedes-Benz Dealers > 2027 Mercedes-Benz GLB,4,true,true,true,17,668,12,4
+13240285,,2027 Mercedes-Benz GLA,Automotive > Car Dealers > Mercedes-Benz Dealers > 2027 Mercedes-Benz GLA,4,true,true,true,16,668,12,4
+13240286,,2027 Mercedes-Benz GLC,Automotive > Car Dealers > Mercedes-Benz Dealers > 2027 Mercedes-Benz GLC,4,true,true,true,18,668,12,4
+13240288,,2027 Mercedes-Benz C-Class,Automotive > Car Dealers > Mercedes-Benz Dealers > 2027 Mercedes-Benz C-Class,4,true,true,true,30,667,12,4
+13240289,,2027 Mercedes-Benz EQE,Automotive > Car Dealers > Mercedes-Benz Dealers > 2027 Mercedes-Benz EQE,4,true,true,true,19,655,12,4
+9467748,,MINI Dealers,Automotive > Car Dealers > MINI Dealers,3,false,false,true,0,0,0,0
+2330707,2330707,MINI Convertible,Automotive > Car Dealers > MINI Dealers > MINI Convertible,4,true,true,true,9,650,12,4
+2331151,2331151,MINI Countryman,Automotive > Car Dealers > MINI Dealers > MINI Countryman,4,true,true,true,22,653,12,4
+2331152,2331152,MINI John Cooper Works,Automotive > Car Dealers > MINI Dealers > MINI John Cooper Works,4,true,true,true,20,649,12,4
+2331515,2331515,Used MINI Dealers,Automotive > Car Dealers > MINI Dealers > Used MINI Dealers,4,true,true,true,30,640,12,4
+2953194,2953194,MINI Dealers - General,Automotive > Car Dealers > MINI Dealers > MINI Dealers - General,4,true,true,true,46,651,12,4
+10680045,,MINI Electric,Automotive > Car Dealers > MINI Dealers > MINI Electric,4,true,true,true,11,642,12,4
+13229771,,MINI Cooper,Automotive > Car Dealers > MINI Dealers > MINI Cooper,4,true,true,true,21,650,12,4
+13236598,,2027 MINI,Automotive > Car Dealers > MINI Dealers > 2027 MINI,4,true,true,true,46,657,12,4
+13236688,,2027 MINI Convertible,Automotive > Car Dealers > MINI Dealers > 2027 MINI Convertible,4,true,true,true,15,656,12,4
+13236689,,2027 MINI Cooper,Automotive > Car Dealers > MINI Dealers > 2027 MINI Cooper,4,true,true,true,13,656,12,4
+13236690,,2027 MINI Countryman,Automotive > Car Dealers > MINI Dealers > 2027 MINI Countryman,4,true,true,true,24,659,12,4
+9467750,,Rivian Dealers,Automotive > Car Dealers > Rivian Dealers,3,false,false,true,0,0,0,0
+9403910,,Rivian R1T,Automotive > Car Dealers > Rivian Dealers > Rivian R1T,4,true,true,true,11,678,12,4
+9467751,,Rivian Dealers - General,Automotive > Car Dealers > Rivian Dealers > Rivian Dealers - General,4,true,true,true,24,681,12,4
+9585848,,Rivian R1S,Automotive > Car Dealers > Rivian Dealers > Rivian R1S,4,true,true,true,19,678,12,4
+13229772,,Used Rivian Dealers,Automotive > Car Dealers > Rivian Dealers > Used Rivian Dealers,4,true,true,true,21,666,12,4
+13229782,,Rivian R2,Automotive > Car Dealers > Rivian Dealers > Rivian R2,4,true,true,true,13,669,12,4
+13236403,,2027 Rivian R2,Automotive > Car Dealers > Rivian Dealers > 2027 Rivian R2,4,true,true,true,14,673,12,4
+13236404,,2027 Rivian,Automotive > Car Dealers > Rivian Dealers > 2027 Rivian,4,true,true,true,14,671,12,4
+13236405,,2027 Rivian R1S,Automotive > Car Dealers > Rivian Dealers > 2027 Rivian R1S,4,true,true,true,15,673,12,4
+13236406,,2027 Rivian R1T,Automotive > Car Dealers > Rivian Dealers > 2027 Rivian R1T,4,true,true,true,12,673,12,4
+9467754,,Mitsubishi Dealers,Automotive > Car Dealers > Mitsubishi Dealers,3,false,false,true,0,0,0,0
+2161499,2294,Mitsubishi Dealers - General,Automotive > Car Dealers > Mitsubishi Dealers > Mitsubishi Dealers - General,4,true,true,true,52,704,12,4
+3158338,3158338,Mitsubishi i-MiEV,Automotive > Car Dealers > Mitsubishi Dealers > Mitsubishi i-MiEV,4,true,true,true,31,677,12,4
+3158339,3158339,Mitsubishi Lancer,Automotive > Car Dealers > Mitsubishi Dealers > Mitsubishi Lancer,4,true,true,true,17,679,12,4
+3158340,3158340,Mitsubishi Mirage,Automotive > Car Dealers > Mitsubishi Dealers > Mitsubishi Mirage,4,true,true,true,22,685,12,4
+3158341,3158341,Mitsubishi Outlander,Automotive > Car Dealers > Mitsubishi Dealers > Mitsubishi Outlander,4,true,true,true,28,696,12,4
+3193251,3193251,Used Mitsubishi Dealers,Automotive > Car Dealers > Mitsubishi Dealers > Used Mitsubishi Dealers,4,true,true,true,42,527,12,4
+5664164,5664164,Mitsubishi Eclipse Cross,Automotive > Car Dealers > Mitsubishi Dealers > Mitsubishi Eclipse Cross,4,true,true,true,14,672,12,4
+10671774,,Mitsubishi Mirage G4,Automotive > Car Dealers > Mitsubishi Dealers > Mitsubishi Mirage G4,4,true,true,true,11,675,12,4
+10671776,,Mitsubishi Outlander PHEV,Automotive > Car Dealers > Mitsubishi Dealers > Mitsubishi Outlander PHEV,4,true,true,true,16,686,12,4
+13229784,,Mitsubishi Eclipse,Automotive > Car Dealers > Mitsubishi Dealers > Mitsubishi Eclipse,4,true,true,true,20,682,12,4
+13233992,,2027 Mitsubishi,Automotive > Car Dealers > Mitsubishi Dealers > 2027 Mitsubishi,4,true,true,true,12,671,12,4
+13233993,,2027 Mitsubishi Eclipse,Automotive > Car Dealers > Mitsubishi Dealers > 2027 Mitsubishi Eclipse,4,true,true,true,13,683,12,4
+13233994,,2027 Mitsubishi Outlander,Automotive > Car Dealers > Mitsubishi Dealers > 2027 Mitsubishi Outlander,4,true,true,true,15,686,12,4
+9467755,,Rolls-Royce Dealers,Automotive > Car Dealers > Rolls-Royce Dealers,3,false,false,true,0,0,0,0
+5642954,5642954,Rolls-Royce Dealers - General,Automotive > Car Dealers > Rolls-Royce Dealers > Rolls-Royce Dealers - General,4,true,true,true,31,715,12,4
+5642955,5642955,Rolls-Royce Dawn,Automotive > Car Dealers > Rolls-Royce Dealers > Rolls-Royce Dawn,4,true,true,true,14,717,12,4
+5642957,5642957,Rolls-Royce Ghost,Automotive > Car Dealers > Rolls-Royce Dealers > Rolls-Royce Ghost,4,true,true,true,18,709,12,4
+5642958,5642958,Rolls-Royce Phantom,Automotive > Car Dealers > Rolls-Royce Dealers > Rolls-Royce Phantom,4,true,true,true,16,704,12,4
+5642959,5642959,Rolls-Royce Wraith,Automotive > Car Dealers > Rolls-Royce Dealers > Rolls-Royce Wraith,4,true,true,true,15,704,12,4
+10614102,,Rolls-Royce Cullinan,Automotive > Car Dealers > Rolls-Royce Dealers > Rolls-Royce Cullinan,4,true,true,true,18,690,12,4
+10614103,,Rolls-Royce Spectre,Automotive > Car Dealers > Rolls-Royce Dealers > Rolls-Royce Spectre,4,true,true,true,12,696,12,4
+10652228,,Used Rolls-Royce Dealers,Automotive > Car Dealers > Rolls-Royce Dealers > Used Rolls-Royce Dealers,4,true,true,true,23,684,12,4
+13236739,,2027 Rolls-Royce,Automotive > Car Dealers > Rolls-Royce Dealers > 2027 Rolls-Royce,4,true,true,true,13,671,12,4
+13236740,,2027 Rolls-Royce Cullinan,Automotive > Car Dealers > Rolls-Royce Dealers > 2027 Rolls-Royce Cullinan,4,true,true,true,15,673,12,4
+13236741,,2027 Rolls-Royce Ghost,Automotive > Car Dealers > Rolls-Royce Dealers > 2027 Rolls-Royce Ghost,4,true,true,true,10,673,12,4
+13236742,,2027 Rolls-Royce Phantom,Automotive > Car Dealers > Rolls-Royce Dealers > 2027 Rolls-Royce Phantom,4,true,true,true,9,681,12,4
+13236743,,2027 Rolls-Royce Spectre Series II,Automotive > Car Dealers > Rolls-Royce Dealers > 2027 Rolls-Royce Spectre Series II,4,true,true,true,12,690,12,4
+9467757,,Toyota Dealers,Automotive > Car Dealers > Toyota Dealers,3,false,false,true,0,0,0,0
+2161508,2301,Toyota Dealers - General,Automotive > Car Dealers > Toyota Dealers > Toyota Dealers - General,4,true,true,true,45,659,12,4
+2339812,2339812,Used Toyota Dealers,Automotive > Car Dealers > Toyota Dealers > Used Toyota Dealers,4,true,true,true,57,639,12,4
+2355221,2355221,Toyota Corolla,Automotive > Car Dealers > Toyota Dealers > Toyota Corolla,4,true,true,true,37,684,12,4
+2355222,2355222,Toyota Matrix,Automotive > Car Dealers > Toyota Dealers > Toyota Matrix,4,true,true,true,25,670,12,4
+2355223,2355223,Toyota Camry,Automotive > Car Dealers > Toyota Dealers > Toyota Camry,4,true,true,true,23,677,12,4
+2355224,2355224,Toyota Avalon,Automotive > Car Dealers > Toyota Dealers > Toyota Avalon,4,true,true,true,28,693,12,4
+2355225,2355225,Toyota Sienna,Automotive > Car Dealers > Toyota Dealers > Toyota Sienna,4,true,true,true,28,690,12,4
+2357555,2357555,Toyota Tacoma,Automotive > Car Dealers > Toyota Dealers > Toyota Tacoma,4,true,true,true,34,695,12,4
+2357557,2357557,Toyota Tundra,Automotive > Car Dealers > Toyota Dealers > Toyota Tundra,4,true,true,true,38,702,12,4
+2357568,2357568,Toyota RAV4,Automotive > Car Dealers > Toyota Dealers > Toyota RAV4,4,true,true,true,51,685,12,4
+2357569,2357569,Toyota Venza,Automotive > Car Dealers > Toyota Dealers > Toyota Venza,4,true,true,true,27,695,12,4
+2357570,2357570,Toyota Highlander,Automotive > Car Dealers > Toyota Dealers > Toyota Highlander,4,true,true,true,34,679,12,4
+2357572,2357572,Toyota FJ Cruiser,Automotive > Car Dealers > Toyota Dealers > Toyota FJ Cruiser,4,true,true,true,26,667,12,4
+2357575,2357575,Toyota 4Runner,Automotive > Car Dealers > Toyota Dealers > Toyota 4Runner,4,true,true,true,14,672,12,4
+2357576,2357576,Toyota Sequoia,Automotive > Car Dealers > Toyota Dealers > Toyota Sequoia,4,true,true,true,27,684,12,4
+2357578,2357578,Toyota Land Cruiser,Automotive > Car Dealers > Toyota Dealers > Toyota Land Cruiser,4,true,true,true,28,686,12,4
+2357579,2357579,Toyota Prius,Automotive > Car Dealers > Toyota Dealers > Toyota Prius,4,true,true,true,49,676,12,4
+5547923,5547923,Toyota 86,Automotive > Car Dealers > Toyota Dealers > Toyota 86,4,true,true,true,14,675,12,4
+5547924,5547924,Toyota C-HR,Automotive > Car Dealers > Toyota Dealers > Toyota C-HR,4,true,true,true,27,670,12,4
+5619342,5619342,Toyota Mirai,Automotive > Car Dealers > Toyota Dealers > Toyota Mirai,4,true,true,true,16,660,12,4
+5619345,5619345,Toyota Prius Prime,Automotive > Car Dealers > Toyota Dealers > Toyota Prius Prime,4,true,true,true,15,648,12,4
+5619346,5619346,Used Toyota Prius,Automotive > Car Dealers > Toyota Dealers > Used Toyota Prius,4,true,true,true,14,627,12,4
+5619354,5619354,Used Toyota Yaris,Automotive > Car Dealers > Toyota Dealers > Used Toyota Yaris,4,true,true,true,15,628,12,4
+5619357,5619357,Used Toyota Corolla,Automotive > Car Dealers > Toyota Dealers > Used Toyota Corolla,4,true,true,true,23,628,12,4
+5642969,5642969,Toyota Yaris iA,Automotive > Car Dealers > Toyota Dealers > Toyota Yaris iA,4,true,true,true,22,651,12,4
+5642970,5642970,Toyota Corolla iM,Automotive > Car Dealers > Toyota Dealers > Toyota Corolla iM,4,true,true,true,15,651,12,4
+10614105,,Toyota bZ4X,Automotive > Car Dealers > Toyota Dealers > Toyota bZ4X,4,true,true,true,11,649,12,4
+10614106,,Toyota GR86,Automotive > Car Dealers > Toyota Dealers > Toyota GR86,4,true,true,true,16,660,12,4
+10690198,,Toyota Corolla Hybrid,Automotive > Car Dealers > Toyota Dealers > Toyota Corolla Hybrid,4,true,true,true,9,649,12,4
+10690199,,Toyota Corolla Hatchback,Automotive > Car Dealers > Toyota Dealers > Toyota Corolla Hatchback,4,true,true,true,14,651,12,4
+11811282,,Toyota Crown,Automotive > Car Dealers > Toyota Dealers > Toyota Crown,4,true,true,true,16,664,12,4
+13229874,,Toyota GR,Automotive > Car Dealers > Toyota Dealers > Toyota GR,4,true,true,true,11,724,12,4
+13230394,,Toyota Grand Highlander,Automotive > Car Dealers > Toyota Dealers > Toyota Grand Highlander,4,true,true,true,18,723,12,4
+13230410,,Toyota bZ,Automotive > Car Dealers > Toyota Dealers > Toyota bZ,4,true,true,true,14,725,12,4
+13234133,,2027 Toyota Mirai,Automotive > Car Dealers > Toyota Dealers > 2027 Toyota Mirai,4,true,true,true,16,689,12,4
+13234134,,2027 Toyota RAV4,Automotive > Car Dealers > Toyota Dealers > 2027 Toyota RAV4,4,true,true,true,22,689,12,4
+13234262,,2027 Toyota Land Cruiser,Automotive > Car Dealers > Toyota Dealers > 2027 Toyota Land Cruiser,4,true,true,true,14,690,12,4
+13234263,,2027 Toyota Sequoia,Automotive > Car Dealers > Toyota Dealers > 2027 Toyota Sequoia,4,true,true,true,19,698,12,4
+13234264,,2027 Toyota Sienna,Automotive > Car Dealers > Toyota Dealers > 2027 Toyota Sienna,4,true,true,true,21,689,12,4
+13234265,,2027 Toyota Tacoma,Automotive > Car Dealers > Toyota Dealers > 2027 Toyota Tacoma,4,true,true,true,20,690,12,4
+13234270,,2027 Toyota Prius,Automotive > Car Dealers > Toyota Dealers > 2027 Toyota Prius,4,true,true,true,22,689,12,4
+13234271,,2027 Toyota bZ,Automotive > Car Dealers > Toyota Dealers > 2027 Toyota bZ,4,true,true,true,17,689,12,4
+13234272,,2027 Toyota Tundra,Automotive > Car Dealers > Toyota Dealers > 2027 Toyota Tundra,4,true,true,true,16,690,12,4
+13234384,,2027 Toyota,Automotive > Car Dealers > Toyota Dealers > 2027 Toyota,4,true,true,true,24,670,12,4
+13234385,,2027 Toyota 4Runner,Automotive > Car Dealers > Toyota Dealers > 2027 Toyota 4Runner,4,true,true,true,21,689,12,4
+13234386,,2027 Toyota C-HR,Automotive > Car Dealers > Toyota Dealers > 2027 Toyota C-HR,4,true,true,true,16,688,12,4
+13234387,,2027 Toyota Camry,Automotive > Car Dealers > Toyota Dealers > 2027 Toyota Camry,4,true,true,true,19,687,12,4
+13234448,,2027 Toyota Corolla,Automotive > Car Dealers > Toyota Dealers > 2027 Toyota Corolla,4,true,true,true,18,689,12,4
+13234449,,2027 Toyota Crown,Automotive > Car Dealers > Toyota Dealers > 2027 Toyota Crown,4,true,true,true,17,689,12,4
+13234450,,2027 Toyota GR,Automotive > Car Dealers > Toyota Dealers > 2027 Toyota GR,4,true,true,true,9,687,12,4
+13234451,,2027 Toyota GR86,Automotive > Car Dealers > Toyota Dealers > 2027 Toyota GR86,4,true,true,true,10,688,12,4
+13234452,,2027 Toyota Grand Highlander,Automotive > Car Dealers > Toyota Dealers > 2027 Toyota Grand Highlander,4,true,true,true,19,696,12,4
+13234453,,2027 Toyota Highlander,Automotive > Car Dealers > Toyota Dealers > 2027 Toyota Highlander,4,true,true,true,17,689,12,4
+9467758,,Volvo Dealers,Automotive > Car Dealers > Volvo Dealers,3,false,false,true,0,0,0,0
+2161511,2303,Volvo Dealers - General,Automotive > Car Dealers > Volvo Dealers > Volvo Dealers - General,4,true,true,true,29,679,12,4
+3166577,3166577,Volvo S60,Automotive > Car Dealers > Volvo Dealers > Volvo S60,4,true,true,true,27,663,12,4
+3166602,3166602,Volvo XC60,Automotive > Car Dealers > Volvo Dealers > Volvo XC60,4,true,true,true,25,661,12,4
+3166605,3166605,Volvo XC90,Automotive > Car Dealers > Volvo Dealers > Volvo XC90,4,true,true,true,30,662,12,4
+5570924,5570924,Volvo S90,Automotive > Car Dealers > Volvo Dealers > Volvo S90,4,true,true,true,19,661,12,4
+5570927,5570927,Volvo V60 Cross Country,Automotive > Car Dealers > Volvo Dealers > Volvo V60 Cross Country,4,true,true,true,22,659,12,4
+5570930,5570930,Volvo V90 Cross Country,Automotive > Car Dealers > Volvo Dealers > Volvo V90 Cross Country,4,true,true,true,20,660,12,4
+5570931,5570931,Volvo XC40,Automotive > Car Dealers > Volvo Dealers > Volvo XC40,4,true,true,true,17,656,12,4
+10614111,,Volvo C40 Recharge,Automotive > Car Dealers > Volvo Dealers > Volvo C40 Recharge,4,true,true,true,12,661,12,4
+10655044,,Volvo Electric Cars,Automotive > Car Dealers > Volvo Dealers > Volvo Electric Cars,4,true,true,true,22,640,12,4
+10655148,,Volvo S60 Recharge,Automotive > Car Dealers > Volvo Dealers > Volvo S60 Recharge,4,true,true,true,12,651,12,4
+10655154,,Used Volvo Dealers,Automotive > Car Dealers > Volvo Dealers > Used Volvo Dealers,4,true,true,true,33,642,12,4
+13149423,,Volvo EX30,Automotive > Car Dealers > Volvo Dealers > Volvo EX30,4,true,true,true,10,648,12,4
+13149424,,Volvo EX40,Automotive > Car Dealers > Volvo Dealers > Volvo EX40,4,true,true,true,11,648,12,4
+13149425,,Volvo EX90,Automotive > Car Dealers > Volvo Dealers > Volvo EX90,4,true,true,true,10,648,12,4
+13229873,,Volvo EX60,Automotive > Car Dealers > Volvo Dealers > Volvo EX60,4,true,true,true,11,665,12,4
+13235204,,2027 Volvo,Automotive > Car Dealers > Volvo Dealers > 2027 Volvo,4,true,true,true,19,669,12,4
+13235205,,2027 Volvo EX30,Automotive > Car Dealers > Volvo Dealers > 2027 Volvo EX30,4,true,true,true,13,681,12,4
+13235206,,2027 Volvo EX40,Automotive > Car Dealers > Volvo Dealers > 2027 Volvo EX40,4,true,true,true,13,681,12,4
+13235207,,2027 Volvo EX60,Automotive > Car Dealers > Volvo Dealers > 2027 Volvo EX60,4,true,true,true,15,681,12,4
+13235228,,2027 Volvo EX90,Automotive > Car Dealers > Volvo Dealers > 2027 Volvo EX90,4,true,true,true,14,681,12,4
+13235229,,2027 Volvo V60,Automotive > Car Dealers > Volvo Dealers > 2027 Volvo V60,4,true,true,true,10,678,12,4
+13235230,,2027 Volvo XC40,Automotive > Car Dealers > Volvo Dealers > 2027 Volvo XC40,4,true,true,true,14,680,11,4
+13235231,,2027 Volvo XC60,Automotive > Car Dealers > Volvo Dealers > 2027 Volvo XC60,4,true,true,true,0,0,0,0
+13235232,,2027 Volvo XC90,Automotive > Car Dealers > Volvo Dealers > 2027 Volvo XC90,4,true,true,true,0,0,0,0
+9467762,,Porsche Dealers,Automotive > Car Dealers > Porsche Dealers,3,false,false,true,0,0,0,0
+2161502,2296,Porsche Dealers - General,Automotive > Car Dealers > Porsche Dealers > Porsche Dealers - General,4,true,true,true,34,657,12,4
+3166524,3166524,Porsche 911,Automotive > Car Dealers > Porsche Dealers > Porsche 911,4,true,true,true,25,633,12,4
+3166530,3166530,Porsche Cayenne,Automotive > Car Dealers > Porsche Dealers > Porsche Cayenne,4,true,true,true,20,634,12,4
+3166531,3166531,Porsche Cayman,Automotive > Car Dealers > Porsche Dealers > Porsche Cayman,4,true,true,true,17,642,12,4
+3166532,3166532,Porsche Panamera,Automotive > Car Dealers > Porsche Dealers > Porsche Panamera,4,true,true,true,27,631,12,4
+3166533,3166533,Porsche Macan,Automotive > Car Dealers > Porsche Dealers > Porsche Macan,4,true,true,true,22,631,12,4
+3193254,3193254,Used Porsche Dealers,Automotive > Car Dealers > Porsche Dealers > Used Porsche Dealers,4,true,true,true,36,623,12,4
+10613811,,Porsche 718,Automotive > Car Dealers > Porsche Dealers > Porsche 718,4,true,true,true,8,627,12,4
+10613812,,Porsche Taycan,Automotive > Car Dealers > Porsche Dealers > Porsche Taycan,4,true,true,true,19,627,12,4
+13236691,,2027 Porsche,Automotive > Car Dealers > Porsche Dealers > 2027 Porsche,4,true,true,true,20,671,12,4
+13236692,,2027 Porsche 718,Automotive > Car Dealers > Porsche Dealers > 2027 Porsche 718,4,true,true,true,9,669,12,4
+13236744,,2027 Porsche Macan,Automotive > Car Dealers > Porsche Dealers > 2027 Porsche Macan,4,true,true,true,17,672,12,4
+13236745,,2027 Porsche Panamera,Automotive > Car Dealers > Porsche Dealers > 2027 Porsche Panamera,4,true,true,true,13,673,12,4
+13236921,,2027 Porsche 911,Automotive > Car Dealers > Porsche Dealers > 2027 Porsche 911,4,true,true,true,11,678,12,4
+13236922,,2027 Porsche Cayenne,Automotive > Car Dealers > Porsche Dealers > 2027 Porsche Cayenne,4,true,true,true,17,681,12,4
+13236923,,2027 Porsche Taycan,Automotive > Car Dealers > Porsche Dealers > 2027 Porsche Taycan,4,true,true,true,15,674,12,4
+9467768,,Volkswagen Dealers,Automotive > Car Dealers > Volkswagen Dealers,3,false,false,true,0,0,0,0
+3175460,3175460,Volkswagen CC,Automotive > Car Dealers > Volkswagen Dealers > Volkswagen CC,4,true,true,true,23,672,12,4
+5395277,5395277,Volkswagen Atlas,Automotive > Car Dealers > Volkswagen Dealers > Volkswagen Atlas,4,true,true,true,23,695,12,4
+5664235,5664235,Volkswagen Arteon,Automotive > Car Dealers > Volkswagen Dealers > Volkswagen Arteon,4,true,true,true,20,665,12,4
+5664239,5664239,Volkswagen e-Golf,Automotive > Car Dealers > Volkswagen Dealers > Volkswagen e-Golf,4,true,true,true,21,699,12,4
+5664266,5664266,Volkswagen Touareg,Automotive > Car Dealers > Volkswagen Dealers > Volkswagen Touareg,4,true,true,true,17,662,12,4
+10614108,,Volkswagen Atlas Cross Sport,Automotive > Car Dealers > Volkswagen Dealers > Volkswagen Atlas Cross Sport,4,true,true,true,18,680,12,4
+10614109,,Volkswagen ID.4,Automotive > Car Dealers > Volkswagen Dealers > Volkswagen ID.4,4,true,true,true,21,669,12,4
+10614110,,Volkswagen Taos,Automotive > Car Dealers > Volkswagen Dealers > Volkswagen Taos,4,true,true,true,19,691,12,4
+10665169,,Volkswagen Electric Vehicles,Automotive > Car Dealers > Volkswagen Dealers > Volkswagen Electric Vehicles,4,true,true,true,17,642,12,4
+10665170,,Volkswagen Dealers - General,Automotive > Car Dealers > Volkswagen Dealers > Volkswagen Dealers - General,4,true,true,true,40,634,12,4
+10665174,,Volkswagen Jetta,Automotive > Car Dealers > Volkswagen Dealers > Volkswagen Jetta,4,true,true,true,21,669,12,4
+10665175,,Volkswagen Jetta GLI,Automotive > Car Dealers > Volkswagen Dealers > Volkswagen Jetta GLI,4,true,true,true,17,670,12,4
+10665176,,Volkswagen Passat,Automotive > Car Dealers > Volkswagen Dealers > Volkswagen Passat,4,true,true,true,19,669,12,4
+10665177,,Volkswagen Tiguan,Automotive > Car Dealers > Volkswagen Dealers > Volkswagen Tiguan,4,true,true,true,25,670,12,4
+10665178,,Used Volkswagen Dealers,Automotive > Car Dealers > Volkswagen Dealers > Used Volkswagen Dealers,4,true,true,true,35,632,12,4
+10665308,,Volkswagen Golf,Automotive > Car Dealers > Volkswagen Dealers > Volkswagen Golf,4,true,true,true,26,702,12,4
+10665309,,Volkswagen Beetle,Automotive > Car Dealers > Volkswagen Dealers > Volkswagen Beetle,4,true,true,true,22,679,12,4
+12690771,,Volkswagen ID. Buzz,Automotive > Car Dealers > Volkswagen Dealers > Volkswagen ID. Buzz,4,true,true,true,24,647,12,4
+9469139,,Nissan Dealers,Automotive > Car Dealers > Nissan Dealers,3,false,false,true,0,0,0,0
+2161501,2295,Nissan Dealers - General,Automotive > Car Dealers > Nissan Dealers > Nissan Dealers - General,4,true,true,true,43,681,12,4
+2954084,2954084,Used Nissan Dealers,Automotive > Car Dealers > Nissan Dealers > Used Nissan Dealers,4,true,true,true,61,651,12,4
+3208699,3208699,Nissan Altima,Automotive > Car Dealers > Nissan Dealers > Nissan Altima,4,true,true,true,21,656,12,4
+3208700,3208700,Nissan Armada,Automotive > Car Dealers > Nissan Dealers > Nissan Armada,4,true,true,true,29,666,12,4
+3208701,3208701,Nissan Cube,Automotive > Car Dealers > Nissan Dealers > Nissan Cube,4,true,true,true,21,659,12,4
+3208702,3208702,Nissan Frontier,Automotive > Car Dealers > Nissan Dealers > Nissan Frontier,4,true,true,true,29,659,12,4
+3208703,3208703,Nissan GT-R,Automotive > Car Dealers > Nissan Dealers > Nissan GT-R,4,true,true,true,32,652,12,4
+3208704,3208704,Nissan Juke,Automotive > Car Dealers > Nissan Dealers > Nissan Juke,4,true,true,true,28,645,12,4
+3208705,3208705,Nissan LEAF,Automotive > Car Dealers > Nissan Dealers > Nissan LEAF,4,true,true,true,29,654,12,4
+3208706,3208706,Nissan Maxima,Automotive > Car Dealers > Nissan Dealers > Nissan Maxima,4,true,true,true,30,663,12,4
+3208707,3208707,Nissan Murano,Automotive > Car Dealers > Nissan Dealers > Nissan Murano,4,true,true,true,29,659,12,4
+3208708,3208708,Nissan Pathfinder,Automotive > Car Dealers > Nissan Dealers > Nissan Pathfinder,4,true,true,true,27,662,12,4
+3208710,3208710,Nissan Sentra,Automotive > Car Dealers > Nissan Dealers > Nissan Sentra,4,true,true,true,28,649,12,4
+3208711,3208711,Nissan Titan,Automotive > Car Dealers > Nissan Dealers > Nissan Titan,4,true,true,true,29,671,12,4
+3208719,3208719,Nissan Xterra,Automotive > Car Dealers > Nissan Dealers > Nissan Xterra,4,true,true,true,23,647,12,4
+5642919,5642919,Nissan 370Z,Automotive > Car Dealers > Nissan Dealers > Nissan 370Z,4,true,true,true,19,650,12,4
+5664176,5664176,Nissan 370Z Coupe Nismo,Automotive > Car Dealers > Nissan Dealers > Nissan 370Z Coupe Nismo,4,true,true,true,18,651,12,4
+8946138,8946138,Nissan Kicks,Automotive > Car Dealers > Nissan Dealers > Nissan Kicks,4,true,true,true,27,663,12,4
+10283048,,Nissan Rogue,Automotive > Car Dealers > Nissan Dealers > Nissan Rogue,4,true,true,true,35,656,12,4
+10614099,,Nissan ARIYA,Automotive > Car Dealers > Nissan Dealers > Nissan ARIYA,4,true,true,true,24,649,12,4
+10614100,,Nissan Versa,Automotive > Car Dealers > Nissan Dealers > Nissan Versa,4,true,true,true,25,640,12,4
+10701631,,Nissan Z,Automotive > Car Dealers > Nissan Dealers > Nissan Z,4,true,true,true,16,643,12,4
+9497761,,Car Leasing,Automotive > Car Dealers > Car Leasing,3,false,false,true,0,0,0,0
+2161475,924,Car Leasing - General,Automotive > Car Dealers > Car Leasing > Car Leasing - General,4,true,true,true,35,419,12,4
+9497763,,Acura Leasing,Automotive > Car Dealers > Car Leasing > Acura Leasing,4,true,true,true,0,0,0,0
+9497764,,Audi Leasing,Automotive > Car Dealers > Car Leasing > Audi Leasing,4,true,true,true,0,0,0,0
+9497766,,Bentley Leasing,Automotive > Car Dealers > Car Leasing > Bentley Leasing,4,true,true,true,0,0,0,0
+9497767,,BMW Leasing,Automotive > Car Dealers > Car Leasing > BMW Leasing,4,true,true,true,0,0,0,0
+9497788,,Buick Leasing,Automotive > Car Dealers > Car Leasing > Buick Leasing,4,true,true,true,0,0,0,0
+9497789,,Cadillac Leasing,Automotive > Car Dealers > Car Leasing > Cadillac Leasing,4,true,true,true,0,0,0,0
+9497790,,Chevrolet Leasing,Automotive > Car Dealers > Car Leasing > Chevrolet Leasing,4,true,true,true,31,669,12,4
+9497791,,Chrysler Leasing,Automotive > Car Dealers > Car Leasing > Chrysler Leasing,4,true,true,true,0,0,0,0
+9497797,,Dodge Leasing,Automotive > Car Dealers > Car Leasing > Dodge Leasing,4,true,true,true,10,137,12,4
+9497799,,Ferrari Leasing,Automotive > Car Dealers > Car Leasing > Ferrari Leasing,4,true,true,true,0,0,0,0
+9497800,,Ford Leasing,Automotive > Car Dealers > Car Leasing > Ford Leasing,4,true,true,true,27,469,12,4
+9497801,,Honda Leasing,Automotive > Car Dealers > Car Leasing > Honda Leasing,4,true,true,true,17,685,12,4
+9497802,,Hyundai Leasing,Automotive > Car Dealers > Car Leasing > Hyundai Leasing,4,true,true,true,21,126,12,4
+9497803,,Infiniti Leasing,Automotive > Car Dealers > Car Leasing > Infiniti Leasing,4,true,true,true,0,0,0,0
+9497804,,Isuzu Leasing,Automotive > Car Dealers > Car Leasing > Isuzu Leasing,4,true,true,true,0,0,0,0
+9497805,,Jeep Leasing,Automotive > Car Dealers > Car Leasing > Jeep Leasing,4,true,true,true,0,0,0,0
+9497806,,Kia Leasing,Automotive > Car Dealers > Car Leasing > Kia Leasing,4,true,true,true,0,0,0,0
+9497807,,Lamborghini Leasing,Automotive > Car Dealers > Car Leasing > Lamborghini Leasing,4,true,true,true,0,0,0,0
+9497808,,Lexus Leasing,Automotive > Car Dealers > Car Leasing > Lexus Leasing,4,true,true,true,0,0,0,0
+9497809,,Lincoln Leasing,Automotive > Car Dealers > Car Leasing > Lincoln Leasing,4,true,true,true,0,0,0,0
+9497810,,Luxury Car Leasing,Automotive > Car Dealers > Car Leasing > Luxury Car Leasing,4,true,true,true,13,419,12,4
+9497811,,Mazda Leasing,Automotive > Car Dealers > Car Leasing > Mazda Leasing,4,true,true,true,18,469,12,4
+9497812,,Mercedes-Benz Leasing,Automotive > Car Dealers > Car Leasing > Mercedes-Benz Leasing,4,true,true,true,0,0,0,0
+9497813,,Mitsubishi Leasing,Automotive > Car Dealers > Car Leasing > Mitsubishi Leasing,4,true,true,true,0,0,0,0
+9497814,,Nissan Leasing,Automotive > Car Dealers > Car Leasing > Nissan Leasing,4,true,true,true,0,0,0,0
+9497815,,Porsche Leasing,Automotive > Car Dealers > Car Leasing > Porsche Leasing,4,true,true,true,0,0,0,0
+9497817,,Rolls-Royce Leasing,Automotive > Car Dealers > Car Leasing > Rolls-Royce Leasing,4,true,true,true,0,0,0,0
+9497819,,Subaru Leasing,Automotive > Car Dealers > Car Leasing > Subaru Leasing,4,true,true,true,0,0,0,0
+9497820,,Suzuki Leasing,Automotive > Car Dealers > Car Leasing > Suzuki Leasing,4,true,true,true,0,0,0,0
+9497823,,Toyota Leasing,Automotive > Car Dealers > Car Leasing > Toyota Leasing,4,true,true,true,29,469,12,4
+9497824,,Volkswagen Leasing,Automotive > Car Dealers > Car Leasing > Volkswagen Leasing,4,true,true,true,0,0,0,0
+9497825,,Volvo Leasing,Automotive > Car Dealers > Car Leasing > Volvo Leasing,4,true,true,true,0,0,0,0
+9794346,,Genesis Dealers,Automotive > Car Dealers > Genesis Dealers,3,false,false,true,0,0,0,0
+9794347,,Genesis Dealers - General,Automotive > Car Dealers > Genesis Dealers > Genesis Dealers - General,4,true,true,true,25,696,12,4
+9794348,,Genesis G70,Automotive > Car Dealers > Genesis Dealers > Genesis G70,4,true,true,true,15,701,12,4
+9794349,,Genesis G80,Automotive > Car Dealers > Genesis Dealers > Genesis G80,4,true,true,true,16,700,12,4
+9794350,,Genesis G90,Automotive > Car Dealers > Genesis Dealers > Genesis G90,4,true,true,true,15,187,12,4
+10627811,,Genesis GV80,Automotive > Car Dealers > Genesis Dealers > Genesis GV80,4,true,true,true,18,701,12,4
+10627812,,Genesis GV70,Automotive > Car Dealers > Genesis Dealers > Genesis GV70,4,true,true,true,21,701,12,4
+10627813,,Genesis GV60,Automotive > Car Dealers > Genesis Dealers > Genesis GV60,4,true,true,true,18,704,12,4
+10627815,,Used Genesis,Automotive > Car Dealers > Genesis Dealers > Used Genesis,4,true,true,true,27,697,12,4
+13233056,,2027 Genesis,Automotive > Car Dealers > Genesis Dealers > 2027 Genesis,4,true,true,true,10,698,12,4
+13233057,,2027 Genesis G70,Automotive > Car Dealers > Genesis Dealers > 2027 Genesis G70,4,true,true,true,11,698,12,4
+13233088,,2027 Genesis G80,Automotive > Car Dealers > Genesis Dealers > 2027 Genesis G80,4,true,true,true,14,698,12,4
+13233089,,2027 Genesis G90,Automotive > Car Dealers > Genesis Dealers > 2027 Genesis G90,4,true,true,true,12,698,12,4
+13233090,,2027 Genesis GV60,Automotive > Car Dealers > Genesis Dealers > 2027 Genesis GV60,4,true,true,true,12,667,12,4
+13233091,,2027 Genesis GV70,Automotive > Car Dealers > Genesis Dealers > 2027 Genesis GV70,4,true,true,true,16,698,12,4
+13233092,,2027 Genesis GV80,Automotive > Car Dealers > Genesis Dealers > 2027 Genesis GV80,4,true,true,true,12,698,12,4
+10176768,,Sell Your Vehicle,Automotive > Car Dealers > Sell Your Vehicle,3,true,true,true,23,113,12,4
+10178754,,Vehicle Trade-Ins,Automotive > Car Dealers > Vehicle Trade-Ins,3,true,true,true,17,205,12,4
+13197178,,Sony Honda Mobility,Automotive > Car Dealers > Sony Honda Mobility,3,false,false,true,0,0,0,0
+13197588,,Afeela,Automotive > Car Dealers > Sony Honda Mobility > Afeela,4,true,true,true,24,170,12,4
+13197598,,Sony Honda Mobility - General,Automotive > Car Dealers > Sony Honda Mobility > Sony Honda Mobility - General,4,true,true,true,11,170,12,4
+13234269,,2027 Car Dealers,Automotive > Car Dealers > 2027 Car Dealers,3,true,true,true,25,623,12,4
+13234644,,Lucid Dealers,Automotive > Car Dealers > Lucid Dealers,3,false,false,true,0,0,0,0
+13235169,,2027 Lucid,Automotive > Car Dealers > Lucid Dealers > 2027 Lucid,4,true,true,true,20,673,12,4
+13235170,,2027 Lucid Air,Automotive > Car Dealers > Lucid Dealers > 2027 Lucid Air,4,true,true,true,15,682,12,4
+13235171,,2027 Lucid Cosmos,Automotive > Car Dealers > Lucid Dealers > 2027 Lucid Cosmos,4,true,true,true,12,692,12,4
+13235172,,2027 Lucid Gravity,Automotive > Car Dealers > Lucid Dealers > 2027 Lucid Gravity,4,true,true,true,13,710,12,4
+13235173,,Lucid Air,Automotive > Car Dealers > Lucid Dealers > Lucid Air,4,true,true,true,15,667,12,4
+13235174,,Lucid Cosmos,Automotive > Car Dealers > Lucid Dealers > Lucid Cosmos,4,true,true,true,9,669,12,4
+13235175,,Lucid Dealers - General,Automotive > Car Dealers > Lucid Dealers > Lucid Dealers - General,4,true,true,true,26,667,12,4
+13235176,,Lucid Gravity,Automotive > Car Dealers > Lucid Dealers > Lucid Gravity,4,true,true,true,11,680,12,4
+2161513,928,Automobile Engines/Motors,Automotive > Automobile Engines/Motors,2,false,false,true,0,0,0,0
+2161514,929,Car Engine Rebuilding,Automotive > Automobile Engines/Motors > Car Engine Rebuilding,3,true,true,true,24,131,12,4
+2161515,930,Car Engine Repairs,Automotive > Automobile Engines/Motors > Car Engine Repairs,3,true,true,true,11,105,12,4
+2161516,952,Automobile Engine Sales & Installations,Automotive > Automobile Engines/Motors > Automobile Engine Sales & Installations,3,true,true,true,37,104,11,4
+2752108,2752108,Acura Engine Repair & Service,Automotive > Automobile Engines/Motors > Acura Engine Repair & Service,3,true,true,true,18,142,10,4
+2752109,2752109,Chevrolet Engine Repair & Service,Automotive > Automobile Engines/Motors > Chevrolet Engine Repair & Service,3,true,true,true,18,189,12,4
+2752110,2752110,Chrysler Engine Repair & Service,Automotive > Automobile Engines/Motors > Chrysler Engine Repair & Service,3,true,true,true,18,142,11,4
+2752113,2752113,GMC Engine Repair & Service,Automotive > Automobile Engines/Motors > GMC Engine Repair & Service,3,true,true,true,18,190,12,4
+2752114,2752114,Honda Engine Repair & Service,Automotive > Automobile Engines/Motors > Honda Engine Repair & Service,3,true,true,true,18,142,8,4
+2752115,2752115,Jeep Engine Repair & Service,Automotive > Automobile Engines/Motors > Jeep Engine Repair & Service,3,true,true,true,18,141,11,4
+2752123,2752123,Subaru Engine Repair & Services,Automotive > Automobile Engines/Motors > Subaru Engine Repair & Services,3,true,true,true,18,142,10,4
+2752124,2752124,Toyota Engine Repair & Service,Automotive > Automobile Engines/Motors > Toyota Engine Repair & Service,3,true,true,true,18,142,7,4
+5581077,5581077,Lamborghini Engine Repair & Service,Automotive > Automobile Engines/Motors > Lamborghini Engine Repair & Service,3,true,true,true,6,168,12,4
+2161517,948,Automobile Glass & Windows,Automotive > Automobile Glass & Windows,2,false,false,true,0,0,0,0
+2161518,986,Auto Glass Replacements & Repairs,Automotive > Automobile Glass & Windows > Auto Glass Replacements & Repairs,3,true,true,true,46,119,8,4
+2161519,981,Automobile Window Tinting,Automotive > Automobile Glass & Windows > Automobile Window Tinting,3,true,true,true,27,130,12,4
+2161520,1003,Truck Glass & Windows,Automotive > Automobile Glass & Windows > Truck Glass & Windows,3,true,true,true,23,129,10,4
+2284645,2621,Automobile Glass & Windows - General,Automotive > Automobile Glass & Windows > Automobile Glass & Windows - General,3,true,true,true,21,137,11,4
+2161521,2429,Automobile Heating & Air Conditioning,Automotive > Automobile Heating & Air Conditioning,2,false,false,true,0,0,0,0
+2161522,2431,Automobile Heating & Air Conditioning Installation,Automotive > Automobile Heating & Air Conditioning > Automobile Heating & Air Conditioning Installation,3,true,true,true,22,106,11,4
+2161523,2432,Automobile Heating & Air Conditioning Parts,Automotive > Automobile Heating & Air Conditioning > Automobile Heating & Air Conditioning Parts,3,true,true,true,21,113,11,4
+2161524,2430,Automobile Heating & Air Conditioning Repair & Services,Automotive > Automobile Heating & Air Conditioning > Automobile Heating & Air Conditioning Repair & Services,3,true,true,true,41,126,8,4
+2284646,2622,Automobile Heating & Air Conditioning - General,Automotive > Automobile Heating & Air Conditioning > Automobile Heating & Air Conditioning - General,3,true,true,true,50,123,11,4
+2161525,1004,Automobile Inspection Services,Automotive > Automobile Inspection Services,2,true,true,true,20,115,12,4
+2161526,982,Automobile Mufflers & Exhaust Systems,Automotive > Automobile Mufflers & Exhaust Systems,2,true,true,true,15,581,12,4
+2161527,945,Automobile Oil Change & Lube Services,Automotive > Automobile Oil Change & Lube Services,2,true,true,true,44,130,12,4
+2161528,919,Automobile Parts & Supplies,Automotive > Automobile Parts & Supplies,2,false,false,true,0,0,0,0
+2161464,2434,Car Batteries,Automotive > Automobile Parts & Supplies > Car Batteries,3,true,true,true,25,577,12,4
+2161529,920,Aftermarket Automobile Parts & Supplies,Automotive > Automobile Parts & Supplies > Aftermarket Automobile Parts & Supplies,3,true,true,true,14,130,11,4
+2161530,1030,New Auto Parts & Supplies,Automotive > Automobile Parts & Supplies > New Auto Parts & Supplies,3,true,true,true,18,122,9,4
+2161531,1011,Used Auto Parts & Supplies,Automotive > Automobile Parts & Supplies > Used Auto Parts & Supplies,3,true,true,true,16,119,10,4
+2284647,2623,Automobile Parts & Supplies - General,Automotive > Automobile Parts & Supplies > Automobile Parts & Supplies - General,3,true,true,true,32,133,11,4
+3091276,3091276,Honda Automobile Parts,Automotive > Automobile Parts & Supplies > Honda Automobile Parts,3,true,true,true,12,126,11,4
+3093085,3093085,Toyota Automobile Parts,Automotive > Automobile Parts & Supplies > Toyota Automobile Parts,3,true,true,true,12,120,11,4
+2161532,931,Automobile Radiators,Automotive > Automobile Radiators,2,false,false,true,0,0,0,0
+2161533,932,Radiator Repairs,Automotive > Automobile Radiators > Radiator Repairs,3,true,true,true,33,122,10,4
+2161534,1012,Rebuilt Radiators,Automotive > Automobile Radiators > Rebuilt Radiators,3,true,true,true,8,115,12,4
+2284648,2624,Automobile Radiators - General,Automotive > Automobile Radiators > Automobile Radiators - General,3,true,true,true,16,116,9,4
+2161536,933,Car Entertainment Systems,Automotive > Car Entertainment Systems,2,false,false,true,0,0,0,0
+2284649,2625,Automobile Radio & Stereo Shops - General,Automotive > Car Entertainment Systems > Automobile Radio & Stereo Shops - General,3,true,true,true,37,128,11,4
+7705849,7705849,Car TV Monitors,Automotive > Car Entertainment Systems > Car TV Monitors,3,true,true,true,3,97,9,4
+7705851,7705851,Car Entertainment Systems - General,Automotive > Car Entertainment Systems > Car Entertainment Systems - General,3,true,true,true,4,97,9,4
+2161538,921,Automobile Repair & Service,Automotive > Automobile Repair & Service,2,false,false,true,0,0,0,0
+2161539,2326,Acura Repair & Service,Automotive > Automobile Repair & Service > Acura Repair & Service,3,true,true,true,11,154,15,4
+2161540,2327,Audi Repair & Service,Automotive > Automobile Repair & Service > Audi Repair & Service,3,true,true,true,12,153,15,4
+2161541,2328,BMW Repair & Service,Automotive > Automobile Repair & Service > BMW Repair & Service,3,true,true,true,14,135,15,4
+2161542,2329,Buick Repair & Service,Automotive > Automobile Repair & Service > Buick Repair & Service,3,true,true,true,12,150,15,4
+2161543,2330,Cadillac Repair & Service,Automotive > Automobile Repair & Service > Cadillac Repair & Service,3,true,true,true,13,152,15,4
+2161544,2331,Chevrolet Repair & Service,Automotive > Automobile Repair & Service > Chevrolet Repair & Service,3,true,true,true,15,208,15,4
+2161545,2332,Chrysler Repair & Service,Automotive > Automobile Repair & Service > Chrysler Repair & Service,3,true,true,true,12,152,15,4
+2161546,2454,Collision Center,Automotive > Automobile Repair & Service > Collision Center,3,true,true,true,30,111,15,4
+2161547,2333,Dodge Repair & Service,Automotive > Automobile Repair & Service > Dodge Repair & Service,3,true,true,true,12,128,15,4
+2161548,935,European Car Repairs & Services,Automotive > Automobile Repair & Service > European Car Repairs & Services,3,true,true,true,14,121,15,4
+2161549,2334,Ford Repair & Service,Automotive > Automobile Repair & Service > Ford Repair & Service,3,true,true,true,13,152,15,4
+2161550,936,Foreign Car Repairs & Services,Automotive > Automobile Repair & Service > Foreign Car Repairs & Services,3,true,true,true,12,91,15,4
+2161551,2335,Honda Repair & Service,Automotive > Automobile Repair & Service > Honda Repair & Service,3,true,true,true,15,188,15,4
+2161552,2336,Hyundai Repair & Service,Automotive > Automobile Repair & Service > Hyundai Repair & Service,3,true,true,true,43,162,12,4
+2161553,2337,Infiniti Repair & Service,Automotive > Automobile Repair & Service > Infiniti Repair & Service,3,true,true,true,39,161,10,4
+2161554,2338,Isuzu Repair & Service,Automotive > Automobile Repair & Service > Isuzu Repair & Service,3,true,true,true,12,147,11,4
+2161555,2339,Jeep Repair & Service,Automotive > Automobile Repair & Service > Jeep Repair & Service,3,true,true,true,34,130,11,4
+2161556,2340,Kia Repair & Service,Automotive > Automobile Repair & Service > Kia Repair & Service,3,true,true,true,12,175,12,4
+2161557,2341,Lexus Repair & Service,Automotive > Automobile Repair & Service > Lexus Repair & Service,3,true,true,true,41,201,12,4
+2161558,2342,Lincoln Repair & Service,Automotive > Automobile Repair & Service > Lincoln Repair & Service,3,true,true,true,39,160,9,4
+2161559,2343,Mazda Repair & Service,Automotive > Automobile Repair & Service > Mazda Repair & Service,3,true,true,true,39,160,9,4
+2161560,2344,Mercedes-Benz Repair & Service,Automotive > Automobile Repair & Service > Mercedes-Benz Repair & Service,3,true,true,true,37,158,11,4
+2161561,2345,Mercury Repair & Service,Automotive > Automobile Repair & Service > Mercury Repair & Service,3,true,true,true,39,145,11,4
+2161562,2346,Mitsubishi Repair & Service,Automotive > Automobile Repair & Service > Mitsubishi Repair & Service,3,true,true,true,39,160,11,4
+2161563,2347,Nissan Repair & Service,Automotive > Automobile Repair & Service > Nissan Repair & Service,3,true,true,true,23,160,9,4
+2161564,2348,Porsche Repair & Service,Automotive > Automobile Repair & Service > Porsche Repair & Service,3,true,true,true,43,164,10,4
+2161565,2349,Saab Repair & Service,Automotive > Automobile Repair & Service > Saab Repair & Service,3,true,true,true,12,148,10,4
+2161567,2351,Subaru Repair & Service,Automotive > Automobile Repair & Service > Subaru Repair & Service,3,true,true,true,25,163,10,4
+2161568,2352,Suzuki Repair & Service,Automotive > Automobile Repair & Service > Suzuki Repair & Service,3,true,true,true,39,163,10,4
+2161569,2353,Toyota Repair & Service,Automotive > Automobile Repair & Service > Toyota Repair & Service,3,true,true,true,49,209,12,4
+2161570,2354,Volkswagen Repair & Service,Automotive > Automobile Repair & Service > Volkswagen Repair & Service,3,true,true,true,34,131,11,4
+2161571,2355,Volvo Repair & Service,Automotive > Automobile Repair & Service > Volvo Repair & Service,3,true,true,true,43,163,10,4
+2284650,2626,Car Repair & Service,Automotive > Automobile Repair & Service > Car Repair & Service,3,true,true,true,25,138,15,4
+2336136,2336136,Luxury Car Repair & Service,Automotive > Automobile Repair & Service > Luxury Car Repair & Service,3,true,true,true,50,155,10,4
+2751388,2751388,Japanese Car Repair & Services,Automotive > Automobile Repair & Service > Japanese Car Repair & Services,3,true,true,true,20,141,12,4
+4374994,4374994,Car Electrical Repair & Service,Automotive > Automobile Repair & Service > Car Electrical Repair & Service,3,true,true,true,11,137,15,4
+5570732,5570732,Alfa Romeo Repair & Service,Automotive > Automobile Repair & Service > Alfa Romeo Repair & Service,3,true,true,true,0,0,0,0
+5570733,5570733,Aston Martin Repair & Service,Automotive > Automobile Repair & Service > Aston Martin Repair & Service,3,true,true,true,0,0,0,0
+5570845,5570845,Bentley Repair & Service,Automotive > Automobile Repair & Service > Bentley Repair & Service,3,true,true,true,16,135,11,4
+5570857,5570857,Tesla Repair & Service,Automotive > Automobile Repair & Service > Tesla Repair & Service,3,true,true,true,18,130,12,4
+5585640,5585640,Ferrari Repair & Service,Automotive > Automobile Repair & Service > Ferrari Repair & Service,3,true,true,true,10,130,11,4
+5585656,5585656,FIAT Repair & Service,Automotive > Automobile Repair & Service > FIAT Repair & Service,3,true,true,true,12,130,12,4
+5642972,5642972,Smart Car Repair & Service,Automotive > Automobile Repair & Service > Smart Car Repair & Service,3,true,true,true,10,148,12,4
+9828111,,Tesla Collision Centers,Automotive > Automobile Repair & Service > Tesla Collision Centers,3,true,true,true,6,130,10,4
+2161573,938,Automobile Tires & Wheels,Automotive > Automobile Tires & Wheels,2,false,false,true,0,0,0,0
+2161574,1005,High Performance Tires,Automotive > Automobile Tires & Wheels > High Performance Tires,3,true,true,true,11,103,9,4
+2161575,1006,Tire Dealers,Automotive > Automobile Tires & Wheels > Tire Dealers,3,true,true,true,34,153,12,4
+2161576,939,RV Tires,Automotive > Automobile Tires & Wheels > RV Tires,3,true,true,true,17,155,12,4
+2161577,1007,Tire Repairs & Retreading,Automotive > Automobile Tires & Wheels > Tire Repairs & Retreading,3,true,true,true,26,131,12,4
+2161578,965,Truck Tires,Automotive > Automobile Tires & Wheels > Truck Tires,3,true,true,true,24,106,9,4
+2161579,1008,Used Tires,Automotive > Automobile Tires & Wheels > Used Tires,3,true,true,true,19,124,10,4
+2161580,1009,Wholesale Tire Dealers,Automotive > Automobile Tires & Wheels > Wholesale Tire Dealers,3,true,true,true,11,125,11,4
+3188702,3188702,Wheel & Rim Repairs,Automotive > Automobile Tires & Wheels > Wheel & Rim Repairs,3,true,true,true,25,103,10,4
+4094624,4094624,Wheel Alignment,Automotive > Automobile Tires & Wheels > Wheel Alignment,3,true,true,true,19,193,12,4
+6983677,6983677,Alloy Wheels,Automotive > Automobile Tires & Wheels > Alloy Wheels,3,true,true,true,8,121,11,4
+6983678,6983678,Alloy Wheel Repairs,Automotive > Automobile Tires & Wheels > Alloy Wheel Repairs,3,true,true,true,10,114,12,4
+6983679,6983679,Car Rims,Automotive > Automobile Tires & Wheels > Car Rims,3,true,true,true,10,96,11,4
+2161581,967,Automobile Towing,Automotive > Automobile Towing,2,false,false,true,0,0,0,0
+2161582,968,24-Hour Towing,Automotive > Automobile Towing > 24-Hour Towing,3,true,true,true,31,112,10,4
+2161583,969,Flatbed Towing Services,Automotive > Automobile Towing > Flatbed Towing Services,3,true,true,true,11,107,9,4
+2161584,970,Heavy Duty Towing,Automotive > Automobile Towing > Heavy Duty Towing,3,true,true,true,10,106,11,4
+2161585,966,Long Distance Towing,Automotive > Automobile Towing > Long Distance Towing,3,true,true,true,12,105,12,4
+2161586,964,Truck Towing,Automotive > Automobile Towing > Truck Towing,3,true,true,true,24,118,12,4
+2284652,2628,Automobile Towing - General,Automotive > Automobile Towing > Automobile Towing - General,3,true,true,true,32,122,9,4
+11358720,,Motorcycle Towing,Automotive > Automobile Towing > Motorcycle Towing,3,true,true,true,23,133,12,4
+2161587,940,Automobile Transmissions,Automotive > Automobile Transmissions,2,false,false,true,0,0,0,0
+2161588,953,Automobile Transmission Sales & Installation,Automotive > Automobile Transmissions > Automobile Transmission Sales & Installation,3,true,true,true,33,142,12,4
+2161589,941,Automobile Transmission Repairs & Maintenance,Automotive > Automobile Transmissions > Automobile Transmission Repairs & Maintenance,3,true,true,true,24,148,12,4
+2161591,1018,New Automobile Transmissions,Automotive > Automobile Transmissions > New Automobile Transmissions,3,true,true,true,27,151,12,4
+2161592,1019,Rebuilt Automobile Transmissions,Automotive > Automobile Transmissions > Rebuilt Automobile Transmissions,3,true,true,true,51,98,10,4
+2161593,1020,Truck Transmissions,Automotive > Automobile Transmissions > Truck Transmissions,3,true,true,true,15,99,11,4
+2161594,1000,Used Automobile Transmissions,Automotive > Automobile Transmissions > Used Automobile Transmissions,3,true,true,true,28,143,12,4
+2752068,2752068,Subaru Transmission Repair & Service,Automotive > Automobile Transmissions > Subaru Transmission Repair & Service,3,true,true,true,22,144,12,4
+2752069,2752069,Honda Transmission Repair & Service,Automotive > Automobile Transmissions > Honda Transmission Repair & Service,3,true,true,true,23,207,12,4
+2752071,2752071,Lexus Transmission Repair & Service,Automotive > Automobile Transmissions > Lexus Transmission Repair & Service,3,true,true,true,22,142,12,4
+2752072,2752072,Acura Transmission Repair & Service,Automotive > Automobile Transmissions > Acura Transmission Repair & Service,3,true,true,true,22,144,12,4
+2752073,2752073,Toyota Transmission Repair & Service,Automotive > Automobile Transmissions > Toyota Transmission Repair & Service,3,true,true,true,22,144,11,4
+2752078,2752078,Chevrolet Transmission Repair & Service,Automotive > Automobile Transmissions > Chevrolet Transmission Repair & Service,3,true,true,true,24,206,12,4
+2752079,2752079,Chrysler Transmission Repair & Service,Automotive > Automobile Transmissions > Chrysler Transmission Repair & Service,3,true,true,true,22,144,11,4
+2752081,2752081,Jeep Transmission Repair & Service,Automotive > Automobile Transmissions > Jeep Transmission Repair & Service,3,true,true,true,22,143,12,4
+2752085,2752085,GMC Transmission Repair & Service,Automotive > Automobile Transmissions > GMC Transmission Repair & Service,3,true,true,true,22,144,12,4
+2752087,2752087,Dodge Transmission Repair & Service,Automotive > Automobile Transmissions > Dodge Transmission Repair & Service,3,true,true,true,22,144,12,4
+2161596,942,Automobile Upholstery,Automotive > Automobile Upholstery,2,false,false,true,0,0,0,0
+2161597,943,Automobile Seat Covers,Automotive > Automobile Upholstery > Automobile Seat Covers,3,true,true,true,28,109,11,4
+2284654,2630,Automobile Upholstery - General,Automotive > Automobile Upholstery > Automobile Upholstery - General,3,true,true,true,22,114,10,4
+2161598,977,Automobile Washing,Automotive > Automobile Washing,2,false,false,true,0,0,0,0
+2161512,975,Automobile Detailing,Automotive > Automobile Washing > Automobile Detailing,3,true,true,true,24,112,9,4
+2161599,978,Automatic Car Washing,Automotive > Automobile Washing > Automatic Car Washing,3,true,true,true,11,103,11,4
+2161600,979,Hand Car Washing,Automotive > Automobile Washing > Hand Car Washing,3,true,true,true,15,109,10,4
+2161601,980,Self Service Car Washing,Automotive > Automobile Washing > Self Service Car Washing,3,true,true,true,15,106,11,4
+2284655,2631,Automobile Washing - General,Automotive > Automobile Washing > Automobile Washing - General,3,true,true,true,21,120,12,4
+2161602,946,Automobile Wrecking,Automotive > Automobile Wrecking,2,false,false,true,0,0,0,0
+2161603,947,Automobile Junk Dealers,Automotive > Automobile Wrecking > Automobile Junk Dealers,3,true,true,true,15,100,9,4
+2284656,2632,Automobile Wrecking - General,Automotive > Automobile Wrecking > Automobile Wrecking - General,3,true,true,true,30,116,11,4
+8932039,8932039,Junk Vehicle Removal,Automotive > Automobile Wrecking > Junk Vehicle Removal,3,true,true,true,7,118,12,4
+2161604,2567,Car Wrapping,Automotive > Car Wrapping,2,true,true,true,29,111,11,4
+2161606,1025,High Performance Cars,Automotive > High Performance Cars,2,true,true,true,15,111,9,4
+2161607,949,Motor Scooters,Automotive > Motor Scooters,2,false,false,true,0,0,0,0
+2161608,950,Motor Scooter Parts & Accessories,Automotive > Motor Scooters > Motor Scooter Parts & Accessories,3,true,true,true,10,110,10,4
+2161609,951,Motor Scooter Services & Repairs,Automotive > Motor Scooters > Motor Scooter Services & Repairs,3,true,true,true,19,114,11,4
+2284657,2633,Motor Scooters - General,Automotive > Motor Scooters > Motor Scooters - General,3,true,true,true,27,128,12,4
+2161611,987,Motorcycles,Automotive > Motorcycles,2,false,false,true,0,0,0,0
+2161612,999,Custom Motorcycles,Automotive > Motorcycles > Custom Motorcycles,3,true,true,true,13,400,10,4
+2161613,988,Motorcycle Parts & Accessories,Automotive > Motorcycles > Motorcycle Parts & Accessories,3,true,true,true,18,382,10,4
+2161614,1014,Motorcycle Apparel,Automotive > Motorcycles > Motorcycle Apparel,3,true,true,true,32,396,12,4
+2161615,989,Motorcycle Services & Repairs,Automotive > Motorcycles > Motorcycle Services & Repairs,3,true,true,true,15,399,11,4
+2161616,1015,Motorcycle Tires,Automotive > Motorcycles > Motorcycle Tires,3,true,true,true,13,408,12,4
+2284658,2634,Motorcycles - General,Automotive > Motorcycles > Motorcycles - General,3,true,true,true,40,424,12,4
+2744981,2744981,Harley-Davidson Accessories,Automotive > Motorcycles > Harley-Davidson Accessories,3,true,true,true,34,371,12,4
+2744982,2744982,Harley-Davidson Apparel,Automotive > Motorcycles > Harley-Davidson Apparel,3,true,true,true,46,384,10,4
+3603755,3603755,Indian Motorcycles,Automotive > Motorcycles > Indian Motorcycles,3,true,true,true,16,420,11,4
+5320613,5320613,Trike Dealers,Automotive > Motorcycles > Trike Dealers,3,true,true,true,16,429,11,4
+5370451,5370451,Trike Repairs & Services,Automotive > Motorcycles > Trike Repairs & Services,3,true,true,true,14,414,12,4
+9469179,,BMW Motorcycle Dealers,Automotive > Motorcycles > BMW Motorcycle Dealers,3,false,false,true,0,0,0,0
+5435768,5435768,BMW Motorcycle Repair & Services,Automotive > Motorcycles > BMW Motorcycle Dealers > BMW Motorcycle Repair & Services,4,true,true,true,5,397,12,4
+5435769,5435769,BMW Motorcycle Sales,Automotive > Motorcycles > BMW Motorcycle Dealers > BMW Motorcycle Sales,4,true,true,true,10,406,12,4
+5435770,5435770,BMW New Motorcycles,Automotive > Motorcycles > BMW Motorcycle Dealers > BMW New Motorcycles,4,true,true,true,9,402,11,4
+9469180,,Can-Am Motorcycles Dealers,Automotive > Motorcycles > Can-Am Motorcycles Dealers,3,false,false,true,0,0,0,0
+2794289,2794289,Can-Am Motorcycles,Automotive > Motorcycles > Can-Am Motorcycles Dealers > Can-Am Motorcycles,4,true,true,true,12,411,9,4
+9469182,,Harley-Davidson Motorcycle Dealers,Automotive > Motorcycles > Harley-Davidson Motorcycle Dealers,3,false,false,true,0,0,0,0
+3726995,3726995,Harley-Davidson 1200 Custom,Automotive > Motorcycles > Harley-Davidson Motorcycle Dealers > Harley-Davidson 1200 Custom,4,true,true,true,43,417,11,4
+3726996,3726996,Harley-Davidson Softail Deluxe,Automotive > Motorcycles > Harley-Davidson Motorcycle Dealers > Harley-Davidson Softail Deluxe,4,true,true,true,24,414,11,4
+3726997,3726997,Harley-Davidson Breakout,Automotive > Motorcycles > Harley-Davidson Motorcycle Dealers > Harley-Davidson Breakout,4,true,true,true,38,414,11,4
+3727000,3727000,Harley-Davidson Fat Bob,Automotive > Motorcycles > Harley-Davidson Motorcycle Dealers > Harley-Davidson Fat Bob,4,true,true,true,35,410,11,4
+3727006,3727006,Harley-Davidson Iron 883,Automotive > Motorcycles > Harley-Davidson Motorcycle Dealers > Harley-Davidson Iron 883,4,true,true,true,36,417,11,4
+3727011,3727011,Harley-Davidson Road Glide,Automotive > Motorcycles > Harley-Davidson Motorcycle Dealers > Harley-Davidson Road Glide,4,true,true,true,29,413,11,4
+3727013,3727013,Harley-Davidson Road King,Automotive > Motorcycles > Harley-Davidson Motorcycle Dealers > Harley-Davidson Road King,4,true,true,true,36,411,11,4
+3727016,3727016,Harley-Davidson Street 500,Automotive > Motorcycles > Harley-Davidson Motorcycle Dealers > Harley-Davidson Street 500,4,true,true,true,16,414,11,4
+3727019,3727019,Harley-Davidson Street Glide,Automotive > Motorcycles > Harley-Davidson Motorcycle Dealers > Harley-Davidson Street Glide,4,true,true,true,33,416,10,4
+3727020,3727020,Harley-Davidson SuperLow,Automotive > Motorcycles > Harley-Davidson Motorcycle Dealers > Harley-Davidson SuperLow,4,true,true,true,30,418,11,4
+3794378,3794378,Harley-Davidson CVO Street Glide,Automotive > Motorcycles > Harley-Davidson Motorcycle Dealers > Harley-Davidson CVO Street Glide,4,true,true,true,22,454,9,4
+5424168,5424168,Harley-Davidson CVO Pro Street Breakout,Automotive > Motorcycles > Harley-Davidson Motorcycle Dealers > Harley-Davidson CVO Pro Street Breakout,4,true,true,true,22,418,10,4
+5424171,5424171,Harley-Davidson Roadster,Automotive > Motorcycles > Harley-Davidson Motorcycle Dealers > Harley-Davidson Roadster,4,true,true,true,13,414,12,4
+8934841,8934841,Harley-Davidson Fat Boy,Automotive > Motorcycles > Harley-Davidson Motorcycle Dealers > Harley-Davidson Fat Boy,4,true,true,true,6,416,12,4
+9158046,9158046,Harley-Davidson Motorcycles,Automotive > Motorcycles > Harley-Davidson Motorcycle Dealers > Harley-Davidson Motorcycles,4,true,true,true,11,90,12,4
+9158047,9158047,Harley-Davidson Trike Motorcycles,Automotive > Motorcycles > Harley-Davidson Motorcycle Dealers > Harley-Davidson Trike Motorcycles,4,true,true,true,4,88,12,4
+9158048,9158048,Custom Harley-Davidson Motorcycles,Automotive > Motorcycles > Harley-Davidson Motorcycle Dealers > Custom Harley-Davidson Motorcycles,4,true,true,true,3,86,12,4
+9469183,,Honda Motorcycle Dealers,Automotive > Motorcycles > Honda Motorcycle Dealers,3,false,false,true,0,0,0,0
+2794285,2794285,Honda Motorcycles,Automotive > Motorcycles > Honda Motorcycle Dealers > Honda Motorcycles,4,true,true,true,12,411,9,4
+9469184,,Kawasaki Motorcycle Dealers,Automotive > Motorcycles > Kawasaki Motorcycle Dealers,3,false,false,true,0,0,0,0
+2794286,2794286,Kawasaki Motorcycles,Automotive > Motorcycles > Kawasaki Motorcycle Dealers > Kawasaki Motorcycles,4,true,true,true,12,412,8,4
+9469185,,Suzuki Motorcycle Dealers,Automotive > Motorcycles > Suzuki Motorcycle Dealers,3,false,false,true,0,0,0,0
+2794287,2794287,Suzuki Motorcycles,Automotive > Motorcycles > Suzuki Motorcycle Dealers > Suzuki Motorcycles,4,true,true,true,12,412,9,4
+9798976,,Used Motorcycles,Automotive > Motorcycles > Used Motorcycles,3,false,false,true,0,0,0,0
+5435766,5435766,Used BMW Motorcycles,Automotive > Motorcycles > Used Motorcycles > Used BMW Motorcycles,4,true,true,true,13,400,12,4
+9799776,,Used Motorcycles - General,Automotive > Motorcycles > Used Motorcycles > Used Motorcycles - General,4,true,true,true,15,159,11,4
+9799831,,Used Honda Motorcycles,Automotive > Motorcycles > Used Motorcycles > Used Honda Motorcycles,4,true,true,true,12,213,10,4
+9799832,,Used Kawasaki Motorcycles,Automotive > Motorcycles > Used Motorcycles > Used Kawasaki Motorcycles,4,true,true,true,13,206,11,4
+9799834,,Used Yamaha Motorcycles,Automotive > Motorcycles > Used Motorcycles > Used Yamaha Motorcycles,4,true,true,true,13,207,10,4
+2161622,971,Race Cars & Equipment,Automotive > Race Cars & Equipment,2,true,true,true,23,115,10,4
+2161623,974,RV Dealers,Automotive > RV Dealers,2,false,false,true,0,0,0,0
+2161624,995,New RV Dealers,Automotive > RV Dealers > New RV Dealers,3,true,true,true,13,162,12,4
+2161625,996,RV Repairs,Automotive > RV Dealers > RV Repairs,3,true,true,true,39,173,12,4
+2161626,997,Used RV Dealers,Automotive > RV Dealers > Used RV Dealers,3,true,true,true,33,196,12,4
+2284660,2636,RV Dealers - General,Automotive > RV Dealers > RV Dealers - General,3,true,true,true,28,172,12,4
+2827229,2827229,RV Trailers,Automotive > RV Dealers > RV Trailers,3,true,true,true,41,175,12,4
+2827230,2827230,Motorhomes,Automotive > RV Dealers > Motorhomes,3,true,true,true,22,159,12,4
+3068684,3068684,RV Rentals,Automotive > RV Dealers > RV Rentals,3,true,true,true,22,168,12,4
+13181264,,RV Parts & Accessories,Automotive > RV Dealers > RV Parts & Accessories,3,false,false,true,0,0,0,0
+13182988,,RV Parts & Accessories - General,Automotive > RV Dealers > RV Parts & Accessories > RV Parts & Accessories - General,4,true,true,true,29,125,12,4
+13182989,,RV Air Conditioners,Automotive > RV Dealers > RV Parts & Accessories > RV Air Conditioners,4,true,true,true,28,150,12,4
+13182990,,RV Awnings,Automotive > RV Dealers > RV Parts & Accessories > RV Awnings,4,true,true,true,24,136,12,4
+13182991,,RV Covers,Automotive > RV Dealers > RV Parts & Accessories > RV Covers,4,true,true,true,19,146,12,4
+13182992,,RV Solar Panels,Automotive > RV Dealers > RV Parts & Accessories > RV Solar Panels,4,true,true,true,25,145,12,4
+2161627,2539,Salvage Parts,Automotive > Salvage Parts,2,false,false,true,0,0,0,0
+2161628,2540,Car Salvage Parts,Automotive > Salvage Parts > Car Salvage Parts,3,true,true,true,20,112,10,4
+2161629,2541,RV Salvage Parts,Automotive > Salvage Parts > RV Salvage Parts,3,true,true,true,13,104,12,4
+2161630,961,Semi Truck Dealers,Automotive > Semi Truck Dealers,2,false,false,true,0,0,0,0
+2161631,962,Semi Truck Parts & Accessories,Automotive > Semi Truck Dealers > Semi Truck Parts & Accessories,3,true,true,true,33,131,10,4
+2284661,2637,Semi Truck Dealers - General,Automotive > Semi Truck Dealers > Semi Truck Dealers - General,3,true,true,true,10,96,11,4
+2161632,972,Service Stations,Automotive > Service Stations,2,false,false,true,0,0,0,0
+2161633,998,Gas Stations,Automotive > Service Stations > Gas Stations,3,true,true,true,22,112,11,4
+2284662,2638,Service Stations - General,Automotive > Service Stations > Service Stations - General,3,true,true,true,17,117,11,4
+2161634,973,Smog Testing & Repairs,Automotive > Smog Testing & Repairs,2,true,true,true,33,115,11,4
+2161635,954,Truck Dealers,Automotive > Truck Dealers,2,false,false,true,0,0,0,0
+2161489,2286,Isuzu Trucks,Automotive > Truck Dealers > Isuzu Trucks,3,true,true,true,37,558,9,4
+2161637,1023,Dump Truck Sales,Automotive > Truck Dealers > Dump Truck Sales,3,true,true,true,16,123,10,4
+2161638,1024,Flatbed Truck Sales,Automotive > Truck Dealers > Flatbed Truck Sales,3,true,true,true,20,128,11,4
+2161640,1027,Heavy Duty Truck Sales,Automotive > Truck Dealers > Heavy Duty Truck Sales,3,true,true,true,13,131,11,4
+2161641,1028,Light Pickup Truck Sales,Automotive > Truck Dealers > Light Pickup Truck Sales,3,true,true,true,19,132,9,4
+2161642,955,New Truck Dealers,Automotive > Truck Dealers > New Truck Dealers,3,true,true,true,11,130,9,4
+2161644,1029,Tractor Trailer Sales,Automotive > Truck Dealers > Tractor Trailer Sales,3,true,true,true,12,127,11,4
+2161645,1021,Truck Fleet Sales,Automotive > Truck Dealers > Truck Fleet Sales,3,true,true,true,16,116,11,4
+2161646,957,Truck Parts & Accessories,Automotive > Truck Dealers > Truck Parts & Accessories,3,true,true,true,27,137,9,4
+2161649,956,Used Truck Dealers,Automotive > Truck Dealers > Used Truck Dealers,3,true,true,true,17,661,12,4
+2161650,1022,Utility Truck Sales,Automotive > Truck Dealers > Utility Truck Sales,3,true,true,true,19,122,10,4
+2284663,2639,Truck Dealers - General,Automotive > Truck Dealers > Truck Dealers - General,3,true,true,true,12,130,11,4
+6983680,6983680,Toyota Truck Dealers,Automotive > Truck Dealers > Toyota Truck Dealers,3,true,true,true,18,660,12,4
+9782466,,RAM Trucks,Automotive > Truck Dealers > RAM Trucks,3,false,false,true,0,0,0,0
+3177651,3177651,RAM Trucks - General,Automotive > Truck Dealers > RAM Trucks > RAM Trucks - General,4,true,true,true,23,656,12,4
+9783078,,RAM 1500,Automotive > Truck Dealers > RAM Trucks > RAM 1500,4,true,true,true,19,649,12,4
+12747191,,Used RAM Trucks,Automotive > Truck Dealers > RAM Trucks > Used RAM Trucks,4,true,true,true,15,634,12,4
+9971427,,Used Toyota Truck Dealers,Automotive > Truck Dealers > Used Toyota Truck Dealers,3,true,true,true,17,661,12,4
+2161647,990,Truck Rentals & Leasing,Automotive > Truck Rentals & Leasing,2,false,false,true,0,0,0,0
+2610859,2610859,Pickup Truck Rentals,Automotive > Truck Rentals & Leasing > Pickup Truck Rentals,3,true,true,true,18,127,10,4
+2612619,2612619,Heavy Duty Truck Rentals,Automotive > Truck Rentals & Leasing > Heavy Duty Truck Rentals,3,true,true,true,28,124,12,4
+2161651,2356,Truck Repair & Service,Automotive > Truck Repair & Service,2,false,false,true,0,0,0,0
+2161652,2357,GMC Truck Repair & Service,Automotive > Truck Repair & Service > GMC Truck Repair & Service,3,true,true,true,16,137,10,4
+2161653,2358,RAM Truck Repair & Service,Automotive > Truck Repair & Service > RAM Truck Repair & Service,3,true,true,true,14,133,12,4
+2284664,2640,Truck Repair & Service - General,Automotive > Truck Repair & Service > Truck Repair & Service - General,3,true,true,true,41,99,10,4
+2161654,2583,Van Dealers,Automotive > Van Dealers,2,false,false,true,0,0,0,0
+9959939,,Accessible Vans,Automotive > Van Dealers > Accessible Vans,3,true,true,true,11,122,12,4
+9959940,,Used Vans,Automotive > Van Dealers > Used Vans,3,true,true,true,18,92,11,3
+9959941,,Van Dealers - General,Automotive > Van Dealers > Van Dealers - General,3,true,true,true,20,110,12,4
+2161965,1285,Automotive Welding,Automotive > Automotive Welding,2,true,true,true,11,110,12,4
+2887748,2887748,Automobile Brakes,Automotive > Automobile Brakes,2,false,false,true,0,0,0,0
+2161468,2428,Automobile Brake Parts,Automotive > Automobile Brakes > Automobile Brake Parts,3,true,true,true,17,123,11,4
+2161469,983,Automobile Brake Services,Automotive > Automobile Brakes > Automobile Brake Services,3,true,true,true,36,586,12,4
+2888077,2888077,"Automobile Suspension, Shocks & Struts","Automotive > Automobile Suspension, Shocks & Struts",2,true,true,true,31,121,11,4
+2895424,2895424,Truck Spray-On Bedliners,Automotive > Truck Spray-On Bedliners,2,true,true,true,48,99,11,4
+3056366,3056366,All Terrain Vehicles,Automotive > All Terrain Vehicles,2,false,false,true,0,0,0,0
+2163588,838,All Terrain Vehicles - General,Automotive > All Terrain Vehicles > All Terrain Vehicles - General,3,true,true,true,11,390,11,4
+2794198,2794198,Honda ATVs,Automotive > All Terrain Vehicles > Honda ATVs,3,true,true,true,27,642,12,4
+2794199,2794199,Kawasaki ATV,Automotive > All Terrain Vehicles > Kawasaki ATV,3,true,true,true,27,383,10,4
+2794200,2794200,Suzuki ATV,Automotive > All Terrain Vehicles > Suzuki ATV,3,true,true,true,27,383,9,4
+2798360,2798360,Polaris ATV,Automotive > All Terrain Vehicles > Polaris ATV,3,true,true,true,27,384,12,4
+3056367,3056367,Automobile Accessories,Automotive > Automobile Accessories,2,false,false,true,0,0,0,0
+2161465,922,Automobile Accessories - General,Automotive > Automobile Accessories > Automobile Accessories - General,3,true,true,true,25,120,12,4
+2718180,2718180,Aftermarket Auto Products,Automotive > Automobile Accessories > Aftermarket Auto Products,3,true,true,true,17,124,12,4
+7653709,7653709,Aftermarket DVD Players,Automotive > Automobile Accessories > Aftermarket DVD Players,3,true,true,true,4,97,9,4
+4255333,4255333,Automotive Brokers,Automotive > Automotive Brokers,2,true,true,true,8,203,12,4
+4255356,4255356,"Automotive, Custom Categories","Automotive > Automotive, Custom Categories",2,false,false,true,0,0,0,0
+4255745,4255745,"Automotive, Merchant Brand Category 001","Automotive > Automotive, Custom Categories > Automotive, Merchant Brand Category 001",3,true,true,true,0,0,0,0
+4255746,4255746,"Automotive, Merchant Brand Category 002","Automotive > Automotive, Custom Categories > Automotive, Merchant Brand Category 002",3,true,true,true,0,0,0,0
+4255747,4255747,"Automotive, Merchant Brand Category 003","Automotive > Automotive, Custom Categories > Automotive, Merchant Brand Category 003",3,true,true,true,0,0,0,0
+4255748,4255748,"Automotive, Merchant Brand Category 004","Automotive > Automotive, Custom Categories > Automotive, Merchant Brand Category 004",3,true,true,true,0,0,0,0
+4255749,4255749,"Automotive, Merchant Brand Category 005","Automotive > Automotive, Custom Categories > Automotive, Merchant Brand Category 005",3,true,true,true,0,0,0,0
+4255750,4255750,"Automotive, Merchant Competitor Category 001","Automotive > Automotive, Custom Categories > Automotive, Merchant Competitor Category 001",3,true,true,true,0,0,0,0
+4255751,4255751,"Automotive, Merchant Competitor Category 002","Automotive > Automotive, Custom Categories > Automotive, Merchant Competitor Category 002",3,true,true,true,0,0,0,0
+4255752,4255752,"Automotive, Merchant Competitor Category 004","Automotive > Automotive, Custom Categories > Automotive, Merchant Competitor Category 004",3,true,true,true,0,0,0,0
+4255753,4255753,"Automotive, Merchant Competitor Category 003","Automotive > Automotive, Custom Categories > Automotive, Merchant Competitor Category 003",3,true,true,true,0,0,0,0
+4255754,4255754,"Automotive, Merchant Competitor Category 005","Automotive > Automotive, Custom Categories > Automotive, Merchant Competitor Category 005",3,true,true,true,0,0,0,0
+4255755,4255755,"Automotive, Merchant Specific Category 001","Automotive > Automotive, Custom Categories > Automotive, Merchant Specific Category 001",3,true,true,true,0,0,0,0
+4255756,4255756,"Automotive, Merchant Specific Category 002","Automotive > Automotive, Custom Categories > Automotive, Merchant Specific Category 002",3,true,true,true,0,0,0,0
+4255757,4255757,"Automotive, Merchant Specific Category 003","Automotive > Automotive, Custom Categories > Automotive, Merchant Specific Category 003",3,true,true,true,0,0,0,0
+4255758,4255758,"Automotive, Merchant Specific Category 004","Automotive > Automotive, Custom Categories > Automotive, Merchant Specific Category 004",3,true,true,true,0,0,0,0
+4255759,4255759,"Automotive, Merchant Specific Category 005","Automotive > Automotive, Custom Categories > Automotive, Merchant Specific Category 005",3,true,true,true,0,0,0,0
+7653706,7653706,Vehicle Cameras,Automotive > Vehicle Cameras,2,false,false,true,0,0,0,0
+7653736,7653736,Backup Cameras,Automotive > Vehicle Cameras > Backup Cameras,3,true,true,true,7,97,11,4
+7705820,7705820,Vehicle Cameras - General,Automotive > Vehicle Cameras > Vehicle Cameras - General,3,true,true,true,8,96,10,4
+8762276,8762276,Automotive Rust Coating & Proofing,Automotive > Automotive Rust Coating & Proofing,2,false,false,true,0,0,0,0
+3055222,3055222,Automobile Rust Coating & Proofing,Automotive > Automotive Rust Coating & Proofing > Automobile Rust Coating & Proofing,3,true,true,true,9,121,11,4
+8762379,8762379,Truck Rust Coating & Proofing,Automotive > Automotive Rust Coating & Proofing > Truck Rust Coating & Proofing,3,true,true,true,4,124,12,4
+8762380,8762380,Vehicle Rust Coating & Proofing,Automotive > Automotive Rust Coating & Proofing > Vehicle Rust Coating & Proofing,3,true,true,true,8,116,11,4
+8762350,8762350,Car Alarm Systems,Automotive > Car Alarm Systems,2,false,false,true,0,0,0,0
+2161572,937,Car Alarms,Automotive > Car Alarm Systems > Car Alarms,3,true,true,true,13,116,15,4
+8762378,8762378,Car Security Systems,Automotive > Car Alarm Systems > Car Security Systems,3,true,true,true,11,117,12,4
+9090269,9090269,Alloy Wheel Repairs,Automotive > Alloy Wheel Repairs,2,false,false,true,0,0,0,0
+9692075,,Vehicle Registration,Automotive > Vehicle Registration,2,false,false,true,0,0,0,0
+9692088,,Vehicle Registration - General,Automotive > Vehicle Registration > Vehicle Registration - General,3,true,true,true,11,106,11,4
+9692089,,Car Registration,Automotive > Vehicle Registration > Car Registration,3,true,true,true,14,111,12,4
+9695338,,DMV Registration & Renewal,Automotive > Vehicle Registration > DMV Registration & Renewal,3,true,true,true,17,107,12,4
+9695340,,Online Vehicle Registration & Renewal,Automotive > Vehicle Registration > Online Vehicle Registration & Renewal,3,true,true,true,19,107,12,4
+9695342,,Truck Registration,Automotive > Vehicle Registration > Truck Registration,3,true,true,true,10,110,12,4
+9695343,,Vehicle Registration Renewal,Automotive > Vehicle Registration > Vehicle Registration Renewal,3,true,true,true,14,107,12,4
+9883556,,Custom Cars & Conversions,Automotive > Custom Cars & Conversions,2,false,false,true,0,0,0,0
+2161605,976,Custom Cars & Conversions - General,Automotive > Custom Cars & Conversions > Custom Cars & Conversions - General,3,true,true,true,10,104,12,4
+9884615,,Van Conversions,Automotive > Custom Cars & Conversions > Van Conversions,3,true,true,true,10,84,12,4
+11347902,,Vehicle Trailers,Automotive > Vehicle Trailers,2,false,false,true,0,0,0,0
+2161636,2505,Aluminum Trailer,Automotive > Vehicle Trailers > Aluminum Trailer,3,true,true,true,13,121,9,4
+11373183,,Dump Trailer Rentals,Automotive > Vehicle Trailers > Dump Trailer Rentals,3,true,true,true,18,102,12,4
+11373184,,Vehicle Trailers - General,Automotive > Vehicle Trailers > Vehicle Trailers - General,3,true,true,true,11,121,12,4
+11362369,,Roadside Assistance,Automotive > Roadside Assistance,2,true,true,true,17,133,12,4
+11373079,,EV Charging Station Installation,Automotive > EV Charging Station Installation,2,true,true,true,29,116,12,4

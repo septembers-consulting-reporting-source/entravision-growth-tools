@@ -1,0 +1,256 @@
+﻿category_id,xref_id,name,path,depth,is_leaf,selectable_by_merchant,assignable,positive_keywords,negative_keywords,rsa_headlines,rsa_descriptions
+2162323,264,Finance & Insurance,Finance & Insurance,1,false,false,true,0,0,0,0
+2162190,222,Financial Aid,Finance & Insurance > Financial Aid,2,false,false,true,0,0,0,0
+2162191,223,Scholarships,Finance & Insurance > Financial Aid > Scholarships,3,true,true,true,24,100,10,4
+2162192,224,Student Loans,Finance & Insurance > Financial Aid > Student Loans,3,true,true,true,25,105,10,4
+2284729,2705,Financial Aid - General,Finance & Insurance > Financial Aid > Financial Aid - General,3,true,true,true,13,104,12,4
+3893828,3893828,Military Scholarships,Finance & Insurance > Financial Aid > Military Scholarships,3,true,true,true,15,106,10,4
+3893829,3893829,Scholarships For Law School,Finance & Insurance > Financial Aid > Scholarships For Law School,3,true,true,true,8,103,10,4
+9073493,9073493,College Student Grants,Finance & Insurance > Financial Aid > College Student Grants,3,true,true,true,8,117,11,3
+9073494,9073494,PhD Student Grants,Finance & Insurance > Financial Aid > PhD Student Grants,3,true,true,true,0,0,0,0
+9073495,9073495,Student Grants,Finance & Insurance > Financial Aid > Student Grants,3,true,true,true,9,117,10,3
+9073497,9073497,Scholarships For Women,Finance & Insurance > Financial Aid > Scholarships For Women,3,true,true,true,0,0,0,0
+2162324,265,Accounting Services,Finance & Insurance > Accounting Services,2,false,false,true,0,0,0,0
+2162325,266,Bookkeeping Services,Finance & Insurance > Accounting Services > Bookkeeping Services,3,true,true,true,14,105,11,4
+2162326,1500,Certified Public Accountants,Finance & Insurance > Accounting Services > Certified Public Accountants,3,true,true,true,15,123,11,4
+2162327,1501,Financial Auditing Services,Finance & Insurance > Accounting Services > Financial Auditing Services,3,true,true,true,10,120,11,4
+2162341,1507,Forensic Accountants,Finance & Insurance > Accounting Services > Forensic Accountants,3,true,true,true,11,131,12,4
+2284746,2722,Accountants - General,Finance & Insurance > Accounting Services > Accountants - General,3,true,true,true,27,127,11,4
+8964816,8964816,B2B - Corporate Forensic Accounting Services,Finance & Insurance > Accounting Services > B2B - Corporate Forensic Accounting Services,3,true,true,true,5,100,12,4
+2162331,267,Banks,Finance & Insurance > Banks,2,false,false,true,0,0,0,0
+2162333,1505,Free Checking Accounts,Finance & Insurance > Banks > Free Checking Accounts,3,true,true,true,10,141,9,4
+2162334,268,Personal Loans,Finance & Insurance > Banks > Personal Loans,3,true,true,true,21,175,12,4
+2162335,269,SBA Loans,Finance & Insurance > Banks > SBA Loans,3,true,true,true,17,161,12,4
+2284748,2724,Banks - General,Finance & Insurance > Banks > Banks - General,3,true,true,true,13,170,10,4
+2339770,2339770,Credit Cards,Finance & Insurance > Banks > Credit Cards,3,true,true,true,17,149,11,4
+8048641,8048641,Credit Unions,Finance & Insurance > Banks > Credit Unions,3,true,true,true,8,158,11,3
+9056957,9056957,Business Bank Accounts,Finance & Insurance > Banks > Business Bank Accounts,3,true,true,true,10,123,12,4
+9056988,9056988,Business Checking Accounts,Finance & Insurance > Banks > Business Checking Accounts,3,true,true,true,9,123,14,4
+9058599,9058599,Checking Accounts,Finance & Insurance > Banks > Checking Accounts,3,true,true,true,13,117,14,4
+9058600,9058600,Online Bank Accounts,Finance & Insurance > Banks > Online Bank Accounts,3,true,true,true,10,124,15,4
+9058602,9058602,Online Checking Accounts,Finance & Insurance > Banks > Online Checking Accounts,3,true,true,true,5,129,12,4
+9058603,9058603,Online Savings Accounts,Finance & Insurance > Banks > Online Savings Accounts,3,true,true,true,7,121,15,4
+9058605,9058605,Savings Accounts,Finance & Insurance > Banks > Savings Accounts,3,true,true,true,14,117,12,4
+9058606,9058606,Student Bank Accounts,Finance & Insurance > Banks > Student Bank Accounts,3,true,true,true,7,116,14,4
+9814159,,Money Market Accounts,Finance & Insurance > Banks > Money Market Accounts,3,true,true,true,7,100,12,4
+10023739,,Bank Accounts For Minors,Finance & Insurance > Banks > Bank Accounts For Minors,3,true,true,true,32,187,12,4
+2162337,273,Commercial Finance,Finance & Insurance > Commercial Finance,2,true,true,true,23,161,12,4
+2162343,278,Mortgage Loans,Finance & Insurance > Mortgage Loans,2,false,false,true,0,0,0,0
+2162344,279,Home Equity Lines of Credit,Finance & Insurance > Mortgage Loans > Home Equity Lines of Credit,3,true,true,true,12,107,12,4
+2162345,280,Loan Refinancing,Finance & Insurance > Mortgage Loans > Loan Refinancing,3,true,true,true,28,145,10,4
+2163128,1069,Commercial Real Estate Financing,Finance & Insurance > Mortgage Loans > Commercial Real Estate Financing,3,true,true,true,12,113,8,4
+2163167,1080,Real Estate Mortgage Brokers,Finance & Insurance > Mortgage Loans > Real Estate Mortgage Brokers,3,true,true,true,15,115,9,4
+2995460,2995460,Home Improvement Loans,Finance & Insurance > Mortgage Loans > Home Improvement Loans,3,true,true,true,25,101,9,4
+3131631,3131631,First Time Home Buyer Programs,Finance & Insurance > Mortgage Loans > First Time Home Buyer Programs,3,true,true,true,13,109,12,4
+6596698,6596698,Reverse Mortgage,Finance & Insurance > Mortgage Loans > Reverse Mortgage,3,true,true,true,8,104,12,4
+7411536,7411536,10 Year Mortgage,Finance & Insurance > Mortgage Loans > 10 Year Mortgage,3,true,true,true,6,117,12,4
+7411537,7411537,15 Year Mortgage,Finance & Insurance > Mortgage Loans > 15 Year Mortgage,3,true,true,true,5,102,11,4
+7411549,7411549,20 Year Mortgage,Finance & Insurance > Mortgage Loans > 20 Year Mortgage,3,true,true,true,6,117,12,4
+7411550,7411550,30 Year Mortgage,Finance & Insurance > Mortgage Loans > 30 Year Mortgage,3,true,true,true,5,102,11,4
+7411551,7411551,Mortgage Lenders,Finance & Insurance > Mortgage Loans > Mortgage Lenders,3,true,true,true,9,103,11,4
+7411552,7411552,Mortgage Pre-Qualification,Finance & Insurance > Mortgage Loans > Mortgage Pre-Qualification,3,true,true,true,6,104,12,4
+7411553,7411553,Adjustable-Rate Loans,Finance & Insurance > Mortgage Loans > Adjustable-Rate Loans,3,true,true,true,7,109,12,4
+7411554,7411554,Construction Loans,Finance & Insurance > Mortgage Loans > Construction Loans,3,true,true,true,7,111,11,4
+7411555,7411555,Conventional Loans,Finance & Insurance > Mortgage Loans > Conventional Loans,3,true,true,true,6,114,11,4
+7411556,7411556,FHA Loans,Finance & Insurance > Mortgage Loans > FHA Loans,3,true,true,true,7,114,12,4
+7411557,7411557,Government Insured Loans,Finance & Insurance > Mortgage Loans > Government Insured Loans,3,true,true,true,7,113,12,4
+7411558,7411558,VA Loans,Finance & Insurance > Mortgage Loans > VA Loans,3,true,true,true,10,113,12,4
+7411559,7411559,Low Down Payment Loans,Finance & Insurance > Mortgage Loans > Low Down Payment Loans,3,true,true,true,5,115,12,4
+7411561,7411561,No Down Payment Loans,Finance & Insurance > Mortgage Loans > No Down Payment Loans,3,true,true,true,7,115,12,4
+7411562,7411562,USDA Rural Housing Loans,Finance & Insurance > Mortgage Loans > USDA Rural Housing Loans,3,true,true,true,7,113,11,4
+7411563,7411563,Fixed-Rate Loans,Finance & Insurance > Mortgage Loans > Fixed-Rate Loans,3,true,true,true,8,111,11,4
+8048642,8048642,Mortgage Loans - General,Finance & Insurance > Mortgage Loans > Mortgage Loans - General,3,true,true,true,10,117,10,4
+8939151,8939151,Residential Real Estate Financing,Finance & Insurance > Mortgage Loans > Residential Real Estate Financing,3,true,true,true,4,111,12,4
+8939152,8939152,Home Loans,Finance & Insurance > Mortgage Loans > Home Loans,3,true,true,true,7,114,12,4
+8939153,8939153,Hard Money Lenders,Finance & Insurance > Mortgage Loans > Hard Money Lenders,3,true,true,true,8,108,12,4
+11362323,,Farm & Agriculture Loans,Finance & Insurance > Mortgage Loans > Farm & Agriculture Loans,3,true,true,true,29,160,12,4
+2162362,2315,Financial Planning,Finance & Insurance > Financial Planning,2,false,false,true,0,0,0,0
+2162346,276,Personal Financial Planners,Finance & Insurance > Financial Planning > Personal Financial Planners,3,true,true,true,24,183,12,4
+2273075,2273075,Financial CDs,Finance & Insurance > Financial Planning > Financial CDs,3,true,true,true,16,167,12,4
+2288345,2288345,Financial Planners,Finance & Insurance > Financial Planning > Financial Planners,3,true,true,true,20,163,12,4
+2162365,282,Tax Return Preparations,Finance & Insurance > Tax Return Preparations,2,false,false,true,0,0,0,0
+2162366,1526,Corporate Tax Return Preparations,Finance & Insurance > Tax Return Preparations > Corporate Tax Return Preparations,3,true,true,true,12,102,9,4
+2162367,1527,Electronic Tax Return Filing,Finance & Insurance > Tax Return Preparations > Electronic Tax Return Filing,3,true,true,true,13,98,12,4
+2162368,283,Individual Tax Return Preparations,Finance & Insurance > Tax Return Preparations > Individual Tax Return Preparations,3,true,true,true,14,109,12,4
+2162369,1528,Mobile Tax Services,Finance & Insurance > Tax Return Preparations > Mobile Tax Services,3,true,true,true,10,101,12,4
+2162370,284,Small Business Tax Return Preparations,Finance & Insurance > Tax Return Preparations > Small Business Tax Return Preparations,3,true,true,true,12,105,12,4
+2162371,1529,Tax Preparation Software,Finance & Insurance > Tax Return Preparations > Tax Preparation Software,3,true,true,true,21,98,9,4
+2284753,2728,Tax Return Preparations - General,Finance & Insurance > Tax Return Preparations > Tax Return Preparations - General,3,true,true,true,18,120,9,4
+8975257,8975257,B2B - International Tax Services,Finance & Insurance > Tax Return Preparations > B2B - International Tax Services,3,true,true,true,9,109,12,4
+8975258,8975258,B2B - Mergers & Acquisitions Financial Services,Finance & Insurance > Tax Return Preparations > B2B - Mergers & Acquisitions Financial Services,3,true,true,true,8,111,12,4
+8975259,8975259,B2B - Real Estate Tax Services,Finance & Insurance > Tax Return Preparations > B2B - Real Estate Tax Services,3,true,true,true,4,109,12,4
+8975260,8975260,B2B - Transfer Pricing Services,Finance & Insurance > Tax Return Preparations > B2B - Transfer Pricing Services,3,true,true,true,5,109,12,4
+2854165,2854165,Merchant Payment Processing,Finance & Insurance > Merchant Payment Processing,2,true,true,true,16,97,11,4
+3056721,3056721,Vehicle Financing,Finance & Insurance > Vehicle Financing,2,false,false,true,0,0,0,0
+2161476,925,Automobile Loans,Finance & Insurance > Vehicle Financing > Automobile Loans,3,true,true,true,17,144,12,4
+2363395,2363395,Auto Refinancing,Finance & Insurance > Vehicle Financing > Auto Refinancing,3,true,true,true,20,139,12,4
+2430311,2430311,Auto Loans - Bad Credit,Finance & Insurance > Vehicle Financing > Auto Loans - Bad Credit,3,true,true,true,6,108,11,4
+4373406,4373406,Motorcycle Loans,Finance & Insurance > Vehicle Financing > Motorcycle Loans,3,true,true,true,6,159,9,4
+4373407,4373407,RV & Motorhome Loans,Finance & Insurance > Vehicle Financing > RV & Motorhome Loans,3,true,true,true,10,144,8,4
+7355341,7355341,Auto Financing,Finance & Insurance > Vehicle Financing > Auto Financing,3,true,true,true,25,427,12,4
+8676045,8676045,Car Refinancing,Finance & Insurance > Vehicle Financing > Car Refinancing,3,true,true,true,7,136,12,4
+8676047,8676047,Used Car Loans,Finance & Insurance > Vehicle Financing > Used Car Loans,3,true,true,true,11,150,12,4
+8676058,8676058,Car Loans,Finance & Insurance > Vehicle Financing > Car Loans,3,true,true,true,12,146,12,4
+8676059,8676059,Online Car Loans,Finance & Insurance > Vehicle Financing > Online Car Loans,3,true,true,true,7,120,12,4
+8729707,8729707,Auto Loans - No Credit,Finance & Insurance > Vehicle Financing > Auto Loans - No Credit,3,true,true,true,11,124,12,4
+10191882,,Electric Vehicle Financing,Finance & Insurance > Vehicle Financing > Electric Vehicle Financing,3,true,true,true,12,105,11,4
+10191883,,Charging Station Financing,Finance & Insurance > Vehicle Financing > Charging Station Financing,3,true,true,true,10,104,12,4
+10518743,,Auto Financing For Military Personnel,Finance & Insurance > Vehicle Financing > Auto Financing For Military Personnel,3,true,true,true,24,112,12,4
+11351642,,Boat Loans,Finance & Insurance > Vehicle Financing > Boat Loans,3,true,true,true,21,181,12,4
+11351644,,ATV Loans,Finance & Insurance > Vehicle Financing > ATV Loans,3,true,true,true,9,158,12,4
+3057844,3057844,Money Services,Finance & Insurance > Money Services,2,false,false,true,0,0,0,0
+2162336,272,Check Cashing & Money Orders,Finance & Insurance > Money Services > Check Cashing & Money Orders,3,true,true,true,19,104,10,3
+2162340,1506,Foreign Exchange,Finance & Insurance > Money Services > Foreign Exchange,3,true,true,true,19,106,12,3
+2162372,2273,Traveler's Checks,Finance & Insurance > Money Services > Traveler's Checks,3,true,true,true,14,101,11,4
+3076720,3076720,Loan Consolidation,Finance & Insurance > Loan Consolidation,2,true,true,true,22,98,11,4
+3076721,3076721,Debt Consolidation,Finance & Insurance > Debt Consolidation,2,true,true,true,19,97,11,4
+4255361,4255361,"Finance & Insurance, Custom Categories","Finance & Insurance > Finance & Insurance, Custom Categories",2,false,false,true,0,0,0,0
+4255779,4255779,"Finance & Insurance, Merchant Brand Category 001","Finance & Insurance > Finance & Insurance, Custom Categories > Finance & Insurance, Merchant Brand Category 001",3,true,true,true,0,0,0,0
+4255780,4255780,"Finance & Insurance, Merchant Brand Category 002","Finance & Insurance > Finance & Insurance, Custom Categories > Finance & Insurance, Merchant Brand Category 002",3,true,true,true,0,0,0,0
+4255781,4255781,"Finance & Insurance, Merchant Brand Category 003","Finance & Insurance > Finance & Insurance, Custom Categories > Finance & Insurance, Merchant Brand Category 003",3,true,true,true,0,0,0,0
+4255782,4255782,"Finance & Insurance, Merchant Brand Category 004","Finance & Insurance > Finance & Insurance, Custom Categories > Finance & Insurance, Merchant Brand Category 004",3,true,true,true,0,0,0,0
+4255783,4255783,"Finance & Insurance, Merchant Brand Category 005","Finance & Insurance > Finance & Insurance, Custom Categories > Finance & Insurance, Merchant Brand Category 005",3,true,true,true,0,0,0,0
+4255784,4255784,"Finance & Insurance, Merchant Competitor Category 001","Finance & Insurance > Finance & Insurance, Custom Categories > Finance & Insurance, Merchant Competitor Category 001",3,true,true,true,0,0,0,0
+4255785,4255785,"Finance & Insurance, Merchant Competitor Category 002","Finance & Insurance > Finance & Insurance, Custom Categories > Finance & Insurance, Merchant Competitor Category 002",3,true,true,true,0,0,0,0
+4255786,4255786,"Finance & Insurance, Merchant Competitor Category 003","Finance & Insurance > Finance & Insurance, Custom Categories > Finance & Insurance, Merchant Competitor Category 003",3,true,true,true,0,0,0,0
+4255787,4255787,"Finance & Insurance, Merchant Competitor Category 004","Finance & Insurance > Finance & Insurance, Custom Categories > Finance & Insurance, Merchant Competitor Category 004",3,true,true,true,0,0,0,0
+4255788,4255788,"Finance & Insurance, Merchant Competitor Category 005","Finance & Insurance > Finance & Insurance, Custom Categories > Finance & Insurance, Merchant Competitor Category 005",3,true,true,true,0,0,0,0
+4255789,4255789,"Finance & Insurance, Merchant Specific Category 001","Finance & Insurance > Finance & Insurance, Custom Categories > Finance & Insurance, Merchant Specific Category 001",3,true,true,true,0,0,0,0
+4255790,4255790,"Finance & Insurance, Merchant Specific Category 002","Finance & Insurance > Finance & Insurance, Custom Categories > Finance & Insurance, Merchant Specific Category 002",3,true,true,true,0,0,0,0
+4255791,4255791,"Finance & Insurance, Merchant Specific Category 003","Finance & Insurance > Finance & Insurance, Custom Categories > Finance & Insurance, Merchant Specific Category 003",3,true,true,true,0,0,0,0
+4255792,4255792,"Finance & Insurance, Merchant Specific Category 004","Finance & Insurance > Finance & Insurance, Custom Categories > Finance & Insurance, Merchant Specific Category 004",3,true,true,true,0,0,0,0
+4255793,4255793,"Finance & Insurance, Merchant Specific Category 005","Finance & Insurance > Finance & Insurance, Custom Categories > Finance & Insurance, Merchant Specific Category 005",3,true,true,true,0,0,0,0
+8048643,8048643,Debt & Credit Counseling,Finance & Insurance > Debt & Credit Counseling,2,true,true,true,8,103,11,4
+8435834,8435834,Insurance,Finance & Insurance > Insurance,2,false,false,true,0,0,0,0
+2162775,417,Automobile Insurance,Finance & Insurance > Insurance > Automobile Insurance,3,false,false,true,0,0,0,0
+2162776,1795,ATV Insurance,Finance & Insurance > Insurance > Automobile Insurance > ATV Insurance,4,true,true,true,19,147,12,4
+2162777,1796,Casualty Insurance,Finance & Insurance > Insurance > Automobile Insurance > Casualty Insurance,4,true,true,true,20,127,12,4
+2162778,1797,Classic Car Insurance,Finance & Insurance > Insurance > Automobile Insurance > Classic Car Insurance,4,true,true,true,12,140,9,4
+2162779,418,Commercial Auto Insurance,Finance & Insurance > Insurance > Automobile Insurance > Commercial Auto Insurance,4,true,true,true,10,139,9,4
+2162780,1798,Commercial Truck Insurance,Finance & Insurance > Insurance > Automobile Insurance > Commercial Truck Insurance,4,true,true,true,11,141,8,4
+2162781,419,High-Risk Driver Insurance,Finance & Insurance > Insurance > Automobile Insurance > High-Risk Driver Insurance,4,true,true,true,14,124,11,4
+2162782,2520,Liability Auto Insurance,Finance & Insurance > Insurance > Automobile Insurance > Liability Auto Insurance,4,true,true,true,15,132,12,4
+2162783,420,Motorcycle Insurance,Finance & Insurance > Insurance > Automobile Insurance > Motorcycle Insurance,4,true,true,true,11,149,9,4
+2162784,421,RV & Motorhome Insurance,Finance & Insurance > Insurance > Automobile Insurance > RV & Motorhome Insurance,4,true,true,true,11,147,9,4
+2162785,1799,Sports Car Insurance,Finance & Insurance > Insurance > Automobile Insurance > Sports Car Insurance,4,true,true,true,10,142,9,4
+2162786,1800,Travel Trailer Insurance,Finance & Insurance > Insurance > Automobile Insurance > Travel Trailer Insurance,4,true,true,true,10,145,9,4
+2284800,2776,Automobile Insurance - General,Finance & Insurance > Insurance > Automobile Insurance > Automobile Insurance - General,4,true,true,true,27,149,12,4
+9731876,,Affordable Automobile Insurance,Finance & Insurance > Insurance > Automobile Insurance > Affordable Automobile Insurance,4,true,true,true,21,100,12,4
+2162787,422,Commercial Insurance,Finance & Insurance > Insurance > Commercial Insurance,3,false,false,true,0,0,0,0
+2162788,2253,Builder's Risk Insurance,Finance & Insurance > Insurance > Commercial Insurance > Builder's Risk Insurance,4,true,true,true,12,141,9,4
+2162789,1802,Business Credit Insurance,Finance & Insurance > Insurance > Commercial Insurance > Business Credit Insurance,4,true,true,true,10,140,11,3
+2162790,423,Business Insurance,Finance & Insurance > Insurance > Commercial Insurance > Business Insurance,4,true,true,true,19,117,9,4
+2162791,1803,Business Liability Insurance,Finance & Insurance > Insurance > Commercial Insurance > Business Liability Insurance,4,true,true,true,12,139,9,4
+2162792,1805,Contractors Insurance,Finance & Insurance > Insurance > Commercial Insurance > Contractors Insurance,4,true,true,true,18,136,11,4
+2162793,2254,Directors' & Officers' Liability Insurance,Finance & Insurance > Insurance > Commercial Insurance > Directors' & Officers' Liability Insurance,4,true,true,true,22,137,11,4
+2162797,1810,Small Business Insurance,Finance & Insurance > Insurance > Commercial Insurance > Small Business Insurance,4,true,true,true,11,137,8,3
+2162798,424,Workers' Compensation Insurance,Finance & Insurance > Insurance > Commercial Insurance > Workers' Compensation Insurance,4,true,true,true,20,142,9,4
+2162801,1811,Crime Insurance,Finance & Insurance > Insurance > Commercial Insurance > Crime Insurance,4,true,true,true,13,150,12,4
+2162843,1828,Surety Bonds,Finance & Insurance > Insurance > Commercial Insurance > Surety Bonds,4,true,true,true,11,147,9,4
+2284801,2777,Commercial Insurance - General,Finance & Insurance > Insurance > Commercial Insurance > Commercial Insurance - General,4,true,true,true,11,113,9,4
+2162799,425,Disability Insurance,Finance & Insurance > Insurance > Disability Insurance,3,false,false,true,0,0,0,0
+2162800,426,Total Permanent Disability Insurance,Finance & Insurance > Insurance > Disability Insurance > Total Permanent Disability Insurance,4,true,true,true,16,131,11,4
+2284802,2778,Disability Insurance - General,Finance & Insurance > Insurance > Disability Insurance > Disability Insurance - General,4,true,true,true,33,133,10,4
+2162802,427,Health Insurance,Finance & Insurance > Insurance > Health Insurance,3,false,false,true,0,0,0,0
+2162803,449,Dental Insurance,Finance & Insurance > Insurance > Health Insurance > Dental Insurance,4,true,true,true,10,125,11,4
+2162804,450,Medical Insurance,Finance & Insurance > Insurance > Health Insurance > Medical Insurance,4,true,true,true,33,141,9,4
+2162805,451,Vision Insurance,Finance & Insurance > Insurance > Health Insurance > Vision Insurance,4,true,true,true,17,137,12,4
+2284803,2779,Health Insurance - General,Finance & Insurance > Insurance > Health Insurance > Health Insurance - General,4,true,true,true,9,124,12,4
+7897969,7897969,Family Health Insurance,Finance & Insurance > Insurance > Health Insurance > Family Health Insurance,4,true,true,true,5,124,9,3
+7897970,7897970,Children's Health Insurance,Finance & Insurance > Insurance > Health Insurance > Children's Health Insurance,4,true,true,true,4,124,9,4
+7897974,7897974,Supplemental Insurance,Finance & Insurance > Insurance > Health Insurance > Supplemental Insurance,4,true,true,true,5,124,9,4
+9731877,,Affordable Health Insurance,Finance & Insurance > Insurance > Health Insurance > Affordable Health Insurance,4,true,true,true,21,155,11,4
+9878624,,Supplemental Medicare Insurance,Finance & Insurance > Insurance > Health Insurance > Supplemental Medicare Insurance,4,true,true,true,15,134,12,4
+2162806,428,Insurance Personnel,Finance & Insurance > Insurance > Insurance Personnel,3,false,false,true,0,0,0,0
+2162807,429,Insurance Adjusters,Finance & Insurance > Insurance > Insurance Personnel > Insurance Adjusters,4,true,true,true,10,150,11,4
+2162808,430,Insurance Brokers & Agents,Finance & Insurance > Insurance > Insurance Personnel > Insurance Brokers & Agents,4,true,true,true,18,139,10,4
+2162809,431,Insurance Consultants,Finance & Insurance > Insurance > Insurance Personnel > Insurance Consultants,4,true,true,true,18,140,11,4
+2284805,2780,Insurance Personnel - General,Finance & Insurance > Insurance > Insurance Personnel > Insurance Personnel - General,4,true,true,true,13,145,11,4
+2162810,432,Life Insurance,Finance & Insurance > Insurance > Life Insurance,3,false,false,true,0,0,0,0
+2162811,1812,Annuities,Finance & Insurance > Insurance > Life Insurance > Annuities,4,true,true,true,18,132,9,4
+2162812,1813,Credit Life Insurance,Finance & Insurance > Insurance > Life Insurance > Credit Life Insurance,4,true,true,true,10,131,11,4
+2162813,1814,Term Life Insurance,Finance & Insurance > Insurance > Life Insurance > Term Life Insurance,4,true,true,true,19,136,11,4
+2284806,2781,Life Insurance - General,Finance & Insurance > Insurance > Life Insurance > Life Insurance - General,4,true,true,true,24,125,10,4
+2162814,433,Personal Liability Insurance,Finance & Insurance > Insurance > Personal Liability Insurance,3,true,true,true,10,123,11,4
+2162816,435,Property Insurance,Finance & Insurance > Insurance > Property Insurance,3,false,false,true,0,0,0,0
+2162818,1816,Boat Insurance,Finance & Insurance > Insurance > Property Insurance > Boat Insurance,4,true,true,true,28,174,12,4
+2162819,1817,Boiler Insurance,Finance & Insurance > Insurance > Property Insurance > Boiler Insurance,4,true,true,true,13,150,10,4
+2162821,1819,Crop Insurance,Finance & Insurance > Insurance > Property Insurance > Crop Insurance,4,true,true,true,12,147,10,4
+2162823,1821,Earthquake Insurance,Finance & Insurance > Insurance > Property Insurance > Earthquake Insurance,4,true,true,true,11,147,9,3
+2162824,436,Fire Insurance,Finance & Insurance > Insurance > Property Insurance > Fire Insurance,4,true,true,true,21,146,11,4
+2162825,437,Flood Insurance,Finance & Insurance > Insurance > Property Insurance > Flood Insurance,4,true,true,true,17,151,10,4
+2162826,1822,Jewelry Insurance,Finance & Insurance > Insurance > Property Insurance > Jewelry Insurance,4,true,true,true,11,147,11,4
+2162827,438,Marine Insurance,Finance & Insurance > Insurance > Property Insurance > Marine Insurance,4,true,true,true,17,149,12,4
+2162828,439,Personal Property Insurance,Finance & Insurance > Insurance > Property Insurance > Personal Property Insurance,4,true,true,true,11,146,11,4
+2162830,441,Snowmobile Insurance,Finance & Insurance > Insurance > Property Insurance > Snowmobile Insurance,4,true,true,true,16,144,9,4
+2284807,2782,Property Insurance - General,Finance & Insurance > Insurance > Property Insurance > Property Insurance - General,4,true,true,true,12,149,11,3
+2162832,442,Real Estate Insurance,Finance & Insurance > Insurance > Real Estate Insurance,3,false,false,true,0,0,0,0
+2162833,443,Building Insurance,Finance & Insurance > Insurance > Real Estate Insurance > Building Insurance,4,true,true,true,17,135,11,4
+2162834,1824,Condo Insurance,Finance & Insurance > Insurance > Real Estate Insurance > Condo Insurance,4,true,true,true,11,135,11,4
+2162835,1825,Co-Op Insurance,Finance & Insurance > Insurance > Real Estate Insurance > Co-Op Insurance,4,true,true,true,22,130,10,4
+2162837,1826,Landlord Insurance,Finance & Insurance > Insurance > Real Estate Insurance > Landlord Insurance,4,true,true,true,17,132,11,4
+2162838,445,Mobile Home Insurance,Finance & Insurance > Insurance > Real Estate Insurance > Mobile Home Insurance,4,true,true,true,13,130,11,4
+2162839,446,Mortgage Insurance,Finance & Insurance > Insurance > Real Estate Insurance > Mortgage Insurance,4,true,true,true,28,150,12,4
+2162840,447,Renters Insurance,Finance & Insurance > Insurance > Real Estate Insurance > Renters Insurance,4,true,true,true,23,132,11,4
+2162841,1827,Title Insurance,Finance & Insurance > Insurance > Real Estate Insurance > Title Insurance,4,true,true,true,13,134,10,4
+2284808,2783,Real Estate Insurance - General,Finance & Insurance > Insurance > Real Estate Insurance > Real Estate Insurance - General,4,true,true,true,14,133,10,4
+9374707,,Home Insurance,Finance & Insurance > Insurance > Real Estate Insurance > Home Insurance,4,true,true,true,22,114,12,4
+2162844,1829,Terrorism Insurance,Finance & Insurance > Insurance > Terrorism Insurance,3,true,true,true,14,102,11,4
+2284804,2784,Insurance - General,Finance & Insurance > Insurance > Insurance - General,3,true,true,true,16,173,10,4
+3121624,3121624,Cyber Security Insurance,Finance & Insurance > Insurance > Cyber Security Insurance,3,true,true,true,24,105,11,4
+8435833,8435833,Travel Insurance,Finance & Insurance > Insurance > Travel Insurance,3,false,false,true,0,0,0,0
+8507363,8507363,Cruise Insurance,Finance & Insurance > Insurance > Travel Insurance > Cruise Insurance,4,true,true,true,9,127,12,2
+8507364,8507364,Flight Insurance,Finance & Insurance > Insurance > Travel Insurance > Flight Insurance,4,true,true,true,13,152,12,4
+8507367,8507367,Vacation Insurance,Finance & Insurance > Insurance > Travel Insurance > Vacation Insurance,4,true,true,true,6,169,13,3
+9374756,,Air Travel Insurance,Finance & Insurance > Insurance > Travel Insurance > Air Travel Insurance,4,true,true,true,11,155,13,4
+9374759,,Travel Cancellation Insurance,Finance & Insurance > Insurance > Travel Insurance > Travel Cancellation Insurance,4,true,true,true,11,162,12,4
+9878625,,Travel Insurance - General,Finance & Insurance > Insurance > Travel Insurance > Travel Insurance - General,4,true,true,true,18,154,12,4
+8507352,8507352,Affordable Insurance,Finance & Insurance > Insurance > Affordable Insurance,3,true,true,true,11,89,12,4
+8507354,8507354,Homeowners Insurance,Finance & Insurance > Insurance > Homeowners Insurance,3,true,true,true,8,102,12,4
+8795793,8795793,Insurance Claims Filing,Finance & Insurance > Insurance > Insurance Claims Filing,3,true,true,true,6,101,9,3
+9611479,,Event Insurance,Finance & Insurance > Insurance > Event Insurance,3,true,true,true,22,194,12,4
+8939657,8939657,Financial Services,Finance & Insurance > Financial Services,2,false,false,true,0,0,0,0
+2161717,1152,Private Equity Firms & Venture Capitalists,Finance & Insurance > Financial Services > Private Equity Firms & Venture Capitalists,3,true,true,true,10,99,11,4
+2284749,2729,Financial Services - General,Finance & Insurance > Financial Services > Financial Services - General,3,true,true,true,10,106,9,4
+2810360,2810360,Treasury Management,Finance & Insurance > Financial Services > Treasury Management,3,true,true,true,19,111,11,4
+8964838,8964838,B2B - Financial Compilation Services,Finance & Insurance > Financial Services > B2B - Financial Compilation Services,3,true,true,true,6,89,12,4
+8975251,8975251,B2B - Financial Review Services,Finance & Insurance > Financial Services > B2B - Financial Review Services,3,true,true,true,4,132,12,4
+8975252,8975252,B2B - Internal Audit Services,Finance & Insurance > Financial Services > B2B - Internal Audit Services,3,true,true,true,10,134,12,4
+8975254,8975254,B2B - IT Audit Services,Finance & Insurance > Financial Services > B2B - IT Audit Services,3,true,true,true,5,132,12,4
+8975255,8975255,B2B - SOC 1 & 2 Services,Finance & Insurance > Financial Services > B2B - SOC 1 & 2 Services,3,true,true,true,5,134,11,4
+8975256,8975256,B2B - Statutory Financial Audits,Finance & Insurance > Financial Services > B2B - Statutory Financial Audits,3,true,true,true,3,134,12,4
+8964814,8964814,Business Planning,Finance & Insurance > Business Planning,2,false,false,true,0,0,0,0
+8964817,8964817,B2B - Healthcare Consulting Services,Finance & Insurance > Business Planning > B2B - Healthcare Consulting Services,3,true,true,true,10,91,12,4
+8964828,8964828,B2B - IT Risk Analysis,Finance & Insurance > Business Planning > B2B - IT Risk Analysis,3,true,true,true,10,105,12,4
+8964829,8964829,B2B - Risk Assessment Services,Finance & Insurance > Business Planning > B2B - Risk Assessment Services,3,true,true,true,12,106,12,4
+8964830,8964830,B2B - Business Risk Assessment Services,Finance & Insurance > Business Planning > B2B - Business Risk Assessment Services,3,true,true,true,12,107,12,4
+8964831,8964831,B2B - Transaction Advisory Services,Finance & Insurance > Business Planning > B2B - Transaction Advisory Services,3,true,true,true,10,107,12,4
+8964832,8964832,B2B - Business Valuation Services,Finance & Insurance > Business Planning > B2B - Business Valuation Services,3,true,true,true,18,108,12,4
+8964833,8964833,B2B - Company Valuation Services,Finance & Insurance > Business Planning > B2B - Company Valuation Services,3,true,true,true,12,108,12,4
+8964834,8964834,B2B - Small Business Valuation Services,Finance & Insurance > Business Planning > B2B - Small Business Valuation Services,3,true,true,true,6,113,11,4
+8964835,8964835,B2B - Attest Services,Finance & Insurance > Business Planning > B2B - Attest Services,3,true,true,true,8,100,12,4
+8964836,8964836,B2B - Employee Benefit Plan Audits,Finance & Insurance > Business Planning > B2B - Employee Benefit Plan Audits,3,true,true,true,8,100,12,4
+8964837,8964837,B2B - SEC Services,Finance & Insurance > Business Planning > B2B - SEC Services,3,true,true,true,8,97,12,4
+9355305,,Educational Financial Planning,Finance & Insurance > Educational Financial Planning,2,false,false,true,0,0,0,0
+9355318,,Educational Savings Accounts,Finance & Insurance > Educational Financial Planning > Educational Savings Accounts,3,true,true,true,8,162,12,4
+9355319,,529 Savings Plans,Finance & Insurance > Educational Financial Planning > 529 Savings Plans,3,true,true,true,8,159,12,4
+9355320,,College Savings Accounts,Finance & Insurance > Educational Financial Planning > College Savings Accounts,3,true,true,true,7,159,11,4
+9355323,,529 College Plans,Finance & Insurance > Educational Financial Planning > 529 College Plans,3,true,true,true,7,155,12,4
+9355324,,529 Graduate School Plans,Finance & Insurance > Educational Financial Planning > 529 Graduate School Plans,3,true,true,true,6,151,11,4
+9355325,,529 School Plans,Finance & Insurance > Educational Financial Planning > 529 School Plans,3,true,true,true,13,152,12,4
+9355328,,College Savings Plans,Finance & Insurance > Educational Financial Planning > College Savings Plans,3,true,true,true,6,160,12,4
+9355329,,School Savings Accounts,Finance & Insurance > Educational Financial Planning > School Savings Accounts,3,true,true,true,5,155,12,4
+9355306,,Investment Planning,Finance & Insurance > Investment Planning,2,false,false,true,0,0,0,0
+2162342,281,Investment & Wealth Management,Finance & Insurance > Investment Planning > Investment & Wealth Management,3,true,true,true,19,107,8,4
+9355334,,Investment Planning - General,Finance & Insurance > Investment Planning > Investment Planning - General,3,true,true,true,11,102,13,4
+9355307,,Retirement Planning,Finance & Insurance > Retirement Planning,2,false,false,true,0,0,0,0
+2162364,2317,IRAs,Finance & Insurance > Retirement Planning > IRAs,3,true,true,true,39,111,9,4
+8507355,8507355,401k,Finance & Insurance > Retirement Planning > 401k,3,true,true,true,7,82,13,4
+8507356,8507356,IRA Rollovers,Finance & Insurance > Retirement Planning > IRA Rollovers,3,true,true,true,14,131,12,4
+8507357,8507357,Roth 401k,Finance & Insurance > Retirement Planning > Roth 401k,3,true,true,true,8,139,12,4
+8507358,8507358,Roth IRAs,Finance & Insurance > Retirement Planning > Roth IRAs,3,true,true,true,9,138,12,4
+9355330,,457 Retirement Plans,Finance & Insurance > Retirement Planning > 457 Retirement Plans,3,true,true,true,10,140,12,4
+9355331,,Retirement Investments,Finance & Insurance > Retirement Planning > Retirement Investments,3,true,true,true,7,136,12,4
+9355332,,Retirement Planning - General,Finance & Insurance > Retirement Planning > Retirement Planning - General,3,true,true,true,17,106,12,4
+9355333,,Retirement Plans,Finance & Insurance > Retirement Planning > Retirement Plans,3,true,true,true,11,106,10,2
+9688574,,Business Retirement Plans,Finance & Insurance > Retirement Planning > Business Retirement Plans,3,true,true,true,13,110,12,4

@@ -1,0 +1,233 @@
+/* September -- Manage campaign (round 51). Inline page, not a modal.
+ * Reads a lot like Google's own manager: a picker of doors, a toolbar per
+ * view, saved column sets as chips, a two column column picker that lets
+ * you both check things on and drag them off. Nothing here is a popup.
+ */
+
+.mc-picker { padding: 20px 22px; }
+.mc-picker h3 { margin: 0 0 4px; font-size: 20px; letter-spacing: -0.01em; }
+.mc-picker .muted { color: var(--muted); margin: 0 0 16px; }
+
+.mc-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+@media (max-width: 900px) { .mc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .mc-grid { grid-template-columns: 1fr; } }
+
+.mc-tile {
+  text-align: left;
+  display: block;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface, #fff);
+  cursor: pointer;
+  transition: border-color .12s ease, box-shadow .12s ease, transform .06s ease;
+}
+.mc-tile:hover {
+  border-color: var(--accent, #3F83E8);
+  box-shadow: 0 1px 3px rgba(60, 64, 67, .12);
+}
+.mc-tile:active { transform: translateY(1px); }
+/* Round 141: a door that leaves the page (the Account audit) is a link. Every tile takes the page's font, so
+   the link and the buttons read alike (a button otherwise keeps the browser's own font). */
+.mc-tile { font: inherit; color: inherit; }
+a.mc-tile { text-decoration: none; display: flex; flex-direction: column; justify-content: center; }
+a.mc-tile .muted { line-height: inherit; }
+.mc-tile strong { display: block; font-size: 15px; color: var(--text, #202124); margin-bottom: 4px; }
+.mc-tile .muted { color: var(--muted, #5f6368); font-size: 13px; line-height: 1.4; }
+
+.mc-view { padding: 16px 20px 24px; }
+.mc-crumbs {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 13px; color: var(--muted, #5f6368); margin-bottom: 10px;
+}
+.mc-crumb { background: none; border: 0; color: var(--accent, #3F83E8); cursor: pointer; padding: 0; font-size: 13px; }
+.mc-crumb:hover { text-decoration: underline; }
+.mc-sep { color: #9aa0a6; }
+.mc-scope { color: var(--text, #202124); font-weight: 500; }
+
+.mc-toolbar {
+  display: flex; flex-wrap: wrap; align-items: center;
+  gap: 8px; margin-bottom: 10px;
+  padding: 10px 12px;
+  background: var(--inset, #f8f9fa);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.mc-filter {
+  flex: 1 1 220px; min-width: 200px;
+  padding: 6px 10px;
+  border: 1px solid var(--border, #dadce0); border-radius: 6px;
+  background: var(--surface, #fff); font-size: 13px;
+}
+/* Round 146: the dates are the one date control (date_control.py). */
+.mc-toolbar .rangebar { margin: 0; }
+.mc-view details.datectl { padding: 0; border-bottom: 0; }
+.mc-btn {
+  padding: 6px 12px;
+  background: var(--surface, #fff); color: var(--text, #202124);
+  border: 1px solid var(--border, #dadce0); border-radius: 6px;
+  cursor: pointer; font-size: 13px;
+}
+.mc-btn:hover { background: var(--inset); border-color: var(--border); }
+.mc-btn.mc-primary { background: var(--accent, #3F83E8); border-color: var(--accent, #3F83E8); color: #fff; }
+.mc-btn.mc-primary:hover { background: #1765c9; border-color: #1765c9; }
+.mc-btn.mc-danger { color: #b91c1c; border-color: #f0c9c9; }
+.mc-btn.mc-danger:hover { background: var(--t-err); border-color: var(--t-err-bd); }
+.mc-btn.mc-mini { padding: 2px 8px; font-size: 12px; }
+.mc-btn[disabled] { opacity: .45; cursor: not-allowed; }
+
+.mc-note {
+  font-size: 12px; color: var(--muted, #5f6368);
+  background: var(--t-warn); border: 1px solid var(--t-warn-bd);
+  padding: 8px 10px; border-radius: 6px; margin-bottom: 10px;
+}
+.mc-status {
+  margin: 8px 0; padding: 8px 10px; border-radius: 6px; font-size: 13px;
+}
+.mc-status.is-ok { background: var(--t-ok); color: var(--t-ok-ink); border: 1px solid var(--t-ok-bd); }
+.mc-status.is-error { background: var(--t-err); color: var(--t-err-ink); border: 1px solid var(--t-err-bd); }
+
+.mc-setbar {
+  display: flex; flex-wrap: wrap; align-items: center;
+  gap: 6px; margin-bottom: 10px;
+  font-size: 13px;
+}
+.mc-setbar .muted { color: var(--muted, #5f6368); }
+.mc-setchip {
+  display: inline-flex; align-items: center;
+  background: var(--inset, #e8f0fe); color: var(--accent, #3F83E8);
+  border: 1px solid var(--border); border-radius: 999px;
+  overflow: hidden; font-size: 12px;
+}
+.mc-setchip-name {
+  padding: 3px 10px; background: none; border: 0;
+  color: inherit; cursor: pointer; font-size: inherit;
+}
+.mc-setchip-name:hover { background: var(--border); }
+.mc-setchip-del {
+  padding: 3px 8px; background: none; border: 0;
+  border-left: 1px solid var(--border);
+  color: inherit; cursor: pointer; font-size: 14px; line-height: 1;
+}
+.mc-setchip-del:hover { background: var(--border); }
+
+.mc-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.mc-chip {
+  background: var(--surface, #fff); border: 1px solid var(--border, #dadce0); border-radius: 999px;
+  padding: 4px 12px; cursor: pointer; font-size: 12px; color: var(--text);
+}
+.mc-chip:hover { background: var(--inset); }
+.mc-chip.is-on { background: var(--accent, #3F83E8); color: #fff; border-color: var(--accent, #3F83E8); }
+
+.mc-cols {
+  border: 1px solid var(--border); border-radius: 10px;
+  background: var(--surface, #fff); margin-bottom: 12px;
+  overflow: hidden;
+}
+.mc-cols-head {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 10px 14px; background: var(--inset, #f8f9fa);
+  border-bottom: 1px solid var(--border);
+}
+.mc-cols-head h4 { margin: 0; font-size: 14px; color: var(--text, #202124); letter-spacing: -0.01em; }
+.mc-cols-actions { display: flex; gap: 6px; }
+.mc-cols-body {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 0; min-height: 260px;
+}
+@media (max-width: 860px) { .mc-cols-body { grid-template-columns: 1fr; } }
+.mc-cols-groups {
+  padding: 12px 14px;
+  border-right: 1px solid var(--border);
+  max-height: 420px; overflow-y: auto;
+}
+@media (max-width: 860px) { .mc-cols-groups { border-right: 0; border-bottom: 1px solid var(--border); } }
+.mc-cols-order { padding: 12px 14px; max-height: 420px; overflow-y: auto; display: flex; flex-direction: column; }
+.mc-cols-order h5 { margin: 0 0 8px; font-size: 13px; color: var(--text, #202124); font-weight: 500; }
+.mc-cols-order h5 .muted { font-weight: normal; color: var(--muted, #5f6368); font-size: 12px; margin-left: 4px; }
+.mc-lead-note {
+  font-size: 12px; color: var(--muted, #5f6368);
+  background: var(--inset); padding: 6px 10px;
+  border-radius: 6px; margin-bottom: 8px;
+}
+.mc-colgroup { margin-bottom: 6px; border: 1px solid var(--border); border-radius: 6px; }
+.mc-colgroup summary {
+  padding: 6px 10px; cursor: pointer; font-size: 13px;
+  font-weight: 500; color: var(--text, #202124);
+  list-style: none; user-select: none;
+}
+.mc-colgroup summary::-webkit-details-marker { display: none; }
+.mc-colgroup summary:before { content: "▸ "; color: var(--muted, #5f6368); }
+.mc-colgroup[open] summary:before { content: "▾ "; }
+.mc-colgrid { padding: 4px 10px 8px; display: grid; grid-template-columns: 1fr 1fr; gap: 2px 8px; }
+@media (max-width: 560px) { .mc-colgrid { grid-template-columns: 1fr; } }
+.mc-colpick { font-size: 13px; color: var(--text); padding: 3px 0; cursor: pointer; }
+.mc-colpick input { margin-right: 6px; vertical-align: middle; }
+
+.mc-orderlist { list-style: none; margin: 0; padding: 0; flex: 1; }
+.mc-orderlist .muted { padding: 6px 8px; color: var(--muted, #5f6368); font-size: 13px; }
+.mc-orderrow {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 6px 8px; margin-bottom: 4px;
+  background: var(--inset, #f8f9fa); border: 1px solid var(--border); border-radius: 6px;
+  font-size: 13px; color: var(--text, #202124);
+}
+.mc-ordername { flex: 1; }
+.mc-orderctrls { display: inline-flex; gap: 4px; }
+
+.mc-saveas {
+  display: flex; gap: 6px; padding-top: 10px;
+  margin-top: 10px; border-top: 1px solid var(--border);
+}
+.mc-saveas-input {
+  flex: 1; padding: 6px 10px;
+  border: 1px solid var(--border, #dadce0); border-radius: 6px;
+  font-size: 13px; background: var(--surface, #fff);
+}
+
+.mc-tablewrap { border: 1px solid var(--border); border-radius: 8px; overflow-x: auto; background: var(--surface, #fff); }
+.mc-table { width: 100%; border-collapse: collapse; font-size: 13px; color: var(--text, #202124); }
+.mc-table thead { background: var(--inset, #f8f9fa); }
+.mc-table th, .mc-table td {
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--inset);
+  text-align: left; vertical-align: top;
+  white-space: nowrap;
+}
+.mc-table tbody tr:hover { background: var(--inset); }
+.mc-sortth {
+  background: none; border: 0; padding: 0;
+  font-weight: 600; color: var(--text, #202124); cursor: pointer; font-size: 13px;
+}
+.mc-sortth:hover { color: var(--accent, #3F83E8); }
+.mc-drilllink {
+  background: none; border: 0; padding: 0;
+  color: var(--accent, #3F83E8); cursor: pointer; font-size: 13px;
+  text-align: left;
+}
+.mc-drilllink:hover { text-decoration: underline; }
+.mc-drill { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+.mc-drill input { margin: 0; }
+
+.mc-empty, .mc-unavail {
+  padding: 20px; border: 1px dashed var(--border, #dadce0); border-radius: 8px;
+  background: var(--inset); color: var(--text); font-size: 13px;
+  text-align: left;
+}
+.mc-unavail { background: var(--t-err); border: 1px solid var(--t-err-bd); color: var(--t-err-ink); }
+.mc-unavail strong { display: block; margin-bottom: 4px; }
+.mc-unavail p { margin: 4px 0 8px; }
+/* Shared September workspace tokens apply in both themes. */
+.mc-editor { margin:20px 0;padding:20px;border:1px solid var(--border,#dadce0);border-radius:12px;background:var(--surface,#fff);color:var(--text,#17283B) }
+.mc-editor label { display:block;margin:12px 0 }
+.mc-editor input,.mc-editor select { padding:10px;border:1px solid var(--border,#dadce0);border-radius:8px;background:var(--inset,#f5f7fa);color:inherit;max-width:100% }
+.mc-view button:focus-visible,.mc-view input:focus-visible,.mc-tile:focus-visible { outline:3px solid var(--accent,#3F83E8);outline-offset:3px }
+.mc-view .mc-btn,.mc-view .mc-mini,.mc-setchip button { min-height:40px;min-width:40px }
+.mc-table thead { position:sticky;top:0;background:var(--surface,#fff);z-index:1 }
+.mc-view details { padding:12px 0;border-bottom:1px solid var(--border,#dadce0) }
+
+.mc-filter,.mc-saveas-input { color:var(--text); }

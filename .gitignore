@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+deploy.env
+.deploy.env
+client_secret*.json
+*credentials*.json
+*.log
+.DS_Store
