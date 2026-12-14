@@ -1,5 +1,5 @@
 """Every Microsoft Ads write must land (round 233, M2e; plan
-claude/september-reporting-msads-m2-plan-2026-10-10.md). Dormant: no route
+internal design notes (not included)). Dormant: no route
 calls it, and nothing here ever sends.
 
 write_land.py holds the rule for Google and Meta. This is the same rule for a

@@ -23,7 +23,7 @@ The Ford file is a sample estimate, not an advertiser account export.
 
 ## Campaign management and launch
 
-`portal/cm_host.py:HostServices` defines the shared services. Its default implementation delegates to September's adapters. Implement or replace the authorization, account lookup, database, platform search, write guard, audit and follow up services for Entravision. `portal/studio_host.py` is the larger reference adapter; it is not an Entravision application bootstrap.
+`portal/cm_host.py:HostServices` defines the shared services. Its default implementation delegates to the bundled adapters. Implement or replace the authorization, account lookup, database, platform search, write guard, audit and follow up services for Entravision. `portal/studio_host.py` is the larger reference adapter; it is not an Entravision application bootstrap.
 
 `portal/campaign_management/build` owns build documents, compilation, acceptance, send records and readback. `portal/lms_send.py` and `portal/lms_google_send.py` own estimate send orchestration and the platform writer. Preserve version approval, confirmation, live switches, write fencing, readback and uncertain result handling. Search campaigns are built paused. A successful create is not a claim that ads are serving.
 

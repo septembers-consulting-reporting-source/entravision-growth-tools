@@ -1,6 +1,6 @@
 """The Performance tab's new pieces for the search sisters (round 198).
 
-Jefe, Oct 9 2026 (claude/september-reporting-performance-redesign-2026-10-09.md,
+Jefe, Oct 9 2026 (internal design notes (not included),
 round 1): a verdict line at the top, tiles whose color follows the metric and
 never the platform, a funnel in place of "The path to results", and a truth
 check that shows on Google and Microsoft alike.

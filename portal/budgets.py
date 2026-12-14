@@ -439,7 +439,7 @@ def _same_amount(value, amount) -> bool | None:
 # when a saved Google Ads plan and the Google Ads account budget differ in
 # amount or dates, an owner or admin chooses which one both sides follow.
 # "Use Google Ads" is a local write: the saved plan takes Google's amount and
-# dates, nothing is sent to Google. "Use September Reporting" sends an UPDATE
+# dates, nothing is sent to Google. "Use this plan" sends an UPDATE
 # proposal and comes with item 1b round C; it is not offered yet.
 USE_GOOGLE_ACTION = "budget_plan_use_google"
 
@@ -972,7 +972,7 @@ def platform_change_intents(plan: dict, client_doc: dict, catalog, *, now=None, 
         if plan.get("account_source") == "google_ads":
             # Round 405 (T405-2): the account plan is Google's own budget, so
             # there is nothing to propose back to Google. Sending the saved
-            # plan's numbers is "Use September Reporting", a later round.
+            # plan's numbers is "Use this plan", a later round.
             desired_account = dict(plan.get("saved_account") or {}, type="period_account", timezone=plan.get("timezone"))
             error = ("The account plan follows the Google Ads account budget, so no account budget proposal is "
                      "prepared from it.")

@@ -5,7 +5,7 @@ campaign, Manage campaign, Optimization], including all future ad platforms,
 Microsoft, TikTok etc. We need skeletons that apply across the board ... but
 we also need to cater and double down on the specification and the areas
 that make it different. Microsoft and Google Ads are like sisters, similar to
-Meta and TikTok." Design: claude/september-reporting-platform-families-2026-10-09.md.
+Meta and TikTok." Design: internal design notes (not included).
 
 One place lists the families, their sections in order, and for each platform
 which sections are built and where they live. The rail draws every platform
@@ -42,7 +42,7 @@ ANALYTICS_SECTIONS = (
 )
 
 # Round 456 (CRM skeleton round B): the CRM family's sections, in rail order,
-# as claude/september-reporting-platform-families-2026-10-09.md decided them.
+# as internal design notes (not included) decided them.
 CRM_SECTIONS = (
     ("overview", "Overview"),
     ("contacts", "Contacts and deals"),

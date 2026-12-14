@@ -1,6 +1,5 @@
 {
   "source_revision": "83825b263b8bee684dd6fcf36ec6a3d198586c47",
-  "source_repository": "septembers-consulting-reporting-source/september-reporting",
   "date": "2026-12-14",
   "files": [
     {
@@ -10,8 +9,10 @@
     },
     {
       "path": "portal/account_budget_change.py",
-      "sha256": "1ddf3f178cde1bfbb7282b3b265ea6a6330ab1901a7348f27b4ff7c595d14fa7",
-      "role": "requested feature or connector"
+      "sha256": "5969d5cc33c2479ad26e5d912fd15f9f4825e7269b782ecb5954dfbfd750a030",
+      "role": "requested feature or connector",
+      "source_sha256": "1ddf3f178cde1bfbb7282b3b265ea6a6330ab1901a7348f27b4ff7c595d14fa7",
+      "handoff_change": "Remove original product references and use Entravision labels."
     },
     {
       "path": "portal/account_budget_proposal.py",
@@ -47,8 +48,10 @@
     },
     {
       "path": "portal/ads_reads.py",
-      "sha256": "b4ea4c020520ba8e89bd2561090c40d570851972608b5896e474becf08aa54d2",
-      "role": "shared dependency, asset or verification"
+      "sha256": "0d1643026f5cc83d20a2a71bbd0efe7c76ca7c16b41f602a07bcc5d9caba3dba",
+      "role": "shared dependency, asset or verification",
+      "source_sha256": "b4ea4c020520ba8e89bd2561090c40d570851972608b5896e474becf08aa54d2",
+      "handoff_change": "Remove original product references and use Entravision labels."
     },
     {
       "path": "portal/ads_store.py",
@@ -92,15 +95,17 @@
     },
     {
       "path": "portal/budget_ui.py",
-      "sha256": "ad4fd6d1f9fa4fa4820b57975bf056c2f556fdb0ed1041cc7bb281f9437cdfbd",
-      "role": "shared dependency, asset or verification"
+      "sha256": "3585601e0ce776403bd6940d9d9822530c483eb1d0134bfa1fb765be642f7c11",
+      "role": "shared dependency, asset or verification",
+      "source_sha256": "ad4fd6d1f9fa4fa4820b57975bf056c2f556fdb0ed1041cc7bb281f9437cdfbd",
+      "handoff_change": "Remove original product references and use Entravision labels."
     },
     {
       "path": "portal/budgets.py",
-      "sha256": "b85375ec312972c8dbf8c075e576801064eaf63ef2c8ce49ba04ac1044a50fa3",
+      "sha256": "9c0d9a19c25e860e032885f67af8a454e9c70606665fd0a866b291b31641768e",
       "role": "shared dependency, asset or verification",
       "source_sha256": "a1333c19e373a29b5334e200358dee651d369cd0043120c1c4a3d060c978431f",
-      "handoff_change": "Replace customer references with generic examples."
+      "handoff_change": "Replace customer references with generic examples. Remove original product references and use Entravision labels."
     },
     {
       "path": "portal/business_dna.py",
@@ -266,8 +271,10 @@
     },
     {
       "path": "portal/conversion_imports.py",
-      "sha256": "b4b1ae62f6832e027bc73721bd398bb84fb6d361aa81ed5a48d0f9c50e4a4cb8",
-      "role": "shared dependency, asset or verification"
+      "sha256": "5f7016ff1a6da945511ae133fc61367b963ca46e13811c7f833cbe72725ca6c9",
+      "role": "shared dependency, asset or verification",
+      "source_sha256": "b4b1ae62f6832e027bc73721bd398bb84fb6d361aa81ed5a48d0f9c50e4a4cb8",
+      "handoff_change": "Remove original product references and use Entravision labels."
     },
     {
       "path": "portal/copy_doctrine.py",
@@ -402,8 +409,10 @@
     },
     {
       "path": "portal/lms_estimate/HANDOFF.md",
-      "sha256": "647e4dc188bf1bd32b36b40f9fbe0942e8317f785abad316d461c9271cdd743f",
-      "role": "requested feature or connector"
+      "sha256": "6ed25eedbaf7f87313183f36bf9809597329c2bb7fc4126af4f7166d11d3a5f1",
+      "role": "requested feature or connector",
+      "source_sha256": "647e4dc188bf1bd32b36b40f9fbe0942e8317f785abad316d461c9271cdd743f",
+      "handoff_change": "Remove original product references and use Entravision labels."
     },
     {
       "path": "portal/lms_estimate/README.md",
@@ -1631,8 +1640,10 @@
     },
     {
       "path": "portal/msads_change.py",
-      "sha256": "01ca238b0dbec33c80265e14ea56f5e181cc32dd5b1226a2a2e86fd0084d4e9c",
-      "role": "requested feature or connector"
+      "sha256": "c9cc96393016f7bf4ae0f595903332db1b2145c7660fff79d9c10290211871dd",
+      "role": "requested feature or connector",
+      "source_sha256": "01ca238b0dbec33c80265e14ea56f5e181cc32dd5b1226a2a2e86fd0084d4e9c",
+      "handoff_change": "Remove original product references and use Entravision labels."
     },
     {
       "path": "portal/msads_columns.py",
@@ -1666,8 +1677,10 @@
     },
     {
       "path": "portal/msads_land.py",
-      "sha256": "9231e53b5163d65cb190da8c89e372961c75030f042f54e19e0c803184dc271f",
-      "role": "requested feature or connector"
+      "sha256": "3b010d2a1e34476206fbc2bfe53c5cc6a6943adcd377c90c0761d7b93009f23a",
+      "role": "requested feature or connector",
+      "source_sha256": "9231e53b5163d65cb190da8c89e372961c75030f042f54e19e0c803184dc271f",
+      "handoff_change": "Remove original product references and use Entravision labels."
     },
     {
       "path": "portal/msads_land_pass.py",
@@ -1756,8 +1769,10 @@
     },
     {
       "path": "portal/page_capture.py",
-      "sha256": "2dc32156247a39b65b4d6dbbdef2fef5c49a5bd58350d7cfaf75dcc486b1fda1",
-      "role": "shared dependency, asset or verification"
+      "sha256": "b89ec425e14014aea234dbc86700cb8e0a44132fa8ae7dfbb6d20fcf1eb67ffa",
+      "role": "shared dependency, asset or verification",
+      "source_sha256": "2dc32156247a39b65b4d6dbbdef2fef5c49a5bd58350d7cfaf75dcc486b1fda1",
+      "handoff_change": "Remove original product references and use Entravision labels."
     },
     {
       "path": "portal/panels.py",
@@ -1766,13 +1781,17 @@
     },
     {
       "path": "portal/perf_view.py",
-      "sha256": "3a16ba56c83da5214a9b3ec959b73887d4be6895141a519f485446e82dead722",
-      "role": "shared dependency, asset or verification"
+      "sha256": "9c2b4f1812abca1723155a0125f698ca9884e46f600f9728feb3235f997eaf68",
+      "role": "shared dependency, asset or verification",
+      "source_sha256": "3a16ba56c83da5214a9b3ec959b73887d4be6895141a519f485446e82dead722",
+      "handoff_change": "Remove original product references and use Entravision labels."
     },
     {
       "path": "portal/platform_registry.py",
-      "sha256": "53c483074a69c9e42b8bb78d73cdbc39be0b7589dd05f45b909142bead87531a",
-      "role": "shared dependency, asset or verification"
+      "sha256": "2766607e2da1bbf56f3612fe5ba217f129a76fa94cac97b247bec35f88b73286",
+      "role": "shared dependency, asset or verification",
+      "source_sha256": "53c483074a69c9e42b8bb78d73cdbc39be0b7589dd05f45b909142bead87531a",
+      "handoff_change": "Remove original product references and use Entravision labels."
     },
     {
       "path": "portal/pmax_catalogs.py",
@@ -2222,13 +2241,17 @@
     },
     {
       "path": "portal/static/pmax-v2.css",
-      "sha256": "cab77cf3dc6cb6c140a4172630ebc6bf7bf3995c261a398c4f695ef64ff5627d",
-      "role": "shared dependency, asset or verification"
+      "sha256": "7bb717a1340abd3916075129bda417fbd7e28bde6f8b9668fcaeb116cbed6f92",
+      "role": "shared dependency, asset or verification",
+      "source_sha256": "cab77cf3dc6cb6c140a4172630ebc6bf7bf3995c261a398c4f695ef64ff5627d",
+      "handoff_change": "Remove original product references and use Entravision labels."
     },
     {
       "path": "portal/static/pmax-v2.js",
-      "sha256": "63681eb3665405571215f17de0e46dd2f4c6045c152444e0416e3acb2e106357",
-      "role": "shared dependency, asset or verification"
+      "sha256": "f3b19588b9ec9db733712845cd3da4a7b6974cc57872a5115679f29dee3b5ac6",
+      "role": "shared dependency, asset or verification",
+      "source_sha256": "63681eb3665405571215f17de0e46dd2f4c6045c152444e0416e3acb2e106357",
+      "handoff_change": "Remove original product references and use Entravision labels."
     },
     {
       "path": "portal/static/report-builder-edit.css",
@@ -2364,8 +2387,10 @@
     },
     {
       "path": "portal/zip_radius/README.md",
-      "sha256": "42b5ed158e593c5f3de69277c9b88086ffd2ebcc7d461a20e793bedab4a1c751",
-      "role": "shared dependency, asset or verification"
+      "sha256": "fec96e6bbe407e07c97a80ec4bf88883ae396ed723e705015713592eb61b9fb5",
+      "role": "shared dependency, asset or verification",
+      "source_sha256": "42b5ed158e593c5f3de69277c9b88086ffd2ebcc7d461a20e793bedab4a1c751",
+      "handoff_change": "Remove original product references and use Entravision labels."
     },
     {
       "path": "portal/zip_radius/__init__.py",
@@ -2409,8 +2434,10 @@
     },
     {
       "path": "src/branding.py",
-      "sha256": "957ab863c5a2b220ab72c7781e1dc27262aa9d5e99b556ebce787d763dcd9767",
-      "role": "requested feature or connector"
+      "sha256": "885dd2a6a1d1b43952876d90bb971e94204edc24d10d05c7d6d245ce3bca0ba0",
+      "role": "requested feature or connector",
+      "source_sha256": "957ab863c5a2b220ab72c7781e1dc27262aa9d5e99b556ebce787d763dcd9767",
+      "handoff_change": "Remove original product references and use Entravision labels."
     },
     {
       "path": "src/callrail_api.py",
@@ -2439,8 +2466,10 @@
     },
     {
       "path": "src/custom_connector_source.py",
-      "sha256": "27dec1c0e268f0d902dfa4c46cca0346dbe9dd61df8290af6315a5c1fdb77c5a",
-      "role": "requested feature or connector"
+      "sha256": "110e347aa6efe088493a8a0276cb936c696c6398eae2bedff6ee77585b3ee08c",
+      "role": "requested feature or connector",
+      "source_sha256": "27dec1c0e268f0d902dfa4c46cca0346dbe9dd61df8290af6315a5c1fdb77c5a",
+      "handoff_change": "Remove original product references and use Entravision labels."
     },
     {
       "path": "src/custom_connector_suggest.py",
@@ -2454,8 +2483,10 @@
     },
     {
       "path": "src/expected.py",
-      "sha256": "af617bc6eb141a7eb01e52c3329494e763f3957bd236900673f3da6be22ff426",
-      "role": "requested feature or connector"
+      "sha256": "1de306a2b650c8f880d75029e6d7cf11c7f36dc98fe4b22d994152b09cb35d58",
+      "role": "requested feature or connector",
+      "source_sha256": "af617bc6eb141a7eb01e52c3329494e763f3957bd236900673f3da6be22ff426",
+      "handoff_change": "Remove original product references and use Entravision labels."
     },
     {
       "path": "src/extract.py",
@@ -2512,8 +2543,10 @@
     },
     {
       "path": "src/tiktok_api.py",
-      "sha256": "d025b8059183c4fbc3ff0c6524146ab5d6900da88bf920a898811746de36f66c",
-      "role": "requested feature or connector"
+      "sha256": "26c1f872e1f12ae59512fd3aabfcc487c963162b281350b1dcfb568f7ea6e636",
+      "role": "requested feature or connector",
+      "source_sha256": "d025b8059183c4fbc3ff0c6524146ab5d6900da88bf920a898811746de36f66c",
+      "handoff_change": "Remove original product references and use Entravision labels."
     },
     {
       "path": "src/transform.py",

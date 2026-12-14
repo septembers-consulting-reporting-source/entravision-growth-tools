@@ -1,13 +1,13 @@
-# ZIP radius (September)
+# ZIP radius
 
-September's own ZIP radius: the ZIP codes within a radius of a ZIP code, a point or an address, built from public data only. It belongs to September Reporting and stays when the LMS estimate tool is removed. It does not import, copy or call anything from the LMS estimate package, any vendor's ZIP service, its key or its crosswalk file, and `tests/test_round570.py` checks that.
+ZIP radius lookup: the ZIP codes within a radius of a ZIP code, a point or an address, built from public data only. It does not import, copy or call anything from the LMS estimate package, any vendor's ZIP service, its key or its crosswalk file, and `tests/test_round570.py` checks that.
 
 ## Where it is used (round 607)
 Jefe, Oct 28 2026: "i dont need it as a url its only built for the estimate tool". So this module has no page of its own: the round 573 staff tool at /admin/zip-radius was removed and that address is a plain 404. It serves the search estimate's ZIP radius (`portal/lms_host.py`, `zip_source`):
 
-* While the Entravision search estimate tool is in September Reporting, its ZIP radius uses Entravision's ZIP service when that service's key is set. When the key is not set, or the service does not answer, the host uses this module instead and says so on the result ("ZIPs from public Census data."). An input the service refused is never retried here.
+* The estimate tool uses Entravision's ZIP service when that service's key is set. When the key is not set, or the service does not answer, the host uses this module instead and says so on the result ("ZIPs from public Census data."). An input the service refused is never retried here.
 * The choice is made in one place in the host, never inside the Entravision package, and this module never imports that package.
-* **Standing rule (Jefe, Oct 28 2026):** when the Entravision tool leaves, Entravision's ZIP radius leaves with it (its package and, removed from the deploy settings by Jefe, its key), and this module becomes the only ZIP radius, for September's own estimate and campaign builder. That swap needs no code change beyond removing the package; `tests/test_round607.py` proves the ZIP radius still works with the package's ZIP client and the key both absent.
+* **Standing rule (Jefe, Oct 28 2026):** when the Entravision tool leaves, Entravision's ZIP radius leaves with it (its package and, removed from the deploy settings by Jefe, its key), and this module becomes the only ZIP radius, for the host estimate and campaign builder. That swap needs no code change beyond removing the package; `tests/test_round607.py` proves the ZIP radius still works with the package's ZIP client and the key both absent.
 
 ## Data
 The US Census Gazetteer ZCTA national file (public domain).

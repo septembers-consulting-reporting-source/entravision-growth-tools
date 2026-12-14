@@ -144,7 +144,7 @@ def fetch_csv(url, resolve=default_resolve, open_url=None, max_bytes=MAX_BYTES,
     for _ in range(MAX_REDIRECTS + 1):
         _, ips = check_url(current, resolve)
         try:
-            resp = open_url(current, {"User-Agent": "SeptemberReporting/1"}, TIMEOUT, ips)
+            resp = open_url(current, {"User-Agent": "EntravisionGrowthTools/1"}, TIMEOUT, ips)
         except (OSError, http.client.HTTPException):
             raise Refused("That link could not be reached securely.")
         try:

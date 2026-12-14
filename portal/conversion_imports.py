@@ -784,7 +784,7 @@ def google_body(items: list, imp: dict, *, validate_only: bool = False) -> dict:
     return body
 
 
-def meta_body(items: list, imp: dict, *, source_name: str = "September Reporting", test_code: str = "") -> dict:
+def meta_body(items: list, imp: dict, *, source_name: str = "Entravision growth tools", test_code: str = "") -> dict:
     data = []
     for it in items[:META_MAX]:
         stage = parse_time(it["stage_at"])

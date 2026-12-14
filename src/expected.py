@@ -1,7 +1,7 @@
 """Round 336 (Meta 2, the expected line, slice 1): what each day was expected
 to bring, worked out in the nightly job and stored, never on page load.
 
-The Meta plan (claude/september-reporting-meta-plan-2026-10-09.md, "Take
+The Meta plan (internal design notes (not included), "Take
 next", item 4) asks for an expected line per day and per account so the
 verdict can say "results 22% below what we expected for a Tuesday", pacing
 can forecast month end spend, and the silent failure alerts can catch a

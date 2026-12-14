@@ -1063,7 +1063,7 @@ def render_budget_workspace(plan, base_url, *, editable=False, campaigns=(), err
 
 ONLY_OWNER_ADMIN_CHOOSE = "Only an owner or admin can choose which budget to keep."
 DIFFERS_LATER = "Nothing changes now. The page keeps saying the two differ until one is chosen."
-# Round 435: "Use September Reporting" opens the change form filled from the plan.
+# Round 435: "Use this plan" opens the change form filled from the plan.
 DIFFERS_SR_NOTE = ("Opens a change to the Google Ads account budget, filled from your saved plan. You see a preview "
                    "first. Until Google Ads approves the change, the page shows it as waiting.")
 
@@ -1101,11 +1101,11 @@ def _differs_dialog(choice):
     if choice.get("sr_url"):
         use_sr = ("<div class='budget-differs-choice'>"
                   f"<a class='budget-secondary' href='{_e(choice['sr_url'])}' data-turbo='false' style='display:inline-block' "
-                  "data-budget-use-september>Use September Reporting</a>"
+                  "data-budget-use-september>Use this plan</a>"
                   f"<p class='budget-note'>{_e(DIFFERS_SR_NOTE)}</p></div>")
     else:
         use_sr = ("<div class='budget-differs-choice'><button type='button' class='budget-secondary' disabled "
-                  "data-budget-use-september>Use September Reporting</button>"
+                  "data-budget-use-september>Use this plan</button>"
                   f"<p class='budget-note' data-budget-use-september-why>{_e(choice.get('sr_words') or '')}</p></div>")
     return ("<dialog class='budget-review budget-differs' data-budget-differs-dialog open aria-labelledby='budget-differs-title'>"
             "<p class='budget-eyebrow'>Account budget</p>"

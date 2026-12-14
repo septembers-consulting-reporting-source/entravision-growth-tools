@@ -29,8 +29,7 @@ from urllib.parse import urlsplit, urlunsplit
 MAX_BYTES = 2_000_000
 MAX_HOPS = 5
 TIMEOUT = (5, 15)
-AGENT = ('Mozilla/5.0 (compatible; SeptemberReporting/1.0; '
-         '+https://reports.septembersconsulting.com)')
+AGENT = 'Mozilla/5.0 (compatible; EntravisionGrowthTools/1.0)'
 
 BLOCKED_SUFFIX = ('.local', '.internal', '.localdomain', '.lan')
 

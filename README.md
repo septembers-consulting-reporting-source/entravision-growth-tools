@@ -1,6 +1,6 @@
 # Entravision growth tools
 
-Source handoff from September Reporting, prepared December 14, 2026 for Entravision engineering.
+Source handoff prepared December 14, 2026 for Entravision engineering.
 
 This repository contains the estimate builder, campaign management, estimate to campaign launch, API optimization, and connectors requested by Christopher Hill. It is an integration kit for Entravision's application. It is not a separately deployed service. The original production repository and its history are not included.
 
@@ -14,7 +14,7 @@ This repository contains the estimate builder, campaign management, estimate to 
 | API optimization | [Engine](portal/optimization_engine.py), [endpoints](portal/optimization_api.py), [provider](portal/optimization_provider.py), [negative safeguards](portal/optimization_negatives.py) | Account context, search term analysis, congruence analysis, proposed changes, review and application safeguards, model provider configuration |
 | Connectors | [Connector guide](CONNECTORS.md), [source adapters](src/), [custom connector UI](portal/custom_connectors.py) | Google Ads, Meta, GA4, Microsoft Ads, TikTok, Shopify, CallRail and custom data connectors |
 
-Shared modules and frontend assets are included because these features use the same storage, account, authorization and write contracts. Their presence does not mean that every September Reporting feature has been packaged as a separate product.
+Shared modules and frontend assets are included because these features use the same storage, account, authorization and write contracts. These shared modules support the capabilities listed above.
 
 1. Read [INTEGRATION.md](INTEGRATION.md) for the host contracts and configuration.
 2. Read [CONNECTORS.md](CONNECTORS.md) for account and service prerequisites.

@@ -27,8 +27,7 @@ still imports no network library); src/extract.py tiktok_read and src/main.py
 run_tiktok read each picked advertiser into tiktok_campaigns and tiktok_ads.
 Round 537 (round D1) shows tiktok_campaigns on the agency's
 Overview (portal/tiktok_pages.py). The survey's
-later rounds wire it (claude/september-reporting-tiktok-connector-survey-
-2026-10-21.md): B (sign in, advertiser chooser, the tiktok client block), C
+later rounds wire it (internal design notes (not included)): B (sign in, advertiser chooser, the tiktok client block), C
 (nightly extract into tiktok_campaigns and tiktok_ads with receipts), D
 (Overview and Performance pages on the social sisters' layout), E (fatigue
 and creative through a TikTok adapter).

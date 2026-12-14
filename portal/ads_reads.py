@@ -819,7 +819,7 @@ def read_delay_signals(search, client: dict, today: dt.date) -> dict:
 # ------------------------------------------------------------------ round 178: Microsoft Ads (M1, slice 1)
 #
 # Microsoft has no query language: every metric is an asynchronous report
-# (claude/september-reporting-msads-parity-map.md, section 3). The collector
+# (internal design notes (not included), section 3). The collector
 # already lands seven of them in the warehouse in Google's column names
 # (src/extract.py MSADS_REPORTS, tables msads_*), so the audit reads those,
 # summed over the same 30 day window as Google's. The live entity reads

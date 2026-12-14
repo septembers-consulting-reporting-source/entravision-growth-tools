@@ -1,4 +1,4 @@
-/* September Reporting · Performance Max campaign builder, schema version 2.
+/* Entravision growth tools · Performance Max campaign builder, schema version 2.
 
    The compiler in portal/pmax_plan.py is the contract. Everything this file
    emits is the allowlist in compile_plan() and nothing else: the browser

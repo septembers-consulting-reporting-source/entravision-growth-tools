@@ -1,6 +1,6 @@
 """Microsoft Ads Manage changes: approval, single use claim, guarded send and
 landing (round 234, M2f, risk R3, dormant; plan
-claude/september-reporting-msads-m2-plan-2026-10-10.md).
+internal design notes (not included)).
 
 manage_actions.change routes a value with platform "msads" here. The shape is
 Google's (manage_actions.change): prepare compiles the plan, runs every guard

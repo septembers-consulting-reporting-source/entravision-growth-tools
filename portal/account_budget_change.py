@@ -6,7 +6,7 @@ Decisions Oct 16 item 1b and Oct 17 sections 3 and 4: an owner or admin
 changes the spending limit, the end and, before the budget has started,
 the start of an approved account budget, through an account budget proposal
 of type UPDATE (AccountBudgetProposalOperation.create with an update mask).
-A change keeps a purchase order number. "Use September Reporting" in the
+A change keeps a purchase order number. "Use this plan" in the
 differs dialog opens this form filled from the saved plan; Google Ads cannot
 move a start that has already passed, so the preview then says so and keeps
 Google's start.

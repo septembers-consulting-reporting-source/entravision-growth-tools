@@ -6,10 +6,10 @@ page its clients can open and on everything the platform creates in their ad
 accounts: asset names, audience descriptions, the YouTube upload, the CRM
 source name on a conversion sent to Meta.
 
-The rule this module keeps: a white labelled agency never gets September's
+The rule this module keeps: a white labelled agency never gets the platform's
 name, not even as a fallback. When its name cannot be read, what is written
 carries no maker at all (a neutral name) rather than a guess that could be
-ours. An agency without white label keeps September's name, which is how the
+ours. An agency without white label keeps the platform's name, which is how the
 product is found.
 
 Shared by the portal and the writers in src/write, so it has no Flask and one
@@ -19,8 +19,8 @@ from __future__ import annotations
 
 import re
 
-DEFAULT = "September"
-PRODUCT = "September Reporting"
+DEFAULT = "Entravision"
+PRODUCT = "Entravision growth tools"
 NAME_MAX = 40
 _FALLBACK = "Reporting"
 
@@ -65,7 +65,7 @@ def _read_org(oid: str) -> dict:
 
 def for_client(client: dict | None, reader=None) -> str:
     """The maker for a write on this client. "" (a neutral name) when the
-    client's agency cannot be read, never September's name by default."""
+    client's agency cannot be read, never the platform's name by default."""
     oid = str((client or {}).get("org_id") or "").strip()
     if not oid:
         return DEFAULT
